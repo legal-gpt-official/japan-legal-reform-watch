@@ -229,6 +229,71 @@
       "updated_at": "2026-11-27T02:43:48Z",
       "run_id": "45929958677"
     },
+    "high-cost-combined-benefit-application-2026": {
+      "dossier_id": "high-cost-combined-benefit-application-2026",
+      "kind": "new",
+      "queue_id": "instrument:令和八年厚生労働省令第百五十三号",
+      "seed_item_id": "raw-2d71845be9e54563",
+      "related_item_ids": [
+        "raw-2d71845be9e54563",
+        "raw-2ff3290d52a0f2da",
+        "raw-5275f09c0f6eaf11",
+        "raw-f7fe8cea0ae39996"
+      ],
+      "source_fingerprint": "sha256:498b45b695a937c82da2270e2d383f15",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:b85fc6f0124bed94e9ee177d21011abe",
+        "pack": "data/explainer_evidence/raw-2d71845be9e54563.json"
+      },
+      "pr": 179,
+      "branch": "explainer/raw-2d71845be9e54563",
+      "head_sha": "633ad9217937074b73b28339ca7a2f8d775a30c5",
+      "pr_state": "open",
+      "pr_draft": true,
+      "labels": [],
+      "pr_created_at": "2026-11-29T00:34:10Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 46207013548,
+        "head_sha": "633ad9217937074b73b28339ca7a2f8d775a30c5",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-11-29T00:35:30Z",
+        "duration_s": 76
+      },
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
+      "stage_history": {
+        "DRAFTED": "2026-11-29T00:34:10Z",
+        "RESEARCH_REQUIRED": "2026-11-29T00:34:10Z",
+        "SOURCES_VERIFIED": "2026-11-29T01:59:42Z",
+        "EN_READY": "2026-11-29T01:59:42Z",
+        "JA_ZH_READY": "2026-11-29T01:59:42Z",
+        "STAMPED_AND_SYNCED": "2026-11-29T01:59:42Z",
+        "CI_PASSED": "2026-11-29T00:35:30Z"
+      },
+      "sources": {
+        "fetched": 9,
+        "failed": 0,
+        "not_fetched": 6,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "The evidence pack's diff flagged LTCI Reg. Art. 140-72-9 as changed, but the browser comparison of the e-Gov pre- and post-amendment texts showed it identical; treated as unchanged (the pack truncates article texts at 1500 characters, which can produce false diff flags).",
+        "The long-term-care side implementation notice (MHLW Long-Term Care Insurance Planning Division, 13 February 2026, on simplifying LTCI high-cost combined service benefit applications) was located only as a table-of-contents entry in the March 2026 national LTCI meeting materials; its body was not read, so its content is not cited.",
+        "The consultation outline cites the 2022 Cabinet policy on local-government proposals; the MHLW notice of 31 October 2025 cites the 2024 policy. Both are recorded as stated; whether the 2024 policy restates or supersedes the 2022 wording was not verified.",
+        "Whether any municipality or wide-area union has adopted alternative rules since 12 November 2026, and when the first omitted-application payments will occur, was not verified."
+      ],
+      "blockers": [],
+      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
+      "updated_at": "2026-11-29T01:59:42Z",
+      "run_id": "46213619190"
+    },
     "national-pension-childcare-exemption-procedure-2026": {
       "dossier_id": "national-pension-childcare-exemption-procedure-2026",
       "kind": "new",
@@ -661,8 +726,8 @@
     },
     "2026-11-29": {
       "new": {
-        "drafted": 0,
-        "ci_passed": 0,
+        "drafted": 1,
+        "ci_passed": 1,
         "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
@@ -698,7 +763,7 @@
     "raw-0549bdaf78bfe729": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-108fca84c6fa8aa6": {
       "status": "unresolved",
@@ -708,52 +773,52 @@
     "raw-15b5c5a72bfae0a1": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-270c6a4d45f8378f": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-2b9e935fe1dbc7d5": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-2c967ad9dce42ad4": {
       "status": "ready",
       "instruments": 2,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-2d71845be9e54563": {
       "status": "ready",
       "instruments": 3,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-2f0cae05538055e0": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-37f8e60f31a1169b": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-48d7dfe44637ea30": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-4ce23364bd81184a": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-650e4f27d85387d7": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-68b09080402081b7": {
       "status": "unresolved",
@@ -763,17 +828,17 @@
     "raw-9b23b040d93ee91a": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-a774a90138a1dcf2": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-aff984222acf65c3": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-b0ae3fe675f5911a": {
       "status": "unresolved",
@@ -783,50 +848,62 @@
     "raw-b116141db6cb37a4": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-b2af6417a4c9ab61": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-bf2a03e94c5f01b1": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-c30223bca43e30a3": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-c8d78951b3642645": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-caf083e983e7ac19": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-d27cba12376a209e": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-e4c43bb30b365821": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-ff15fcfddb634b01": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     }
   },
   "live_report_index": {
+    "46179723383:1": {
+      "dossiers": [
+        "health-insurance-ordinance-151-2026"
+      ],
+      "dossier_versions": {
+        "health-insurance-ordinance-151-2026": "a974af094b7e8f373b319762036a704a5547a57d0c9b382099a3ac668a1847b1"
+      },
+      "checked_started_at": "2026-11-28T19:10:16.781284+00:00",
+      "source_sha": "8da72926bfdbd026aeb82f21c7797bb3d0ec06d0",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
     "46179643913:1": {
       "dossiers": [
         "health-insurance-ordinance-151-2026"
@@ -951,18 +1028,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "46179723383:1": {
-      "dossiers": [
-        "health-insurance-ordinance-151-2026"
-      ],
-      "dossier_versions": {
-        "health-insurance-ordinance-151-2026": "a974af094b7e8f373b319762036a704a5547a57d0c9b382099a3ac668a1847b1"
-      },
-      "checked_started_at": "2026-11-28T19:10:16.781284+00:00",
-      "source_sha": "8da72926bfdbd026aeb82f21c7797bb3d0ec06d0",
-      "publish_run_id": null,
-      "pages_run_id": null
-    }
+    ]
   }
 }
