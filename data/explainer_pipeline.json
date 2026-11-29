@@ -249,9 +249,11 @@
       "pr": 179,
       "branch": "explainer/raw-2d71845be9e54563",
       "head_sha": "633ad9217937074b73b28339ca7a2f8d775a30c5",
-      "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-11-29T00:34:10Z",
       "automerge_eligible_files": true,
       "ci": {
@@ -265,8 +267,15 @@
         "completed_at": "2026-11-29T00:35:30Z",
         "duration_s": 76
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-11-29T03:46:58Z",
+      "introduced": {
+        "pr": 179,
+        "drafted_at": "2026-11-29T00:34:10Z",
+        "ci_passed_at": "2026-11-29T00:35:30Z",
+        "merged_at": "2026-11-29T03:46:58Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-11-29T00:34:10Z",
         "RESEARCH_REQUIRED": "2026-11-29T00:34:10Z",
@@ -274,7 +283,8 @@
         "EN_READY": "2026-11-29T01:59:42Z",
         "JA_ZH_READY": "2026-11-29T01:59:42Z",
         "STAMPED_AND_SYNCED": "2026-11-29T01:59:42Z",
-        "CI_PASSED": "2026-11-29T00:35:30Z"
+        "CI_PASSED": "2026-11-29T00:35:30Z",
+        "MERGED": "2026-11-29T03:46:58Z"
       },
       "sources": {
         "fetched": 9,
@@ -290,9 +300,9 @@
         "Whether any municipality or wide-area union has adopted alternative rules since 12 November 2026, and when the first omitted-application payments will occur, was not verified."
       ],
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-11-29T01:59:42Z",
-      "run_id": "46213619190"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-11-29T03:47:51Z",
+      "run_id": "46221903911"
     },
     "national-pension-childcare-exemption-procedure-2026": {
       "dossier_id": "national-pension-childcare-exemption-procedure-2026",
@@ -728,7 +738,7 @@
       "new": {
         "drafted": 1,
         "ci_passed": 1,
-        "merged": 0,
+        "merged": 1,
         "pages_deployed": 0,
         "live_verified": 0
       },
