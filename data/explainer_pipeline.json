@@ -268,14 +268,25 @@
         "duration_s": 76
       },
       "merged_at": "2026-11-29T03:46:58Z",
+      "publish": {
+        "run_id": 46221902755,
+        "completed_at": "2026-11-29T03:49:22Z"
+      },
+      "live": {
+        "run_id": 46222067886,
+        "completed_at": "2026-11-29T03:49:40Z",
+        "version": "35942117f176bcd5fc5ef13d281b5cd202f1b318e76e3dd1de9055b9f46a6aa0"
+      },
       "introduced": {
         "pr": 179,
         "drafted_at": "2026-11-29T00:34:10Z",
         "ci_passed_at": "2026-11-29T00:35:30Z",
-        "merged_at": "2026-11-29T03:46:58Z"
+        "merged_at": "2026-11-29T03:46:58Z",
+        "pages_at": "2026-11-29T03:49:22Z",
+        "live_at": "2026-11-29T03:49:40Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-11-29T00:34:10Z",
         "RESEARCH_REQUIRED": "2026-11-29T00:34:10Z",
@@ -284,7 +295,9 @@
         "JA_ZH_READY": "2026-11-29T01:59:42Z",
         "STAMPED_AND_SYNCED": "2026-11-29T01:59:42Z",
         "CI_PASSED": "2026-11-29T00:35:30Z",
-        "MERGED": "2026-11-29T03:46:58Z"
+        "MERGED": "2026-11-29T03:46:58Z",
+        "PAGES_DEPLOYED": "2026-11-29T03:49:22Z",
+        "LIVE_VERIFIED": "2026-11-29T03:49:40Z"
       },
       "sources": {
         "fetched": 9,
@@ -300,9 +313,9 @@
         "Whether any municipality or wide-area union has adopted alternative rules since 12 November 2026, and when the first omitted-application payments will occur, was not verified."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-11-29T03:47:51Z",
-      "run_id": "46221903911"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-11-29T08:53:19Z",
+      "run_id": "46244651122"
     },
     "national-pension-childcare-exemption-procedure-2026": {
       "dossier_id": "national-pension-childcare-exemption-procedure-2026",
@@ -493,34 +506,10 @@
         "fingerprint_at_hold": "sha256:3f51bc7f7e99fdcda9bc2d2059ed7c02",
         "active": true
       },
-      "sources": {
-        "fetched": 0,
-        "failed": 0,
-        "not_fetched": 2,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [
-        "instrument_form",
-        "promulgation_date",
-        "effective_date",
-        "amended_provisions",
-        "old_vs_new",
-        "scope",
-        "obligation_type",
-        "transitional_measures",
-        "delegation"
-      ],
-      "unresolved": [
-        "Whether the draft notice was finalized and published, and its final legal text and effective date are not yet verified.",
-        "The relationship to the current version of Article 25-17(7) of the Enforcement Order of the Act on Special Measures Concerning Taxation requires source verification.",
-        "As of 2026-11-15, a public web search and repository research packet did not establish the promulgated final notice; the existing draft cannot be represented as enacted."
-      ],
-      "blockers": [
-        "confirm critical facts: instrument_form, promulgation_date, effective_date, amended_provisions, old_vs_new, scope, obligation_type, transitional_measures, delegation"
-      ],
+      "blockers": [],
       "next_action": "ON HOLD (BLOCKED): 2026-11-15: The e-Gov public-comment seed identifies only an August 2026 draft; final promulgated multi-ministerial notice, result publication, final effective date and precise changes to the designation remain unverified. Do not treat draft effective date as enacted. An e-Gov current enforcement-order page alone cannot prove the final ministerial notice. Switch to another candidate until official result/gazette changes. Skip until its official records change; work on another candidate.",
-      "updated_at": "2026-11-15T03:58:43Z",
-      "run_id": "43674635104"
+      "updated_at": "2026-11-29T08:53:19Z",
+      "run_id": "46244651122"
     },
     "trade-insurance-special-underwriting-2026": {
       "dossier_id": "trade-insurance-special-underwriting-2026",
@@ -739,8 +728,8 @@
         "drafted": 1,
         "ci_passed": 1,
         "merged": 1,
-        "pages_deployed": 0,
-        "live_verified": 0
+        "pages_deployed": 1,
+        "live_verified": 1
       },
       "updates_merged": 0
     }
@@ -773,7 +762,7 @@
     "raw-0549bdaf78bfe729": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-108fca84c6fa8aa6": {
       "status": "unresolved",
@@ -783,52 +772,52 @@
     "raw-15b5c5a72bfae0a1": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-270c6a4d45f8378f": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-2b9e935fe1dbc7d5": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-2c967ad9dce42ad4": {
       "status": "ready",
       "instruments": 2,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-2d71845be9e54563": {
       "status": "ready",
       "instruments": 3,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-2f0cae05538055e0": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-37f8e60f31a1169b": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-48d7dfe44637ea30": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-4ce23364bd81184a": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-650e4f27d85387d7": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-68b09080402081b7": {
       "status": "unresolved",
@@ -838,17 +827,17 @@
     "raw-9b23b040d93ee91a": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-a774a90138a1dcf2": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-aff984222acf65c3": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-b0ae3fe675f5911a": {
       "status": "unresolved",
@@ -858,47 +847,47 @@
     "raw-b116141db6cb37a4": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-b2af6417a4c9ab61": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-bf2a03e94c5f01b1": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-c30223bca43e30a3": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-c8d78951b3642645": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-caf083e983e7ac19": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-d27cba12376a209e": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-e4c43bb30b365821": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-ff15fcfddb634b01": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     }
   },
   "live_report_index": {
@@ -1038,6 +1027,20 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ]
+    ],
+    "46222067886:1": {
+      "dossiers": [
+        "health-insurance-ordinance-151-2026",
+        "high-cost-combined-benefit-application-2026"
+      ],
+      "dossier_versions": {
+        "health-insurance-ordinance-151-2026": "a974af094b7e8f373b319762036a704a5547a57d0c9b382099a3ac668a1847b1",
+        "high-cost-combined-benefit-application-2026": "35942117f176bcd5fc5ef13d281b5cd202f1b318e76e3dd1de9055b9f46a6aa0"
+      },
+      "checked_started_at": "2026-11-29T03:49:34.662931+00:00",
+      "source_sha": "98b643f5c15315fedc49fd21c59e9d567ac6ec30",
+      "publish_run_id": "46221902755",
+      "pages_run_id": "46222009957"
+    }
   }
 }
