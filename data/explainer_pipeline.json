@@ -891,6 +891,20 @@
     }
   },
   "live_report_index": {
+    "46222067886:1": {
+      "dossiers": [
+        "health-insurance-ordinance-151-2026",
+        "high-cost-combined-benefit-application-2026"
+      ],
+      "dossier_versions": {
+        "health-insurance-ordinance-151-2026": "a974af094b7e8f373b319762036a704a5547a57d0c9b382099a3ac668a1847b1",
+        "high-cost-combined-benefit-application-2026": "35942117f176bcd5fc5ef13d281b5cd202f1b318e76e3dd1de9055b9f46a6aa0"
+      },
+      "checked_started_at": "2026-11-29T03:49:34.662931+00:00",
+      "source_sha": "98b643f5c15315fedc49fd21c59e9d567ac6ec30",
+      "publish_run_id": "46221902755",
+      "pages_run_id": "46222009957"
+    },
     "46179723383:1": {
       "dossiers": [
         "health-insurance-ordinance-151-2026"
@@ -1027,20 +1041,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "46222067886:1": {
-      "dossiers": [
-        "health-insurance-ordinance-151-2026",
-        "high-cost-combined-benefit-application-2026"
-      ],
-      "dossier_versions": {
-        "health-insurance-ordinance-151-2026": "a974af094b7e8f373b319762036a704a5547a57d0c9b382099a3ac668a1847b1",
-        "high-cost-combined-benefit-application-2026": "35942117f176bcd5fc5ef13d281b5cd202f1b318e76e3dd1de9055b9f46a6aa0"
-      },
-      "checked_started_at": "2026-11-29T03:49:34.662931+00:00",
-      "source_sha": "98b643f5c15315fedc49fd21c59e9d567ac6ec30",
-      "publish_run_id": "46221902755",
-      "pages_run_id": "46222009957"
-    }
+    ]
   }
 }
