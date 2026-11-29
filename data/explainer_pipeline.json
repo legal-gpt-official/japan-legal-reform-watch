@@ -71,84 +71,6 @@
       "updated_at": "2026-11-20T03:59:49Z",
       "run_id": "44671279107"
     },
-    "etf-in-kind-creation-tender-offer-threshold-2026": {
-      "dossier_id": "etf-in-kind-creation-tender-offer-threshold-2026",
-      "kind": "new",
-      "queue_id": "draft:raw-056b16304cad2bfc",
-      "seed_item_id": "raw-056b16304cad2bfc",
-      "related_item_ids": [
-        "raw-056b16304cad2bfc",
-        "raw-bb3eef67ff07d7d4"
-      ],
-      "source_fingerprint": "sha256:c920f9f6ee68f0d10de2172e50b22842",
-      "pr": 164,
-      "branch": "claude/legal-reform-watch-system-redesign-tvei94",
-      "head_sha": "a6428b6555cd40d8e8ae2902a1e05250c86be50c",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-11-15T14:46:17Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 43726166493,
-        "head_sha": "a6428b6555cd40d8e8ae2902a1e05250c86be50c",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-11-15T14:47:50Z",
-        "duration_s": 89
-      },
-      "merged_at": "2026-11-15T14:48:14Z",
-      "publish": {
-        "run_id": 43727614040,
-        "completed_at": "2026-11-15T15:04:41Z"
-      },
-      "live": {
-        "run_id": 43727837870,
-        "completed_at": "2026-11-15T15:05:01Z"
-      },
-      "introduced": {
-        "pr": 164,
-        "drafted_at": "2026-11-15T14:46:17Z",
-        "ci_passed_at": "2026-11-15T14:47:50Z",
-        "merged_at": "2026-11-15T14:48:14Z",
-        "pages_at": "2026-11-15T15:04:41Z",
-        "live_at": "2026-11-15T15:05:01Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-11-15T14:46:17Z",
-        "RESEARCH_REQUIRED": "2026-11-15T14:46:17Z",
-        "SOURCES_VERIFIED": "2026-11-15T14:46:51Z",
-        "EN_READY": "2026-11-15T14:46:51Z",
-        "JA_ZH_READY": "2026-11-15T14:46:51Z",
-        "STAMPED_AND_SYNCED": "2026-11-15T14:46:51Z",
-        "CI_PASSED": "2026-11-15T14:47:50Z",
-        "MERGED": "2026-11-15T14:48:14Z",
-        "PAGES_DEPLOYED": "2026-11-15T15:04:41Z",
-        "LIVE_VERIFIED": "2026-11-15T15:05:01Z"
-      },
-      "sources": {
-        "fetched": 9,
-        "failed": 0,
-        "not_fetched": 0,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "The Financial Services Agency's annex summarising the 10 comments and its responses was not reviewed.",
-        "Exchange rules and individual trust deeds that govern how each ETF applies item (c) were not reviewed."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-11-15T15:05:35Z",
-      "run_id": "43727837849"
-    },
     "health-insurance-ordinance-151-2026": {
       "dossier_id": "health-insurance-ordinance-151-2026",
       "kind": "new",
@@ -364,35 +286,10 @@
         "fingerprint_at_hold": "sha256:b10a860da8d3cb299e595643549a85ad",
         "active": true
       },
-      "sources": {
-        "fetched": 0,
-        "failed": 0,
-        "not_fetched": 0,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [
-        "instrument_form",
-        "promulgation_date",
-        "effective_date",
-        "amended_provisions",
-        "old_vs_new",
-        "scope",
-        "obligation_type",
-        "transitional_measures",
-        "delegation"
-      ],
-      "unresolved": [
-        "Inspect the complete promulgated Ordinance No.121 and the exact amended articles and forms; compare previous and current text before finalizing the explainer.",
-        "Confirm the precise eligibility rules, parent categories, months of exemption, transitional rules and any exceptions directly against operative law and the Child and Child-Rearing Support Act amendment.",
-        "Review any official explanatory materials on policy background and ensure three-language text aligns with each exact operative provision.",
-        "Produce full English dossier JSON and aligned JA/zh-Hans locale JSON, then compute native fingerprint and English blob SHA, run mandatory CI and substantive review."
-      ],
-      "blockers": [
-        "confirm critical facts: instrument_form, promulgation_date, effective_date, amended_provisions, old_vs_new, scope, obligation_type, transitional_measures, delegation"
-      ],
+      "blockers": [],
       "next_action": "ON HOLD (BLOCKED): Promulgated operative text of MHLW Ordinance 121, amended provisions, precise eligibility and transitional measures have not been independently compared. Policy analysis is draft only; publication prohibited. Skip until its official records change; work on another candidate.",
-      "updated_at": "2026-11-15T05:58:50Z",
-      "run_id": "43683307930"
+      "updated_at": "2026-11-29T19:34:31Z",
+      "run_id": "46301583491"
     },
     "septic-tank-manager-license-nationality-2026": {
       "dossier_id": "septic-tank-manager-license-nationality-2026",
@@ -593,16 +490,6 @@
     }
   },
   "daily": {
-    "2026-11-16": {
-      "new": {
-        "drafted": 1,
-        "ci_passed": 0,
-        "merged": 0,
-        "pages_deployed": 0,
-        "live_verified": 0
-      },
-      "updates_merged": 0
-    },
     "2026-11-17": {
       "new": {
         "drafted": 1,
@@ -730,6 +617,16 @@
         "merged": 1,
         "pages_deployed": 1,
         "live_verified": 1
+      },
+      "updates_merged": 0
+    },
+    "2026-11-30": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
       },
       "updates_merged": 0
     }
