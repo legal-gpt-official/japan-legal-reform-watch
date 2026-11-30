@@ -1,0 +1,145 @@
+name: Professional external read-only preflight
+
+# One owner-requested release preflight. No checkout, schedule, dispatch, or write.
+on:
+  push:
+    branches: [feat/paid-regulatory-briefing-20261130]
+    paths:
+      - .github/workflows/professional-external-preflight.yml
+
+permissions:
+  contents: read
+
+jobs:
+  preflight:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Read existing release settings (aggregate results only)
+        env:
+          WP_BASE_URL: ${{ vars.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          STRIPE_ALERTS_API_KEY: ${{ secrets.STRIPE_ALERTS_API_KEY }}
+          ALERT_STRIPE_PRODUCT_ID: ${{ vars.ALERT_STRIPE_PRODUCT_ID }}
+          ALERT_MONTHLY_REPORTS_ENABLED: ${{ vars.ALERT_MONTHLY_REPORTS_ENABLED }}
+          ALERT_MILESTONES_ENABLED: ${{ vars.ALERT_MILESTONES_ENABLED }}
+          ALERT_LOCALIZED_DAILY_ENABLED: ${{ vars.ALERT_LOCALIZED_DAILY_ENABLED }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, re, urllib.request, urllib.parse, urllib.error
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs):
+                  return None
+          opener=urllib.request.build_opener(NoRedirect())
+          def get(origin,path,auth,params=()):
+              try:
+                  if origin not in ("https://legal-gpt.com","https://api.stripe.com"):
+                      return 0,None
+                  url=origin+path+("?" + urllib.parse.urlencode(params) if params else "")
+                  req=urllib.request.Request(url,headers={"Authorization":auth,"Accept":"application/json","User-Agent":"JLRW-release-preflight/1"},method="GET")
+                  with opener.open(req,timeout=12) as resp:
+                      raw=resp.read(8_000_001)
+                      if len(raw)>8_000_000:return 0,None
+                      return resp.status,json.loads(raw)
+              except urllib.error.HTTPError as e:
+                  return e.code,None
+              except Exception:
+                  return 0,None
+          def emit(section,**data):
+              print(section+" "+json.dumps(data,sort_keys=True,ensure_ascii=True))
+          base=os.getenv("WP_BASE_URL","").strip().rstrip("/")
+          user=os.getenv("WP_USERNAME","").strip()
+          pw=os.getenv("WP_APP_PASSWORD","").strip()
+          if base!="https://legal-gpt.com" or not user or not pw:
+              emit("wordpress",status="configuration_missing_or_origin_mismatch")
+          else:
+              auth="Basic "+base64.b64encode((user+":"+pw).encode()).decode()
+              code,me=get(base,"/wp-json/wp/v2/users/me",auth,[("context","edit"),("_fields","capabilities")])
+              caps=me.get("capabilities",{}) if isinstance(me,dict) else {}
+              emit("wordpress_permissions",http=code,edit_pages=caps.get("edit_pages") is True,publish_pages=caps.get("publish_pages") is True,edit_others_pages=caps.get("edit_others_pages") is True)
+              for slug in ("japan-legal-reform-watch-terms","commerce-disclosur","privacy-policy"):
+                  code,rows=get(base,"/wp-json/wp/v2/pages",auth,[("slug",slug),("context","edit"),("_fields","id,slug,status"),("per_page","10")])
+                  matches=[p for p in rows if isinstance(p,dict) and p.get("slug")==slug] if isinstance(rows,list) else []
+                  emit("wordpress_page",slug=slug,http=code,unique=len(matches)==1,published=len(matches)==1 and matches[0].get("status")=="publish")
+          key=os.getenv("STRIPE_ALERTS_API_KEY","").strip()
+          product=os.getenv("ALERT_STRIPE_PRODUCT_ID","").strip()
+          emit("delivery_flags",**{n:os.getenv(n,"").strip()=="true" for n in ("ALERT_MONTHLY_REPORTS_ENABLED","ALERT_MILESTONES_ENABLED","ALERT_LOCALIZED_DAILY_ENABLED")})
+          if not key or not re.fullmatch(r"prod_[A-Za-z0-9]+",product):
+              emit("stripe",status="configuration_missing")
+              raise SystemExit(0)
+          auth="Bearer "+key
+          origin="https://api.stripe.com"
+          def listing(path,params=(),limit=20):
+              output=[];after=""
+              for _ in range(limit):
+                  query=list(params)+[("limit","100")]
+                  if after:query.append(("starting_after",after))
+                  code,obj=get(origin,path,auth,query)
+                  if code!=200 or not isinstance(obj,dict) or not isinstance(obj.get("data"),list):
+                      return code,None
+                  rows=obj["data"]
+                  if any(not isinstance(row,dict) for row in rows):return 0,None
+                  output.extend(rows)
+                  if not obj.get("has_more"):return 200,output
+                  if not rows or not isinstance(rows[-1].get("id"),str):return 0,None
+                  nxt=rows[-1]["id"]
+                  if nxt==after:return 0,None
+                  after=nxt
+              return 0,None
+          # Only aggregate counts of subscriptions in sender's delivery statuses.
+          for status in ("active","trialing","past_due"):
+              code,rows=listing("/v1/subscriptions",[("status",status)])
+              count=0;incomplete=False
+              if rows is not None:
+                  for row in rows:
+                      items=row.get("items",{})
+                      if not isinstance(items,dict) or items.get("has_more") or not isinstance(items.get("data"),list):
+                          incomplete=True;continue
+                      if any(isinstance(i,dict) and isinstance(i.get("price"),dict) and i["price"].get("product")==product for i in items["data"]):
+                          count+=1
+              emit("stripe_subscriptions",status=status,http=code,complete=rows is not None and not incomplete,count=count if rows is not None and not incomplete else None)
+          code,obj=get(origin,"/v1/products/"+product,auth)
+          emit("stripe_product",http=code,active=isinstance(obj,dict) and obj.get("active") is True,live=isinstance(obj,dict) and obj.get("livemode") is True)
+          code,prices=listing("/v1/prices",[("product",product),("active","true")])
+          wanted={"month":1900,"year":19000}
+          valid={}
+          for p in prices or []:
+              rec=p.get("recurring") or {}
+              interval=rec.get("interval")
+              if interval in wanted and p.get("currency")=="usd" and p.get("unit_amount")==wanted[interval] and rec.get("interval_count")==1 and p.get("livemode") is True:
+                  valid.setdefault(interval,[]).append(p.get("id"))
+          emit("stripe_prices",http=code,monthly_matches=len(valid.get("month",[])),yearly_matches=len(valid.get("year",[])))
+          # Exact current public links only; never log returned objects.
+          links={
+             ("en","month"):"https://buy.stripe.com/cNiaEYa927jv7H36WW3cc00",
+             ("en","year"):"https://buy.stripe.com/14A4gA1CwbzLbXjbdc3cc01",
+             ("ja","month"):"https://buy.stripe.com/cNidRaepifQ14uRfts3cc02",
+             ("ja","year"):"https://buy.stripe.com/dRmeVe3KE5bn1iF6WW3cc04",
+             ("zh-Hans","month"):"https://buy.stripe.com/eVqaEY80UdHTf9v4OO3cc03",
+             ("zh-Hans","year"):"https://buy.stripe.com/28E5kE6WQcDPgdz4OO3cc05"}
+          code,rows=listing("/v1/payment_links",[("active","true")])
+          emit("stripe_payment_links",http=code,complete=rows is not None)
+          if rows is not None:
+              for (lang,interval),url in links.items():
+                  found=[o for o in rows if o.get("url")==url]
+                  if len(found)!=1:
+                      emit("stripe_link",language=lang,interval=interval,unique=False)
+                      continue
+                  o=found[0];meta=o.get("metadata") or {};sub=o.get("subscription_data") or {};fields=o.get("custom_fields") or []
+                  areas=[f for f in fields if isinstance(f,dict) and f.get("key")=="area" and f.get("type")=="dropdown" and f.get("optional") is False]
+                  role="alert_monthly" if interval=="month" else "alert_yearly"
+                  after=(o.get("after_completion") or {}).get("redirect") or {}
+                  ident=o.get("id","")
+                  item_code,items=(0,None)
+                  if re.fullmatch(r"plink_[A-Za-z0-9]+",ident):
+                      item_code,items=listing("/v1/payment_links/"+ident+"/line_items",limit=2)
+                  item_ok=None if items is None else len(items)==1 and items[0].get("quantity")==1 and isinstance(items[0].get("price"),dict) and items[0]["price"].get("id") in valid.get(interval,[])
+                  emit("stripe_link",language=lang,interval=interval,unique=True,active=o.get("active") is True,live=o.get("livemode") is True,metadata_matches=meta.get("jlrw_language")==lang and meta.get("jlrw_role")==role,required_area=len(areas)==1,terms_required=(o.get("consent_collection") or {}).get("terms_of_service")=="required",redirect_matches=str(after.get("url","")).startswith("https://updates.legal-gpt.com/alerts/thank-you.html?"),automatic_tax=(o.get("automatic_tax") or {}).get("enabled"),trial_configured=bool(sub.get("trial_period_days")),line_items_http=item_code,price_quantity_match=item_ok)
+          code,portals=listing("/v1/billing_portal/configurations",[("active","true")])
+          found=[x for x in portals or [] if (x.get("metadata") or {}).get("jlrw_role")=="alert_portal"]
+          features=found[0].get("features",{}) if len(found)==1 else {}
+          cancel=features.get("subscription_cancel",{})
+          emit("stripe_portal",http=code,unique=len(found)==1,cancel_at_period_end=cancel.get("enabled") is True and cancel.get("mode")=="at_period_end")
+          PY
