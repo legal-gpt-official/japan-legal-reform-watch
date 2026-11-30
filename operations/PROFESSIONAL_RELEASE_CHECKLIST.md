@@ -230,3 +230,76 @@ promised delivery automatically. No public customer identifiers.
   provider support if necessary. No new Stripe objects or writes, no sender
   key expansion, no live mail or activation. Offline regression remains valid
   for the tested implementation; no rerun for this documentation-only change.
+
+## Correct live Stripe account verified — 2026-12-01 JST (supersedes identity hold)
+- Owner's Dashboard account ID differs from the previously connected retired
+  pilot account. Correct account now authorized and direct live GET reads
+  succeed. Use acct_1UJR7rLeF7mEJ4eA only for JLRW; never the old OSZg context.
+  The identity discrepancy is resolved, not a Stripe connector defect.
+- Configured prod_VK6Evr0VfNOZfD is active/live. Both active USD recurring
+  prices match (1900/month and 19000/year, quantity 1, interval_count 1).
+  Price IDs: month price_1UJS1tLeF7mEJ4eAucvQZnCA; year
+  price_1UJS1tLeF7mEJ4eA9qIdisym. Tax behavior unspecified.
+  All six active links match the configured URLs and their individual line
+  item reads confirm exact price/product/currency/interval and quantity.
+- All six have the required localized area dropdown with 15 options (all
+  plus 14 areas), role and price metadata, required terms consent, no trial,
+  and subscription role alert_digest. JA and ZH language metadata correct;
+  both EN links lack explicit jlrw_language (delivery already falls back EN).
+  All six use the legacy github.io completion URL with correct plan/lang.
+  The canonical custom-domain and legacy completion URLs could not be
+  retrieved by the current text browser; verify both in a real browser.
+- Active/trialing/past_due subscription lists each empty and complete.
+  Recheck at cutover; this is not proof of future zero subscribers.
+- Unique active portal login URL matches config, email update, invoice history,
+  payment method update, cancellation at period end, and subscription update
+  price allowed; expanded subscription_update.products confirms both exact
+  price IDs. Proration create_prorations. Quantity adjustment is marked
+  enabled in the product entry while default_allowed_updates only permits
+  price; verify actual portal UI cannot change quantity; do not assume it can
+  or change this configuration without separate need.
+- All six allow promotion codes, but active promotion-code list is empty.
+  Automatic tax is false for all six; Stripe Tax settings status pending,
+  no default tax behavior/code. Adaptive/local-currency behavior not exposed
+  in the response; actual totals, currency, applicable tax treatment and
+  renewal disclosure still require review. Do not infer tax exemption.
+- The strict standalone audit intentionally would NOT yet pass: EN metadata
+  and the canonical redirect differ, and the portal products require expanded
+  retrieval. Direct connector reads above are evidence, not a claim that
+  the standalone audit ran or passed. Do not relax the release gates.
+
+### Exact live change set — preparation only; no live writes
+| Slot | Existing Payment Link ID |
+|---|---|
+| EN monthly | plink_1UKZuSLeF7mEJ4eAJcxYEkf2 |
+| EN yearly | plink_1UKZuSLeF7mEJ4eARrYxOTnP |
+| JA monthly | plink_1ULwe3LeF7mEJ4eAGso0rC0j |
+| JA yearly | plink_1ULwe4LeF7mEJ4eAcjiP7bpJ |
+| ZH monthly | plink_1ULwe3LeF7mEJ4eAhqnZ5Tv7 |
+| ZH yearly | plink_1ULwe4LeF7mEJ4eAVoDlR8ck |
+
+At coordinated approved cutover:
+1. Read back all seven objects and snapshot the existing product name and
+   description, each link's custom_text, consent_collection, metadata and
+   after_completion privately. Recheck account, product, all six URLs and
+   subscription count. Preserve current checkout until approved service
+   and contract documents are ready; current live links remain reachable.
+2. Update the same product name to Japan Legal Reform Watch Professional
+   and description to accurately state approved trilingual daily scope
+   (English fallback), supported date notifications and English monthly
+   PDF/XLSX. Do not create products or prices.
+3. Apply only approved candidate custom_text and required consent to the
+   six existing links, including ZH reference terms anchor. Add EN
+   jlrw_language=en without removing other metadata. Change after_completion
+   to verified custom-domain equivalent preserving plan/lang only after
+   real browser verification; no additional identifiers. Preserve original
+   price, quantity, all area choices, subscription metadata, link URLs, tax,
+   promotion and portal settings unless separately authorized.
+4. Read back every changed field. If any write fails, stop further changes
+   and reconcile privately with the snapshot; no blind retries or implicit
+   rollback of live customer rights. Keep Professional hidden until the
+   complete coordinated checks pass. Writing requires the owner's explicit
+   approval and appropriate Stripe permissions. No Stripe write attempted.
+5. No test-mode account is authorized in the current connector. Do not
+   simulate payment by charging a live card. Separate test-mode delivery
+   and responsive browser checks remain open.
