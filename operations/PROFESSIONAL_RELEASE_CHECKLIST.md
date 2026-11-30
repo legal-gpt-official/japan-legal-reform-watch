@@ -310,3 +310,23 @@ At coordinated approved cutover:
 - Added one/all area, daily caps, monthly scope, no detailed explainer email, support contact, external fees and 12-month base-price illustration (USD 228, not a minimum commitment) to the six review-only checkout texts; Japanese disclosure adds the estimate. Confirm actual final screen amounts, subsequent payment, date, payment methods, quantity, editable selection, consent and cancellation; draft text alone is not proof of compliance.
 - Privacy draft adds cookieless Cloudflare page-view counting on dashboard, thank-you and enabled Professional page. Provider roles, countries, safety measures, foreign transfer legal basis and retention remain open under APPI; see PPC offshore guidance. Do not publish draft as is.
 - No change to tax collection, pricing, checkout, public pages or release flag. Update matching WordPress drafts only; read back before legal approval. Run amended text tests at next necessary regression, not an isolated paid workflow solely for text changes.
+
+## Targeted integrated delivery verification — 2026-12-01 JST
+- Run 46479917392, job 142064122126, exact tested SHA
+  52647978b35f26c551c27215091180d318c9adc3: all steps successful.
+  py_compile passed; checkout candidate suite 5/5 and sender suite 54/54,
+  total 59 passed, no failures, errors or skips in these suites.
+- The new integrated test exercises the actual sender, real PDF/XLSX
+  generation and attachment encoding on a synthetic month-start snapshot
+  with JA energy, ZH privacy, EN all-area subscriptions. Verifies separate
+  daily/monthly recipient and idempotency keys, previous-month scope,
+  exclusion of other products and canceled subscriptions, current rather
+  than historical checkout email, attachment content isolation and
+  sanitized summary. Stripe and Resend HTTP are mocked, not live calls.
+- Remove the one-off workflow in an evidence-only commit with [skip ci].
+  No further CI required for that cleanup. Existing full regression at
+  544702c remains prior evidence; do not sum overlapping test counts.
+- Remaining gates: actual checkout/portal behavior and tax decision,
+  authorized test-mode purchase-to-entitlement and test-only delivery,
+  legal approval and coordinated publication, real-browser sample/offer
+  checks. No live checkout, provider email, price or flag change performed.
