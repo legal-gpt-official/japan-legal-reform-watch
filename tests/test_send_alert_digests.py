@@ -460,6 +460,37 @@ class TestRun(unittest.TestCase):
         self.assertEqual(http.resend_calls(), [])
 
 
+class TestLocalizedDelivery(unittest.TestCase):
+    def test_localized_opt_in_and_channel_language_cache_isolation(self):
+        sessions = {}
+        subs = []
+        for lang, suffix in (("ja","a"), ("zh-Hans","b"), ("en","c")):
+            sub = "sub_" + suffix
+            subs.append(subscription(sub, email=suffix + "@example.com"))
+            sessions[sub] = dict(area_session("all"), metadata={"jlrw_language":lang})
+        row = item("x", summary_source="claude", summary_en="English summary",
+                   summary_ja_source="claude", summary_ja="日本語の概要",
+                   business_impact_ja="影響", recommended_action_ja="確認",
+                   translations={"zh-Hans":{"title":"法规","summary":"中文摘要",
+                                            "business_impact":"影响","recommended_action":"核查"}})
+        for enabled in (False, True):
+            http = FakeHttp(subscriptions={"active":subs}, sessions=sessions)
+            result = sad.run(config=CONFIG, items=[row], processed=set(), now=NOW,
+                             http=http, sleep=lambda _:None, localized_enabled=enabled)
+            self.assertEqual(result["emails_sent"],3)
+            payloads = [json.loads(c["body"]) for c in http.resend_calls()]
+            self.assertEqual([p["to"] for p in payloads],
+                             [["a@example.com"],["b@example.com"],["c@example.com"]])
+            if enabled:
+                self.assertIn("日本語の概要",payloads[0]["text"])
+                self.assertIn("中文摘要",payloads[1]["text"])
+                self.assertNotIn("中文摘要",payloads[0]["text"])
+            else:
+                self.assertTrue(all("English summary" in p["text"] for p in payloads))
+            self.assertIn("English summary",payloads[2]["text"])
+            self.assertNotIn("@",json.dumps(result))
+
+
 class TestMilestoneDelivery(unittest.TestCase):
     def test_no_subscriber_does_not_read_raw_data(self):
         http = FakeHttp()
