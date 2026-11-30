@@ -57,6 +57,20 @@ class TestSelection(unittest.TestCase):
         self.assertEqual([d.row.record_id for d in report.deadlines], ["today", "open"])
         self.assertEqual(report.deadlines[-1].days_left, 90)
 
+    def test_effective_calendar_optional_and_separate_from_consultations(self):
+        row = item("a")
+        raw = dict(id="a", source_name="e-Gov Law Search (法令更新一覧)",
+                   source_url="https://laws.e-gov.go.jp/law/123",
+                   raw_summary="対象法令: 対象法; 法令番号: 令和元年法律第一号; 公布日: 2026-10-01; 施行日: 2026-12-01")
+        self.assertIsNone(m.build_report([row], AS_OF).effective_dates)
+        report = m.build_report([row], AS_OF, raw_items=[raw])
+        self.assertEqual(len(report.effective_dates), 1)
+        self.assertEqual(report.effective_dates[0].day.isoformat(), "2026-12-01")
+        self.assertFalse(report.deadlines)
+        self.assertEqual(m.build_report([row], AS_OF, raw_items=[]).effective_dates, ())
+        self.assertEqual(m.build_report([row], AS_OF, Channel("other", "Other", "Other"),
+                                        raw_items=[raw]).effective_dates, ())
+
     def test_duplicate_rejected_and_row_can_appear_in_both_sections(self):
         x = item("a", stage="Public Comment Open", comment_deadline="2026-12-01")
         report = m.build_report([x], AS_OF)
@@ -101,6 +115,15 @@ class TestDocuments(unittest.TestCase):
     def test_same_snapshot_produces_identical_attachment_bytes(self):
         report = m.build_report([item("a")], AS_OF)
         self.assertEqual(m.render_attachments(report), m.render_attachments(report))
+
+    def test_effective_calendar_sheet_and_unavailable_disclosure(self):
+        report = m.build_report([], AS_OF)
+        with zipfile.ZipFile(io.BytesIO(m.render_xlsx(report))) as z:
+            self.assertIn("Effective Dates", z.read("xl/workbook.xml").decode())
+            self.assertIn("Source data not evaluated", z.read("xl/sharedStrings.xml").decode())
+        from pypdf import PdfReader
+        text = " ".join(p.extract_text() for p in PdfReader(io.BytesIO(m.render_pdf(report))).pages)
+        self.assertIn("Effective-date source data not evaluated", text)
 
     def test_empty_month_still_has_valid_attachments(self):
         from pypdf import PdfReader

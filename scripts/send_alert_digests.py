@@ -772,16 +772,17 @@ def write_previews(
 
 
 def make_monthly_attachments(items: Sequence[Mapping[str, Any]], today: date,
-                             channel: Channel) -> tuple[tuple[str, bytes], ...]:
+                             channel: Channel, *, raw_items: Sequence[Mapping[str, Any]] | None = None) -> tuple[tuple[str, bytes], ...]:
     # No import/render when there is no eligible recipient or delivery is disabled.
     from monthly_regulatory_report import build_report, render_attachments
-    return render_attachments(build_report(items, today, channel))
+    return render_attachments(build_report(items, today, channel, raw_items=raw_items))
 
 
 def deliver_monthly(
     *, config: Config, items: Sequence[Mapping[str, Any]], subscribers: Sequence[Subscriber],
     today: date, http: HttpFunc, sleep: Callable[[float], None], dry_run: bool,
     enabled: bool,
+    raw_items: Sequence[Mapping[str, Any]] | None = None,
 ) -> dict[str, Any]:
     result: dict[str, Any] = {
         "monthly_status": "disabled", "monthly_channels_rendered": 0,
@@ -807,7 +808,7 @@ def deliver_monthly(
         channel = subscriber.channel
         if channel.value not in cache:
             try:
-                cache[channel.value] = make_monthly_attachments(items, today, channel)
+                cache[channel.value] = make_monthly_attachments(items, today, channel, raw_items=raw_items)
                 result["monthly_channels_rendered"] += 1
             except Exception:
                 # No exception details: renderer errors may contain record text
@@ -890,17 +891,20 @@ def run(
     summary["subscribers_unrecognized_channel"] = sum(1 for sub in subscribers if not sub.channel_recognized)
 
     monitor = Monitor()
+    milestone_raw = None
     published_index = {}
     summary["milestone_status"] = "disabled" if milestone_loader is None else "no_subscribers"
     if milestone_loader is not None and subscribers and not dry_run:
         try:
-            monitor = build_monitor(milestone_loader(), items, new_items, today)
+            milestone_raw = milestone_loader()
+            monitor = build_monitor(milestone_raw, items, new_items, today)
             published_index = {item["id"]: item for item in items if isinstance(item.get("id"), str)}
             summary["milestone_status"] = "ok"
             summary["milestone_notices"] = len(monitor.notices)
             summary["milestone_ambiguous_targets"] = monitor.ambiguous_targets
         except Exception:
             # Do not expose source data or subscriber details in public logs.
+            milestone_raw = None
             summary["milestone_status"] = "needs_review"
     elif milestone_loader is not None and dry_run:
         summary["milestone_status"] = "dry_run"
@@ -943,7 +947,7 @@ def run(
     # there were any daily news items or the daily delivery succeeded.
     summary.update(deliver_monthly(
         config=config, items=items, subscribers=subscribers, today=today,
-        http=http, sleep=sleep, dry_run=dry_run, enabled=monthly_enabled,
+        http=http, sleep=sleep, dry_run=dry_run, enabled=monthly_enabled, raw_items=milestone_raw,
     ))
     if dry_run:
         summary["status"] = "dry_run"

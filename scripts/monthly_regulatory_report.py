@@ -22,6 +22,8 @@ from alert_common import (
     safe_http_url, source_display_name, strict_iso_date, summary_is_ai,
 )
 
+from regulatory_milestones import Notice, NOTE as EFFECTIVE_NOTE, build_monitor
+
 ROOT = Path(__file__).resolve().parents[1]
 IMPACTS = ("High", "Medium", "Low", "Unclassified")
 PDF_HIGHLIGHTS = 12
@@ -108,6 +110,8 @@ class Report:
     channel: Channel
     rows: tuple[Row, ...]
     deadlines: tuple[Deadline, ...]
+    effective_dates: tuple[Notice, ...] | None = None
+    ambiguous_targets: int = 0
 
     @property
     def month(self) -> str:
@@ -120,7 +124,8 @@ class Report:
 
 
 def build_report(items: Sequence[Mapping[str, Any]], as_of: date,
-                 channel: Channel = ALL_AREAS) -> Report:
+                 channel: Channel = ALL_AREAS, *,
+                 raw_items: Sequence[Mapping[str, Any]] | None = None) -> Report:
     start, end = previous_month(as_of)
     rows: list[Row] = []
     deadlines: list[Deadline] = []
@@ -147,7 +152,14 @@ def build_report(items: Sequence[Mapping[str, Any]], as_of: date,
     # Stable within priority: preserve canonical relevance rank.
     rows.sort(key=lambda row: IMPACTS.index(row.impact))
     deadlines.sort(key=lambda d: (d.day, d.row.title, d.row.record_id))
-    return Report(start, end, as_of, channel, tuple(rows), tuple(deadlines))
+    effective = None
+    ambiguous = 0
+    if raw_items is not None:
+        monitor = build_monitor(raw_items, items, [], as_of, calendar_days=DEADLINE_HORIZON)
+        index = {r["id"]: r for r in items if isinstance(r.get("id"), str)}
+        effective = monitor.for_channel(channel, index)
+        ambiguous = monitor.ambiguous_targets
+    return Report(start, end, as_of, channel, tuple(rows), tuple(deadlines), effective, ambiguous)
 
 
 def _pdf_text(value: str, limit: int = 0) -> str:
@@ -256,6 +268,19 @@ def render_pdf(report: Report) -> bytes:
         para(f"{d.display} | {d.days_left} days | {d.row.title} | ID {d.row.record_id}", limit=380)
     if len(report.deadlines) > PDF_DEADLINES:
         para("See Excel for the complete eligible consultation list.", "note")
+    para("Recorded effective dates | next 90 days", "h2")
+    para(EFFECTIVE_NOTE, "note")
+    if report.effective_dates is None:
+        para("Effective-date source data not evaluated in this report. No coverage claim.", "note")
+    else:
+        para(f"{len(report.effective_dates)} eligible records in scope. "
+             f"{report.ambiguous_targets} conflicting date groups across monitored data excluded.", "note")
+        for n in report.effective_dates[:PDF_DEADLINES]:
+            para(f"{n.day.isoformat()} | {(n.day - report.as_of).days} days")
+            para(n.title, limit=220)
+            para("See the Effective Dates worksheet for Japanese instrument numbers, targets and sources.", "note")
+        if len(report.effective_dates) > PDF_DEADLINES:
+            para("See Excel for the complete eligible effective-date list.", "note")
     story.append(Spacer(1, 8))
     para(DISCLAIMER_TEXT, "note")
 
@@ -372,6 +397,28 @@ def render_xlsx(report: Report) -> bytes:
         calendar.set_row(i, 60)
     calendar.freeze_panes(1, 3)
     calendar.autofilter(0, 0, max(1, len(report.deadlines)), len(columns)-1)
+    effective = wb.add_worksheet("Effective Dates")
+    effective.hide_gridlines(2)
+    columns = ["Recorded effective date", "Days from snapshot", "English title",
+               "Instrument number", "Target law (Japanese)", "Record IDs", "Official URL"]
+    strings(effective, 0, columns, header)
+    effective.set_row(0, 32)
+    for col, width in enumerate([20, 18, 46, 36, 42, 36, 48]):
+        effective.set_column(col, col, width)
+    for i, n in enumerate(report.effective_dates or (), 1):
+        day(effective, i, 0, n.day)
+        effective.write_number(i, 1, (n.day - report.as_of).days, number)
+        for col, value in enumerate([n.title, n.instrument, n.target, ", ".join(n.record_ids), n.url], 2):
+            effective.write_string(i, col, value, body)
+        effective.set_row(i, 60)
+    last = max(1, len(report.effective_dates or ()))
+    effective.autofilter(0, 0, last, len(columns)-1)
+    effective.freeze_panes(1, 2)
+    effective.merge_range(last + 2, 0, last + 3, 6, EFFECTIVE_NOTE, note)
+    scope = ("Source data not evaluated; no coverage claim." if report.effective_dates is None else
+             f"{len(report.effective_dates)} eligible records in scope; "
+             f"{report.ambiguous_targets} conflicting date groups across monitored data excluded.")
+    effective.merge_range(last + 5, 0, last + 6, 6, scope, note)
     wb.close()
     return out.getvalue()
 
@@ -388,6 +435,7 @@ def render_attachments(report: Report) -> tuple[tuple[str, bytes], ...]:
 def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, default=ROOT / "docs/data/legal_updates.json")
+    parser.add_argument("--raw", type=Path, help="Matching raw official-source history for effective dates")
     parser.add_argument("--as-of", required=True, help="Snapshot date in JST, YYYY-MM-DD")
     parser.add_argument("--channel", choices=CHANNELS_BY_VALUE, default="all")
     parser.add_argument("--out-dir", type=Path, required=True, help="Outside repository")
@@ -401,7 +449,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     items = json.loads(args.input.read_text(encoding="utf-8"))
     if not isinstance(items, list):
         parser.error("expected canonical JSON array")
-    report = build_report(items, as_of, CHANNELS_BY_VALUE[args.channel])
+    raw = json.loads(args.raw.read_text(encoding="utf-8")) if args.raw else None
+    if args.raw and not isinstance(raw, list):
+        parser.error("expected raw history JSON array")
+    report = build_report(items, as_of, CHANNELS_BY_VALUE[args.channel], raw_items=raw)
     attachments = render_attachments(report)
     target.mkdir(parents=True, exist_ok=True, mode=0o700)
     # Preview only; refuse overwrite and do not log the record contents.

@@ -25,3 +25,15 @@ No new scheduled workflow or fixed monthly charge. Keep daily email failures iso
 ## Delivery candidate (disabled by default)
 
 The existing scheduled daily job can send one additional monthly email per eligible subscription on JST day 1 only. Enable only after review and testing via repository variable ALERT_MONTHLY_REPORTS_ENABLED=true. No new schedule. No report generation on zero eligible recipients, dry-run, other dates, or disabled mode. Optional dependency installation can still occur once on day 1 when enabled, before subscriber lookup. Files remain in memory; neither personal data nor report files are committed or uploaded. Same-day retry uses the same month/subscription key and identical bytes for an unchanged snapshot. Resend retains keys 24 hours, and a 409 conflict is not proof of successful monthly delivery. An outage, changed snapshot, or missed first-day run requires private review; no automatic cross-day replay. Provider acceptance is not proof of inbox delivery. The legacy daily 409 handling is unchanged in this patch. Monthly uses the current Stripe channel and statuses (active, trialing, past_due). No change to checkout, existing pricing or advertised benefits until activation approval.
+
+## Recorded effective dates calendar
+
+An optional matching raw history (--raw data/raw_items.json) adds a separate
+90-day effective-date calendar to the PDF and Excel (fourth worksheet).
+The scheduled monthly report reuses the already-loaded raw history only when
+milestones are enabled and source processing succeeds. Otherwise the calendar
+explicitly states that the source data was not evaluated, rather than zero dates.
+All eligible dates in the window, not merely reminder dates, are included in Excel.
+PDF lists up to 15. Conflicting target/instrument dates are omitted and counted
+across the monitored dataset; the selected channel determines displayed notices.
+This is not an independent legal review of commencement/transition provisions.
