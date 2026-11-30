@@ -1,0 +1,47 @@
+# Professional launch — owner review candidate
+
+The current paid service remains unchanged. No launch authority is inferred from
+this preview. Price target remains USD 19/month or USD 190/year; retain all
+free public records, CSV, RSS, ICS, articles and existing SEO paths.
+
+## Deliverable preview (one manual offline check, no Actions)
+On a clean clone of the development branch, record its full commit SHA.
+Install requirements.txt and requirements-reports.txt only in a local environment.
+Use the actual current JST date and complete matching canonical/raw files.
+
+    python -m unittest discover -s tests -v
+    python scripts/preview_professional.py --as-of YYYY-MM-DD --channel all --out-dir /tmp/jlrw-professional-review
+
+This runs no Stripe, Resend, AI or web requests. The generated output includes
+three HTML/text daily samples and one English monthly PDF/workbook plus manifest.
+Daily example deliberately ignores processed IDs (three-day detection window).
+Monthly scope is previous calendar month, current snapshot status. Do not
+simulate a future date. Review every PDF page and all sheets for clipping, fonts,
+source links, meaningful coverage and formula safety; verify sample row counts
+against actual corpus, and manually check original official source for selected
+dates. Do not publish automatic monthly outputs; select one clearly dated sample
+only after review. Do not send real email, run Actions or upload artifacts.
+The standalone operations/professional-preview.html is noindex, not deployed;
+sample labels are intentionally nonlinks, and no checkout is enabled.
+
+## Launch gates (must all pass before changing public claims)
+1. All accumulated tests including optional report-rendering tests, with skips
+   explained. Validate the entire current checkout, not just new test modules.
+2. Real-corpus HTML/PDF/Excel review, verify features and source-backed dates.
+3. Confirm current Stripe Checkout Session language metadata; existing product
+   and customer portal behavior; test-mode mail using authorized test address
+   separately, never live customers. Confirm free-tier limits and cost controls.
+4. Resolve first-day-only monthly delivery recovery, daily partial failures,
+   and provider idempotency limitations. No subscriber identifiers in public git.
+5. Revise actual terms/disclosures/checkout copy consistently before activation.
+   Monthly attachments currently English only; don't claim trilingual monthly
+   deliverables or general statutory deadline/transition coverage.
+6. Review landing page; replace sample placeholders with reviewed sample files;
+   add a prominent dashboard link and use existing allowlisted Stripe URLs,
+   only after service is actually enabled. Verify EN/JA/ZH, mobile, legal links,
+   pricing, no broken sample links, SEO and old public pages. No fake reviews.
+7. Explicit release approval; coordinated code merge and opt-in variables,
+   verify existing scheduled daily update rather than dispatch repeated runs.
+
+If any gate fails, retain existing offer and leave features disabled. The current
+branch is a candidate, not evidence of successful test execution or launch.
