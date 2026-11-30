@@ -1,0 +1,35 @@
+name: Professional isolated regression 20261201
+run-name: Professional isolated regression — ${{ github.sha }}
+on:
+  push:
+    branches: ["feat/paid-regulatory-briefing-20261130"]
+    paths: [".github/workflows/professional-isolated-review-20261201.yml"]
+permissions:
+  contents: read
+jobs:
+  offline:
+    if: github.event_name == 'push' && github.run_attempt == 1 && contains(github.event.head_commit.message, '[professional-final-review-20261201]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+      - name: Install existing test dependencies
+        run: python -m pip install -r requirements.txt -r requirements-reports.txt
+      - name: Verify exact source and compile
+        run: |
+          git rev-parse HEAD
+          python -m compileall -q scripts tests
+          node --check docs/professional/offer.js
+          node --check docs/i18n.js
+          node --check docs/app.js
+          node --check docs/alerts/thank-you.js
+          python scripts/stage_professional_samples.py --source docs/professional/samples
+      - name: Complete offline regression
+        env:
+          JLRW_LIVE_EXPLAINER_STATE: report
+        run: python -m unittest discover -s tests
