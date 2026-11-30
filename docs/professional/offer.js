@@ -39,24 +39,43 @@
      !Array.isArray(index.files)||index.files.length!==allowed.length||!index.sha256||
      index.review_commit!=="f37182fc538af6fa1d93c2396dcff4a9b233f5dc"||
      !allowed.every(n=>index.files.includes(n)&&index.sha256[n]===expected[n]))return;
-  const links=[];
+  const links=[], samples=[], seenLanguages=new Set();
+  const status=document.getElementById("release-status");
+  const reveal=[...document.querySelectorAll("[data-launch-only],[data-sample-only]")];
+  const preview=[...document.querySelectorAll("[data-preview-only]")];
+  if(!status||!reveal.length||!preview.length)return;
   for(const section of document.querySelectorAll("section[lang]")){
    const lang=section.lang;
-   if(!Object.hasOwn(locale,lang))return;
+   if(!Object.hasOwn(locale,lang)||seenLanguages.has(lang))return;
+   seenLanguages.add(lang);
+   const plans=new Set(), names=new Set();
    for(const link of section.querySelectorAll("[data-checkout]")){
-    const url=checkout(lang,link.dataset.checkout);
+    const plan=link.dataset.checkout;
+    if(link.tagName!=="A"||!["monthly","yearly"].includes(plan)||plans.has(plan))return;
+    const url=checkout(lang,plan);
     if(!url)return;
+    plans.add(plan);
     links.push([link,url]);
    }
+   for(const link of section.querySelectorAll("[data-sample]")){
+    const name=link.dataset.sample;
+    if(link.tagName!=="A"||!allowed.includes(name)||names.has(name))return;
+    names.add(name);
+    samples.push([link,"./samples/"+name]);
+   }
+   if(plans.size!==2||names.size!==allowed.length)return;
   }
+  if(seenLanguages.size!==3)return;
   if(links.length!==6||new Set(links.map(([,url])=>new URL(url).pathname)).size!==6)return;
+  if(samples.length!==3*allowed.length||
+     document.querySelectorAll("[data-checkout]").length!==links.length||
+     document.querySelectorAll("[data-sample]").length!==samples.length)return;
+  // Validate the entire DOM and manifest before changing any offer link.
   for(const [link,url] of links){link.href=url;link.rel="noopener noreferrer";}
-  for(const link of document.querySelectorAll("[data-sample]")){
-   if(allowed.includes(link.dataset.sample))link.href="./samples/"+link.dataset.sample;
-  }
-  for(const el of document.querySelectorAll("[data-launch-only],[data-sample-only]"))el.hidden=false;
-  for(const el of document.querySelectorAll("[data-preview-only]"))el.hidden=true;
-  document.getElementById("release-status").hidden=true;
+  for(const [link,url] of samples)link.href=url;
+  for(const el of reveal)el.hidden=false;
+  for(const el of preview)el.hidden=true;
+  status.hidden=true;
   // Reuse the approved cookieless page-view loader only on the enabled,
   // sample-index-verified offer; preview traffic must not count as live offers.
   // A page view is not a checkout event or evidence of a paid subscription.

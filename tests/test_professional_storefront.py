@@ -38,6 +38,17 @@ class TestProfessionalStorefront(unittest.TestCase):
         self.assertLess(script.index('if(links.length!==6'),
                         script.index('document.head.appendChild(analytics)'))
 
+    def test_every_language_requires_two_plans_and_five_samples(self):
+        script=(ROOT/"docs/professional/offer.js").read_text()
+        self.assertIn('seenLanguages.has(lang)',script)
+        self.assertIn('plans.has(plan)',script)
+        self.assertIn('names.has(name)',script)
+        self.assertIn('if(plans.size!==2||names.size!==allowed.length)return;',script)
+        self.assertIn('if(seenLanguages.size!==3)return;',script)
+        self.assertIn('samples.length!==3*allowed.length',script)
+        self.assertLess(script.index('if(samples.length!==3*allowed.length'),
+                        script.index('for(const [link,url] of links){link.href=url'))
+
     def test_professional_chinese_terms_and_legacy_fallback(self):
         html=(ROOT/"docs/professional/index.html").read_text()
         i18n=(ROOT/"docs/i18n.js").read_text()

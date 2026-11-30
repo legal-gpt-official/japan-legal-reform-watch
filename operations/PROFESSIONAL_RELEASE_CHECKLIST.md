@@ -164,3 +164,15 @@ promised delivery automatically. No public customer identifiers.
   report these page-view ratios as actual checkout or paid conversion rates.
 - Before launch, verify rendering and beacon loading in real browser with
   the approved privacy notice; no external analytics provider is added.
+
+## Staged sample and offer DOM integrity — 2026-12-01 JST
+- Retrieved all five checked-in sample blobs at commit 9342b33 and verified
+  SHA-256 against the reviewed manifest: 5/5 exact matches, including PDF and
+  XLSX. Added a normal offline regression test that recomputes real file
+  hashes and verifies the checked-in sample index against the staging pin.
+- Offer must contain exactly one section for each language, exactly monthly
+  and yearly anchors per section and exactly the five allowed sample anchors
+  per section; missing/duplicate/extra anchors or a missing status element
+  block activation before assigning links or displaying the live offer.
+- Manifest validation is not a per-visitor hash check of sample downloads.
+  Verify deployed bytes again at cutover and conduct a real browser test.

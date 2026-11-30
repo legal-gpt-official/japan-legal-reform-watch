@@ -1,4 +1,5 @@
 import hashlib
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -7,6 +8,12 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 import stage_professional_samples as s
 class TestStageProfessional(unittest.TestCase):
+    def test_checked_in_samples_match_pinned_bytes_and_index(self):
+        source=Path(__file__).resolve().parents[1]/"docs/professional/samples"
+        expected=s.stage(source,source,apply=False)
+        actual=json.loads((source/"sample-index.json").read_text(encoding="utf-8"))
+        self.assertEqual(actual,expected)
+
     def test_verify_stage_and_no_overwrite(self):
         with tempfile.TemporaryDirectory() as t:
             root=Path(t); source=root/"source";source.mkdir(); dest=root/"samples"
