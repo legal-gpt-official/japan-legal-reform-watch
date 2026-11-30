@@ -152,3 +152,14 @@ and Resend test-mode checks, and coordinated activation. Never infer approval
 from an offline artifact or the frontend flag. Do not call the legacy billing
 setup with --apply after Professional copy is activated; its current text is
 for the old product. Preserve price IDs and existing customer portal.
+
+## Final regression and sample staging — owner authorized development continuation
+
+Use one isolated branch-only run to retrieve artifact 15378279512 from run
+46421426284, verify exact SHA and hash-pinned bytes, stage five samples plus
+index, and run full offline regression. Only if all checks pass, commit exactly
+those six files to this development branch. No force push, no main write,
+no customer data, no Stripe/Resend/AI credentials or calls. The storefront flag
+remains false. The job's write permission is required solely for this sample
+commit; the checkout does not retain credentials. Remove the one-time review
+workflow before release. A failed run is not automatically retried.
