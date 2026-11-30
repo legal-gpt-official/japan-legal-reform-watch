@@ -424,24 +424,67 @@ def _days_label(days: int) -> str:
     return f"{days} days left"
 
 
+# Editorial screening, not a determination of legal applicability.
+IMPACT_BUCKETS = ("High", "Medium", "Low", "Unclassified")
+IMPACT_NOTE = (
+    "Preliminary impact categories are screening aids, not determinations of legal "
+    "obligations or applicability to your business. Check the stage and official source."
+)
+
+
+def impact_bucket(item: Mapping[str, Any]) -> str:
+    value = item.get("impact_level")
+    return value if isinstance(value, str) and value in IMPACT_BUCKETS[:3] else "Unclassified"
+
+
+def impact_overview(items: Sequence[Mapping[str, Any]]) -> str:
+    counts = {label: 0 for label in IMPACT_BUCKETS}
+    for item in items:
+        counts[impact_bucket(item)] += 1
+    return " | ".join(f"{label}: {counts[label]}" for label in IMPACT_BUCKETS)
+
+
+def prioritized_items(items: Sequence[Mapping[str, Any]]) -> list[Mapping[str, Any]]:
+    # Python sorting is stable: preserve the build's ranking within each category.
+    return sorted(items, key=lambda item: IMPACT_BUCKETS.index(impact_bucket(item)))
+
+
+def practical_fields(item: Mapping[str, Any]) -> list[tuple[str, str]]:
+    # Do not market rule-based placeholder text as substantive AI analysis.
+    if not summary_is_ai(item):
+        return []
+    fields = (
+        ("AI business impact", "business_impact_en"),
+        ("AI suggested review / action", "recommended_action_en"),
+    )
+    return [(label, value) for label, key in fields if (value := clean_text(item.get(key)))]
+
+
 def render_subject(digest: Digest, today: date) -> str:
-    return f"Japan Legal Reform Watch — {digest.channel.label} — {today.strftime('%d %b %Y')}"
+    return f"Japan Legal Reform Watch — Regulatory briefing — {digest.channel.label} — {today.strftime('%d %b %Y')}"
 
 
 def render_text(digest: Digest, today: date, manage_url: str) -> str:
     lines = [
-        "Japan Legal Reform Watch by LegalOS — daily digest",
+        "Japan Legal Reform Watch by LegalOS — daily regulatory briefing",
         f"Channel: {digest.channel.label}",
         f"Date: {today.isoformat()} (JST)",
         "",
     ]
-    shown = digest.new_items[:MAX_NEW_ITEMS_PER_EMAIL]
+    shown = prioritized_items(digest.new_items)[:MAX_NEW_ITEMS_PER_EMAIL]
     lines.append(f"NEWLY DETECTED ({len(digest.new_items)})")
     lines.append(NEWLY_DETECTED_NOTE)
+    lines.append("Preliminary impact — " + impact_overview(digest.new_items))
+    lines.append(IMPACT_NOTE)
     lines.append("")
     if not shown:
         lines.extend(("No newly detected updates in this channel since the last digest.", ""))
+    previous_bucket = None
     for item in shown:
+        bucket = impact_bucket(item)
+        if bucket != previous_bucket:
+            lines.append(f"--- {bucket.upper()} PRELIMINARY IMPACT ---")
+            previous_bucket = bucket
         lines.append(f"- {clean_text(item.get('title_en')) or 'Untitled update'}")
         title_ja = clean_text(item.get("title_ja"))
         if title_ja:
@@ -459,6 +502,10 @@ def render_text(digest: Digest, today: date, manage_url: str) -> str:
             lines.append(f"  {meta}")
         if summary_is_ai(item):
             lines.append(f"  AI summary: {clean_text(item.get('summary_en'))}")
+            for label, value in practical_fields(item):
+                lines.append(f"  {label}: {value}")
+        else:
+            lines.append("  Rule-based preview only — review the original Japanese source.")
         source_url = safe_http_url(item.get("source_url"))
         lines.append(f"  Official source: {source_url or 'URL unavailable'}")
         lines.append("")
@@ -498,9 +545,17 @@ def _link(url: str, label: str) -> str:
 
 
 def render_html(digest: Digest, today: date, manage_url: str) -> str:
-    shown = digest.new_items[:MAX_NEW_ITEMS_PER_EMAIL]
+    shown = prioritized_items(digest.new_items)[:MAX_NEW_ITEMS_PER_EMAIL]
     blocks = []
+    previous_bucket = None
     for item in shown:
+        bucket = impact_bucket(item)
+        if bucket != previous_bucket:
+            blocks.append(
+                f'<h3 style="margin:18px 0 4px;color:#174f78;font-size:15px;">'
+                f'{_E(bucket)} preliminary impact</h3>'
+            )
+            previous_bucket = bucket
         title = _E(clean_text(item.get("title_en")) or "Untitled update")
         title_ja = clean_text(item.get("title_ja"))
         meta = " &middot; ".join(
@@ -523,6 +578,10 @@ def render_html(digest: Digest, today: date, manage_url: str) -> str:
             + (f'<p style="margin:0 0 4px;color:#5e6b76;font-size:13px;">{_E(title_ja)}</p>' if title_ja else "")
             + (f'<p style="margin:0 0 4px;color:#5e6b76;font-size:12px;">{meta}</p>' if meta else "")
             + summary
+            + "".join(
+                f'<p style="margin:6px 0;"><strong>{_E(label)}:</strong> {_E(value)}</p>'
+                for label, value in practical_fields(item)
+            )
             + f'<p style="margin:6px 0 0;font-size:13px;">{_link(item.get("source_url"), "Open original Japanese official source")}</p>'
             "</div>"
         )
@@ -552,11 +611,13 @@ def render_html(digest: Digest, today: date, manage_url: str) -> str:
         f"<title>{_E(render_subject(digest, today))}</title></head>"
         '<body style="margin:0;background:#f1f3f5;color:#243241;font-family:Arial,sans-serif;line-height:1.5;">'
         '<div style="max-width:680px;margin:0 auto;padding:24px;background:#ffffff;border-top:4px solid #b08a3e;">'
-        '<p style="margin:0;color:#8a6a2f;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;">Daily digest</p>'
+        '<p style="margin:0;color:#8a6a2f;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;">Daily regulatory briefing</p>'
         '<h1 style="margin:4px 0 4px;color:#0a2540;font-family:Georgia,serif;font-size:22px;">Japan Legal Reform Watch</h1>'
         f'<p style="margin:0 0 16px;color:#5e6b76;font-size:13px;">{_E(digest.channel.label)} &middot; {_E(today.isoformat())} (JST)</p>'
         f'<h2 style="margin:18px 0 4px;color:#0a2540;font-size:17px;">Newly detected ({len(digest.new_items)})</h2>'
         f'<p style="margin:0 0 8px;color:#5e6b76;font-size:12px;">{_E(NEWLY_DETECTED_NOTE)}</p>'
+        f'<p style="margin:8px 0;font-weight:700;">Preliminary impact &mdash; {_E(impact_overview(digest.new_items))}</p>'
+        f'<p style="margin:0 0 8px;color:#5e6b76;font-size:12px;">{_E(IMPACT_NOTE)}</p>'
         + "".join(blocks)
         + f'<h2 style="margin:24px 0 4px;color:#0a2540;font-size:17px;">Public comment deadlines &mdash; next {DEADLINE_HORIZON_DAYS} days ({len(digest.deadlines)})</h2>'
         + "".join(deadline_rows)

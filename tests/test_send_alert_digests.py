@@ -234,6 +234,73 @@ class TestRendering(unittest.TestCase):
         self.assertNotIn(f"Title i{sad.MAX_NEW_ITEMS_PER_EMAIL}\n", text_body)
 
 
+class TestRegulatoryBriefing(unittest.TestCase):
+    def test_priority_order_is_stable_and_unknown_is_not_low(self):
+        rows = [
+            item("low", impact_level="Low"),
+            item("high1", impact_level="High"),
+            item("unknown", impact_level=["High"]),
+            item("medium", impact_level="Medium"),
+            item("high2", impact_level="High"),
+        ]
+        self.assertEqual([x["id"] for x in sad.prioritized_items(rows)],
+                         ["high1", "high2", "medium", "low", "unknown"])
+        self.assertEqual(sad.impact_overview(rows),
+                         "High: 2 | Medium: 1 | Low: 1 | Unclassified: 1")
+        self.assertEqual(rows[0]["id"], "low")
+
+    def test_priority_applies_before_existing_display_cap(self):
+        rows = [item(f"low{n}", impact_level="Low")
+                for n in range(sad.MAX_NEW_ITEMS_PER_EMAIL)]
+        rows.append(item("urgent", impact_level="High"))
+        digest = sad.build_digest(ac.ALL_AREAS, rows, [])
+        for body in (sad.render_text(digest, TODAY, CONFIG.manage_url),
+                     sad.render_html(digest, TODAY, CONFIG.manage_url)):
+            self.assertIn("Title urgent", body)
+            self.assertIn("High: 1", body)
+            self.assertIn("1 more on the dashboard", body)
+            self.assertNotIn(f"Title low{sad.MAX_NEW_ITEMS_PER_EMAIL - 1}<", body)
+            self.assertNotIn(f"Title low{sad.MAX_NEW_ITEMS_PER_EMAIL - 1}\\n", body)
+
+    def test_ai_impact_and_review_action_are_escaped_in_both_renderers(self):
+        row = item("review", summary_source="claude", summary_en="Verified source summary",
+                   impact_level="Medium", business_impact_en="<script>impact</script>",
+                   recommended_action_en="Consider reviewing scope")
+        digest = sad.build_digest(ac.ALL_AREAS, [row], [])
+        text = sad.render_text(digest, TODAY, CONFIG.manage_url)
+        body = sad.render_html(digest, TODAY, CONFIG.manage_url)
+        self.assertIn("AI business impact: <script>impact</script>", text)
+        self.assertIn("&lt;script&gt;impact&lt;/script&gt;", body)
+        self.assertNotIn("<script>", body)
+        for rendered in (text, body):
+            self.assertIn("Consider reviewing scope", rendered)
+            self.assertIn("not determinations of legal", rendered)
+
+    def test_placeholder_and_missing_fields_not_presented_as_analysis(self):
+        rows = [
+            item("template", business_impact_en="Fake impact", recommended_action_en="Fake action"),
+            item("missing", summary_source="claude", summary_en="Actual summary",
+                 business_impact_en=None, recommended_action_en="   "),
+        ]
+        digest = sad.build_digest(ac.ALL_AREAS, rows, [])
+        for body in (sad.render_text(digest, TODAY, CONFIG.manage_url),
+                     sad.render_html(digest, TODAY, CONFIG.manage_url)):
+            self.assertNotIn("Fake impact", body)
+            self.assertNotIn("Fake action", body)
+            self.assertNotIn("AI business impact:", body)
+            self.assertIn("Rule-based preview only", body)
+
+    def test_deadline_only_email_and_existing_channel_still_work(self):
+        row = item("deadline", stage="Public Comment Open", comment_deadline="2026-09-25")
+        digest = sad.build_digest(ac.ALL_AREAS, [], [(row, TODAY, 0)])
+        self.assertTrue(digest.should_send)
+        for body in (sad.render_text(digest, TODAY, CONFIG.manage_url),
+                     sad.render_html(digest, TODAY, CONFIG.manage_url)):
+            self.assertIn("Title deadline", body)
+            self.assertIn("closes today", body)
+            self.assertIn("High: 0", body)
+
+
 class TestConfig(unittest.TestCase):
     def test_missing_names_settings_without_values(self):
         config = sad.Config.from_env({"STRIPE_ALERTS_API_KEY": "rk_live_secret"})
