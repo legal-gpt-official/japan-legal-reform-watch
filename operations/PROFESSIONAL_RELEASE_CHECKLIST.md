@@ -208,3 +208,25 @@ promised delivery automatically. No public customer identifiers.
   paid delivery. Stripe account discrepancy, actual six-link settings, legal
   approval, test-mode end-to-end delivery and responsive browser checks remain
   open. Do not enable Professional or merge merely on this result.
+
+## Stripe account identity follow-up — 2026-12-01 JST
+- Connected context still lists one live account. An exact product-ID filtered
+  list returned zero records; the inactive-product list also returned zero.
+  Inactive Payment Links and active portal configurations returned zero.
+  The prior direct product read returned "No such product". These observations
+  do not prove whether the dashboard is in a different account/sandbox or the
+  connector response differs from the intended live account.
+- Public checkout URL retrieval could not be completed by the text browser;
+  this is not evidence that the six links are inactive.
+- Next required identity proof: compare the owner's Dashboard account ID
+  (acct_..., distinct from the display name) and live/sandbox mode with the
+  connected account's ID and mode. Stripe official account guide:
+  https://docs.stripe.com/get-started/account
+  Do not ask for keys, passwords, or verification codes in chat.
+- If identity differs, authorize the intended live context. If identity and
+  mode match but the exact product remains absent, treat the connector
+  discrepancy as unresolved; use authorized private Dashboard verification
+  or the already-prepared separate restricted-read audit, and escalate to
+  provider support if necessary. No new Stripe objects or writes, no sender
+  key expansion, no live mail or activation. Offline regression remains valid
+  for the tested implementation; no rerun for this documentation-only change.
