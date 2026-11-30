@@ -460,6 +460,45 @@ class TestRun(unittest.TestCase):
         self.assertEqual(http.resend_calls(), [])
 
 
+class TestMilestoneDelivery(unittest.TestCase):
+    def test_no_subscriber_does_not_read_raw_data(self):
+        http = FakeHttp()
+        loader = mock.Mock(side_effect=AssertionError("unexpected raw load"))
+        summary = sad.run(config=CONFIG, items=[], processed=set(), now=NOW,
+                          http=http, sleep=lambda _: None, milestone_loader=loader)
+        loader.assert_not_called()
+        self.assertEqual(summary["milestone_status"], "no_subscribers")
+        self.assertFalse(http.resend_calls())
+
+    def test_reminder_only_sends_existing_digest_and_escapes_metadata(self):
+        from regulatory_milestones import LAW_SOURCE
+        raw = dict(id="law", source_name=LAW_SOURCE,
+                   source_url="https://laws.e-gov.go.jp/law/123",
+                   raw_summary="対象法令: <script>target</script>; 法令番号: 令和元年法律第一号; "
+                               "公布日: 2026-09-01; 施行日: 2026-10-02")
+        record = item("law", first_seen_at="2026-09-01", title_en="Amendment")
+        http = FakeHttp(subscriptions={"active": [subscription("sub_a")]})
+        summary = sad.run(config=CONFIG, items=[record], processed=set(), now=NOW,
+                          http=http, sleep=lambda _: None, milestone_loader=lambda: [raw])
+        self.assertEqual(summary["new_items"], 0)
+        self.assertEqual(summary["milestone_notices"], 1)
+        self.assertEqual(summary["emails_sent"], 1)
+        payload = json.loads(http.resend_calls()[0]["body"])
+        self.assertIn("Recorded effective date: 2026-10-02", payload["text"])
+        self.assertIn("&lt;script&gt;target&lt;/script&gt;", payload["html"])
+        self.assertNotIn("<script>", payload["html"])
+        self.assertIn("not independently verified", payload["text"])
+
+    def test_failed_raw_loader_does_not_block_daily_news(self):
+        http = FakeHttp(subscriptions={"active": [subscription("sub_a")]})
+        loader = mock.Mock(side_effect=OSError("private-path"))
+        summary = sad.run(config=CONFIG, items=[item("news")], processed=set(), now=NOW,
+                          http=http, sleep=lambda _: None, milestone_loader=loader)
+        self.assertEqual(summary["emails_sent"], 1)
+        self.assertEqual(summary["milestone_status"], "needs_review")
+        self.assertNotIn("private-path", json.dumps(summary))
+
+
 class TestMonthlyDelivery(unittest.TestCase):
     NOW_MONTHLY = datetime(2026, 11, 1, 7, tzinfo=ac.JST)
     ATTACHMENTS = (("briefing.pdf", b"%PDF-test"), ("register.xlsx", b"PK-test"))
