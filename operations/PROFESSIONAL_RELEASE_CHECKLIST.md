@@ -90,3 +90,29 @@ promised delivery automatically. No public customer identifiers.
   Preserve existing terms/evidence and agreed rights; review Civil Code 548-4
   requirements or obtain any required consent before applying adverse changes.
   A zero count is evidence only at the time of the check.
+
+## Legal GPT marketing integration — 2026-12-01 JST
+- Existing public English introduction page ID 7369, URL
+  https://legal-gpt.com/japan-legal-update-monitor/, template lp.php, read back
+  unchanged (modified 2026-10-07T16:57:41 JST; 14 area links retained).
+- Unpublished review section page ID 10055 created and read back as draft.
+  It contains three benefit cards, USD 19/month and 190/year, renewal,
+  first eligible monthly delivery, no back issues, EN/JA/ZH daily vs English
+  monthly, legal links, and three localized Professional links. No direct
+  Stripe checkout. Future offer links are not yet verified in production.
+- A full-page clone request returned HTTP 403 (non-JSON response); cause not
+  established. No clone was found afterward. Do not bypass access controls.
+  The smaller standalone review section saved successfully. Never publish
+  the duplicate review section as a separate public landing page.
+- After coordinated launch approval, read original page again in edit context,
+  preserve its template, SEO URL/title, existing free dashboard CTAs and all
+  area links. Insert the reviewed section between hero and Problem sections;
+  add internal #professional-plan anchor links beside hero and final free CTAs.
+  Narrow the existing free-of-charge/warranty notice to the free dashboard;
+  link Professional terms and preserve statutory rights. Keep paid checkout
+  on the Professional landing page only. Do not edit the public introduction
+  until the linked offer, samples, terms and checkout have been verified live.
+- If full-page write remains blocked, use the site's authorized WordPress
+  editor for a targeted change, then verify mobile rendering, link targets,
+  original area links, published URL, free CTA and no direct checkout.
+  Draft preview visual rendering and live destinations are not yet tested.
