@@ -13,6 +13,12 @@ class TestProfessionalCheckoutCandidate(unittest.TestCase):
                 self.assertIn("Professional",result["custom_text"]["terms_of_service_acceptance"]["message"])
                 for text in result["custom_text"].values():
                     self.assertLessEqual(len(text["message"]),1200)
+    def test_chinese_consent_links_to_chinese_reference_translation(self):
+        for plan in ("monthly", "yearly"):
+            text=p.checkout_candidate("zh-Hans",plan)["custom_text"]["terms_of_service_acceptance"]["message"]
+            self.assertIn("#jlrw-terms-zh",text)
+            self.assertIn("中文参考译文，以日文为准",text)
+        self.assertIn("#jlrw-terms-en",p.checkout_candidate("en","monthly")["custom_text"]["terms_of_service_acceptance"]["message"])
     def test_invalid_values(self):
         with self.assertRaises(ValueError):
             p.checkout_candidate("en","trial")

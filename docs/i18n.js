@@ -1048,6 +1048,7 @@
   function t(key, params) {
     var table = STRINGS[currentLang] || STRINGS.en;
     var value = table[key];
+    if (key === "alert_legal_terms" && professionalChineseTermsEnabled()) value = "服务条款（中文参考译文）";
     if (value == null) value = STRINGS.en[key];
     if (value == null) value = key;
     return interpolate(value, params);
@@ -1088,11 +1089,14 @@
     return currentLang === "ja" ? "legal/disclaimer_ja.html" : "legal/disclaimer_en.html";
   }
 
-  // The email digest's terms page (on legal-gpt.com) is Japanese, which is
-  // authoritative, followed by an English reference translation. Japanese
-  // opens the page itself; every other language opens the English section.
+  // Preserve the legacy English fallback until Professional and its Chinese
+  // terms are launched together. The Japanese terms remain authoritative.
   var SUBSCRIPTION_TERMS_URL = "https://legal-gpt.com/japan-legal-reform-watch-terms/";
+  function professionalChineseTermsEnabled() {
+    return currentLang === "zh-Hans" && !!window.JLRW_ALERTS_CONFIG && window.JLRW_ALERTS_CONFIG.professionalEnabled === true;
+  }
   function subscriptionTermsUrl() {
+    if (professionalChineseTermsEnabled()) return SUBSCRIPTION_TERMS_URL + "#jlrw-terms-zh";
     return currentLang === "ja" ? SUBSCRIPTION_TERMS_URL : SUBSCRIPTION_TERMS_URL + "#jlrw-terms-en";
   }
 

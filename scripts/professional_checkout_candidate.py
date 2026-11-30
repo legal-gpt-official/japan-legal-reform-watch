@@ -33,7 +33,7 @@ def checkout_candidate(language: str, plan: str) -> dict:
               "续费前通过订阅管理取消则不再续费，本计费期末生效；主动中途取消原则上不按比例退款。"
               "不构成法律建议，不限制法定权利。"
               f"[销售条件（日文）]({DISCLOSURE})・[订阅管理]({PORTAL})。")
-        consent=f"我同意 Japan Legal Reform Watch Professional 的[服务条款]({TERMS}#jlrw-terms-en)（英文参考译文，以日文为准）。"
+        consent=f"我同意 Japan Legal Reform Watch Professional 的[服务条款]({TERMS}#jlrw-terms-zh)（中文参考译文，以日文为准）。"
     else:
         text=(f"{price}, charged at checkout and renewed at the same interval until cancelled. "
               "No tax added to the stated price; confirm actual currency and amount at checkout. "

@@ -26,6 +26,13 @@ class TestProfessionalStorefront(unittest.TestCase):
         self.assertIn('url.host!=="buy.stripe.com"',script)
         for lang in ("en","ja","zh-Hans"):
             self.assertIn(f'section lang="{lang}"',html)
+    def test_professional_chinese_terms_and_legacy_fallback(self):
+        html=(ROOT/"docs/professional/index.html").read_text()
+        i18n=(ROOT/"docs/i18n.js").read_text()
+        self.assertIn('#jlrw-terms-zh">服务条款（中文参考译文）',html)
+        self.assertIn('window.JLRW_ALERTS_CONFIG.professionalEnabled === true',i18n)
+        self.assertIn('if (professionalChineseTermsEnabled()) return SUBSCRIPTION_TERMS_URL + "#jlrw-terms-zh";',i18n)
+        self.assertIn('SUBSCRIPTION_TERMS_URL + "#jlrw-terms-en"',i18n)
     def test_entry_copy_all_languages(self):
         content=(ROOT/"docs/i18n.js").read_text()
         for key in ("professional_details","professional_banner_title","professional_banner_body","professional_banner_cta"):

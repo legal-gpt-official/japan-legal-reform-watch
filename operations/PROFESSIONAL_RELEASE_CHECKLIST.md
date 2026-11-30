@@ -78,3 +78,15 @@ promised delivery automatically. No public customer identifiers.
 - operations/PROFESSIONAL_PRIVACY_SUPPLEMENT_DRAFT.md: actual processor and
   cross-border review before final wording. No live changes.
 - Confirm the existing contract population immediately before transition.
+
+## Chinese terms and existing-contract transition gate
+- Verify the Chinese reference translation at #jlrw-terms-zh on the published
+  existing terms URL before enabling Professional. Chinese checkout/landing
+  use that anchor; the shared dashboard/thank-you retain the legacy English
+  fallback until the Professional flag is true.
+- Recheck aggregate existing active/trialing/past_due subscriptions at cutover.
+  If any exist, identify their applicable terms and entitlement; do not infer
+  agreement to changed terms from payment, language selection or feature flags.
+  Preserve existing terms/evidence and agreed rights; review Civil Code 548-4
+  requirements or obtain any required consent before applying adverse changes.
+  A zero count is evidence only at the time of the check.
