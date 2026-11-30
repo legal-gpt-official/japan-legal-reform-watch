@@ -6,9 +6,7 @@ PDF and XLSX. Detailed explainer email stays OFF until separate Dots decision.
 ## A. Evidence and staging (development)
 - Exact reviewed sample source f37182fc538af6fa1d93c2396dcff4a9b233f5dc;
   artifact 15378279512; prior structural and visual review recorded.
-- Final isolated test/import run 46447698813. Require successful exact-head
-  regression, six-file sample commit, hashes equal to stage_professional_samples.py,
-  professionalEnabled false, no unexpected changes. No automatic retries.
+- Final isolated test/import run 46448443858: PASS (1359 passed, 1 explicit skip, 0 failed); sample commit 383f51023f606b544b39d5f436e9bc2b6aeeeed0. Exact six files and pinned hashes verified; professionalEnabled false. No automatic retries.
 - Verify real responsive browser behavior, links and checkout-disabled state.
   Confirm no live billing/portal URLs in sample mail. Review a selection of
   official dates and related sources against the original materials.
@@ -70,3 +68,13 @@ Hide new offer and stop accepting new subscriptions if required; reconcile
 existing customer obligations before changing delivery flags. Retain verified
 sample and legal revision evidence. Never undo customer payments or disable
 promised delivery automatically. No public customer identifiers.
+
+## Legal publishing materials (draft only)
+- operations/wordpress-professional-terms.html: full JA/EN/ZH body with stable
+  #jlrw-terms-en and #jlrw-terms-zh anchors. Keep existing page URL and title
+  update; insert actual effective date and remove draft warning only after approval.
+- operations/wordpress-professional-disclosure.html: replace only JLRW-specific
+  section on existing commerce disclosure, preserve seller and general conditions.
+- operations/PROFESSIONAL_PRIVACY_SUPPLEMENT_DRAFT.md: actual processor and
+  cross-border review before final wording. No live changes.
+- Confirm the existing contract population immediately before transition.

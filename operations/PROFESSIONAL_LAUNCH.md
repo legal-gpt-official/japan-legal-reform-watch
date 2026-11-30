@@ -178,3 +178,26 @@ to test both disabled legacy and Professional routes. The new run is a deliberat
 post-fix verification, not a rerun of the failed job. No automatic retries.
 Chinese reference terms and operator release checklist prepared. Actual external
 legal pages, Stripe/Resend settings, approval and customer delivery remain open.
+
+## Successful final regression and sample import
+
+Run 46448443858 on candidate b99393f680bb62257b5b9f2176b41cfe525290a5:
+1360 tests, 1359 passed, 0 failed/errors, 1 intentional live-explainer-state skip.
+All steps successful (dependency install, exact artifact retrieval, five
+hash checks, Python/Node parse, full regression, staged paths, normal non-force
+push). Sample-only commit 383f51023f606b544b39d5f436e9bc2b6aeeeed0 contains
+exactly five reviewed assets and sample-index.json. Read-back of the index
+matches the reviewed 2026-11-30 snapshot. This proves offline candidate tests,
+not actual checkout, paid delivery or whole merged main. No additional runs.
+One-time workflows and request markers removed after success.
+Main 76cfa6bd2f78f3bdddfe2cd76542e47d930e3bac was three commits ahead of
+original merge base 794584e8c0f7ef7570389eba3567b48fe6f1f680; the 23 changed
+main paths are evidence/ledger only, no overlap with candidate changes at
+review time. Recheck immediately before merge. Do not replace main's data.
+Current public terms and commerce disclosures still describe English-only
+daily email. Both published pages retrieved; private Stripe Checkout settings
+could not be retrieved from public links, and no connected Stripe action is
+available. Privacy supplement and paste-ready legal HTML drafts prepared.
+No approval inferred. No live writes/real email/main merge. Live browser
+checkout, actual tax/portal behavior, private data handling, test-mode mail,
+legal approval and coordinated activation remain required. 
