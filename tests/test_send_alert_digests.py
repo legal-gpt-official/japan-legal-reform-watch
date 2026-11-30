@@ -5,6 +5,8 @@ from __future__ import annotations
 import base64
 import contextlib
 import io
+import importlib.util
+import zipfile
 import json
 import sys
 import tempfile
@@ -731,6 +733,94 @@ class TestMonthlyDelivery(unittest.TestCase):
         self.assertEqual(outcome, "sent")
         self.assertEqual(len(calls), 2)
         self.assertEqual(calls[0], calls[1])
+
+
+@unittest.skipUnless(all(importlib.util.find_spec(p) for p in ("reportlab","xlsxwriter","pypdf")),
+                     "install requirements-reports.txt for integrated document delivery")
+class TestProfessionalIntegratedDelivery(unittest.TestCase):
+    def test_month_start_real_attachments_and_localized_daily_are_isolated_by_subscription(self):
+        from pypdf import PdfReader
+        now = datetime(2026,11,1,7,tzinfo=ac.JST)
+        targets = {
+            "sub_ja": ("ja","energyenvironment","ja@example.com"),
+            "sub_zh": ("zh-Hans","dataprivacyai","zh@example.com"),
+            "sub_en": ("en","all","en@example.com"),
+        }
+        subs = [subscription(k,email=v[2]) for k,v in targets.items()]
+        subs.append(subscription("sub_other",product="prod_OTHER",email="other@example.com"))
+        sessions = {
+            k: dict(area_session(area,"former@example.com"),metadata={"jlrw_language":lang})
+            for k,(lang,area,email) in targets.items()
+        }
+        http = FakeHttp(subscriptions={"active":subs,
+                        "canceled":[subscription("sub_canceled",email="canceled@example.com")]},
+                        sessions=sessions,page_size=2)
+        rows = [
+            item("old-energy",area="Energy / Environment",first_seen_at="2026-10-15",
+                 title_en="EnergyOctoberMarker"),
+            item("old-privacy",first_seen_at="2026-10-20",title_en="PrivacyOctoberMarker"),
+            item("new-energy",area="Energy / Environment",first_seen_at="2026-11-01",
+                 title_en="EnergyNovemberMarker",title_ja="エネルギー日次",
+                 summary_source="claude",summary_en="Energy summary",
+                 summary_ja_source="claude",summary_ja="エネルギー要約",
+                 business_impact_ja="影響",recommended_action_ja="確認"),
+            item("new-privacy",first_seen_at="2026-11-01",
+                 title_en="PrivacyNovemberMarker",title_ja="プライバシー日次",
+                 summary_source="claude",summary_en="Privacy summary",
+                 translations={"zh-Hans":{"title":"隐私动态","summary":"隐私摘要",
+                                             "business_impact":"影响","recommended_action":"核查"}}),
+        ]
+        state=[]
+        result=sad.run(config=CONFIG,items=rows,processed=set(),now=now,
+                       http=http,sleep=lambda _:None,monthly_enabled=True,
+                       localized_enabled=True,milestone_loader=lambda:[],
+                       state_writer=lambda ids:state.extend(ids))
+        self.assertEqual(result["subscribers"],3)
+        self.assertEqual(result["emails_sent"],3)
+        self.assertEqual(result["monthly_emails_sent"],3)
+        self.assertEqual(result["monthly_channels_rendered"],3)
+        self.assertEqual(result["monthly_status"],"accepted")
+        self.assertEqual(result["explainer_status"],"disabled")
+        self.assertTrue({"new-energy","new-privacy"}.issubset(state))
+        sends={}
+        for call in http.resend_calls():
+            data=json.loads(call["body"])
+            key=call["headers"]["Idempotency-Key"]
+            self.assertNotIn(key,sends)
+            sends[key]=data
+        self.assertEqual(len(sends),6)
+        for sub,(lang,area,email) in targets.items():
+            daily=sends["jlrw-digest-2026-11-01-"+sub]
+            monthly=sends["jlrw-monthly-2026-10-"+sub]
+            self.assertEqual(daily["to"],[email])
+            self.assertEqual(monthly["to"],[email])
+            self.assertNotIn("attachments",daily)
+            self.assertEqual(len(monthly["attachments"]),2)
+            if lang=="ja":
+                self.assertIn("エネルギー要約",daily["text"])
+                self.assertNotIn("プライバシー日次",daily["text"])
+            elif lang=="zh-Hans":
+                self.assertIn("隐私摘要",daily["text"])
+                self.assertNotIn("エネルギー日次",daily["text"])
+            else:
+                self.assertIn("Energy summary",daily["text"])
+                self.assertIn("Privacy summary",daily["text"])
+            attachments={a["filename"]:base64.b64decode(a["content"])
+                         for a in monthly["attachments"]}
+            stem="jlrw-2026-10-"+area
+            pdf=attachments[stem+"-briefing.pdf"]
+            workbook=attachments[stem+"-action-register.xlsx"]
+            self.assertTrue(pdf.startswith(b"%PDF-"))
+            text=" ".join(page.extract_text() for page in PdfReader(io.BytesIO(pdf)).pages)
+            with zipfile.ZipFile(io.BytesIO(workbook)) as z:
+                strings=z.read("xl/sharedStrings.xml").decode()
+            for rendered in (text,strings):
+                self.assertEqual("EnergyOctoberMarker" in rendered,area in ("all","energyenvironment"))
+                self.assertEqual("PrivacyOctoberMarker" in rendered,area in ("all","dataprivacyai"))
+                self.assertNotIn("EnergyNovemberMarker",rendered)
+                self.assertNotIn("PrivacyNovemberMarker",rendered)
+        self.assertNotIn("@",json.dumps(result))
+        self.assertNotIn("sub_ja",json.dumps(result))
 
 
 class TestMain(unittest.TestCase):
