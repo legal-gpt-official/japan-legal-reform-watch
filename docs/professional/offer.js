@@ -23,7 +23,10 @@
   try{
    const url=new URL(links&&links[plan]);
    if(url.protocol!=="https:"||url.host!=="buy.stripe.com"||url.username||url.password||!/^\/[A-Za-z0-9]+$/.test(url.pathname))return "";
-   url.hash="";url.searchParams.set("locale",locale[lang]);return url.href;
+   // Each configured link must be a distinct, canonical Payment Link.
+   // Only our allowlisted locale is appended; no prefill or tracking values.
+   if(url.search||url.hash)return "";
+   url.searchParams.set("locale",locale[lang]);return url.href;
   }catch(e){return "";}
  }
  async function enable(){
@@ -46,7 +49,7 @@
     links.push([link,url]);
    }
   }
-  if(links.length!==6)return;
+  if(links.length!==6||new Set(links.map(([,url])=>new URL(url).pathname)).size!==6)return;
   for(const [link,url] of links){link.href=url;link.rel="noopener noreferrer";}
   for(const link of document.querySelectorAll("[data-sample]")){
    if(allowed.includes(link.dataset.sample))link.href="./samples/"+link.dataset.sample;
@@ -54,6 +57,12 @@
   for(const el of document.querySelectorAll("[data-launch-only],[data-sample-only]"))el.hidden=false;
   for(const el of document.querySelectorAll("[data-preview-only]"))el.hidden=true;
   document.getElementById("release-status").hidden=true;
+  // Reuse the approved cookieless page-view loader only on the enabled,
+  // sample-index-verified offer; preview traffic must not count as live offers.
+  // A page view is not a checkout event or evidence of a paid subscription.
+  const analytics=document.createElement("script");
+  analytics.src="../analytics.js?v=analytics-20261006";
+  document.head.appendChild(analytics);
  }
  enable().catch(()=>{}); // network/config error keeps the entire preview inactive
 })();

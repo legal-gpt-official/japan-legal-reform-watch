@@ -26,6 +26,18 @@ class TestProfessionalStorefront(unittest.TestCase):
         self.assertIn('url.host!=="buy.stripe.com"',script)
         for lang in ("en","ja","zh-Hans"):
             self.assertIn(f'section lang="{lang}"',html)
+    def test_distinct_canonical_payment_links_and_live_only_analytics(self):
+        html=(ROOT/"docs/professional/index.html").read_text()
+        script=(ROOT/"docs/professional/offer.js").read_text()
+        self.assertIn('if(url.search||url.hash)return "";',script)
+        self.assertIn('new Set(links.map(([,url])=>new URL(url).pathname)).size!==6',script)
+        self.assertNotIn('src="../analytics.js',html)
+        self.assertIn('analytics.src="../analytics.js?v=analytics-20261006"',script)
+        self.assertLess(script.index('if(config.professionalEnabled!==true)return;'),
+                        script.index('document.head.appendChild(analytics)'))
+        self.assertLess(script.index('if(links.length!==6'),
+                        script.index('document.head.appendChild(analytics)'))
+
     def test_professional_chinese_terms_and_legacy_fallback(self):
         html=(ROOT/"docs/professional/index.html").read_text()
         i18n=(ROOT/"docs/i18n.js").read_text()

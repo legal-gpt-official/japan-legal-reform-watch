@@ -129,3 +129,38 @@ promised delivery automatically. No public customer identifiers.
 - This does not change grace-period eligibility (active/trialing/past_due),
   area fallback or pricing; reconcile those policies with real Stripe settings
   at cutover. No claim of exactly-once delivery beyond provider retention.
+
+## Stripe account identity discrepancy — 2026-12-01 JST
+- Prior sender-key preflight run 46454726106, job 141974456777: configured
+  product exists and is active/live (HTTP 200), aggregate deliverable
+  subscription statuses all zero; one matching active portal and period-end
+  cancellation. Price and Payment Link read permissions returned HTTP 403.
+- Owner's Stripe Dashboard screenshot on 2026-12-01 shows the exact configured
+  product ID, USD 19 monthly and USD 190 annually, zero active subscriptions
+  at both prices, and no trial shown. This supports the price/display evidence,
+  not the full API, renewal, tax, metadata or Payment Link audit.
+- ChatGPT-connected live Stripe account (same displayed account name) returns
+  two different products priced USD 29 and 149 monthly, two nonmatching links,
+  no portal configurations, and no such product for the configured product ID
+  or its price list. Reauthorization did not change the observed account.
+  Root cause unknown: do not assume either a separate account or a connector
+  defect without further evidence. A matching display name is insufficient.
+- HARD STOP on all Stripe mutation and cutover until the intended product,
+  all six link URLs, portal and price IDs are confirmed in the same verified
+  context. Never create replacement products/prices to work around a mismatch;
+  never redirect the sender to the unrelated catalog. Do not broaden the
+  existing sender key or request secret values in chat. No live settings changed.
+
+## Professional conversion observation — no new analytics service
+- The Professional offer loads the existing Cloudflare cookieless beacon only
+  after the launch flag, sample-index and six distinct canonical link gates
+  succeed. Preview offer page views are not deliberately counted. No new
+  tracker, cookie, recipient identifier or customer data is added.
+- Existing owner access report includes top request paths. Observe
+  /professional/ and /alerts/thank-you.html where reported; absence from the
+  top-N list is not zero traffic. Completion URL visits are unverified and
+  may be direct or repeated, not proof of purchase. Compare aggregate verified
+  Stripe subscriptions only after account identity is established. Do not
+  report these page-view ratios as actual checkout or paid conversion rates.
+- Before launch, verify rendering and beacon loading in real browser with
+  the approved privacy notice; no external analytics provider is added.
