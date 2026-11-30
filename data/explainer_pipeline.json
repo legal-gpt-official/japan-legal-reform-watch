@@ -834,6 +834,20 @@
     }
   },
   "live_report_index": {
+    "46352522503:1": {
+      "dossiers": [
+        "high-cost-combined-benefit-application-2026",
+        "working-tax-social-insurance-relief-2026-bill"
+      ],
+      "dossier_versions": {
+        "high-cost-combined-benefit-application-2026": "35942117f176bcd5fc5ef13d281b5cd202f1b318e76e3dd1de9055b9f46a6aa0",
+        "working-tax-social-insurance-relief-2026-bill": "5b7b88541bcbae9d8cd15553580cff788c2caef0adf2fdd284e55b5f9bc3700e"
+      },
+      "checked_started_at": "2026-11-30T04:19:46.728330+00:00",
+      "source_sha": "794584e8c0f7ef7570389eba3567b48fe6f1f680",
+      "publish_run_id": "46352265791",
+      "pages_run_id": "46352432286"
+    },
     "46301710457:1": {
       "dossiers": [
         "high-cost-combined-benefit-application-2026"
@@ -1008,20 +1022,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "46352522503:1": {
-      "dossiers": [
-        "high-cost-combined-benefit-application-2026",
-        "working-tax-social-insurance-relief-2026-bill"
-      ],
-      "dossier_versions": {
-        "high-cost-combined-benefit-application-2026": "35942117f176bcd5fc5ef13d281b5cd202f1b318e76e3dd1de9055b9f46a6aa0",
-        "working-tax-social-insurance-relief-2026-bill": "5b7b88541bcbae9d8cd15553580cff788c2caef0adf2fdd284e55b5f9bc3700e"
-      },
-      "checked_started_at": "2026-11-30T04:19:46.728330+00:00",
-      "source_sha": "794584e8c0f7ef7570389eba3567b48fe6f1f680",
-      "publish_run_id": "46352265791",
-      "pages_run_id": "46352432286"
-    }
+    ]
   }
 }
