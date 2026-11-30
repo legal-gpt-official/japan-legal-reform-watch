@@ -101,3 +101,16 @@ PROFESSIONAL_DISCLOSURE_DRAFT.md and scripts/professional_checkout_candidate.py.
 Tax, payment/portal behavior, mandatory final confirmation disclosures,
 cross-border privacy, Chinese reference translation and actual launch date must
 be checked before approval. No live Stripe writes are authorized.
+
+## One-time final review run
+
+The current chat runtime could not resolve github.com for a clone. The normal
+PR checks trigger unrelated explainer workflow_run handlers and do not install
+reporting dependencies. To avoid those side effects, a single branch-only push
+review workflow is staged with a unique request marker, read-only contents,
+no secrets, no deployment, no Stripe/Resend/AI calls, a 20-minute ceiling and
+three-day public-data-only artifact retention. No rerun, schedule or dispatch.
+The output is evidence, not approval: actual pass counts, sample manifest and
+all rendered pages must be reviewed. If provider execution is blocked, record
+that fact instead of automatically retrying. Remove this isolated workflow
+before merge. The review snapshot uses the actual JST date of execution.
