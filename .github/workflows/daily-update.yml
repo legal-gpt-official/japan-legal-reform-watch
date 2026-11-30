@@ -376,12 +376,13 @@ jobs:
           ALERT_MONTHLY_REPORTS_ENABLED: ${{ vars.ALERT_MONTHLY_REPORTS_ENABLED }}
           ALERT_MILESTONES_ENABLED: ${{ vars.ALERT_MILESTONES_ENABLED }}
           ALERT_LOCALIZED_DAILY_ENABLED: ${{ vars.ALERT_LOCALIZED_DAILY_ENABLED }}
+          ALERT_EXPLAINERS_ENABLED: ${{ vars.ALERT_EXPLAINERS_ENABLED }}
         run: |
           set -o pipefail
           python scripts/send_alert_digests.py 2>&1 | tee alert_digest_run.log
           {
             echo "### Email digest"
-            grep -E '^(status|new_items|upcoming_deadlines|subscribers|subscribers_unrecognized_channel|subscribers_without_email|emails_sent|emails_duplicate|emails_failed|emails_skipped_nothing_to_report|state_updated|missing_settings|stripe_error|monthly_status|monthly_channels_rendered|monthly_emails_sent|monthly_emails_failed|monthly_emails_skipped|milestone_status|milestone_notices|milestone_ambiguous_targets)' alert_digest_run.log || true
+            grep -E '^(status|new_items|upcoming_deadlines|subscribers|subscribers_unrecognized_channel|subscribers_without_email|emails_sent|emails_duplicate|emails_failed|emails_skipped_nothing_to_report|state_updated|missing_settings|stripe_error|monthly_status|monthly_channels_rendered|monthly_emails_sent|monthly_emails_failed|monthly_emails_skipped|milestone_status|milestone_notices|milestone_ambiguous_targets|explainer_status|explainer_features)' alert_digest_run.log || true
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Check data changes

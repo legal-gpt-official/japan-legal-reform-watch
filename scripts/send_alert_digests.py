@@ -76,6 +76,7 @@ from alert_common import (  # noqa: E402
 
 from regulatory_milestones import Monitor, Notice, NOTE as MILESTONE_NOTE, PROGRESS_NOTE, STATUS_NOTE, build_monitor
 from localized_briefing import session_language, render_localized
+from alert_explainers import Feature, for_channel as features_for_channel, select_features
 
 REPO_ROOT = SCRIPTS_DIR.parent
 DATA_PATH = REPO_ROOT / "docs" / "data" / "legal_updates.json"
@@ -400,10 +401,11 @@ class Digest:
     new_items: list[Mapping[str, Any]] = field(default_factory=list)
     deadlines: list[tuple[Mapping[str, Any], date, int]] = field(default_factory=list)
     milestones: tuple[Notice, ...] = ()
+    features: tuple[tuple[Feature, str], ...] = ()
 
     @property
     def should_send(self) -> bool:
-        return bool(self.new_items or self.milestones) or any(days in REMINDER_DAYS for _, _, days in self.deadlines)
+        return bool(self.new_items or self.milestones or self.features) or any(days in REMINDER_DAYS for _, _, days in self.deadlines)
 
 
 def build_digest(
@@ -544,6 +546,12 @@ def render_text(digest: Digest, today: date, manage_url: str) -> str:
                 lines.append(f"  Earlier official record: {notice.related_url}")
         if len(digest.milestones) > 20:
             lines.append(f"{len(digest.milestones) - 20} additional milestones; review official sources via dashboard.")
+    if digest.features:
+        lines.extend(("", "DETAILED LEGAL ANALYSIS — verified live on the previous JST day",
+                      "AI-assisted analysis; review the cited official sources and applicability."))
+        for feature, rid in digest.features:
+            lines.append(f"- {feature.title('en')} | Live verification: {feature.verified_on}")
+            lines.append(f"  {feature.url('en', rid)}")
     lines.extend(
         (
             "",
@@ -593,6 +601,17 @@ def render_milestones_html(digest: Digest) -> str:
                         if notice.related_url else "") + "</p>")
     if len(digest.milestones) > 20:
         parts.append(f"<p>{len(digest.milestones) - 20} additional milestones; review official sources via dashboard.</p>")
+    return "".join(parts)
+
+
+def render_features_html(digest: Digest) -> str:
+    if not digest.features:
+        return ""
+    parts = ['<h2 style="color:#0a2540;font-size:17px;">Detailed legal analysis</h2>',
+             '<p>Verified live on the previous JST day. AI-assisted analysis; review official sources and applicability.</p>']
+    for feature, rid in digest.features:
+        parts.append("<p>" + _link(feature.url("en", rid), feature.title("en"))
+                     + f" | Live verification: {_E(str(feature.verified_on))}</p>")
     return "".join(parts)
 
 
@@ -674,6 +693,7 @@ def render_html(digest: Digest, today: date, manage_url: str) -> str:
         + f'<h2 style="margin:24px 0 4px;color:#0a2540;font-size:17px;">Public comment deadlines &mdash; next {DEADLINE_HORIZON_DAYS} days ({len(digest.deadlines)})</h2>'
         + "".join(deadline_rows)
         + render_milestones_html(digest)
+        + render_features_html(digest)
         + '<p style="margin:24px 0 6px;font-size:13px;">'
         + _link(dashboard_channel_url(digest.channel), "Open this channel on the dashboard")
         + " &middot; "
@@ -858,6 +878,7 @@ def run(
     monthly_enabled: bool = False,
     milestone_loader: Callable[[], Sequence[Mapping[str, Any]]] | None = None,
     localized_enabled: bool = False,
+    explainer_enabled: bool = False,
 ) -> dict[str, Any]:
     today = now.astimezone(JST).date()
     new_items = select_new_items(items, processed, today)
@@ -912,6 +933,20 @@ def run(
     elif milestone_loader is not None and dry_run:
         summary["milestone_status"] = "dry_run"
 
+    features = ()
+    summary["explainer_status"] = "disabled" if not explainer_enabled else "no_subscribers"
+    if explainer_enabled and subscribers and not dry_run:
+        try:
+            features = select_features(items, today, raw_items=milestone_raw)
+            if not published_index:
+                published_index = {r["id"]: r for r in items if isinstance(r.get("id"), str)}
+            summary["explainer_status"] = "ok"
+            summary["explainer_features"] = len(features)
+        except Exception:
+            summary["explainer_status"] = "needs_review"
+    elif explainer_enabled and dry_run:
+        summary["explainer_status"] = "dry_run"
+
     digests: dict[str, Digest] = {}
     rendered: dict[tuple[str, str], tuple[str, str, str]] = {}
     for index, subscriber in enumerate(subscribers):
@@ -920,6 +955,7 @@ def run(
             digests[channel.value] = build_digest(channel, new_items, deadlines)
             digest = digests[channel.value]
             digest.milestones = monitor.for_channel(channel, published_index)
+            digest.features = features_for_channel(features, channel, published_index)
         digest = digests[channel.value]
         language = subscriber.language if localized_enabled else "en"
         key = (channel.value, language)
@@ -1034,6 +1070,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         milestone_loader=(lambda: load_items(RAW_PATH))
         if os.environ.get("ALERT_MILESTONES_ENABLED", "").strip() == "true" else None,
         localized_enabled=os.environ.get("ALERT_LOCALIZED_DAILY_ENABLED", "").strip() == "true",
+        explainer_enabled=os.environ.get("ALERT_EXPLAINERS_ENABLED", "").strip() == "true",
     )
     _print_summary(summary)
     if summary["status"] == "not_configured":
@@ -1044,6 +1081,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         print("::warning::Email alerts could not be sent (every Resend request failed). Items stay queued for the next run.")
     if summary.get("emails_failed"):
         print(f"::warning::{summary['emails_failed']} alert email(s) could not be delivered this run.")
+    if summary.get("explainer_status") == "needs_review":
+        print("::warning::Detailed analysis selection unavailable; daily digest continued.")
     if summary.get("milestone_status") == "needs_review":
         print("::warning::Regulatory milestones unavailable; inspect local source data. Daily digest continued.")
     if summary.get("monthly_status") == "needs_review":

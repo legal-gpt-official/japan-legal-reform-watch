@@ -161,6 +161,13 @@ def render_localized(digest, today, manage_url: str, lang: str,
                 link(c["earlier"], n.related_url)
         if len(digest.milestones) > 20:
             line(c["overflow"])
+    if digest.features:
+        heading = "詳細法改正解説（前日JSTに公開確認済み）" if lang == "ja" else "法规详细解读（前一日本时间日已核验上线）"
+        note = "AIによる解説です。公式資料と適用関係をご確認ください。" if lang == "ja" else "AI辅助解读，请核查官方资料及适用范围。"
+        line(heading, "h2")
+        line(note)
+        for feature, rid in digest.features:
+            link(f"{feature.title(lang)} | {feature.verified_on}", feature.url(lang, rid))
     dash = dashboard_channel_url(digest.channel)
     link(c["dashboard"], dash + "&" + urlencode({"lang": lang}))
     link(c["manage"], manage_url)
