@@ -330,3 +330,23 @@ At coordinated approved cutover:
   authorized test-mode purchase-to-entitlement and test-only delivery,
   legal approval and coordinated publication, real-browser sample/offer
   checks. No live checkout, provider email, price or flag change performed.
+
+## Provider review and hosting policy gate — 2026-12-01 JST
+- Official provider privacy/DPA/retention materials and PPC guidance reviewed;
+  see PROFESSIONAL_PRIVACY_SUPPLEMENT_DRAFT.md. Actual account terms, country,
+  safeguards, retention and APPI legal basis remain unresolved, not certified.
+- GitHub Pages terms restrict use as free hosting for online business,
+  e-commerce or sites primarily directed at facilitating transactions or SaaS:
+  https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+  https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features
+  This does not establish a violation by the free monitoring dashboard;
+  however, enabling a dedicated checkout-driven offer on Pages increases
+  policy risk. Recommended (not owner-approved): keep public database on
+  Pages, move sales/offer and post-payment destination to existing legal-gpt.com
+  WordPress/hosting, and use Stripe-hosted checkout there. Review current
+  dashboard checkout CTAs, samples, sitemap/links and migration implications;
+  avoid direct sales flows on Pages unless provider position confirms use.
+  Do not enable the Pages Professional sales flag before resolving this gate.
+  No DNS, hosting migration or public content change authorized or performed.
+- Consolidated owner decisions, live-test requirements and cutover sequence
+  in PROFESSIONAL_OWNER_APPROVAL.md. No new CI, no public changes.
