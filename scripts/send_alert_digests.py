@@ -74,8 +74,11 @@ from alert_common import (  # noqa: E402
     write_text_atomic,
 )
 
+from regulatory_milestones import Monitor, Notice, NOTE as MILESTONE_NOTE, PROGRESS_NOTE, build_monitor
+
 REPO_ROOT = SCRIPTS_DIR.parent
 DATA_PATH = REPO_ROOT / "docs" / "data" / "legal_updates.json"
+RAW_PATH = REPO_ROOT / "data" / "raw_items.json"
 STATE_PATH = REPO_ROOT / "data" / "alert_digest_state.json"
 STATE_SCHEMA_VERSION = 1
 
@@ -394,10 +397,11 @@ class Digest:
     channel: Channel
     new_items: list[Mapping[str, Any]] = field(default_factory=list)
     deadlines: list[tuple[Mapping[str, Any], date, int]] = field(default_factory=list)
+    milestones: tuple[Notice, ...] = ()
 
     @property
     def should_send(self) -> bool:
-        return bool(self.new_items) or any(days in REMINDER_DAYS for _, _, days in self.deadlines)
+        return bool(self.new_items or self.milestones) or any(days in REMINDER_DAYS for _, _, days in self.deadlines)
 
 
 def build_digest(
@@ -522,6 +526,17 @@ def render_text(digest: Digest, today: date, manage_url: str) -> str:
         lines.append(f"  Closes {comment_deadline_display(item.get('comment_deadline'))} — {_days_label(days)}")
         source_url = safe_http_url(item.get("source_url"))
         lines.append(f"  Official source: {source_url or 'URL unavailable'}")
+    if digest.milestones:
+        lines.extend(("", "REGULATORY MILESTONES", MILESTONE_NOTE, PROGRESS_NOTE))
+        for notice in digest.milestones[:20]:
+            label = "Recorded effective date" if notice.kind == "effective" else "Newly linked promulgation record"
+            lines.extend((f"- {label}: {notice.day} | {notice.title}",
+                          f"  Instrument: {notice.instrument} | Target: {notice.target}",
+                          f"  Official source: {notice.url}"))
+            if notice.related_url:
+                lines.append(f"  Earlier official record: {notice.related_url}")
+        if len(digest.milestones) > 20:
+            lines.append(f"{len(digest.milestones) - 20} additional milestones; review official sources via dashboard.")
     lines.extend(
         (
             "",
@@ -543,6 +558,23 @@ def _link(url: str, label: str) -> str:
     if not safe:
         return _E(label + " (URL unavailable)")
     return f'<a href="{_E(safe, quote=True)}" style="color:#174f78;">{_E(label)}</a>'
+
+
+def render_milestones_html(digest: Digest) -> str:
+    if not digest.milestones:
+        return ""
+    parts = ['<h2 style="color:#0a2540;font-size:17px;">Regulatory milestones</h2>',
+             f'<p>{_E(MILESTONE_NOTE)}</p><p>{_E(PROGRESS_NOTE)}</p>']
+    for notice in digest.milestones[:20]:
+        label = "Recorded effective date" if notice.kind == "effective" else "Newly linked promulgation record"
+        parts.append(f'<p><strong>{_E(label)}: {_E(str(notice.day))} | {_E(notice.title)}</strong><br>'
+                     f'{_E(notice.instrument)} | {_E(notice.target)}<br>'
+                     + _link(notice.url, "Official source")
+                     + (" &middot; " + _link(notice.related_url, "Earlier official record")
+                        if notice.related_url else "") + "</p>")
+    if len(digest.milestones) > 20:
+        parts.append(f"<p>{len(digest.milestones) - 20} additional milestones; review official sources via dashboard.</p>")
+    return "".join(parts)
 
 
 def render_html(digest: Digest, today: date, manage_url: str) -> str:
@@ -622,6 +654,7 @@ def render_html(digest: Digest, today: date, manage_url: str) -> str:
         + "".join(blocks)
         + f'<h2 style="margin:24px 0 4px;color:#0a2540;font-size:17px;">Public comment deadlines &mdash; next {DEADLINE_HORIZON_DAYS} days ({len(digest.deadlines)})</h2>'
         + "".join(deadline_rows)
+        + render_milestones_html(digest)
         + '<p style="margin:24px 0 6px;font-size:13px;">'
         + _link(dashboard_channel_url(digest.channel), "Open this channel on the dashboard")
         + " &middot; "
@@ -803,6 +836,7 @@ def run(
     dry_run: bool = False,
     state_writer: Callable[[list[str]], None] | None = None,
     monthly_enabled: bool = False,
+    milestone_loader: Callable[[], Sequence[Mapping[str, Any]]] | None = None,
 ) -> dict[str, Any]:
     today = now.astimezone(JST).date()
     new_items = select_new_items(items, processed, today)
@@ -838,6 +872,22 @@ def run(
     summary["subscribers_without_email"] = no_email
     summary["subscribers_unrecognized_channel"] = sum(1 for sub in subscribers if not sub.channel_recognized)
 
+    monitor = Monitor()
+    published_index = {}
+    summary["milestone_status"] = "disabled" if milestone_loader is None else "no_subscribers"
+    if milestone_loader is not None and subscribers and not dry_run:
+        try:
+            monitor = build_monitor(milestone_loader(), items, new_items, today)
+            published_index = {item["id"]: item for item in items if isinstance(item.get("id"), str)}
+            summary["milestone_status"] = "ok"
+            summary["milestone_notices"] = len(monitor.notices)
+            summary["milestone_ambiguous_targets"] = monitor.ambiguous_targets
+        except Exception:
+            # Do not expose source data or subscriber details in public logs.
+            summary["milestone_status"] = "needs_review"
+    elif milestone_loader is not None and dry_run:
+        summary["milestone_status"] = "dry_run"
+
     digests: dict[str, Digest] = {}
     rendered: dict[str, tuple[str, str, str]] = {}
     for index, subscriber in enumerate(subscribers):
@@ -845,6 +895,7 @@ def run(
         if channel.value not in digests:
             digests[channel.value] = build_digest(channel, new_items, deadlines)
             digest = digests[channel.value]
+            digest.milestones = monitor.for_channel(channel, published_index)
             rendered[channel.value] = (
                 render_subject(digest, today),
                 render_html(digest, today, config.manage_url),
@@ -945,6 +996,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         dry_run=args.dry_run,
         state_writer=lambda ids: write_state(ids, STATE_PATH),
         monthly_enabled=os.environ.get("ALERT_MONTHLY_REPORTS_ENABLED", "").strip() == "true",
+        milestone_loader=(lambda: load_items(RAW_PATH))
+        if os.environ.get("ALERT_MILESTONES_ENABLED", "").strip() == "true" else None,
     )
     _print_summary(summary)
     if summary["status"] == "not_configured":
@@ -955,6 +1008,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         print("::warning::Email alerts could not be sent (every Resend request failed). Items stay queued for the next run.")
     if summary.get("emails_failed"):
         print(f"::warning::{summary['emails_failed']} alert email(s) could not be delivered this run.")
+    if summary.get("milestone_status") == "needs_review":
+        print("::warning::Regulatory milestones unavailable; inspect local source data. Daily digest continued.")
     if summary.get("monthly_status") == "needs_review":
         print("::warning::Monthly reports incomplete; inspect private Resend delivery records. "
               "Do not blindly resend outside the original JST day.")
