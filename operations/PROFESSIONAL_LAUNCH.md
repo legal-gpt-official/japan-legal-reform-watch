@@ -78,3 +78,10 @@ Monthly first-day failure remains a separate unresolved gate: private provider
 reconciliation before any cross-day resend. Resend's idempotency retention is
 24h, not one month. No automatic blind cross-day monthly replay. No permission
 expansion, private customer-state storage or new paid service authorized here.
+
+## Monthly recovery candidate
+
+Owner-approved private local fallback implemented; see MONTHLY_RECOVERY.md.
+It intentionally does not claim automatic exactly-once recovery or provider
+history access. Gate 4 requires tests and owner acceptance of the manual
+exception process. Normal first-day delivery and daily jobs unchanged.
