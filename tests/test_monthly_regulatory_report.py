@@ -98,6 +98,10 @@ class TestDocuments(unittest.TestCase):
             self.assertIn("HYPERLINK", z.read("xl/sharedStrings.xml").decode())
             self.assertTrue(sheet.findall(".//s:dataValidation", ns))
 
+    def test_same_snapshot_produces_identical_attachment_bytes(self):
+        report = m.build_report([item("a")], AS_OF)
+        self.assertEqual(m.render_attachments(report), m.render_attachments(report))
+
     def test_empty_month_still_has_valid_attachments(self):
         from pypdf import PdfReader
         attachments = m.render_attachments(m.build_report([], AS_OF))

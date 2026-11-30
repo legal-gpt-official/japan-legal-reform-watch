@@ -21,3 +21,7 @@ once per channel; no public report artifacts; attachment size bound; monthly
 idempotency and retries beyond provider retention must be designed before enabling
 delivery. The public repo must not contain per-recipient delivery records or PII.
 No new scheduled workflow or fixed monthly charge. Keep daily email failures isolated.
+
+## Delivery candidate (disabled by default)
+
+The existing scheduled daily job can send one additional monthly email per eligible subscription on JST day 1 only. Enable only after review and testing via repository variable ALERT_MONTHLY_REPORTS_ENABLED=true. No new schedule. No report generation on zero eligible recipients, dry-run, other dates, or disabled mode. Optional dependency installation can still occur once on day 1 when enabled, before subscriber lookup. Files remain in memory; neither personal data nor report files are committed or uploaded. Same-day retry uses the same month/subscription key and identical bytes for an unchanged snapshot. Resend retains keys 24 hours, and a 409 conflict is not proof of successful monthly delivery. An outage, changed snapshot, or missed first-day run requires private review; no automatic cross-day replay. Provider acceptance is not proof of inbox delivery. The legacy daily 409 handling is unchanged in this patch. Monthly uses the current Stripe channel and statuses (active, trialing, past_due). No change to checkout, existing pricing or advertised benefits until activation approval.

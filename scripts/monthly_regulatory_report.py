@@ -177,7 +177,7 @@ def render_pdf(report: Report) -> bytes:
     doc = SimpleDocTemplate(out, pagesize=A4, rightMargin=20*mm, leftMargin=20*mm,
                             topMargin=19*mm, bottomMargin=19*mm,
                             title=f"Japan Regulatory Intelligence | {report.month}",
-                            author="Japan Legal Reform Watch")
+                            author="Japan Legal Reform Watch", invariant=1)
     navy = colors.HexColor("#17334D")
     muted = colors.HexColor("#526575")
     gold = colors.HexColor("#9C7535")
@@ -280,6 +280,7 @@ def render_xlsx(report: Report) -> bytes:
     # Never interpret external titles, summaries or URLs as Excel formulas.
     wb = xlsxwriter.Workbook(out, {"in_memory": True, "strings_to_formulas": False,
                                    "strings_to_urls": False, "strings_to_numbers": False})
+    wb.set_properties({"created": datetime.combine(report.as_of, datetime.min.time())})
     header = wb.add_format({"bold": True, "bg_color": "#17334D", "font_color": "#FFFFFF",
                             "text_wrap": True, "valign": "vcenter"})
     title = wb.add_format({"bold": True, "font_size": 18, "font_color": "#17334D"})

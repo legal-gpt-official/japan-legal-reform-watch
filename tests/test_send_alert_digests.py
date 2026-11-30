@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import base64
 import contextlib
 import io
 import json
@@ -457,6 +458,89 @@ class TestRun(unittest.TestCase):
         summary, _ = self.run_digest(http, [item("a")])
         self.assertEqual(summary["subscribers_without_email"], 1)
         self.assertEqual(http.resend_calls(), [])
+
+
+class TestMonthlyDelivery(unittest.TestCase):
+    NOW_MONTHLY = datetime(2026, 11, 1, 7, tzinfo=ac.JST)
+    ATTACHMENTS = (("briefing.pdf", b"%PDF-test"), ("register.xlsx", b"PK-test"))
+
+    def run_monthly(self, http, *, now=None, enabled=True, dry=False, rows=()):
+        return sad.run(config=CONFIG, items=rows, processed=set(),
+                       now=now or self.NOW_MONTHLY, http=http, sleep=lambda _: None,
+                       dry_run=dry, monthly_enabled=enabled)
+
+    def test_no_subscribers_no_generation_or_mail(self):
+        http = FakeHttp()
+        with mock.patch.object(sad, "make_monthly_attachments") as generate:
+            result = self.run_monthly(http)
+        generate.assert_not_called()
+        self.assertEqual(result["monthly_status"], "no_subscribers")
+        self.assertFalse(http.resend_calls())
+
+    def test_disabled_not_due_and_dry_run_do_not_generate(self):
+        for enabled, now, dry, expected in (
+            (False, self.NOW_MONTHLY, False, "disabled"),
+            (True, NOW, False, "not_due"),
+            (True, self.NOW_MONTHLY, True, "dry_run"),
+        ):
+            http = FakeHttp(subscriptions={"active": [subscription("sub_a")]})
+            with mock.patch.object(sad, "make_monthly_attachments") as generate:
+                result = self.run_monthly(http, now=now, enabled=enabled, dry=dry)
+            generate.assert_not_called()
+            self.assertEqual(result["monthly_status"], expected)
+            self.assertFalse(http.resend_calls())
+
+    def test_same_channel_one_generation_two_separate_emails_even_without_daily_news(self):
+        http = FakeHttp(subscriptions={"active": [subscription("sub_a"),
+                              subscription("sub_b", email="second@example.com")]})
+        with mock.patch.object(sad, "make_monthly_attachments", return_value=self.ATTACHMENTS) as generate:
+            result = self.run_monthly(http)
+        generate.assert_called_once()
+        self.assertEqual(result["monthly_channels_rendered"], 1)
+        self.assertEqual(result["monthly_emails_sent"], 2)
+        self.assertEqual(result["emails_sent"], 0)
+        sends = http.resend_calls()
+        self.assertEqual(len(sends), 2)
+        for call in sends:
+            payload = json.loads(call["body"])
+            self.assertEqual(len(payload["to"]), 1)
+            self.assertEqual(base64.b64decode(payload["attachments"][0]["content"]), b"%PDF-test")
+            self.assertTrue(call["headers"]["Idempotency-Key"].startswith("jlrw-monthly-2026-10-"))
+        self.assertNotIn("@", json.dumps(result))
+        self.assertNotIn("sub_a", json.dumps(result))
+
+    def test_render_failure_does_not_block_daily_mail(self):
+        http = FakeHttp(subscriptions={"active": [subscription("sub_a")]})
+        with mock.patch.object(sad, "make_monthly_attachments", side_effect=RuntimeError("secret")):
+            result = self.run_monthly(http, rows=[item("today", first_seen_at="2026-11-01")])
+        self.assertEqual(result["emails_sent"], 1)
+        self.assertEqual(result["monthly_emails_skipped"], 1)
+        self.assertEqual(result["monthly_status"], "needs_review")
+        self.assertNotIn("secret", json.dumps(result))
+
+    def test_monthly_conflict_is_not_claimed_as_sent(self):
+        http = FakeHttp(subscriptions={"active": [subscription("sub_a")]}, resend_status=409)
+        with mock.patch.object(sad, "make_monthly_attachments", return_value=self.ATTACHMENTS):
+            result = self.run_monthly(http)
+        self.assertEqual(result["monthly_emails_failed"], 1)
+        self.assertEqual(result["monthly_emails_sent"], 0)
+        self.assertEqual(result["monthly_status"], "needs_review")
+
+    def test_monthly_concurrent_conflict_retries_identical_payload(self):
+        calls = []
+        def http(method, url, *, headers, body=None):
+            calls.append((headers, body))
+            if len(calls) == 1:
+                return 409, {"name": "concurrent_idempotent_requests"}
+            return 200, {"id": "email_test"}
+        outcome = sad.send_email(http, CONFIG, to=SUBSCRIBER_EMAIL, subject="monthly",
+                                 html_body="<p>Report</p>", text_body="Report",
+                                 idempotency_key="jlrw-monthly-2026-10-sub_a",
+                                 channel=ac.ALL_AREAS, sleep=lambda _: None,
+                                 attachments=self.ATTACHMENTS)
+        self.assertEqual(outcome, "sent")
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(calls[0], calls[1])
 
 
 class TestMain(unittest.TestCase):

@@ -34,6 +34,7 @@ by mail delivery; problems surface as ``::warning::`` annotations.
 from __future__ import annotations
 
 import argparse
+import base64
 import html
 import json
 import os
@@ -647,8 +648,9 @@ def send_email(
     idempotency_key: str,
     channel: Channel,
     sleep: Callable[[float], None],
+    attachments: tuple[tuple[str, bytes], ...] = (),
 ) -> str:
-    """Return 'sent', 'duplicate', or 'failed'. Never raises for HTTP problems."""
+    """Send one email. Monthly attachments use strict provider conflict handling."""
     payload: dict[str, Any] = {
         "from": config.from_email,
         "to": [to],  # exactly one recipient: subscribers never see each other
@@ -659,6 +661,12 @@ def send_email(
     }
     if config.reply_to:
         payload["reply_to"] = config.reply_to
+    if attachments:
+        payload["attachments"] = [
+            {"filename": name, "content": base64.b64encode(content).decode("ascii")}
+            for name, content in attachments
+        ]
+        payload["tags"].append({"name": "kind", "value": "monthly"})
     body = json.dumps(payload).encode("utf-8")
     headers = {
         "Authorization": f"Bearer {config.resend_api_key}",
@@ -668,15 +676,22 @@ def send_email(
     }
     for attempt in range(1, MAX_SEND_ATTEMPTS + 1):
         try:
-            status, _ = http("POST", f"{RESEND_API}/emails", headers=headers, body=body)
+            status, response = http("POST", f"{RESEND_API}/emails", headers=headers, body=body)
         except (OSError, ValueError):
-            status = 0
+            status, response = 0, None
         if 200 <= status < 300:
             return "sent"
+        concurrent = False
         if status == 409:
-            # Same key already used today: the recipient already has a digest.
-            return "duplicate"
-        if status in (0, 429) or status >= 500:
+            if not attachments:
+                # Existing daily-digest behavior; monthly uses strict semantics.
+                return "duplicate"
+            concurrent = (isinstance(response, dict) and
+                          response.get("name") == "concurrent_idempotent_requests")
+            # A different payload or unknown conflict does not prove acceptance.
+            if not concurrent:
+                return "failed"
+        if concurrent or status in (0, 429) or status >= 500:
             if attempt < MAX_SEND_ATTEMPTS:
                 sleep(2.0 * attempt)
                 continue
@@ -706,6 +721,77 @@ def write_previews(
     return written
 
 
+def make_monthly_attachments(items: Sequence[Mapping[str, Any]], today: date,
+                             channel: Channel) -> tuple[tuple[str, bytes], ...]:
+    # No import/render when there is no eligible recipient or delivery is disabled.
+    from monthly_regulatory_report import build_report, render_attachments
+    return render_attachments(build_report(items, today, channel))
+
+
+def deliver_monthly(
+    *, config: Config, items: Sequence[Mapping[str, Any]], subscribers: Sequence[Subscriber],
+    today: date, http: HttpFunc, sleep: Callable[[float], None], dry_run: bool,
+    enabled: bool,
+) -> dict[str, Any]:
+    result: dict[str, Any] = {
+        "monthly_status": "disabled", "monthly_channels_rendered": 0,
+        "monthly_emails_sent": 0, "monthly_emails_failed": 0,
+        "monthly_emails_skipped": 0,
+    }
+    if not enabled:
+        return result
+    # Resend retains idempotency keys for 24h only. Do not blindly retry on
+    # later calendar days or persist subscriber identifiers in a public repo.
+    if today.day != 1:
+        result["monthly_status"] = "not_due"
+        return result
+    if not subscribers:
+        result["monthly_status"] = "no_subscribers"
+        return result
+    if dry_run:
+        result["monthly_status"] = "dry_run"
+        return result
+    month = (today - timedelta(days=1)).strftime("%Y-%m")
+    cache: dict[str, tuple[tuple[str, bytes], ...] | None] = {}
+    for subscriber in subscribers:
+        channel = subscriber.channel
+        if channel.value not in cache:
+            try:
+                cache[channel.value] = make_monthly_attachments(items, today, channel)
+                result["monthly_channels_rendered"] += 1
+            except Exception:
+                # No exception details: renderer errors may contain record text
+                # or filesystem paths. A failed report must not block daily mail.
+                cache[channel.value] = None
+        attachments = cache[channel.value]
+        if not attachments:
+            result["monthly_emails_skipped"] += 1
+            continue
+        subject = f"Japan Legal Reform Watch — Monthly report — {month} — {channel.label}"
+        message = (
+            f"Your {month} monthly regulatory intelligence report and Excel action "
+            f"register are attached. Scope: {channel.label}. Snapshot: {today} (JST). "
+            "The report covers records first detected in the previous calendar month; "
+            "current stages and open consultation dates reflect the snapshot. "
+            "Confirm legal applicability against official sources."
+        )
+        text_body = f"{message}\n\nManage or cancel: {config.manage_url}\n\n{DISCLAIMER_TEXT}"
+        html_body = (f"<p>{html.escape(message)}</p><p>"
+                     + _link(config.manage_url, "Manage or cancel your subscription")
+                     + f"</p><p>{html.escape(DISCLAIMER_TEXT)}</p>")
+        sleep(SEND_INTERVAL_SECONDS)
+        outcome = send_email(
+            http, config, to=subscriber.email, subject=subject, html_body=html_body,
+            text_body=text_body, idempotency_key=f"jlrw-monthly-{month}-{subscriber.subscription_id}",
+            channel=channel, sleep=sleep, attachments=attachments,
+        )
+        result["monthly_emails_sent" if outcome == "sent" else "monthly_emails_failed"] += 1
+    result["monthly_status"] = (
+        "needs_review" if result["monthly_emails_failed"] or result["monthly_emails_skipped"] else "accepted"
+    )
+    return result
+
+
 def run(
     *,
     config: Config,
@@ -716,6 +802,7 @@ def run(
     sleep: Callable[[float], None] = time.sleep,
     dry_run: bool = False,
     state_writer: Callable[[list[str]], None] | None = None,
+    monthly_enabled: bool = False,
 ) -> dict[str, Any]:
     today = now.astimezone(JST).date()
     new_items = select_new_items(items, processed, today)
@@ -784,6 +871,12 @@ def run(
         )
         summary[f"emails_{outcome}"] += 1
 
+    # Reuse the subscriber lookup; monthly delivery is independent of whether
+    # there were any daily news items or the daily delivery succeeded.
+    summary.update(deliver_monthly(
+        config=config, items=items, subscribers=subscribers, today=today,
+        http=http, sleep=sleep, dry_run=dry_run, enabled=monthly_enabled,
+    ))
     if dry_run:
         summary["status"] = "dry_run"
         return summary
@@ -851,6 +944,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         http=default_http,
         dry_run=args.dry_run,
         state_writer=lambda ids: write_state(ids, STATE_PATH),
+        monthly_enabled=os.environ.get("ALERT_MONTHLY_REPORTS_ENABLED", "").strip() == "true",
     )
     _print_summary(summary)
     if summary["status"] == "not_configured":
@@ -861,6 +955,9 @@ def main(argv: Sequence[str] | None = None) -> int:
         print("::warning::Email alerts could not be sent (every Resend request failed). Items stay queued for the next run.")
     if summary.get("emails_failed"):
         print(f"::warning::{summary['emails_failed']} alert email(s) could not be delivered this run.")
+    if summary.get("monthly_status") == "needs_review":
+        print("::warning::Monthly reports incomplete; inspect private Resend delivery records. "
+              "Do not blindly resend outside the original JST day.")
     if summary.get("subscribers_unrecognized_channel"):
         print(
             f"::warning::{summary['subscribers_unrecognized_channel']} subscription(s) had no recognizable area choice and received the All areas digest."
