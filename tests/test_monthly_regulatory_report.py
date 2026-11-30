@@ -1,0 +1,107 @@
+"""Monthly report regression tests; no external service or real email."""
+from __future__ import annotations
+import importlib.util
+import io
+import sys
+import unittest
+import zipfile
+from datetime import date
+from pathlib import Path
+from xml.etree import ElementTree
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+import monthly_regulatory_report as m
+from alert_common import ALL_AREAS, Channel
+
+AS_OF = date(2026, 11, 30)
+
+
+def item(id, **kwargs):
+    row = dict(id=id, title_en="Title " + id, title_ja="日本語の表題",
+               area="Energy / Environment", impact_level="Medium",
+               stage="Draft", published_at="2026-09-01", first_seen_at="2026-10-01",
+               summary_source="claude", summary_en="Summary", business_impact_en="Impact",
+               recommended_action_en="Consider scope", source_url="https://example.org/law")
+    row.update(kwargs)
+    return row
+
+
+class TestSelection(unittest.TestCase):
+    def test_calendar_month_and_year_boundary(self):
+        self.assertEqual(m.previous_month(date(2027, 1, 1)),
+                         (date(2026, 12, 1), date(2026, 12, 31)))
+        self.assertEqual(m.previous_month(date(2024, 3, 1))[1], date(2024, 2, 29))
+
+    def test_selection_uses_detection_and_not_publication_date(self):
+        rows = [item("a"), item("b", first_seen_at="2026-10-31"),
+                item("old", first_seen_at="2026-09-30", published_at="2026-10-01"),
+                item("new", first_seen_at="2026-11-01"), item("missing", first_seen_at=None)]
+        self.assertEqual([r.record_id for r in m.build_report(rows, AS_OF).rows], ["a", "b"])
+
+    def test_priority_and_channel(self):
+        rows = [item("low", impact_level="Low"), item("unknown", impact_level=["High"]),
+                item("high", impact_level="High"), item("other", area="Other")]
+        report = m.build_report(rows, AS_OF, Channel("energy", "Energy", "Energy / Environment"))
+        self.assertEqual([r.record_id for r in report.rows], ["high", "low", "unknown"])
+        self.assertEqual(report.impact_counts, {"High":1, "Medium":0, "Low":1, "Unclassified":1})
+
+    def test_only_trusted_open_consultation_dates_and_current_snapshot(self):
+        base = {"stage": "Public Comment Open", "first_seen_at": "2026-11-01"}
+        rows = [item("open", **base, comment_deadline="2027-02-28"),
+                item("today", **base, comment_deadline="2026-11-30"),
+                item("late", **base, comment_deadline="2027-03-01"),
+                item("past", **base, comment_deadline="2026-11-29"),
+                item("closed", stage="Public Comment Closed", comment_deadline="2026-12-01"),
+                item("commencement", stage="Enacted", comment_deadline="2026-12-01")]
+        report = m.build_report(rows, AS_OF)
+        self.assertEqual([d.row.record_id for d in report.deadlines], ["today", "open"])
+        self.assertEqual(report.deadlines[-1].days_left, 90)
+
+    def test_duplicate_rejected_and_row_can_appear_in_both_sections(self):
+        x = item("a", stage="Public Comment Open", comment_deadline="2026-12-01")
+        report = m.build_report([x], AS_OF)
+        self.assertEqual(len(report.rows), 1)
+        self.assertEqual(len(report.deadlines), 1)
+        with self.assertRaises(ValueError):
+            m.build_report([x, x], AS_OF)
+
+    def test_unsafe_url_and_rule_based_analysis_removed(self):
+        row = m.build_report([item("a", summary_source="rule_based",
+                             source_url="javascript:alert(1)")], AS_OF).rows[0]
+        self.assertEqual((row.url, row.summary, row.business_impact, row.suggested_action),
+                         ("", "", "", ""))
+
+
+@unittest.skipUnless(all(importlib.util.find_spec(p) for p in ("reportlab", "xlsxwriter", "pypdf")),
+                     "install requirements-reports.txt for document-rendering tests")
+class TestDocuments(unittest.TestCase):
+    def test_pdf_valid_and_no_unconfirmed_calendar_claim(self):
+        from pypdf import PdfReader
+        report = m.build_report([item("a", title_en="Title & <test>")], AS_OF)
+        data = m.render_pdf(report)
+        self.assertTrue(data.startswith(b"%PDF-"))
+        text = " ".join(p.extract_text() for p in PdfReader(io.BytesIO(data)).pages)
+        self.assertIn("Monthly regulatory intelligence", text)
+        self.assertIn("Title & <test>", text)
+        self.assertIn("not a statutory commencement", text)
+        self.assertIn("Consider scope", text)
+
+    def test_xlsx_no_untrusted_formulas_and_has_all_rows(self):
+        rows = [item(str(i), title_en="=HYPERLINK(\"bad\")") for i in range(30)]
+        report = m.build_report(rows, AS_OF)
+        data = m.render_xlsx(report)
+        ns = {"s": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
+        with zipfile.ZipFile(io.BytesIO(data)) as z:
+            sheet = ElementTree.fromstring(z.read("xl/worksheets/sheet2.xml"))
+            self.assertEqual(len(sheet.findall(".//s:row", ns)), 31)
+            self.assertFalse(sheet.findall(".//s:f", ns))
+            self.assertIn("HYPERLINK", z.read("xl/sharedStrings.xml").decode())
+            self.assertTrue(sheet.findall(".//s:dataValidation", ns))
+
+    def test_empty_month_still_has_valid_attachments(self):
+        from pypdf import PdfReader
+        attachments = m.render_attachments(m.build_report([], AS_OF))
+        self.assertEqual(len(attachments), 2)
+        self.assertTrue(PdfReader(io.BytesIO(attachments[0][1])).pages)
+        with zipfile.ZipFile(io.BytesIO(attachments[1][1])) as z:
+            self.assertIsNone(z.testzip())
