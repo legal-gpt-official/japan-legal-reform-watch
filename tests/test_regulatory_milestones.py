@@ -69,3 +69,35 @@ class TestMilestones(unittest.TestCase):
         self.assertFalse([n for n in m.build_monitor([rec, bill], rows, [], TODAY).notices if n.kind == "progress"])
         bill["title_ja"] = "別の法律案"
         self.assertFalse([n for n in m.build_monitor([rec, bill], rows, rows, TODAY).notices if n.kind == "progress"])
+
+
+    def test_calendar_includes_non_reminder_dates_and_excludes_progress(self):
+        result = m.build_monitor([law(effect="2026-12-01")], [public()], [public()], TODAY, calendar_days=90)
+        self.assertEqual([n.kind for n in result.notices], ["effective"])
+        self.assertEqual(result.notices[0].day.isoformat(), "2026-12-01")
+
+    def test_diet_status_comparison_requires_exact_identity_and_distinct_days(self):
+        url = "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/bill.htm"
+        def bill(rid, status, seen, **extra):
+            row = dict(id=rid, source_name=m.DIET_SOURCE, title_ja="対象法案", source_url=url,
+                       first_seen_at=seen, raw_summary=f"閣法; 審議状況: {status}; 提出回次: 221; 番号: 4")
+            row.update(extra)
+            return row
+        a = bill("a", "審議中", "2026-11-20")
+        b = bill("b", "成立", "2026-11-30")
+        published = [public("a"), public("b")]
+        def notices(raw, new=None):
+            return m.build_monitor(raw, published, [public("b")] if new is None else new, TODAY).notices
+        result = notices([a, b])
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0].kind, "diet_status")
+        self.assertIn("Enacted", result[0].current_status)
+        self.assertIn("Under deliberation", result[0].previous_status)
+        self.assertEqual(result[0].previous_observed.isoformat(), "2026-11-20")
+        self.assertFalse(notices([a, b], []))
+        self.assertFalse(notices([a, dict(b, first_seen_at="2026-11-20")]))
+        self.assertFalse(notices([a, dict(b, title_ja="別法案")]))
+        self.assertFalse(notices([a, dict(b, source_url="https://www.shugiin.go.jp/list")]))
+        self.assertFalse(notices([a, b, bill("c", "撤回", "2026-11-30")]))
+        self.assertFalse(notices([a, b, bill("c", "不明", "2026-11-29")]))
+        self.assertFalse(notices([a, bill("b", "提出", "2026-11-30")]))

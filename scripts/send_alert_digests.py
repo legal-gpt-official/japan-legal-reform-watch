@@ -74,7 +74,7 @@ from alert_common import (  # noqa: E402
     write_text_atomic,
 )
 
-from regulatory_milestones import Monitor, Notice, NOTE as MILESTONE_NOTE, PROGRESS_NOTE, build_monitor
+from regulatory_milestones import Monitor, Notice, NOTE as MILESTONE_NOTE, PROGRESS_NOTE, STATUS_NOTE, build_monitor
 
 REPO_ROOT = SCRIPTS_DIR.parent
 DATA_PATH = REPO_ROOT / "docs" / "data" / "legal_updates.json"
@@ -528,11 +528,16 @@ def render_text(digest: Digest, today: date, manage_url: str) -> str:
         lines.append(f"  Official source: {source_url or 'URL unavailable'}")
     if digest.milestones:
         lines.extend(("", "REGULATORY MILESTONES", MILESTONE_NOTE, PROGRESS_NOTE))
+        if any(n.kind == "diet_status" for n in digest.milestones):
+            lines.append(STATUS_NOTE)
         for notice in digest.milestones[:20]:
-            label = "Recorded effective date" if notice.kind == "effective" else "Newly linked promulgation record"
+            label = milestone_label(notice)
             lines.extend((f"- {label}: {notice.day} | {notice.title}",
                           f"  Instrument: {notice.instrument} | Target: {notice.target}",
                           f"  Official source: {notice.url}"))
+            if notice.kind == "diet_status":
+                lines.append(f"  Earlier observed {notice.previous_observed}: {notice.previous_status}")
+                lines.append(f"  Newly observed {notice.day}: {notice.current_status}")
             if notice.related_url:
                 lines.append(f"  Earlier official record: {notice.related_url}")
         if len(digest.milestones) > 20:
@@ -560,16 +565,28 @@ def _link(url: str, label: str) -> str:
     return f'<a href="{_E(safe, quote=True)}" style="color:#174f78;">{_E(label)}</a>'
 
 
+def milestone_label(notice: Notice) -> str:
+    return {"effective": "Recorded effective date",
+            "progress": "Newly linked promulgation record",
+            "diet_status": "Diet status observation changed (detection date)"}[notice.kind]
+
+
 def render_milestones_html(digest: Digest) -> str:
     if not digest.milestones:
         return ""
     parts = ['<h2 style="color:#0a2540;font-size:17px;">Regulatory milestones</h2>',
              f'<p>{_E(MILESTONE_NOTE)}</p><p>{_E(PROGRESS_NOTE)}</p>']
+    if any(n.kind == "diet_status" for n in digest.milestones):
+        parts.append(f"<p>{_E(STATUS_NOTE)}</p>")
     for notice in digest.milestones[:20]:
-        label = "Recorded effective date" if notice.kind == "effective" else "Newly linked promulgation record"
+        label = milestone_label(notice)
+        status_details = ""
+        if notice.kind == "diet_status":
+            status_details = (f"Earlier observed {_E(str(notice.previous_observed))}: {_E(notice.previous_status)}<br>"
+                              f"Newly observed {_E(str(notice.day))}: {_E(notice.current_status)}<br>")
         parts.append(f'<p><strong>{_E(label)}: {_E(str(notice.day))} | {_E(notice.title)}</strong><br>'
                      f'{_E(notice.instrument)} | {_E(notice.target)}<br>'
-                     + _link(notice.url, "Official source")
+                     + status_details + _link(notice.url, "Official source")
                      + (" &middot; " + _link(notice.related_url, "Earlier official record")
                         if notice.related_url else "") + "</p>")
     if len(digest.milestones) > 20:
