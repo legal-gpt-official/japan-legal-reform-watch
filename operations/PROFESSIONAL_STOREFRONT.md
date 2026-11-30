@@ -28,3 +28,32 @@ Before enabling the banner or changing any public product claims:
 
 No Stripe changes, paid services, customer mail, Actions or main merge
 authorized by the staging commit.
+
+## Sample and activation handoff
+
+Use the downloaded review artifact's samples directory or the pinned sample
+pack. From a clean development checkout, run:
+
+    python scripts/stage_professional_samples.py --source /path/to/samples
+    python scripts/stage_professional_samples.py --source /path/to/samples --stage
+
+The second command only stages reviewed binary/HTML files into the checkout;
+it never pushes, publishes, or turns on professionalEnabled. Verify and commit
+those exact six files (five sample assets and sample-index.json). The generated
+sample index is pinned to the specific review commit. Browser code checks
+manifest consistency and all six Stripe links, and refuses active checkout
+if a check fails. The import script checks bytes; browser manifest checks are
+not a substitute for release-time file hashes. Use the approved real sample
+set; never regenerate silently from a later snapshot.
+
+Before a live launch, coordinate all six current Stripe links and verify
+product description, active price (USD 1900/19000 cents), automatic tax and
+currency behavior, recurring interval, renewal and cancellation settings,
+language metadata, legal consent, and redirect. The legacy billing setup
+script must not be run with --apply to overwrite Professional checkout copy.
+First deploy the reviewed terms and service-specific disclosures, verify actual
+checkout behavior in test mode, confirm monthly/localized/milestone flags
+and actual delivery. Only after explicit approval enable the public flag and
+remove noindex. Keep detailed explainer mail hard-disabled. A rollback first
+hides new purchases/claims and preserves entitlement to existing subscribers;
+never silently disable promised delivery for paid contracts.

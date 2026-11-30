@@ -138,3 +138,17 @@ network, no activation. The actual sample binary files still require a local
 checkout/import because the chat's GitHub connector cannot transfer the ZIP
 bytes to a git tree. Do not enable config, remove noindex or change public
 terms until approved verification and coordinated release.
+
+## Reviewed sample evidence and remaining release decisions
+
+Artifact 15378279512 retrieved and all eight hashes checked. PDF seven pages
+rendered locally; first-page metric clipping resolved. Workbook row counts,
+print settings and principal sheet regions checked; no unintended formula.
+Three HTML samples had no scripts, event handlers, embedded forms or Stripe
+links. Source-by-source legal accuracy and all mobile displays remain pending.
+The remaining release gates are real sample import, corrected/new code tests,
+owner approval of contract text and manual recovery, actual Stripe/portal/tax
+and Resend test-mode checks, and coordinated activation. Never infer approval
+from an offline artifact or the frontend flag. Do not call the legacy billing
+setup with --apply after Professional copy is activated; its current text is
+for the old product. Preserve price IDs and existing customer portal.

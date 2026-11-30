@@ -270,7 +270,7 @@ class TestAppJsUrlState(unittest.TestCase):
             'aria-controls="filter-panel"',
             'id="active-filter-summary"',
             'id="filter-panel"',
-            CACHE_BUSTER,
+            STYLE_CACHE_BUSTER,
         ):
             with self.subTest(snippet=snippet):
                 self.assertIn(snippet, INDEX_HTML)
@@ -659,9 +659,12 @@ class TestAppJsUrlState(unittest.TestCase):
         self.assertEqual(dictionary_keys(en), dictionary_keys(zh))
 
     def test_checkout_page_uses_current_shared_cache_buster(self):
-        for asset in ("thank-you.css", "../i18n.js", "../alerts-config.js", "thank-you.js"):
+        for asset, version in (("thank-you.css", CACHE_BUSTER),
+                               ("../i18n.js", I18N_CACHE_BUSTER),
+                               ("../alerts-config.js", ALERTS_CONFIG_CACHE_BUSTER),
+                               ("thank-you.js", "professional-20261130")):
             with self.subTest(asset=asset):
-                self.assertIn(asset + "?v=" + CACHE_BUSTER, THANK_YOU_HTML)
+                self.assertIn(asset + "?v=" + version, THANK_YOU_HTML)
 
     def test_checkout_follow_up_plan_and_language_are_allow_listed(self):
         for snippet in (

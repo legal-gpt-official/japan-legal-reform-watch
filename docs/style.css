@@ -2260,3 +2260,7 @@ code {
 @media (max-width: 600px) {
   .professional-banner { align-items: flex-start; flex-direction: column; gap: 8px; padding: 12px 14px; }
 }
+
+/* Legacy sales description must remain hidden after coordinated Professional launch. */
+.alert-plan-intro[hidden], .alert-plan-details[hidden], .alert-plan-compare[hidden] {display:none!important;}
+.professional-plan-details a {color:#fff;text-decoration:underline;text-underline-offset:3px;}

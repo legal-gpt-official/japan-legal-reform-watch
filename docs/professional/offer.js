@@ -3,6 +3,13 @@
  "use strict";
  const config=window.JLRW_ALERTS_CONFIG||{};
  const allowed=["daily-en.html","daily-ja.html","daily-zh-Hans.html","jlrw-2026-10-all-briefing.pdf","jlrw-2026-10-all-action-register.xlsx"];
+ const expected={
+  "daily-en.html":"aae9a749801c0b397b8f820809a8f596edffa74be71eecfecd3c69e1a1062aed",
+  "daily-ja.html":"b4f0cb35d3e0cdc8261afa6c629cd6c313f49e2410c3fb147493804e86146f5d",
+  "daily-zh-Hans.html":"62e6f71557638a2bad43a1fd9fcf4c141169fccd84aba14c8fe9f976420fb399",
+  "jlrw-2026-10-all-briefing.pdf":"99f264eadae78ca964307ca9bfeec2af0be71e2a88e450491afd715350957d6d",
+  "jlrw-2026-10-all-action-register.xlsx":"df1032f72dc53a1e1c0d6d1cde1613a9804ee90be2ca44824f1f3b2b615d5bae"
+ };
  const locale={en:"en",ja:"ja","zh-Hans":"zh"};
  const ids={en:"en",ja:"ja","zh-Hans":"zh"};
  const params=new URLSearchParams(location.search);
@@ -26,7 +33,9 @@
   if(!response.ok)return;
   const index=await response.json();
   if(index.schema_version!==1||index.snapshot!=="2026-11-30"||index.report_month!=="2026-10"||
-     !Array.isArray(index.files)||index.files.length!==allowed.length||!allowed.every(n=>index.files.includes(n)))return;
+     !Array.isArray(index.files)||index.files.length!==allowed.length||!index.sha256||
+     index.review_commit!=="f37182fc538af6fa1d93c2396dcff4a9b233f5dc"||
+     !allowed.every(n=>index.files.includes(n)&&index.sha256[n]===expected[n]))return;
   const links=[];
   for(const section of document.querySelectorAll("section[lang]")){
    const lang=section.lang;
