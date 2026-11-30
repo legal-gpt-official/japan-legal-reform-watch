@@ -176,3 +176,21 @@ promised delivery automatically. No public customer identifiers.
   block activation before assigning links or displaying the live offer.
 - Manifest validation is not a per-visitor hash check of sample downloads.
   Verify deployed bytes again at cutover and conduct a real browser test.
+
+## Repeatable private Stripe structural audit — 2026-12-01 JST
+- The two links returned by the connected Stripe account match the exact Pro/Team
+  pilot URLs explicitly marked retired in setup_alert_billing.py. This further
+  confirms that catalog must not be used to substitute for the configured digest.
+  It does not establish why the current connection shows the pilot catalog.
+- Added scripts/audit_professional_stripe.py, private GET-only, pinned to the
+  configured product and the six canonical URLs read from alerts-config.js.
+  Requires a separate restricted live read credential via private environment;
+  never the sender key, no CI execution, no customer data output, no live writes.
+  Explicit execution: python scripts/audit_professional_stripe.py --read-only-live
+- Checks product, exact recurring USD amounts, six links and line items, required
+  localized area values/labels, metadata, redirect, consent, no trial and portal
+  capabilities. Reports tax, promotion and proration settings as observations,
+  not an automatic policy decision. Structural pass never authorizes release.
+  Provider/browser validation, legal and delivery review remain separate gates.
+  If provider response shapes differ, stop and inspect rather than relax checks
+  blindly. Do not request API keys in chat; no live audit executed here.
