@@ -33,3 +33,17 @@ class TestPreview(unittest.TestCase):
         self.assertNotIn("<script",page)
         for lang in p.LANGS:
             self.assertIn(f'section lang="{lang}"',page)
+
+
+    def test_preview_does_not_render_empty_management_link(self):
+        import send_alert_digests as sad
+        from alert_common import ALL_AREAS
+        from localized_briefing import COPY
+        digest = sad.Digest(ALL_AREAS)
+        today = date(2026,11,30)
+        self.assertNotIn("Manage or cancel your subscription", sad.render_text(digest,today,""))
+        self.assertNotIn("Manage or cancel your subscription", sad.render_html(digest,today,""))
+        for lang in ("ja","zh-Hans"):
+            _,body,text = sad.render_localized(digest,today,"",lang,sad.prioritized_items,
+                sad.impact_bucket,sad.IMPACT_BUCKETS,25,20)
+            self.assertNotIn(COPY[lang]["manage"],body+text)

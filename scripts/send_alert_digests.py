@@ -556,7 +556,7 @@ def render_text(digest: Digest, today: date, manage_url: str) -> str:
         (
             "",
             f"Dashboard: {dashboard_channel_url(digest.channel)}",
-            f"Manage or cancel your subscription: {manage_url}",
+            *([f"Manage or cancel your subscription: {manage_url}"] if valid_manage_url(manage_url) else []),
             "",
             DISCLAIMER_TEXT,
             "",
@@ -696,8 +696,8 @@ def render_html(digest: Digest, today: date, manage_url: str) -> str:
         + render_features_html(digest)
         + '<p style="margin:24px 0 6px;font-size:13px;">'
         + _link(dashboard_channel_url(digest.channel), "Open this channel on the dashboard")
-        + " &middot; "
-        + _link(manage_url, "Manage or cancel your subscription")
+        + (" &middot; " + _link(manage_url, "Manage or cancel your subscription")
+           if valid_manage_url(manage_url) else "")
         + "</p>"
         f'<p style="margin:16px 0 0;padding-top:12px;border-top:1px solid #d8dee4;color:#5e6b76;font-size:11px;">{_E(DISCLAIMER_TEXT)}</p>'
         "</div></body></html>\n"

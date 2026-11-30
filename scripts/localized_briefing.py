@@ -170,7 +170,8 @@ def render_localized(digest, today, manage_url: str, lang: str,
             link(f"{feature.title(lang)} | {feature.verified_on}", feature.url(lang, rid))
     dash = dashboard_channel_url(digest.channel)
     link(c["dashboard"], dash + "&" + urlencode({"lang": lang}))
-    link(c["manage"], manage_url)
+    if safe_http_url(manage_url):
+        link(c["manage"], manage_url)
     line(c["disclaimer"])
     text = "\n".join(value for _, value in sections) + "\n"
     blocks = []

@@ -45,3 +45,15 @@ sample labels are intentionally nonlinks, and no checkout is enabled.
 
 If any gate fails, retain existing offer and leave features disabled. The current
 branch is a candidate, not evidence of successful test execution or launch.
+
+## Muse test findings — 2026-11-30, commit 79e4d4c
+
+Reported 1344 tests: 1342 successful, 2 environment errors, 0 failures/skips.
+Canonical 5959, raw 11781, monthly records 1658, consultations 118, daily 39,
+deadlines 41, effective dates 80, conflicting date groups 184. User-supplied
+report; actual artifact files not yet reviewed here. P1 PDF metric clipping:
+explicit table row heights, leading and vertical alignment added. P2 printing:
+one-page Overview, A3 width-fitted calendars and compact A:H register print
+area with repeated headings; full digital data preserved and print scope stated.
+Empty preview management footer removed. These changes require actual rerender
+and regression verification. Prior report does not prove current branch passes.

@@ -125,6 +125,25 @@ class TestDocuments(unittest.TestCase):
         text = " ".join(p.extract_text() for p in PdfReader(io.BytesIO(m.render_pdf(report))).pages)
         self.assertIn("Effective-date source data not evaluated", text)
 
+    def test_print_settings_bound_horizontal_pages_and_repeat_header(self):
+        report = m.build_report([item("a")], AS_OF)
+        with zipfile.ZipFile(io.BytesIO(m.render_xlsx(report))) as z:
+            ns = {"s": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
+            wb = ElementTree.fromstring(z.read("xl/workbook.xml"))
+            names = wb.findall(".//s:definedName", ns)
+            areas = {int(n.get("localSheetId")):n.text for n in names if n.get("name") == "_xlnm.Print_Area"}
+            self.assertEqual(set(areas), {0,1,2,3})
+            self.assertIn("$A$1:$H$2", areas[1])
+            titles = [n for n in names if n.get("name") == "_xlnm.Print_Titles"]
+            self.assertEqual(len(titles), 3)
+            for i in range(1,5):
+                sheet = ElementTree.fromstring(z.read(f"xl/worksheets/sheet{i}.xml"))
+                setup = sheet.find("s:pageSetup",ns)
+                self.assertEqual(setup.get("orientation"), "landscape")
+                self.assertEqual(setup.get("fitToWidth", "1"), "1")
+                if i > 1:
+                    self.assertEqual(setup.get("fitToHeight"), "0")
+
     def test_empty_month_still_has_valid_attachments(self):
         from pypdf import PdfReader
         attachments = m.render_attachments(m.build_report([], AS_OF))

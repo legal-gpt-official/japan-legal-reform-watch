@@ -220,15 +220,17 @@ def render_pdf(report: Report) -> bytes:
     para(SCOPE_NOTE, "note")
     metrics = [["Detected", *IMPACTS], [str(len(report.rows)), *
                (str(report.impact_counts[key]) for key in IMPACTS)]]
-    table = Table(metrics, colWidths=[doc.width / 5] * 5)
+    table = Table(metrics, colWidths=[doc.width / 5] * 5, rowHeights=[30, 45])
     table.setStyle(TableStyle([
         ("BACKGROUND", (0, 0), (-1, 0), navy), ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
         ("BACKGROUND", (0, 1), (-1, 1), colors.HexColor("#F0F4F7")),
         ("TEXTCOLOR", (0, 1), (-1, 1), navy),
         ("FONTNAME", (0, 0), (-1, -1), "Helvetica-Bold"),
         ("ALIGN", (0, 0), (-1, -1), "CENTER"), ("FONTSIZE", (0, 0), (-1, 0), 9),
-        ("FONTSIZE", (0, 1), (-1, 1), 19), ("TOPPADDING", (0, 0), (-1, -1), 9),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 9),
+        ("FONTSIZE", (0, 1), (-1, 1), 19), ("LEADING", (0, 1), (-1, 1), 24),
+        ("LEADING", (0, 0), (-1, 0), 12), ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+        ("TOPPADDING", (0, 0), (-1, -1), 6),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
     ]))
     story.append(table)
     para("Monitoring by legal area", "h2")
@@ -343,6 +345,7 @@ def render_xlsx(report: Report) -> bytes:
                         "Status is a workflow label, not a conclusion of legal applicability. "
                         "Use the source link and original Japanese title for verification.", note)
     summary.merge_range("A19:F20", DISCLAIMER_TEXT, note)
+    summary.merge_range("A22:F24", "Printing: Overview is a one-page summary. Action Register defaults to columns A:H (identity, priority, titles, area, stage and dates); analysis, official URLs and internal tracking remain available in the digital workbook. Use filters before printing. Calendar sheets print across one A3 landscape page width; full lists may still span multiple pages.", note)
     summary.set_row(0, 28)
     summary.set_row(1, 24)
 
@@ -419,6 +422,21 @@ def render_xlsx(report: Report) -> bytes:
              f"{len(report.effective_dates)} eligible records in scope; "
              f"{report.ambiguous_targets} conflicting date groups across monitored data excluded.")
     effective.merge_range(last + 5, 0, last + 6, 6, scope, note)
+    # Digital workbook is the full deliverable. Avoid 17-column horizontal
+    # tiling and unreadably small type in the default print layout.
+    def print_setup(sheet, last_row, last_col, *, overview=False):
+        sheet.set_landscape()
+        sheet.set_paper(9 if overview else 8)  # A4 / A3
+        sheet.set_margins(0.35, 0.35, 0.45, 0.45)
+        sheet.fit_to_pages(1, 1 if overview else 0)
+        sheet.print_area(0, 0, last_row, last_col)
+        if not overview:
+            sheet.repeat_rows(0)
+        sheet.set_footer("&LJapan Legal Reform Watch&RPage &P of &N")
+    print_setup(summary, 23, 5, overview=True)
+    print_setup(register, max(1, len(report.rows)), 7)
+    print_setup(calendar, max(1, len(report.deadlines)), 7)
+    print_setup(effective, last + 6, 6)
     wb.close()
     return out.getvalue()
 
