@@ -30,3 +30,13 @@ class TestProfessionalStorefront(unittest.TestCase):
         content=(ROOT/"docs/i18n.js").read_text()
         for key in ("professional_details","professional_banner_title","professional_banner_body","professional_banner_cta"):
             self.assertEqual(content.count(key+":"),3)
+
+    def test_professional_css_is_separate_from_shared_pages(self):
+        html=(ROOT/"docs/index.html").read_text()
+        css=(ROOT/"docs/professional-dashboard.css").read_text()
+        shared=(ROOT/"docs/style.css").read_text()
+        self.assertIn("style.css?v=trilingual-20261021",html)
+        self.assertIn("professional-dashboard.css?v=professional-20261130",html)
+        self.assertIn(".professional-banner[hidden]",css)
+        self.assertIn(".alert-plan-details[hidden]",css)
+        self.assertNotIn(".professional-banner[hidden]",shared)

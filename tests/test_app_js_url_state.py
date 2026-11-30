@@ -31,7 +31,7 @@ UI_JS = APP_JS + I18N_JS
 CACHE_BUSTER = "trilingual-20261021"
 APP_CACHE_BUSTER = "professional-20261130"
 ALERTS_CONFIG_CACHE_BUSTER = "professional-20261130"
-STYLE_CACHE_BUSTER = "professional-20261130"
+STYLE_CACHE_BUSTER = "trilingual-20261021"
 # i18n.js is busted independently so dictionary-only changes ship without
 # re-fetching app.js / style.css.
 I18N_CACHE_BUSTER = "professional-20261130"
@@ -550,7 +550,9 @@ class TestAppJsUrlState(unittest.TestCase):
             'trustedIntegrationUrl(plan === "yearly" ? links.yearly : links.monthly, "buy.stripe.com", "/")',
             'trustedIntegrationUrl(ALERTS_CONFIG.manageSubscriptionUrl, "billing.stripe.com", "/p/login/")',
             "if (alertPlanActions) alertPlanActions.hidden = !available;",
-            "if (alertPlanUnavailable) alertPlanUnavailable.hidden = available;",
+            "if (alertPlanUnavailable) alertPlanUnavailable.hidden = available || professional;",
+            'const monthly = professional ? "" : alertCheckoutUrl("monthly");',
+            'const yearly = professional ? "" : alertCheckoutUrl("yearly");',
         ):
             with self.subTest(snippet=snippet):
                 self.assertIn(snippet, APP_JS)

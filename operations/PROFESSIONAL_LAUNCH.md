@@ -163,3 +163,18 @@ no customer data, no Stripe/Resend/AI credentials or calls. The storefront flag
 remains false. The job's write permission is required solely for this sample
 commit; the checkout does not retain credentials. Remove the one-time review
 workflow before release. A failed run is not automatically retried.
+
+## Final import run 46447698813 and corrections
+
+Exact reviewed artifact retrieval, hash verification, staging in runner, Python
+compile and Node parse all passed. Full regression 1359: 1356 pass, 2 failures,
+1 deliberate live-explainer-state skip. The failures were static expectations
+for the new Professional unavailable-state guard and shared stylesheet cache
+key. No sample commit occurred because the test gate correctly blocked it.
+Restore shared CSS byte-for-byte from main; put Professional dashboard rules in
+its own versioned CSS file, keeping existing generator contract and avoiding
+an unnecessary shared CSS publication trigger. Update the static JS assertion
+to test both disabled legacy and Professional routes. The new run is a deliberate
+post-fix verification, not a rerun of the failed job. No automatic retries.
+Chinese reference terms and operator release checklist prepared. Actual external
+legal pages, Stripe/Resend settings, approval and customer delivery remain open.

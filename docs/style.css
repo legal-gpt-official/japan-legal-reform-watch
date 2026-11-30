@@ -2244,23 +2244,3 @@ code {
     padding-right: 22px;
   }
 }
-
-
-/* Professional entry point (inert until the coordinated launch flag). */
-.professional-banner[hidden], .professional-plan-details[hidden] { display: none !important; }
-.professional-banner {
-  display: flex; align-items: center; justify-content: space-between;
-  gap: 18px; padding: 16px 20px; margin: 16px 0;
-  border: 1px solid #cbd5e1; border-left: 4px solid #98733c;
-  background: #f6f8fa; color: #19364f; border-radius: 6px;
-}
-.professional-banner p { margin: 4px 0 0; font-size: .9rem; color: #536574; }
-.professional-banner-link { font-weight: 650; color: #19364f; flex-shrink: 0; }
-.professional-plan-details { font-size: .92rem; margin: 10px 0; }
-@media (max-width: 600px) {
-  .professional-banner { align-items: flex-start; flex-direction: column; gap: 8px; padding: 12px 14px; }
-}
-
-/* Legacy sales description must remain hidden after coordinated Professional launch. */
-.alert-plan-intro[hidden], .alert-plan-details[hidden], .alert-plan-compare[hidden] {display:none!important;}
-.professional-plan-details a {color:#fff;text-decoration:underline;text-underline-offset:3px;}
