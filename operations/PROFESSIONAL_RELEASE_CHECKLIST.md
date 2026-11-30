@@ -303,3 +303,10 @@ At coordinated approved cutover:
 5. No test-mode account is authorized in the current connector. Do not
    simulate payment by charging a live card. Separate test-mode delivery
    and responsive browser checks remain open.
+
+## Final checkout disclosure review — 2026-12-01 JST
+- Reopened WordPress drafts 10052/10053/10054/10055 and original published pages 8497/2185/2188. Terms and disclosure agree on base price, timing, renewal, cancellation and language scope.
+- Consumer Affairs Agency mail-order guidance, Act art. 12-6: https://www.no-trouble.caa.go.jp/what/mailorder/guidelines.html and https://laws.e-gov.go.jp/document?lawid=351AC0000000057
+- Added one/all area, daily caps, monthly scope, no detailed explainer email, support contact, external fees and 12-month base-price illustration (USD 228, not a minimum commitment) to the six review-only checkout texts; Japanese disclosure adds the estimate. Confirm actual final screen amounts, subsequent payment, date, payment methods, quantity, editable selection, consent and cancellation; draft text alone is not proof of compliance.
+- Privacy draft adds cookieless Cloudflare page-view counting on dashboard, thank-you and enabled Professional page. Provider roles, countries, safety measures, foreign transfer legal basis and retention remain open under APPI; see PPC offshore guidance. Do not publish draft as is.
+- No change to tax collection, pricing, checkout, public pages or release flag. Update matching WordPress drafts only; read back before legal approval. Run amended text tests at next necessary regression, not an isolated paid workflow solely for text changes.

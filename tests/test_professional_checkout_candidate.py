@@ -13,6 +13,15 @@ class TestProfessionalCheckoutCandidate(unittest.TestCase):
                 self.assertIn("Professional",result["custom_text"]["terms_of_service_acceptance"]["message"])
                 for text in result["custom_text"].values():
                     self.assertLessEqual(len(text["message"]),1200)
+    def test_checkout_scope_quantity_and_renewal_estimate(self):
+        for lang in ("en","ja","zh-Hans"):
+            for plan in ("monthly","yearly"):
+                msg=p.checkout_candidate(lang,plan)["custom_text"]["submit"]["message"]
+                for token in ("25","20","90","PDF","Excel","info@legal-gpt.com"):
+                    self.assertIn(token,msg)
+                self.assertEqual("228" in msg,plan=="monthly")
+                self.assertLessEqual(len(msg),1200)
+
     def test_chinese_consent_links_to_chinese_reference_translation(self):
         for plan in ("monthly", "yearly"):
             text=p.checkout_candidate("zh-Hans",plan)["custom_text"]["terms_of_service_acceptance"]["message"]
