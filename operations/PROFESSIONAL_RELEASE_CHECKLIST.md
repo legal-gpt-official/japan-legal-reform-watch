@@ -350,3 +350,24 @@ At coordinated approved cutover:
   No DNS, hosting migration or public content change authorized or performed.
 - Consolidated owner decisions, live-test requirements and cutover sequence
   in PROFESSIONAL_OWNER_APPROVAL.md. No new CI, no public changes.
+
+## Owner-authorized production staging — 2026-12-01 JST
+- Owner requested production reflection. Stage previously verified implementation
+  and sample assets on main with professionalEnabled=false; existing legacy
+  checkout and free services stay unchanged. This is not Professional sales
+  activation or authority to bypass remaining live checks.
+- WordPress unpublished full sales draft 10058 and completion draft 10060
+  saved; five samples linked to planned deployed paths. Draft content must
+  not be represented as live. Verify actual deploy and samples before
+  publishing; remove draft-only notes only at approved cutover.
+- main before staging: 76cfa6bd2f78f3bdddfe2cd76542e47d930e3bac.
+  Candidate before this record: 4e34c57c43b4f83a7849985405916279054ee5fc.
+  Prior full regression and targeted integrated test evidence above.
+  No runtime code changes since tested 52647978 (documentation only).
+- Current sender flags were false at last external preflight; no permission
+  to reread repository variables from connector. Do not change flags,
+  Stripe objects, prices, public WordPress pages or live mail here.
+  Existing sender schedule remains unchanged. Existing Pages deploy may
+  run once as normal; do not manually start data update or paid API stages.
+- Live test-mode connection absent. Actual sales activation remains held
+  until the checkout, delivery, hosting and final conditions are verified.
