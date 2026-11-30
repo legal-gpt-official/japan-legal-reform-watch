@@ -29,10 +29,12 @@ THANK_YOU_CSS = (REPO_ROOT / "docs" / "alerts" / "thank-you.css").read_text(enco
 # so dynamic-string assertions search app.js + i18n.js together.
 UI_JS = APP_JS + I18N_JS
 CACHE_BUSTER = "trilingual-20261021"
-APP_CACHE_BUSTER = "fast-load-20261104"
+APP_CACHE_BUSTER = "professional-20261130"
+ALERTS_CONFIG_CACHE_BUSTER = "professional-20261130"
+STYLE_CACHE_BUSTER = "professional-20261130"
 # i18n.js is busted independently so dictionary-only changes ship without
 # re-fetching app.js / style.css.
-I18N_CACHE_BUSTER = "weekly-20261105"
+I18N_CACHE_BUSTER = "professional-20261130"
 
 
 def object_body(name: str) -> str:
@@ -758,10 +760,10 @@ class TestSimplifiedChineseI18n(unittest.TestCase):
     def test_i18n_loaded_before_app_with_cache_buster(self):
         self.assertIn("i18n.js?v=" + I18N_CACHE_BUSTER, INDEX_HTML)
         self.assertIn("app.js?v=" + APP_CACHE_BUSTER, INDEX_HTML)
-        self.assertIn("style.css?v=" + CACHE_BUSTER, INDEX_HTML)
+        self.assertIn("style.css?v=" + STYLE_CACHE_BUSTER, INDEX_HTML)
         # i18n.js must be parsed before app.js so window.JLRW_I18N exists.
         self.assertLess(INDEX_HTML.index("i18n.js?v="), INDEX_HTML.index("app.js?v="))
-        self.assertIn("alerts-config.js?v=" + CACHE_BUSTER, INDEX_HTML)
+        self.assertIn("alerts-config.js?v=" + ALERTS_CONFIG_CACHE_BUSTER, INDEX_HTML)
         self.assertLess(INDEX_HTML.index("alerts-config.js?v="), INDEX_HTML.index("app.js?v="))
         # The old cache buster must be fully replaced.
         self.assertNotIn("newly-detected-20260618", INDEX_HTML)

@@ -114,3 +114,15 @@ The output is evidence, not approval: actual pass counts, sample manifest and
 all rendered pages must be reviewed. If provider execution is blocked, record
 that fact instead of automatically retrying. Remove this isolated workflow
 before merge. The review snapshot uses the actual JST date of execution.
+
+## Review run 46421426284
+
+Exact SHA f37182fc538af6fa1d93c2396dcff4a9b233f5dc. 1357 tests: 1355 pass,
+1 failure (obsolete cache-buster expectations), 1 deliberate live-explainer
+state skip. Compile and actual sample generation passed. Report snapshot
+2026-11-30: 5959 public, 11781 raw, 39 daily, 41 consultation candidates,
+7 milestones, no explainer mail; October 1658 records, 118 consultations,
+80 effective dates, 7 PDF pages, 4 workbook sheets. Structure PASS, visual
+NOT_RUN because runner lacked pdftoppm. Artifact 15378279512. Corrected
+index CSS cache key and test expectations for i18n/app/config/CSS separately;
+thank-you asset versions unchanged. No additional Actions triggered.
