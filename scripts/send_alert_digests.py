@@ -75,6 +75,7 @@ from alert_common import (  # noqa: E402
 )
 
 from regulatory_milestones import Monitor, Notice, NOTE as MILESTONE_NOTE, PROGRESS_NOTE, STATUS_NOTE, build_monitor
+from localized_briefing import session_language, render_localized
 
 REPO_ROOT = SCRIPTS_DIR.parent
 DATA_PATH = REPO_ROOT / "docs" / "data" / "legal_updates.json"
@@ -203,6 +204,7 @@ class Subscriber:
     email: str
     channel: Channel
     channel_recognized: bool
+    language: str = "en"
 
 
 def _stripe_get(http: HttpFunc, api_key: str, path: str, params: Sequence[tuple[str, str]]) -> Mapping[str, Any]:
@@ -315,7 +317,7 @@ def list_subscribers(http: HttpFunc, config: Config) -> tuple[list[Subscriber], 
                 no_email += 1
                 continue
             channel, recognized = channel_from_session(session)
-            subscribers.append(Subscriber(sub_id, email, channel, recognized))
+            subscribers.append(Subscriber(sub_id, email, channel, recognized, session_language(session)))
     return subscribers, no_email
 
 
@@ -855,6 +857,7 @@ def run(
     state_writer: Callable[[list[str]], None] | None = None,
     monthly_enabled: bool = False,
     milestone_loader: Callable[[], Sequence[Mapping[str, Any]]] | None = None,
+    localized_enabled: bool = False,
 ) -> dict[str, Any]:
     today = now.astimezone(JST).date()
     new_items = select_new_items(items, processed, today)
@@ -910,24 +913,35 @@ def run(
         summary["milestone_status"] = "dry_run"
 
     digests: dict[str, Digest] = {}
-    rendered: dict[str, tuple[str, str, str]] = {}
+    rendered: dict[tuple[str, str], tuple[str, str, str]] = {}
     for index, subscriber in enumerate(subscribers):
         channel = subscriber.channel
         if channel.value not in digests:
             digests[channel.value] = build_digest(channel, new_items, deadlines)
             digest = digests[channel.value]
             digest.milestones = monitor.for_channel(channel, published_index)
-            rendered[channel.value] = (
-                render_subject(digest, today),
-                render_html(digest, today, config.manage_url),
-                render_text(digest, today, config.manage_url),
-            )
-        if not digests[channel.value].should_send:
+        digest = digests[channel.value]
+        language = subscriber.language if localized_enabled else "en"
+        key = (channel.value, language)
+        if not digest.should_send:
             summary["emails_skipped_nothing_to_report"] += 1
             continue
         if dry_run:
             continue
-        subject, html_body, text_body = rendered[channel.value]
+        if key not in rendered:
+            if language in {"ja", "zh-Hans"}:
+                rendered[key] = render_localized(
+                    digest, today, config.manage_url, language, prioritized_items,
+                    impact_bucket, IMPACT_BUCKETS, MAX_NEW_ITEMS_PER_EMAIL,
+                    MAX_DEADLINES_PER_EMAIL,
+                )
+            else:
+                rendered[key] = (
+                    render_subject(digest, today),
+                    render_html(digest, today, config.manage_url),
+                    render_text(digest, today, config.manage_url),
+                )
+        subject, html_body, text_body = rendered[key]
         if index:
             sleep(SEND_INTERVAL_SECONDS)
         outcome = send_email(
@@ -1019,6 +1033,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         monthly_enabled=os.environ.get("ALERT_MONTHLY_REPORTS_ENABLED", "").strip() == "true",
         milestone_loader=(lambda: load_items(RAW_PATH))
         if os.environ.get("ALERT_MILESTONES_ENABLED", "").strip() == "true" else None,
+        localized_enabled=os.environ.get("ALERT_LOCALIZED_DAILY_ENABLED", "").strip() == "true",
     )
     _print_summary(summary)
     if summary["status"] == "not_configured":

@@ -375,6 +375,7 @@ jobs:
           ALERT_MANAGE_URL: ${{ vars.ALERT_MANAGE_URL }}
           ALERT_MONTHLY_REPORTS_ENABLED: ${{ vars.ALERT_MONTHLY_REPORTS_ENABLED }}
           ALERT_MILESTONES_ENABLED: ${{ vars.ALERT_MILESTONES_ENABLED }}
+          ALERT_LOCALIZED_DAILY_ENABLED: ${{ vars.ALERT_LOCALIZED_DAILY_ENABLED }}
         run: |
           set -o pipefail
           python scripts/send_alert_digests.py 2>&1 | tee alert_digest_run.log
