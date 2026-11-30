@@ -194,3 +194,17 @@ promised delivery automatically. No public customer identifiers.
   Provider/browser validation, legal and delivery review remain separate gates.
   If provider response shapes differ, stop and inspect rather than relax checks
   blindly. Do not request API keys in chat; no live audit executed here.
+
+## Final offline regression — 2026-12-01 JST
+- Run 46476404929, job 142051638585, exact tested SHA
+  544702cdeac6d22597c83ffeaea3c338de4659bc, attempt 1: SUCCESS.
+  Python compileall, Node syntax checks (offer, i18n, app, thank-you),
+  pinned sample-byte verification and full unittest discovery all passed.
+  1375 tests in 40.207 seconds: 1374 passed, 0 failed/errors, 1 skipped.
+  Live explainer repository-state checks were run in report mode.
+- Remove the isolated review workflow in the evidence-only follow-up commit.
+  No implementation code changes in cleanup; no repeat CI or deployment.
+- This is offline regression evidence, not proof of live checkout or successful
+  paid delivery. Stripe account discrepancy, actual six-link settings, legal
+  approval, test-mode end-to-end delivery and responsive browser checks remain
+  open. Do not enable Professional or merge merely on this result.
