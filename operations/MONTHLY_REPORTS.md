@@ -1,6 +1,6 @@
 # Monthly report generation (development branch)
 
-The generator is offline and **not connected to email delivery yet**.
+The generator supports offline previews. Scheduled delivery is connected in this development branch but remains **disabled by default** pending tests and activation approval.
 English PDF = condensed review, top 12 records, up to 15 open consultation deadlines.
 Excel = all records detected in the previous calendar month in the selected channel,
 plus a separate 90-day open consultation calendar and internal workflow fields.
