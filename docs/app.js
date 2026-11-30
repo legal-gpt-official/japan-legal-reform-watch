@@ -1273,6 +1273,19 @@
 
   // Re-run on every language change: the checkout link depends on it.
   function syncAlertCheckoutLinks() {
+    const professional = ALERTS_CONFIG.professionalEnabled === true;
+    const professionalPage = "./professional/?lang=" + encodeURIComponent(filters.lang);
+    for (const id of ["professional-banner", "professional-plan-details"]) {
+      const node = document.getElementById(id);
+      if (node) {
+        node.hidden = !professional;
+        const link = node.querySelector("a");
+        if (link) {
+          if (professional) link.href = professionalPage;
+          else link.removeAttribute("href");
+        }
+      }
+    }
     const monthly = alertCheckoutUrl("monthly");
     const yearly = alertCheckoutUrl("yearly");
     setAlertLink(alertSubscribeMonthly, monthly);

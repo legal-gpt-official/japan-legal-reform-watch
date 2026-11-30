@@ -85,3 +85,9 @@ Owner-approved private local fallback implemented; see MONTHLY_RECOVERY.md.
 It intentionally does not claim automatic exactly-once recovery or provider
 history access. Gate 4 requires tests and owner acceptance of the manual
 exception process. Normal first-day delivery and daily jobs unchanged.
+
+## Storefront staging
+
+Dashboard entry points implemented behind a default-off config flag. Staged
+landing page remains explicitly review-only, noindex and without checkout or
+sample links. See PROFESSIONAL_STOREFRONT.md for coordinated release checklist.

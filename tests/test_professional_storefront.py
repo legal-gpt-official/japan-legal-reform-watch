@@ -1,0 +1,27 @@
+"""Storefront launch-scope guards (offline)."""
+import unittest
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+class TestProfessionalStorefront(unittest.TestCase):
+    def test_default_off_and_hidden_entry_points(self):
+        config=(ROOT/"docs/alerts-config.js").read_text()
+        html=(ROOT/"docs/index.html").read_text()
+        app=(ROOT/"docs/app.js").read_text()
+        self.assertIn("professionalEnabled: false",config)
+        self.assertIn('id="professional-banner" class="professional-banner" hidden',html)
+        self.assertIn('id="professional-plan-details" hidden',html)
+        self.assertIn("ALERTS_CONFIG.professionalEnabled === true",app)
+        self.assertIn("node.hidden = !professional",app)
+    def test_staged_page_has_no_active_checkout_or_samples(self):
+        html=(ROOT/"docs/professional/index.html").read_text()
+        self.assertIn('content="noindex,nofollow"',html)
+        self.assertIn("REVIEW ONLY",html)
+        self.assertNotIn("buy.stripe.com",html)
+        self.assertNotIn("<script",html)
+        self.assertNotIn('href="samples/',html)
+        for lang in ("en","ja","zh-Hans"):
+            self.assertIn(f'section lang="{lang}"',html)
+    def test_entry_copy_all_languages(self):
+        content=(ROOT/"docs/i18n.js").read_text()
+        for key in ("professional_details","professional_banner_title","professional_banner_body","professional_banner_cta"):
+            self.assertEqual(content.count(key+":"),3)

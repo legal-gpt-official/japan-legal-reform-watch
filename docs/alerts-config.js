@@ -19,6 +19,9 @@
   "use strict";
 
   window.JLRW_ALERTS_CONFIG = Object.freeze({
+    // Leave false until every launch gate is satisfied, including real samples,
+    // terms and billing copy. A flag does not activate backend delivery.
+    professionalEnabled: false,
     checkoutLinks: Object.freeze({
       monthly: "https://buy.stripe.com/cNiaEYa927jv7H36WW3cc00",
       yearly: "https://buy.stripe.com/14A4gA1CwbzLbXjbdc3cc01",
