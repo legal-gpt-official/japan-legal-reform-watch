@@ -91,3 +91,13 @@ exception process. Normal first-day delivery and daily jobs unchanged.
 Dashboard entry points implemented behind a default-off config flag. Staged
 landing page remains explicitly review-only, noindex and without checkout or
 sample links. See PROFESSIONAL_STOREFRONT.md for coordinated release checklist.
+
+## Terms and checkout staging
+
+Review-only Japanese terms and English reference translation, service-specific
+commerce disclosure and all six candidate Stripe texts are prepared. Existing
+public terms and live billing setup are not modified. See PROFESSIONAL_TERMS_DRAFT.md,
+PROFESSIONAL_DISCLOSURE_DRAFT.md and scripts/professional_checkout_candidate.py.
+Tax, payment/portal behavior, mandatory final confirmation disclosures,
+cross-border privacy, Chinese reference translation and actual launch date must
+be checked before approval. No live Stripe writes are authorized.
