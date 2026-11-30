@@ -1286,16 +1286,27 @@
         }
       }
     }
-    const monthly = alertCheckoutUrl("monthly");
-    const yearly = alertCheckoutUrl("yearly");
+    // In Professional mode, route new sign-ups via the full offer page;
+    // never leave the old English-only description beside direct checkout.
+    const legacy = document.querySelector(".alert-plan");
+    if (legacy) {
+      for (const selector of [".alert-plan-intro", ".alert-plan-details", ".alert-plan-compare"]) {
+        const node = legacy.querySelector(selector);
+        if (node) node.hidden = professional;
+      }
+      const title = legacy.querySelector("#alert-plan-title");
+      if (title && professional) title.textContent = I18N.t("professional_plan_title");
+    }
+    const monthly = professional ? "" : alertCheckoutUrl("monthly");
+    const yearly = professional ? "" : alertCheckoutUrl("yearly");
     setAlertLink(alertSubscribeMonthly, monthly);
     setAlertLink(alertSubscribeYearly, yearly);
     const available = Boolean(monthly || yearly);
     if (alertPlanActions) alertPlanActions.hidden = !available;
-    if (alertPlanUnavailable) alertPlanUnavailable.hidden = available;
+    if (alertPlanUnavailable) alertPlanUnavailable.hidden = available || professional;
     // The terms consent line and legal links accompany the subscribe buttons.
     if (alertPlanLegal) alertPlanLegal.hidden = !available;
-    setAlertLink(alertManageSubscription, available ? alertManageUrl() : "");
+    setAlertLink(alertManageSubscription, (available || professional) ? alertManageUrl() : "");
   }
 
   function initAlerts() {

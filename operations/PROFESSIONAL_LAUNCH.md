@@ -126,3 +126,15 @@ state skip. Compile and actual sample generation passed. Report snapshot
 NOT_RUN because runner lacked pdftoppm. Artifact 15378279512. Corrected
 index CSS cache key and test expectations for i18n/app/config/CSS separately;
 thank-you asset versions unchanged. No additional Actions triggered.
+
+## Final storefront and pinned sample import
+
+Offer page now supports strict opt-in, exact per-language Stripe URLs and
+fixed dated samples, with no active checkout if config or sample index is
+missing. Dashboard routes new Professional signups to the full offer; portal
+remains available. Thank-you page gains a gated monthly note. Stage the exact
+verified artifact using stage_professional_samples.py; default dry-run, no
+network, no activation. The actual sample binary files still require a local
+checkout/import because the chat's GitHub connector cannot transfer the ZIP
+bytes to a git tree. Do not enable config, remove noindex or change public
+terms until approved verification and coordinated release.

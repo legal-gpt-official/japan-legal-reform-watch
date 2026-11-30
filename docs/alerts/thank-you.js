@@ -101,6 +101,8 @@
     I18N.applyStatic(document);
     if (languageSelect) languageSelect.value = normalized;
     updatePlan();
+    var professionalNote = document.getElementById("professional-thanks");
+    if (professionalNote) professionalNote.hidden = config.professionalEnabled !== true;
     updateDashboardLinks(normalized);
     updateTermsLinks();
 

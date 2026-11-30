@@ -17,8 +17,13 @@ class TestProfessionalStorefront(unittest.TestCase):
         self.assertIn('content="noindex,nofollow"',html)
         self.assertIn("REVIEW ONLY",html)
         self.assertNotIn("buy.stripe.com",html)
-        self.assertNotIn("<script",html)
+        self.assertIn('src="offer.js?',html)
         self.assertNotIn('href="samples/',html)
+        self.assertNotIn('href="https://buy.stripe.com',html)
+        script=(ROOT/"docs/professional/offer.js").read_text()
+        self.assertIn("config.professionalEnabled!==true",script)
+        self.assertIn('fetch("./samples/sample-index.json"',script)
+        self.assertIn('url.host!=="buy.stripe.com"',script)
         for lang in ("en","ja","zh-Hans"):
             self.assertIn(f'section lang="{lang}"',html)
     def test_entry_copy_all_languages(self):

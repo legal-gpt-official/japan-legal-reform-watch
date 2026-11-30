@@ -5,7 +5,7 @@ No API client, external requests or credentials.
 """
 from __future__ import annotations
 TERMS = "https://legal-gpt.com/japan-legal-reform-watch-terms/"
-PORTAL = "https://updates.legal-gpt.com/"
+PORTAL = "https://billing.stripe.com/p/login/cNiaEYa927jv7H36WW3cc00"
 DISCLOSURE = "https://legal-gpt.com/commerce-disclosur/"
 
 def checkout_candidate(language: str, plan: str) -> dict:
