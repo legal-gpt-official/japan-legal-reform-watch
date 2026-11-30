@@ -482,6 +482,51 @@
       },
       "updated_at": "2026-11-26T10:04:09Z",
       "run_id": "45797689400"
+    },
+    "working-tax-social-insurance-relief-2026-bill": {
+      "dossier_id": "working-tax-social-insurance-relief-2026-bill",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-66ad06863627386b",
+      "related_item_ids": [
+        "raw-108fca84c6fa8aa6",
+        "raw-66ad06863627386b",
+        "raw-7d12032b91bd7e97"
+      ],
+      "source_fingerprint": "sha256:4e8635c6515f2b852d34513c7b06b7f7",
+      "pr": 180,
+      "branch": "explainer/working-tax-social-insurance-relief-2026-bill-update",
+      "head_sha": "3244cb601cf3f3076db49117215d5db1e044a3b4",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-11-30T03:38:10Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 46348304191,
+        "head_sha": "3244cb601cf3f3076db49117215d5db1e044a3b4",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-11-30T03:39:40Z",
+        "duration_s": 86
+      },
+      "merged_at": "2026-11-30T04:17:03Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-11-30T03:38:10Z",
+        "CI_PASSED": "2026-11-30T03:39:40Z",
+        "MERGED": "2026-11-30T04:17:03Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-11-30T04:17:54Z",
+      "run_id": "46352268025"
     }
   },
   "daily": {
@@ -623,7 +668,7 @@
         "pages_deployed": 0,
         "live_verified": 0
       },
-      "updates_merged": 0
+      "updates_merged": 1
     }
   },
   "research_notes": {
