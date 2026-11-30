@@ -116,3 +116,16 @@ promised delivery automatically. No public customer identifiers.
   editor for a targeted change, then verify mobile rendering, link targets,
   original area links, published URL, free CTA and no direct checkout.
   Draft preview visual rendering and live destinations are not yet tested.
+
+## Delivery recipient and Stripe list integrity gate
+- Current expanded Stripe Customer email only; never deliver to historical
+  Checkout customer_details when the current address is invalid, missing or
+  deleted. Missing recipients require private review (aggregate only); retain
+  daily records within the existing lookback and mark month-start delivery
+  incomplete. Same-day idempotency and bounded recovery remain unchanged.
+- Reject malformed subscription list pages, contradictory pagination and
+  repeated cursors before mail or public queue advancement. Validate current
+  customer email expansion and checkout metadata in actual Stripe test mode.
+- This does not change grace-period eligibility (active/trialing/past_due),
+  area fallback or pricing; reconcile those policies with real Stripe settings
+  at cutover. No claim of exactly-once delivery beyond provider retention.

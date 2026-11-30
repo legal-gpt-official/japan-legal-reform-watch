@@ -226,23 +226,30 @@ def _stripe_list(
     http: HttpFunc, api_key: str, path: str, params: Sequence[tuple[str, str]]
 ) -> Iterable[Mapping[str, Any]]:
     starting_after = ""
+    cursors: set[str] = set()
     for _ in range(1000):  # hard stop: 100k objects
         page_params = list(params) + [("limit", "100")]
         if starting_after:
             page_params.append(("starting_after", starting_after))
         payload = _stripe_get(http, api_key, path, page_params)
         data = payload.get("data")
-        if not isinstance(data, list):
+        has_more = payload.get("has_more")
+        if not isinstance(data, list) or type(has_more) is not bool:
             raise StripeUnavailable("unexpected_list_shape")
-        for obj in data:
-            if isinstance(obj, dict):
-                yield obj
-        if not payload.get("has_more") or not data:
+        if any(not isinstance(obj, dict) or not isinstance(obj.get("id"), str)
+               or not obj["id"] for obj in data):
+            raise StripeUnavailable("unexpected_list_shape")
+        if has_more and not data:
+            raise StripeUnavailable("unexpected_list_shape")
+        if has_more:
+            next_cursor = data[-1]["id"]
+            if next_cursor in cursors:
+                raise StripeUnavailable("pagination_cycle")
+            cursors.add(next_cursor)
+        yield from data
+        if not has_more:
             return
-        last = data[-1]
-        starting_after = last.get("id", "") if isinstance(last, dict) else ""
-        if not starting_after:
-            raise StripeUnavailable("unexpected_list_shape")
+        starting_after = next_cursor
     raise StripeUnavailable("pagination_limit")
 
 
@@ -277,14 +284,13 @@ def channel_from_session(session: Mapping[str, Any] | None) -> tuple[Channel, bo
 
 
 def _customer_email(subscription: Mapping[str, Any], session: Mapping[str, Any] | None) -> str:
+    # Only the current expanded Stripe Customer is authoritative for delivery.
+    # Checkout customer_details is historical and may contain a former address.
     customer = subscription.get("customer")
-    if isinstance(customer, dict) and not customer.get("deleted"):
-        email = clean_text(customer.get("email"))
-        if EMAIL_RE.match(email):
-            return email
-    details = session.get("customer_details") if isinstance(session, dict) else None
-    email = clean_text(details.get("email")) if isinstance(details, dict) else ""
-    return email if EMAIL_RE.match(email) else ""
+    if not isinstance(customer, dict) or customer.get("deleted"):
+        return ""
+    email = clean_text(customer.get("email"))
+    return email if EMAIL_RE.fullmatch(email) else ""
 
 
 def list_subscribers(http: HttpFunc, config: Config) -> tuple[list[Subscriber], int]:
@@ -1001,6 +1007,9 @@ def run(
     if dry_run:
         summary["status"] = "dry_run"
         return summary
+    if no_email and monthly_enabled and today.day == 1:
+        summary["monthly_emails_skipped"] += no_email
+        summary["monthly_status"] = "needs_review"
     if summary["emails_failed"] and not (summary["emails_sent"] or summary["emails_duplicate"]):
         # Every attempt failed (e.g. a revoked Resend key or an unverified
         # sending domain). Keep the items queued so the next run can deliver
@@ -1010,13 +1019,16 @@ def run(
     # A successful message in another channel does not prove that a failed
     # channel's recipients received its records. Keep such items eligible.
     # This is a public-record queue, NOT a per-recipient delivery ledger.
-    completed = [item["id"] for item in new_items
+    # Unknown current recipient: retain the public-record queue within its
+    # normal lookback instead of claiming complete delivery for that record.
+    completed = [] if no_email else [item["id"] for item in new_items
                  if not any(item_in_channel(item, channel) for channel in failed_channels.values())]
     summary["daily_records_deferred"] = len(new_items) - len(completed)
     if state_writer is not None:
         state_writer(next_state(items, processed, completed, today))
         summary["state_updated"] = True
-    summary["status"] = "resend_partial_failure" if failed_channels else "ok"
+    summary["status"] = ("resend_partial_failure" if failed_channels else
+                         "recipient_needs_review" if no_email else "ok")
     return summary
 
 
@@ -1095,6 +1107,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     if summary.get("monthly_status") == "needs_review":
         print("::warning::Monthly reports incomplete; inspect private Resend delivery records. "
               "Do not blindly resend outside the original JST day.")
+    if summary.get("subscribers_without_email"):
+        print(f"::warning::{summary['subscribers_without_email']} subscription(s) have no verified current delivery address. "
+              "No historical checkout address was used. Review privately; records stay eligible within the normal lookback.")
     if summary.get("subscribers_unrecognized_channel"):
         print(
             f"::warning::{summary['subscribers_unrecognized_channel']} subscription(s) had no recognizable area choice and received the All areas digest."

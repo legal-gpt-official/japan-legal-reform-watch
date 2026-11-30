@@ -408,6 +408,51 @@ class TestRun(unittest.TestCase):
         self.assertEqual(http.resend_calls(), [])
         self.assertEqual(written, [])
 
+    def test_malformed_stripe_pages_abort_before_sending_or_state_write(self):
+        for bad_page in ({"data": [], "has_more": True},
+                         {"data": [None], "has_more": False},
+                         {"data": [{"id": ""}], "has_more": False},
+                         {"data": [], "has_more": "false"}):
+            class BadPage(FakeHttp):
+                def __call__(self, method, url, **kwargs):
+                    if "/v1/subscriptions" in url and "status=trialing" in url:
+                        return 200, bad_page
+                    return super().__call__(method, url, **kwargs)
+            http = BadPage(subscriptions={"active": [subscription("sub_a")]})
+            summary, written = self.run_digest(http, [item("a")])
+            self.assertEqual(summary["status"], "stripe_unavailable")
+            self.assertFalse(http.resend_calls())
+            self.assertFalse(written)
+
+    def test_repeated_pagination_cursor_aborts(self):
+        def http(method, url, **kwargs):
+            return 200, {"data": [subscription("sub_a")], "has_more": True}
+        with self.assertRaisesRegex(sad.StripeUnavailable, "pagination_cycle"):
+            list(sad._stripe_list(http, CONFIG.stripe_api_key, "/v1/subscriptions", []))
+
+    def test_historical_checkout_address_never_used(self):
+        for customer in ({"id": "cus_x", "email": None},
+                         {"id": "cus_x", "email": "invalid"},
+                         {"id": "cus_x", "deleted": True},
+                         "cus_x", None):
+            row = subscription("sub_a")
+            row["customer"] = customer
+            http = FakeHttp(subscriptions={"active": [row]},
+                            sessions={"sub_a": area_session("all", "former@example.com")})
+            summary, written = self.run_digest(http, [item("a")])
+            self.assertEqual(summary["status"], "recipient_needs_review")
+            self.assertEqual(summary["subscribers_without_email"], 1)
+            self.assertEqual(summary["daily_records_deferred"], 1)
+            self.assertFalse(http.resend_calls())
+            self.assertEqual(written, [[]])
+
+    def test_current_address_overrides_historical_checkout_address(self):
+        http = FakeHttp(subscriptions={"active": [subscription("sub_a", email="new@example.com")]},
+                        sessions={"sub_a": area_session("all", "former@example.com")})
+        summary, _ = self.run_digest(http, [item("a")])
+        self.assertEqual(summary["emails_sent"], 1)
+        self.assertEqual(json.loads(http.resend_calls()[0]["body"])["to"], ["new@example.com"])
+
     def test_every_send_failing_keeps_items_queued(self):
         http = FakeHttp(
             subscriptions={"active": [subscription("sub_a")], "trialing": [], "past_due": []},
@@ -623,6 +668,17 @@ class TestMonthlyDelivery(unittest.TestCase):
             generate.assert_not_called()
             self.assertEqual(result["monthly_status"], expected)
             self.assertFalse(http.resend_calls())
+
+    def test_missing_current_address_is_monthly_review_not_no_subscribers(self):
+        http = FakeHttp(subscriptions={"active": [subscription("sub_a", email="invalid")]},
+                        sessions={"sub_a": area_session("all", "former@example.com")})
+        with mock.patch.object(sad, "make_monthly_attachments") as generate:
+            result = self.run_monthly(http)
+        generate.assert_not_called()
+        self.assertEqual(result["monthly_status"], "needs_review")
+        self.assertEqual(result["monthly_emails_skipped"], 1)
+        self.assertEqual(result["monthly_emails_sent"], 0)
+        self.assertFalse(http.resend_calls())
 
     def test_same_channel_one_generation_two_separate_emails_even_without_daily_news(self):
         http = FakeHttp(subscriptions={"active": [subscription("sub_a"),

@@ -38,11 +38,11 @@
       <p class="completion-eyebrow" data-i18n="checkout_thanks_eyebrow">Email digest</p>
       <h1 id="completion-title" data-i18n="checkout_thanks_title">After checkout</h1>
       <p class="completion-intro" data-i18n="checkout_thanks_intro">
-        If Stripe has confirmed your payment, your daily email digest is active. There is nothing else you need to do.
+        After confirmed payment and an eligible subscription, delivery begins with the next daily update. This page does not verify your subscription.
       </p>
 
       <div id="completion-plan" class="completion-plan" hidden aria-live="polite">
-        <span data-i18n="checkout_thanks_plan_label">Billing</span>
+        <span data-i18n="checkout_thanks_plan_label">Selected plan (unverified)</span>
         <strong id="completion-plan-value"></strong>
       </div>
 
@@ -52,9 +52,9 @@
           <li>
             <div class="completion-step-number" aria-hidden="true">1</div>
             <div>
-              <h3 data-i18n="checkout_thanks_step1_title">Stripe emails your receipt</h3>
+              <h3 data-i18n="checkout_thanks_step1_title">Check your Stripe payment and subscription</h3>
               <p data-i18n="checkout_thanks_step1_body">
-                The receipt goes to the email address entered at checkout. The digest is delivered to the same address.
+                Check your receipt, if sent, and your subscription portal. Briefings go to the current email address registered with Stripe.
               </p>
             </div>
           </li>
@@ -80,12 +80,12 @@
       </section>
 
       <aside id="professional-thanks" class="completion-note" role="note" hidden>
-        <p data-i18n="professional_thanks_monthly">Professional monthly PDF and Excel reports are sent in English, normally on the first JST day after the first eligible month-start subscription check. Daily language follows checkout settings, with English fallback.</p>
+        <p data-i18n="professional_thanks_monthly">Professional monthly PDF and Excel reports are in English, normally sent on day 1 of each month (JST), starting with the first eligible month-start subscription check after payment. No back issues. Daily language follows checkout settings, with English fallback.</p>
       </aside>
       <aside class="completion-note" role="note">
         <strong data-i18n="checkout_thanks_note_title">This page does not confirm payment</strong>
         <p data-i18n="checkout_thanks_note_body">
-          Stripe’s receipt email is the confirmation. If you did not receive one, the checkout may not have completed.
+          Check your actual payment and subscription status in Stripe. A receipt, if sent, confirms a payment, not current subscription status. If you cannot verify your subscription, contact info@legal-gpt.com.
         </p>
       </aside>
 

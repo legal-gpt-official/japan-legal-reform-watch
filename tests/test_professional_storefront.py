@@ -33,6 +33,15 @@ class TestProfessionalStorefront(unittest.TestCase):
         self.assertIn('window.JLRW_ALERTS_CONFIG.professionalEnabled === true',i18n)
         self.assertIn('if (professionalChineseTermsEnabled()) return SUBSCRIPTION_TERMS_URL + "#jlrw-terms-zh";',i18n)
         self.assertIn('SUBSCRIPTION_TERMS_URL + "#jlrw-terms-en"',i18n)
+    def test_completion_is_not_payment_or_subscription_verification(self):
+        html=(ROOT/"docs/alerts/thank-you.html").read_text()
+        i18n=(ROOT/"docs/i18n.js").read_text()
+        for content in (html,i18n):
+            self.assertIn("Selected plan (unverified)",content)
+            self.assertIn("This page does not verify your subscription.",content)
+            self.assertIn("starting with the first eligible month-start subscription check after payment. No back issues.",content)
+        self.assertIn("選択プラン（未確認）",i18n)
+        self.assertIn("所选方案（未验证）",i18n)
     def test_entry_copy_all_languages(self):
         content=(ROOT/"docs/i18n.js").read_text()
         for key in ("professional_details","professional_banner_title","professional_banner_body","professional_banner_cta"):
