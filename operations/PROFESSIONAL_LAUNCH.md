@@ -201,3 +201,35 @@ available. Privacy supplement and paste-ready legal HTML drafts prepared.
 No approval inferred. No live writes/real email/main merge. Live browser
 checkout, actual tax/portal behavior, private data handling, test-mode mail,
 legal approval and coordinated activation remain required. 
+
+## External preflight and WordPress staging — 2026-12-01 JST
+
+Run 46454726106 completed successfully as a diagnostic (not a release gate
+pass). Existing WordPress blog credential authenticated but lacked page
+editing capability; three page reads returned HTTP 403. Do not expand this
+routine publishing credential. Subsequently the owner connected the existing
+legal-gpt.com site through Jetpack. Authenticated WordPress page reads and
+three new unpublished review drafts succeeded, and the published originals
+were read back unchanged:
+
+| Original page ID | Draft ID | Purpose |
+|---|---|---|
+| 8497 | 10052 | JA/EN/ZH terms |
+| 2185 | 10053 | Commerce disclosure; preserve other sales conditions |
+| 2188 | 10054 | Privacy supplement; include Jetpack data sync review |
+
+Drafts are not effective terms. Do not publish duplicate review pages. After
+approval, update the existing page IDs in place and preserve their URLs.
+Stripe sender credential returned HTTP 200 for product (live, active),
+subscription queries (active/trialing/past_due each zero, complete), and
+portal (unique matching configuration; cancellation at period end). Prices
+and payment links returned HTTP 403, so actual six checkout settings and
+price/tax behavior are unverified. All three Professional delivery flags
+were false. Do not broaden the routine sender credential or reuse it for
+billing writes. Owner can inspect existing links in Stripe Dashboard or
+connect a separately authorized Stripe integration; if necessary use a
+separate temporary minimum-read key in a secret store, never chat or git.
+The one-time external preflight workflow is removed after its run. No
+additional Actions, production change, external writes or test customer mail
+are authorized by this evidence record. WordPress draft creation is the only
+external write already performed. Recheck current subscriptions at cutover.
