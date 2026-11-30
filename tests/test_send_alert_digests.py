@@ -260,7 +260,7 @@ class TestRegulatoryBriefing(unittest.TestCase):
             self.assertIn("High: 1", body)
             self.assertIn("1 more on the dashboard", body)
             self.assertNotIn(f"Title low{sad.MAX_NEW_ITEMS_PER_EMAIL - 1}<", body)
-            self.assertNotIn(f"Title low{sad.MAX_NEW_ITEMS_PER_EMAIL - 1}\\n", body)
+            self.assertNotIn(f"Title low{sad.MAX_NEW_ITEMS_PER_EMAIL - 1}\n", body)
 
     def test_ai_impact_and_review_action_are_escaped_in_both_renderers(self):
         row = item("review", summary_source="claude", summary_en="Verified source summary",
