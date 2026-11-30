@@ -460,6 +460,42 @@ class TestRun(unittest.TestCase):
         self.assertEqual(http.resend_calls(), [])
 
 
+class TestExplainerDelivery(unittest.TestCase):
+    def test_feature_only_send_and_language_link(self):
+        from alert_explainers import Feature
+        rid = "raw-0123456789abcdef"
+        feature = Feature("example-dossier", date(2026, 9, 24), (rid,), ("Legal analysis", "法改正解説", "法规解读"))
+        row = item(rid, first_seen_at="2026-09-01")
+        http = FakeHttp(subscriptions={"active":[subscription("sub_a")]},
+                        sessions={"sub_a":dict(area_session("all"),metadata={"jlrw_language":"ja"})})
+        with mock.patch.object(sad, "select_features", return_value=(feature,)) as select:
+            result = sad.run(config=CONFIG, items=[row], processed=set(), now=NOW,
+                             http=http, sleep=lambda _:None, localized_enabled=True, explainer_enabled=True)
+        select.assert_called_once()
+        self.assertEqual(result["new_items"],0)
+        self.assertEqual(result["emails_sent"],1)
+        payload = json.loads(http.resend_calls()[0]["body"])
+        self.assertIn("法改正解説",payload["text"])
+        self.assertIn("/u/"+rid+"/ja/",payload["html"])
+
+    def test_zero_subscribers_or_disabled_skips_feature_selection(self):
+        for enabled, http in ((True,FakeHttp()),(False,FakeHttp(subscriptions={"active":[subscription("sub_a")]}))):
+            with mock.patch.object(sad, "select_features") as select:
+                result = sad.run(config=CONFIG, items=[], processed=set(), now=NOW,
+                                 http=http, sleep=lambda _:None, explainer_enabled=enabled)
+            select.assert_not_called()
+            self.assertFalse(http.resend_calls())
+
+    def test_explainer_failure_preserves_daily_delivery(self):
+        http = FakeHttp(subscriptions={"active":[subscription("sub_a")]})
+        with mock.patch.object(sad, "select_features",side_effect=OSError("private-path")):
+            result = sad.run(config=CONFIG, items=[item("news")], processed=set(), now=NOW,
+                             http=http,sleep=lambda _:None,explainer_enabled=True)
+        self.assertEqual(result["explainer_status"],"needs_review")
+        self.assertEqual(result["emails_sent"],1)
+        self.assertNotIn("private-path",json.dumps(result))
+
+
 class TestLocalizedDelivery(unittest.TestCase):
     def test_localized_opt_in_and_channel_language_cache_isolation(self):
         sessions = {}
