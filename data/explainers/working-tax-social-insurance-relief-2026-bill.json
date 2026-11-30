@@ -5,14 +5,16 @@
   "review_state": "ai_checked",
   "title_en": "Japan's working-income tax and social-insurance relief bill: the gap between deductions and benefits",
   "quick_take": {
-    "what_changed": "A members' bill proposes higher income-tax and local-tax deductions and complementary benefits for workers paying social insurance contributions. These are proposals, not enacted tax rules.",
+    "what_changed": "A members' bill proposes higher income-tax and local-tax deductions and complementary benefits for workers paying social insurance contributions. The House rejected the bill on 6 November 2026; the same proposal was then submitted in the House of Councillors as Bill No. 3, with a funding article added. These are proposals, not enacted tax rules.",
     "who_is_affected": "If enacted, wage earners, low-income workers, employers administering payroll and local governments could face future tax and benefit changes.",
     "what_to_do_now": "Keep existing withholding and local tax rules in force. Analyse the proposed deduction and transfer mechanisms separately; do not implement the proposed thresholds in payroll."
   },
   "instrument_type": "statute",
   "current_stage": "bill_submitted",
   "related_item_ids": [
-    "raw-66ad06863627386b"
+    "raw-66ad06863627386b",
+    "raw-7d12032b91bd7e97",
+    "raw-108fca84c6fa8aa6"
   ],
   "instruments": [
     {
@@ -29,28 +31,43 @@
     {
       "label": "House Legislation Bureau's current-session members' bills",
       "url": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/housei/html/h-shuhou222.html"
+    },
+    {
+      "label": "Councillors' Bill No. 3 progress (House record)",
+      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE377A.htm"
+    },
+    {
+      "label": "222nd Diet bills list (House of Councillors)",
+      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/gian.htm"
     }
   ],
   "background": {
     "paragraphs": [
       "The bill's sponsors argue that higher prices and insufficient wage growth leave workers exposed to both taxes and social insurance contributions. Raising income-tax deductions may help taxpayers who owe tax, but it cannot fully relieve workers with little taxable income who nevertheless pay social contributions.",
       "The proposed design therefore combines two tools: deductions for income tax and individual inhabitant tax, and payments to certain workers to supplement tax relief. It also aims to reduce work-hour disincentives associated with contribution burdens. The proposal's rationale is distinct from a finding that every current deduction or insurance contribution is unlawful.",
-      "The bill would seek to protect local-government finances against revenue losses caused by changing inhabitant-tax deductions. This reveals a fiscal trade-off: relieving households without transferring the cost of national tax policy to municipalities. Precise payment eligibility and amounts would depend on subsequent legal measures."
+      "The bill would seek to protect local-government finances against revenue losses caused by changing inhabitant-tax deductions. This reveals a fiscal trade-off: relieving households without transferring the cost of national tax policy to municipalities. Precise payment eligibility and amounts would depend on subsequent legal measures.",
+      "The Councillors' version adds a funding provision absent from the House bill: the government would review the standard for amounts allocated to the foreign exchange fund under the Special Accounts Act and take other necessary measures to secure funding for the income-tax, inhabitant-tax and benefit measures."
     ],
     "source_ids": [
       "s1",
-      "s2"
+      "s2",
+      "s3",
+      "s4"
     ]
   },
   "history": {
     "paragraphs": [
       "Debate over the income threshold for taxation and the interaction of taxes, social insurance and working hours formed the background to the proposal. The bill's text frames relief as a response to living-cost pressure rather than as a standalone reduction of social insurance contribution rates.",
-      "Four members submitted House Bill No. 1 in the 222nd Diet on 20 October 2026. It proposes a combined maximum basic and minimum employment-income deduction of at least 1,780,000 yen for income tax, with related individual inhabitant-tax reforms and a payment mechanism for workers.",
-      "The House's legislative progress record checked on 31 October shows submission but no enactment or promulgation. The proposed 2027 and 2028 tax-year measures and payments remain legislative objectives, not instructions to employers to change withholding today."
+      "Four members of the Democratic Party for the People and unaffiliated club submitted House Bill No. 1 in the 222nd Diet on 20 October 2026. It proposes a combined maximum basic and minimum employment-income deduction of at least 1,780,000 yen for income tax, with related individual inhabitant-tax reforms and a payment mechanism for workers.",
+      "The House referred the bill to its Financial Affairs Committee on 2 November 2026. The committee rejected it on 6 November, and the House also rejected it the same day, with only the sponsors' parliamentary group in favour; the bill never reached the House of Councillors. On 11 November 2026 the same proposal, with a funding article added, was submitted in the House of Councillors as Councillors' Bill No. 3 by Hamaguchi Makoto and two others. As of 30 November 2026 it had not been referred to a committee.",
+      "The House's legislative progress record checked on 30 November 2026 shows the rejection, and the Councillors' record shows submission without committee referral. The proposed 2027 and 2028 tax-year measures and payments remain legislative objectives, not instructions to employers to change withholding today."
     ],
     "source_ids": [
       "s1",
-      "s2"
+      "s2",
+      "s3",
+      "s4",
+      "s5"
     ]
   },
   "next_steps": {
@@ -60,28 +77,46 @@
         "source_ids": [
           "s1"
         ]
+      },
+      {
+        "text": "The House Financial Affairs Committee rejected the bill on 6 November 2026, and the House rejected it the same day.",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "text": "Councillors' Bill No. 3, the same proposal with a funding article added, was submitted in the House of Councillors on 11 November 2026.",
+        "source_ids": [
+          "s3",
+          "s5"
+        ]
       }
     ],
     "expected": [
-      "The bill may be referred for parliamentary deliberation and amended; implementing tax and benefit rules would be necessary if adopted."
+      "The Councillors' bill may be referred to a committee for deliberation and amended; implementing tax and benefit rules would be necessary if adopted. The House bill is no longer before the Diet."
     ],
     "uncertainties": [
-      "Whether the proposed deduction levels, payments, eligibility and local revenue compensation will be enacted is not established."
+      "Whether the proposed deduction levels, payments, eligibility and local revenue compensation will be enacted is not established.",
+      "Whether the House of Councillors will pass the proposal after the House rejected it is not established."
     ]
   },
   "business_impact": {
     "paragraphs": [
       "Payroll operators should distinguish current income-tax withholding, social insurance contribution calculations and inhabitant-tax collection from the proposed future reforms. A proposal for a 1,780,000 yen combined deduction is not itself a current tax-free salary threshold for every worker.",
-      "If enacted, employers might need to adjust payroll communications and systems, while municipalities would have to administer changes subject to compensation arrangements. The business impact depends on subsequent legislation and detailed payment procedures."
+      "If enacted, employers might need to adjust payroll communications and systems, while municipalities would have to administer changes subject to compensation arrangements. The business impact depends on subsequent legislation and detailed payment procedures.",
+      "The House rejection on 6 November 2026 means the proposal currently imposes no obligation on employers or municipalities. Its future now depends on the House of Councillors, where the bill had not been referred to a committee as of 30 November 2026."
     ],
     "checklist": [
       "Do not change current payroll withholding or social insurance deductions on the basis of the unpassed bill.",
       "Model income-tax deductions, inhabitant-tax deductions and cash transfers as separate mechanisms rather than a single uniform threshold.",
-      "Monitor the House record and any enacted implementing tax legislation before updating employee-facing guidance."
+      "Monitor the House of Councillors record and any enacted implementing tax legislation before updating employee-facing guidance."
     ],
     "source_ids": [
       "s1",
-      "s2"
+      "s2",
+      "s3",
+      "s4",
+      "s5"
     ]
   },
   "key_dates": [
@@ -92,6 +127,31 @@
       "source_ids": [
         "s1"
       ]
+    },
+    {
+      "kind": "other",
+      "date": "2026-11-02",
+      "label": "House Bill No. 1 referred to the House Financial Affairs Committee",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "kind": "other",
+      "date": "2026-11-06",
+      "label": "House committee and plenary reject House Bill No. 1",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "kind": "bill_submitted",
+      "date": "2026-11-11",
+      "label": "Councillors' Bill No. 3 (same proposal, with funding article) submitted",
+      "source_ids": [
+        "s3",
+        "s5"
+      ]
     }
   ],
   "official_sources": [
@@ -101,7 +161,7 @@
       "publisher": "House of Representatives",
       "title": "222nd Diet House Bill No. 1 legislative progress",
       "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE36B6.htm",
-      "accessed_at": "2026-10-31"
+      "accessed_at": "2026-11-30"
     },
     {
       "id": "s2",
@@ -109,11 +169,35 @@
       "publisher": "House of Representatives",
       "title": "Full text of the working-income tax and social-insurance relief bill",
       "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/honbun/houan/g22205001.htm",
-      "accessed_at": "2026-10-31"
+      "accessed_at": "2026-11-30"
+    },
+    {
+      "id": "s3",
+      "kind": "primary",
+      "publisher": "House of Representatives",
+      "title": "222nd Diet Councillors' Bill No. 3 legislative progress",
+      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE377A.htm",
+      "accessed_at": "2026-11-30"
+    },
+    {
+      "id": "s4",
+      "kind": "primary",
+      "publisher": "House of Representatives",
+      "title": "Full text of Councillors' Bill No. 3",
+      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22206003.htm",
+      "accessed_at": "2026-11-30"
+    },
+    {
+      "id": "s5",
+      "kind": "primary",
+      "publisher": "House of Councillors",
+      "title": "222nd Diet Councillors' Bill No. 3 bill record",
+      "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/222/meisai/m222100222003.htm",
+      "accessed_at": "2026-11-30"
     }
   ],
-  "verified_at": "2026-10-31",
+  "verified_at": "2026-11-30",
   "source_fingerprint": "sha256:b26cc29e0bc59e8249c3424ef08a40d6",
   "author": "chatgpt",
-  "review_notes": "Checked House text and current legislative progress. Distinguish income-tax deductions, inhabitant tax, and social-insurance-related transfers; no existing employer duty changed."
+  "review_notes": "Re-verified 2026-11-30: House Bill No. 1 was rejected by the House on 6 November 2026 (committee and plenary); the same proposal, with a funding article added, was submitted in the House of Councillors as Bill No. 3 on 11 November 2026 and is awaiting committee referral. Full texts of both bills compared; they are near-identical apart from the funding article and minor wording. Distinguish income-tax deductions, inhabitant tax, and social-insurance-related transfers; no existing employer duty changed."
 }
