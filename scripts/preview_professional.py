@@ -13,7 +13,6 @@ from typing import Any, Mapping, Sequence
 
 from alert_common import ALL_AREAS, CHANNELS_BY_VALUE, JST, strict_iso_date
 import send_alert_digests as sad
-from alert_explainers import for_channel, select_features
 from regulatory_milestones import build_monitor
 from monthly_regulatory_report import build_report, render_attachments
 
@@ -54,8 +53,8 @@ def preview_daily(items, raw, as_of: date, channel=ALL_AREAS, *, root: Path = RO
     monitor = build_monitor(raw, items, fresh, as_of)
     digest = sad.build_digest(channel, fresh, deadlines)
     digest.milestones = monitor.for_channel(channel, index)
-    features = select_features(items, as_of, raw_items=raw, root=root)
-    digest.features = for_channel(features, channel, index)
+    # Detailed explainer delivery is intentionally outside this launch scope.
+    digest.features = ()
     files = {}
     for lang in LANGS:
         if lang == "en":

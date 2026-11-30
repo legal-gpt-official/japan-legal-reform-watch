@@ -429,16 +429,44 @@ class TestRun(unittest.TestCase):
         self.assertEqual(len(http.resend_calls()), sad.MAX_SEND_ATTEMPTS)
         self.assertEqual(summary["emails_failed"], 1)
 
-    def test_same_day_duplicate_is_not_a_failure(self):
+    def test_unknown_conflict_is_not_confirmation(self):
         http = FakeHttp(
             subscriptions={"active": [subscription("sub_a")], "trialing": [], "past_due": []},
             sessions={"sub_a": area_session("all")},
             resend_status=409,
         )
         summary, written = self.run_digest(http, [item("a")])
-        self.assertEqual(summary["emails_duplicate"], 1)
-        self.assertEqual(summary["status"], "ok")
-        self.assertEqual(written, [["a"]])
+        self.assertEqual(summary["emails_duplicate"], 0)
+        self.assertEqual(summary["emails_failed"], 1)
+        self.assertEqual(summary["status"], "resend_unavailable")
+        self.assertEqual(written, [])
+
+    def test_partial_failure_keeps_affected_records_eligible(self):
+        class PartialHttp(FakeHttp):
+            def __call__(self, method, url, **kwargs):
+                status, response = super().__call__(method,url,**kwargs)
+                if "api.resend.com" in url and json.loads(kwargs["body"])["to"] == ["second@example.com"]:
+                    return 409, {"name":"invalid_idempotent_request"}
+                return status,response
+        http = PartialHttp(subscriptions={"active":[subscription("sub_a"),subscription("sub_b",email="second@example.com")]},
+                           sessions={"sub_a":area_session("dataprivacyai"),"sub_b":area_session("financeaml")})
+        summary, written = self.run_digest(http,[item("privacy"),item("finance",area="Finance / AML")])
+        self.assertEqual(summary["status"],"resend_partial_failure")
+        self.assertEqual(summary["emails_sent"],1)
+        self.assertEqual(summary["emails_failed"],1)
+        self.assertEqual(summary["daily_records_deferred"],1)
+        self.assertEqual(written,[["privacy"]])
+
+    def test_concurrent_conflict_retries_identical_request(self):
+        calls = []
+        def http(method,url,*,headers,body=None):
+            calls.append((headers,body))
+            return (409,{"name":"concurrent_idempotent_requests"}) if len(calls)==1 else (200,{"id":"accepted"})
+        outcome = sad.send_email(http,CONFIG,to=SUBSCRIBER_EMAIL,subject="daily",html_body="<p>test</p>",
+                                 text_body="test",idempotency_key="test-key",channel=ac.ALL_AREAS,sleep=lambda _:None)
+        self.assertEqual(outcome,"sent")
+        self.assertEqual(len(calls),2)
+        self.assertEqual(calls[0],calls[1])
 
     def test_dry_run_reads_stripe_but_sends_and_records_nothing(self):
         http = FakeHttp(

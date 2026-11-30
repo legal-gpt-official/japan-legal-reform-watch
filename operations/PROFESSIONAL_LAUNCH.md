@@ -57,3 +57,24 @@ one-page Overview, A3 width-fitted calendars and compact A:H register print
 area with repeated headings; full digital data preserved and print scope stated.
 Empty preview management footer removed. These changes require actual rerender
 and regression verification. Prior report does not prove current branch passes.
+
+## Owner scope update — paid launch independent of Dots
+
+Defer detailed explainer email inclusion until a separate Dots-stage decision.
+Keep existing public explainers and their publishing workflow unchanged. Retain
+candidate code and tests; hard-disable its scheduled delivery and omit it from
+sales copy and review samples. No new Muse task. Primary launch scope: ranked
+EN/JA/ZH daily email, business impact/action, consultation reminders, supported
+milestones, English monthly PDF/XLSX and 90-day calendars. Do not promise
+transition deadlines or multilingual monthly documents before verified support.
+
+Daily recovery correction: reject unknown/conflicting 409 responses, retry only
+concurrent_idempotent_requests with identical payload, retain failed-channel
+records within the existing lookback; overlapping successful subscribers may
+see a record again. Do not claim exactly-once record delivery. Original scheduled
+run only; manual workflow and reruns do not send. This improves partial failure
+handling but is NOT a durable per-subscriber ledger or inbox-delivery proof.
+Monthly first-day failure remains a separate unresolved gate: private provider
+reconciliation before any cross-day resend. Resend's idempotency retention is
+24h, not one month. No automatic blind cross-day monthly replay. No permission
+expansion, private customer-state storage or new paid service authorized here.

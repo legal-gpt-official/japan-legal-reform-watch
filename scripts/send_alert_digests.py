@@ -13,18 +13,17 @@ Self-serve by design: nobody activates, reviews, or reconciles a subscription.
   deadline is 7 days, 3 days, or 0 days away. No new AI output is generated and
   no record is changed.
 * Mail goes out through the Resend API, one recipient per request, with an
-  Idempotency-Key per subscription per JST day so a same-day rerun cannot send
-  twice.
+  Idempotency-Key per subscription per JST day; identical retries within
+  the provider retention window are deduplicated.
 
 Privacy: subscriber email addresses are read from Stripe at run time and exist
 only in memory. They are never written to the repository, the state file, the
 preview files, or the logs -- this repository and its Actions logs are public.
 
 State: ``data/alert_digest_state.json`` records only published item ids that
-have already been considered, so an item is announced once even though the
-lookback window spans several days. It is written only after Stripe was read
-successfully, so a Stripe outage defers items to the next run instead of
-dropping them.
+have already been considered. Failed-channel items remain eligible within
+the ordinary lookback; previously successful subscribers in overlapping
+channels may see an item again. No recipient-specific data is stored.
 
 Exit status is 0 for every external condition (not configured, Stripe or Resend
 unavailable, individual send failures) so the daily data commit is never blocked
@@ -722,7 +721,7 @@ def send_email(
     sleep: Callable[[float], None],
     attachments: tuple[tuple[str, bytes], ...] = (),
 ) -> str:
-    """Send one email. Monthly attachments use strict provider conflict handling."""
+    """Send one email; a provider conflict is never proof of acceptance."""
     payload: dict[str, Any] = {
         "from": config.from_email,
         "to": [to],  # exactly one recipient: subscribers never see each other
@@ -755,9 +754,6 @@ def send_email(
             return "sent"
         concurrent = False
         if status == 409:
-            if not attachments:
-                # Existing daily-digest behavior; monthly uses strict semantics.
-                return "duplicate"
             concurrent = (isinstance(response, dict) and
                           response.get("name") == "concurrent_idempotent_requests")
             # A different payload or unknown conflict does not prove acceptance.
@@ -949,6 +945,7 @@ def run(
 
     digests: dict[str, Digest] = {}
     rendered: dict[tuple[str, str], tuple[str, str, str]] = {}
+    failed_channels: dict[str, Channel] = {}
     for index, subscriber in enumerate(subscribers):
         channel = subscriber.channel
         if channel.value not in digests:
@@ -992,6 +989,8 @@ def run(
             sleep=sleep,
         )
         summary[f"emails_{outcome}"] += 1
+        if outcome == "failed":
+            failed_channels[channel.value] = channel
 
     # Reuse the subscriber lookup; monthly delivery is independent of whether
     # there were any daily news items or the daily delivery succeeded.
@@ -1008,10 +1007,16 @@ def run(
         # them instead of recording them as announced.
         summary["status"] = "resend_unavailable"
         return summary
+    # A successful message in another channel does not prove that a failed
+    # channel's recipients received its records. Keep such items eligible.
+    # This is a public-record queue, NOT a per-recipient delivery ledger.
+    completed = [item["id"] for item in new_items
+                 if not any(item_in_channel(item, channel) for channel in failed_channels.values())]
+    summary["daily_records_deferred"] = len(new_items) - len(completed)
     if state_writer is not None:
-        state_writer(next_state(items, processed, (item["id"] for item in new_items), today))
+        state_writer(next_state(items, processed, completed, today))
         summary["state_updated"] = True
-    summary["status"] = "ok"
+    summary["status"] = "resend_partial_failure" if failed_channels else "ok"
     return summary
 
 
@@ -1080,7 +1085,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     elif summary["status"] == "resend_unavailable":
         print("::warning::Email alerts could not be sent (every Resend request failed). Items stay queued for the next run.")
     if summary.get("emails_failed"):
-        print(f"::warning::{summary['emails_failed']} alert email(s) could not be delivered this run.")
+        print(f"::warning::{summary['emails_failed']} alert email(s) were not confirmed accepted. "
+              "Affected records remain eligible within the normal lookback; "
+              "review private delivery records before any manual replay.")
     if summary.get("explainer_status") == "needs_review":
         print("::warning::Detailed analysis selection unavailable; daily digest continued.")
     if summary.get("milestone_status") == "needs_review":
