@@ -516,17 +516,28 @@
         "duration_s": 86
       },
       "merged_at": "2026-11-30T04:17:03Z",
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "publish": {
+        "run_id": 46352265791,
+        "completed_at": "2026-11-30T04:19:33Z"
+      },
+      "live": {
+        "run_id": 46352522503,
+        "completed_at": "2026-11-30T04:19:51Z",
+        "version": "5b7b88541bcbae9d8cd15553580cff788c2caef0adf2fdd284e55b5f9bc3700e"
+      },
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-11-30T03:38:10Z",
         "CI_PASSED": "2026-11-30T03:39:40Z",
-        "MERGED": "2026-11-30T04:17:03Z"
+        "MERGED": "2026-11-30T04:17:03Z",
+        "PAGES_DEPLOYED": "2026-11-30T04:19:33Z",
+        "LIVE_VERIFIED": "2026-11-30T04:19:51Z"
       },
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-11-30T04:17:54Z",
-      "run_id": "46352268025"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-11-30T09:58:54Z",
+      "run_id": "46395512061"
     }
   },
   "daily": {
@@ -699,7 +710,7 @@
     "raw-0549bdaf78bfe729": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-108fca84c6fa8aa6": {
       "status": "unresolved",
@@ -709,47 +720,47 @@
     "raw-15b5c5a72bfae0a1": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-270c6a4d45f8378f": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-2b9e935fe1dbc7d5": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-2c967ad9dce42ad4": {
       "status": "ready",
       "instruments": 2,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-2f0cae05538055e0": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-37f8e60f31a1169b": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-48d7dfe44637ea30": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-4ce23364bd81184a": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-650e4f27d85387d7": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-68b09080402081b7": {
       "status": "unresolved",
@@ -759,17 +770,17 @@
     "raw-9b23b040d93ee91a": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-a774a90138a1dcf2": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-aff984222acf65c3": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-b0ae3fe675f5911a": {
       "status": "unresolved",
@@ -779,47 +790,47 @@
     "raw-b116141db6cb37a4": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-b2af6417a4c9ab61": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-bf2a03e94c5f01b1": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-c30223bca43e30a3": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-c8d78951b3642645": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-caf083e983e7ac19": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-d27cba12376a209e": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-e4c43bb30b365821": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-ff15fcfddb634b01": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     }
   },
   "live_report_index": {
@@ -997,6 +1008,20 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ]
+    ],
+    "46352522503:1": {
+      "dossiers": [
+        "high-cost-combined-benefit-application-2026",
+        "working-tax-social-insurance-relief-2026-bill"
+      ],
+      "dossier_versions": {
+        "high-cost-combined-benefit-application-2026": "35942117f176bcd5fc5ef13d281b5cd202f1b318e76e3dd1de9055b9f46a6aa0",
+        "working-tax-social-insurance-relief-2026-bill": "5b7b88541bcbae9d8cd15553580cff788c2caef0adf2fdd284e55b5f9bc3700e"
+      },
+      "checked_started_at": "2026-11-30T04:19:46.728330+00:00",
+      "source_sha": "794584e8c0f7ef7570389eba3567b48fe6f1f680",
+      "publish_run_id": "46352265791",
+      "pages_run_id": "46352432286"
+    }
   }
 }
