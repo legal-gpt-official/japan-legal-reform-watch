@@ -494,50 +494,45 @@
         "raw-7d12032b91bd7e97"
       ],
       "source_fingerprint": "sha256:4e8635c6515f2b852d34513c7b06b7f7",
-      "pr": 180,
-      "branch": "explainer/working-tax-social-insurance-relief-2026-bill-update",
-      "head_sha": "3244cb601cf3f3076db49117215d5db1e044a3b4",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-11-30T03:38:10Z",
+      "pr": 181,
+      "branch": "explainer/working-tax-social-insurance-relief-2026-bill-fingerprint-sync",
+      "head_sha": "13b342923d0732f337d467445a69e0a1a4f3bf5f",
+      "pr_state": "open",
+      "pr_draft": true,
+      "labels": [],
+      "pr_created_at": "2026-12-01T03:24:26Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 0,
-        "run_id": 46348304191,
-        "head_sha": "3244cb601cf3f3076db49117215d5db1e044a3b4",
+        "failed_runs": 1,
+        "run_id": 46568288402,
+        "head_sha": "13b342923d0732f337d467445a69e0a1a4f3bf5f",
         "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-11-30T03:39:40Z",
-        "duration_s": 86
+        "conclusion": "failure",
+        "tests_ok": false,
+        "failed_steps": [
+          "Run offline regression tests"
+        ],
+        "completed_at": "2026-12-01T03:25:50Z",
+        "duration_s": 80
       },
-      "merged_at": "2026-11-30T04:17:03Z",
-      "publish": {
-        "run_id": 46352265791,
-        "completed_at": "2026-11-30T04:19:33Z"
-      },
-      "live": {
-        "run_id": 46352522503,
-        "completed_at": "2026-11-30T04:19:51Z",
-        "version": "5b7b88541bcbae9d8cd15553580cff788c2caef0adf2fdd284e55b5f9bc3700e"
-      },
-      "stage": "LIVE_VERIFIED",
+      "stage": "STAMPED_AND_SYNCED",
       "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-11-30T03:38:10Z",
+        "RESEARCH_REQUIRED": "2026-11-30T03:38:10Z",
+        "SOURCES_VERIFIED": "2026-12-01T03:26:48Z",
+        "EN_READY": "2026-12-01T03:26:48Z",
+        "JA_ZH_READY": "2026-12-01T03:26:48Z",
+        "STAMPED_AND_SYNCED": "2026-12-01T03:26:48Z",
         "CI_PASSED": "2026-11-30T03:39:40Z",
         "MERGED": "2026-11-30T04:17:03Z",
         "PAGES_DEPLOYED": "2026-11-30T04:19:33Z",
         "LIVE_VERIFIED": "2026-11-30T04:19:51Z"
       },
       "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-11-30T09:58:54Z",
-      "run_id": "46395512061"
+      "next_action": "Fix the failed Pull request checks run 46568288402 (Run offline regression tests); run explainer_preflight.py check working-tax-social-insurance-relief-2026-bill before pushing.",
+      "updated_at": "2026-12-01T03:26:48Z",
+      "run_id": "46568464749"
     }
   },
   "daily": {
@@ -669,7 +664,7 @@
         "pages_deployed": 0,
         "live_verified": 0
       },
-      "updates_merged": 1
+      "updates_merged": 0
     },
     "2026-12-01": {
       "new": {
@@ -834,6 +829,18 @@
     }
   },
   "live_report_index": {
+    "46545021419:1": {
+      "dossiers": [
+        "working-tax-social-insurance-relief-2026-bill"
+      ],
+      "dossier_versions": {
+        "working-tax-social-insurance-relief-2026-bill": "5b7b88541bcbae9d8cd15553580cff788c2caef0adf2fdd284e55b5f9bc3700e"
+      },
+      "checked_started_at": "2026-12-01T00:25:13.322593+00:00",
+      "source_sha": "8b3637ab26d78876aef4e3e309a65c878dcefa77",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
     "46544605737:1": {
       "dossiers": [
         "working-tax-social-insurance-relief-2026-bill"
@@ -1034,18 +1041,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "46545021419:1": {
-      "dossiers": [
-        "working-tax-social-insurance-relief-2026-bill"
-      ],
-      "dossier_versions": {
-        "working-tax-social-insurance-relief-2026-bill": "5b7b88541bcbae9d8cd15553580cff788c2caef0adf2fdd284e55b5f9bc3700e"
-      },
-      "checked_started_at": "2026-12-01T00:25:13.322593+00:00",
-      "source_sha": "8b3637ab26d78876aef4e3e309a65c878dcefa77",
-      "publish_run_id": null,
-      "pages_run_id": null
-    }
+    ]
   }
 }
