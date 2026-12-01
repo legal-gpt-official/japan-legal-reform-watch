@@ -103,14 +103,25 @@
         "duration_s": 84
       },
       "merged_at": "2026-12-01T04:53:10Z",
+      "publish": {
+        "run_id": 46620571812,
+        "completed_at": "2026-12-01T09:52:16Z"
+      },
+      "live": {
+        "run_id": 46620832978,
+        "completed_at": "2026-12-01T09:52:40Z",
+        "version": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c"
+      },
       "introduced": {
         "pr": 182,
         "drafted_at": "2026-12-01T04:44:06Z",
         "ci_passed_at": "2026-12-01T04:45:33Z",
-        "merged_at": "2026-12-01T04:53:10Z"
+        "merged_at": "2026-12-01T04:53:10Z",
+        "pages_at": "2026-12-01T09:52:16Z",
+        "live_at": "2026-12-01T09:52:40Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-01T04:44:06Z",
         "RESEARCH_REQUIRED": "2026-12-01T04:44:06Z",
@@ -119,7 +130,9 @@
         "JA_ZH_READY": "2026-12-01T04:46:18Z",
         "STAMPED_AND_SYNCED": "2026-12-01T04:46:18Z",
         "CI_PASSED": "2026-12-01T04:45:33Z",
-        "MERGED": "2026-12-01T04:53:10Z"
+        "MERGED": "2026-12-01T04:53:10Z",
+        "PAGES_DEPLOYED": "2026-12-01T09:52:16Z",
+        "LIVE_VERIFIED": "2026-12-01T09:52:40Z"
       },
       "sources": {
         "fetched": 5,
@@ -134,12 +147,12 @@
         "Whether the 2025 strategy text itself calls for legislation was not verified from the full strategy PDF (only its overview was read); the dossier will not claim it."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "next_action": "Done (LIVE_VERIFIED).",
       "dispatches": {
         "publish": 1
       },
-      "updated_at": "2026-12-01T04:54:03Z",
-      "run_id": "46578958240"
+      "updated_at": "2026-12-01T17:32:42Z",
+      "run_id": "46704113111"
     },
     "health-insurance-ordinance-151-2026": {
       "dossier_id": "health-insurance-ordinance-151-2026",
@@ -616,16 +629,6 @@
     }
   },
   "daily": {
-    "2026-11-18": {
-      "new": {
-        "drafted": 0,
-        "ci_passed": 0,
-        "merged": 0,
-        "pages_deployed": 0,
-        "live_verified": 0
-      },
-      "updates_merged": 0
-    },
     "2026-11-19": {
       "new": {
         "drafted": 0,
@@ -751,10 +754,20 @@
         "drafted": 1,
         "ci_passed": 1,
         "merged": 1,
+        "pages_deployed": 1,
+        "live_verified": 1
+      },
+      "updates_merged": 1
+    },
+    "2026-12-02": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
       },
-      "updates_merged": 1
+      "updates_merged": 0
     }
   },
   "research_notes": {
@@ -1133,6 +1146,20 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ]
+    ],
+    "46620832978:1": {
+      "dossiers": [
+        "fusion-energy-promotion-2026-bill",
+        "working-tax-social-insurance-relief-2026-bill"
+      ],
+      "dossier_versions": {
+        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
+        "working-tax-social-insurance-relief-2026-bill": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
+      },
+      "checked_started_at": "2026-12-01T09:52:36.418188+00:00",
+      "source_sha": "4b5d65679458dd5f54f0a7ddf9d26aaa248a5c71",
+      "publish_run_id": "46620571812",
+      "pages_run_id": "46620034938"
+    }
   }
 }
