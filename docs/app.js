@@ -1273,8 +1273,10 @@
 
   // Re-run on every language change: the checkout link depends on it.
   function syncAlertCheckoutLinks() {
-    const professional = ALERTS_CONFIG.professionalEnabled === true;
-    const professionalPage = "./professional/?lang=" + encodeURIComponent(filters.lang);
+    const professional = ALERTS_CONFIG.professionalExternalSalesEnabled === true || ALERTS_CONFIG.professionalEnabled === true;
+    const professionalPage = ALERTS_CONFIG.professionalExternalSalesEnabled === true
+      ? "https://legal-gpt.com/japan-legal-reform-watch-professional/#" + (filters.lang === "ja" ? "ja" : filters.lang === "zh-Hans" ? "zh" : "en")
+      : "./professional/?lang=" + encodeURIComponent(filters.lang);
     for (const id of ["professional-banner", "professional-plan-details"]) {
       const node = document.getElementById(id);
       if (node) {
