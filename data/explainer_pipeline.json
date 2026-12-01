@@ -71,6 +71,68 @@
       "updated_at": "2026-11-20T03:59:49Z",
       "run_id": "44671279107"
     },
+    "fusion-energy-promotion-2026-bill": {
+      "dossier_id": "fusion-energy-promotion-2026-bill",
+      "kind": "new",
+      "queue_id": "bill:raw-68b09080402081b7",
+      "seed_item_id": "raw-68b09080402081b7",
+      "related_item_ids": [
+        "raw-68b09080402081b7",
+        "raw-b0ae3fe675f5911a"
+      ],
+      "source_fingerprint": "sha256:70d9415972a944d9841c3c3c98a2292b",
+      "evidence": {
+        "status": "unresolved",
+        "digest": "sha256:27a888c9d5e6c6c2d1530d15680651f4",
+        "pack": "data/explainer_evidence/raw-68b09080402081b7.json"
+      },
+      "pr": 182,
+      "branch": "explainer/raw-68b09080402081b7",
+      "head_sha": "98bcc2fe837f54976e55c5d1a0b47a54b008b2c9",
+      "pr_state": "open",
+      "pr_draft": true,
+      "labels": [],
+      "pr_created_at": "2026-12-01T04:44:06Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 46577870135,
+        "head_sha": "98bcc2fe837f54976e55c5d1a0b47a54b008b2c9",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-01T04:45:33Z",
+        "duration_s": 84
+      },
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
+      "stage_history": {
+        "DRAFTED": "2026-12-01T04:44:06Z",
+        "RESEARCH_REQUIRED": "2026-12-01T04:44:06Z",
+        "SOURCES_VERIFIED": "2026-12-01T04:46:18Z",
+        "EN_READY": "2026-12-01T04:46:18Z",
+        "JA_ZH_READY": "2026-12-01T04:46:18Z",
+        "STAMPED_AND_SYNCED": "2026-12-01T04:46:18Z",
+        "CI_PASSED": "2026-12-01T04:45:33Z"
+      },
+      "sources": {
+        "fetched": 5,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "The keika page records only the Senate's receipt of the bill (2026-11-26); committee assignment and deliberation dates are blank. Re-check before publication; the session ends 2026-12-12.",
+        "No plenary debate was held in the House (committee review was omitted), so the JCP's reason for opposing is not stated in any primary source read; the dossier will not attribute a reason.",
+        "Whether the 2025 strategy text itself calls for legislation was not verified from the full strategy PDF (only its overview was read); the dossier will not claim it."
+      ],
+      "blockers": [],
+      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
+      "updated_at": "2026-12-01T04:46:18Z",
+      "run_id": "46578048736"
+    },
     "health-insurance-ordinance-151-2026": {
       "dossier_id": "health-insurance-ordinance-151-2026",
       "kind": "new",
@@ -678,8 +740,8 @@
     },
     "2026-12-01": {
       "new": {
-        "drafted": 0,
-        "ci_passed": 0,
+        "drafted": 1,
+        "ci_passed": 1,
         "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
@@ -839,6 +901,18 @@
     }
   },
   "live_report_index": {
+    "46576214550:1": {
+      "dossiers": [
+        "working-tax-social-insurance-relief-2026-bill"
+      ],
+      "dossier_versions": {
+        "working-tax-social-insurance-relief-2026-bill": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
+      },
+      "checked_started_at": "2026-12-01T04:30:38.386630+00:00",
+      "source_sha": "d26d027eede4233edec80b4ac8ba136e7589cfe7",
+      "publish_run_id": "46575927262",
+      "pages_run_id": "46576111493"
+    },
     "46545021419:1": {
       "dossiers": [
         "working-tax-social-insurance-relief-2026-bill"
@@ -1051,18 +1125,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "46576214550:1": {
-      "dossiers": [
-        "working-tax-social-insurance-relief-2026-bill"
-      ],
-      "dossier_versions": {
-        "working-tax-social-insurance-relief-2026-bill": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
-      },
-      "checked_started_at": "2026-12-01T04:30:38.386630+00:00",
-      "source_sha": "d26d027eede4233edec80b4ac8ba136e7589cfe7",
-      "publish_run_id": "46575927262",
-      "pages_run_id": "46576111493"
-    }
+    ]
   }
 }
