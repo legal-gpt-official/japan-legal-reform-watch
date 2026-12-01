@@ -81,11 +81,6 @@
         "raw-b0ae3fe675f5911a"
       ],
       "source_fingerprint": "sha256:70d9415972a944d9841c3c3c98a2292b",
-      "evidence": {
-        "status": "unresolved",
-        "digest": "sha256:27a888c9d5e6c6c2d1530d15680651f4",
-        "pack": "data/explainer_evidence/raw-68b09080402081b7.json"
-      },
       "pr": 182,
       "branch": "explainer/raw-68b09080402081b7",
       "head_sha": "98bcc2fe837f54976e55c5d1a0b47a54b008b2c9",
@@ -140,6 +135,9 @@
       ],
       "blockers": [],
       "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "dispatches": {
+        "publish": 1
+      },
       "updated_at": "2026-12-01T04:54:03Z",
       "run_id": "46578958240"
     },
@@ -789,10 +787,10 @@
       "instruments": 0,
       "draft_documents": true
     },
-    "raw-108fca84c6fa8aa6": {
-      "status": "unresolved",
+    "raw-1123e5757d1ade6f": {
+      "status": "ambiguous",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-15b5c5a72bfae0a1": {
       "status": "ready",
@@ -839,10 +837,10 @@
       "instruments": 1,
       "draft_documents": true
     },
-    "raw-68b09080402081b7": {
-      "status": "unresolved",
+    "raw-829e6e5e3e709150": {
+      "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-9b23b040d93ee91a": {
       "status": "draft_only",
@@ -858,11 +856,6 @@
       "status": "draft_only",
       "instruments": 0,
       "draft_documents": true
-    },
-    "raw-b0ae3fe675f5911a": {
-      "status": "unresolved",
-      "instruments": 0,
-      "draft_documents": false
     },
     "raw-b116141db6cb37a4": {
       "status": "ready",
@@ -890,6 +883,11 @@
       "draft_documents": true
     },
     "raw-caf083e983e7ac19": {
+      "status": "draft_only",
+      "instruments": 0,
+      "draft_documents": true
+    },
+    "raw-cfdcf910c315e827": {
       "status": "draft_only",
       "instruments": 0,
       "draft_documents": true
