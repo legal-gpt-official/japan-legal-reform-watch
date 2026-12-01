@@ -496,24 +496,24 @@
       "source_fingerprint": "sha256:4e8635c6515f2b852d34513c7b06b7f7",
       "pr": 181,
       "branch": "explainer/working-tax-social-insurance-relief-2026-bill-fingerprint-sync",
-      "head_sha": "13b342923d0732f337d467445a69e0a1a4f3bf5f",
+      "head_sha": "1dc8d382264357fb3abcb774527205b5116074e9",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
       "pr_created_at": "2026-12-01T03:24:26Z",
-      "automerge_eligible_files": true,
+      "automerge_eligible_files": false,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 46568288402,
-        "head_sha": "13b342923d0732f337d467445a69e0a1a4f3bf5f",
+        "failed_runs": 2,
+        "run_id": 46571893227,
+        "head_sha": "1dc8d382264357fb3abcb774527205b5116074e9",
         "status": "completed",
         "conclusion": "failure",
         "tests_ok": false,
         "failed_steps": [
           "Run offline regression tests"
         ],
-        "completed_at": "2026-12-01T03:25:50Z",
-        "duration_s": 80
+        "completed_at": "2026-12-01T03:55:36Z",
+        "duration_s": 75
       },
       "stage": "STAMPED_AND_SYNCED",
       "last_success_stage": "LIVE_VERIFIED",
@@ -530,9 +530,9 @@
         "LIVE_VERIFIED": "2026-11-30T04:19:51Z"
       },
       "blockers": [],
-      "next_action": "Fix the failed Pull request checks run 46568288402 (Run offline regression tests); run explainer_preflight.py check working-tax-social-insurance-relief-2026-bill before pushing.",
-      "updated_at": "2026-12-01T03:26:48Z",
-      "run_id": "46568464749"
+      "next_action": "Fix the failed Pull request checks run 46571893227 (Run offline regression tests); run explainer_preflight.py check working-tax-social-insurance-relief-2026-bill before pushing.",
+      "updated_at": "2026-12-01T03:56:26Z",
+      "run_id": "46572045255"
     }
   },
   "daily": {
