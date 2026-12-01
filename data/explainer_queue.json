@@ -127,39 +127,6 @@
       "first_queued_on": "2026-11-22"
     },
     {
-      "queue_id": "explainer:working-tax-social-insurance-relief-2026-bill",
-      "kind": "update",
-      "explainer_id": "working-tax-social-insurance-relief-2026-bill",
-      "explainer_status": "published",
-      "priority": 60,
-      "reasons": [
-        "official_records_changed",
-        "scheduled_recheck"
-      ],
-      "errors": [],
-      "review": {
-        "facts": "ai_checked",
-        "procedure": "ai_checked",
-        "outlook": "ai_checked",
-        "assessment": "ai_checked"
-      },
-      "verified_at": "2026-10-31",
-      "watch_pages": [
-        "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE36B6.htm",
-        "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/housei/html/h-shuhou222.html"
-      ],
-      "record_count": 2,
-      "item_ids": [
-        "raw-66ad06863627386b",
-        "raw-7d12032b91bd7e97"
-      ],
-      "new_related_item_ids": [
-        "raw-7d12032b91bd7e97"
-      ],
-      "current_fingerprint": "sha256:e1f547e3d4fa10947501b99a510052ff",
-      "first_queued_on": "2026-11-09"
-    },
-    {
       "queue_id": "explainer:chemical-trade-secret-record-custodian-2026",
       "kind": "update",
       "explainer_id": "chemical-trade-secret-record-custodian-2026",
@@ -1312,71 +1279,6 @@
       "first_queued_on": "2026-11-04"
     },
     {
-      "queue_id": "bill:raw-108fca84c6fa8aa6",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 20,
-      "reasons": [
-        "diet_bill"
-      ],
-      "record_count": 1,
-      "item_ids": [
-        "raw-108fca84c6fa8aa6"
-      ],
-      "areas": [
-        "Finance / AML"
-      ],
-      "title_ja": "就業者の租税及び社会保険料による負担の軽減のために講ずべき措置に関する法律案",
-      "stage": "Bill Submitted",
-      "newest_record_first_seen": "2026-11-16",
-      "suggested_seed_item_id": "raw-108fca84c6fa8aa6",
-      "first_queued_on": "2026-11-16"
-    },
-    {
-      "queue_id": "bill:raw-68b09080402081b7",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 20,
-      "reasons": [
-        "diet_bill"
-      ],
-      "record_count": 2,
-      "item_ids": [
-        "raw-68b09080402081b7",
-        "raw-b0ae3fe675f5911a"
-      ],
-      "areas": [
-        "Energy / Environment"
-      ],
-      "title_ja": "フュージョンエネルギーの研究開発及び利用の推進に関する法律案",
-      "stage": "Bill Submitted",
-      "newest_record_first_seen": "2026-11-26",
-      "suggested_seed_item_id": "raw-68b09080402081b7",
-      "first_queued_on": "2026-11-26"
-    },
-    {
-      "queue_id": "bill:raw-b0ae3fe675f5911a",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 20,
-      "reasons": [
-        "diet_bill"
-      ],
-      "record_count": 2,
-      "item_ids": [
-        "raw-68b09080402081b7",
-        "raw-b0ae3fe675f5911a"
-      ],
-      "areas": [
-        "Energy / Environment"
-      ],
-      "title_ja": "フュージョンエネルギーの研究開発及び利用の推進に関する法律案",
-      "stage": "Bill Submitted",
-      "newest_record_first_seen": "2026-11-27",
-      "suggested_seed_item_id": "raw-b0ae3fe675f5911a",
-      "first_queued_on": "2026-11-27"
-    },
-    {
       "queue_id": "draft:raw-0549bdaf78bfe729",
       "kind": "new",
       "explainer_id": null,
@@ -1396,6 +1298,27 @@
       "newest_record_first_seen": "2026-08-20",
       "suggested_seed_item_id": "raw-0549bdaf78bfe729",
       "first_queued_on": "2026-11-12"
+    },
+    {
+      "queue_id": "draft:raw-1123e5757d1ade6f",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 15,
+      "reasons": [
+        "public_comment_on_draft"
+      ],
+      "record_count": 1,
+      "item_ids": [
+        "raw-1123e5757d1ade6f"
+      ],
+      "areas": [
+        "Labor / Employment"
+      ],
+      "title_ja": "雇用保険法施行規則の一部を改正する省令案に関する御意見の募集について",
+      "stage": "Public Comment Closed",
+      "newest_record_first_seen": "2026-08-16",
+      "suggested_seed_item_id": "raw-1123e5757d1ade6f",
+      "first_queued_on": "2026-12-01"
     },
     {
       "queue_id": "draft:raw-2b9e935fe1dbc7d5",
@@ -1501,6 +1424,27 @@
       "newest_record_first_seen": "2026-11-17",
       "suggested_seed_item_id": "raw-4ce23364bd81184a",
       "first_queued_on": "2026-11-17"
+    },
+    {
+      "queue_id": "draft:raw-829e6e5e3e709150",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 15,
+      "reasons": [
+        "public_comment_on_draft"
+      ],
+      "record_count": 1,
+      "item_ids": [
+        "raw-829e6e5e3e709150"
+      ],
+      "areas": [
+        "Finance / AML"
+      ],
+      "title_ja": "健康保険法等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令案に関するご意見の募集について",
+      "stage": "Public Comment Closed",
+      "newest_record_first_seen": "2026-08-09",
+      "suggested_seed_item_id": "raw-829e6e5e3e709150",
+      "first_queued_on": "2026-12-01"
     },
     {
       "queue_id": "draft:raw-9b23b040d93ee91a",
@@ -1648,6 +1592,27 @@
       "newest_record_first_seen": "2026-11-20",
       "suggested_seed_item_id": "raw-caf083e983e7ac19",
       "first_queued_on": "2026-11-20"
+    },
+    {
+      "queue_id": "draft:raw-cfdcf910c315e827",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 15,
+      "reasons": [
+        "public_comment_on_draft"
+      ],
+      "record_count": 1,
+      "item_ids": [
+        "raw-cfdcf910c315e827"
+      ],
+      "areas": [
+        "Finance / AML"
+      ],
+      "title_ja": "健康保険法等の一部を改正する法律の一部の施行に伴う関係省令の整備に関する省令案に関する御意見の募集について",
+      "stage": "Public Comment Closed",
+      "newest_record_first_seen": "2026-08-15",
+      "suggested_seed_item_id": "raw-cfdcf910c315e827",
+      "first_queued_on": "2026-12-01"
     },
     {
       "queue_id": "draft:raw-d27cba12376a209e",
