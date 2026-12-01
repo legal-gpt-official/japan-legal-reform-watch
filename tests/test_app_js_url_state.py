@@ -29,8 +29,8 @@ THANK_YOU_CSS = (REPO_ROOT / "docs" / "alerts" / "thank-you.css").read_text(enco
 # so dynamic-string assertions search app.js + i18n.js together.
 UI_JS = APP_JS + I18N_JS
 CACHE_BUSTER = "trilingual-20261021"
-APP_CACHE_BUSTER = "professional-20261130"
-ALERTS_CONFIG_CACHE_BUSTER = "professional-20261130"
+APP_CACHE_BUSTER = "professional-20261201-sales"
+ALERTS_CONFIG_CACHE_BUSTER = "professional-20261201-sales"
 STYLE_CACHE_BUSTER = "trilingual-20261021"
 # i18n.js is busted independently so dictionary-only changes ship without
 # re-fetching app.js / style.css.
