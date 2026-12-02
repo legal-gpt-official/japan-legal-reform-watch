@@ -25,6 +25,8 @@ jobs:
     # Direct OpenAI Flex calls are bounded by the existing per-stage caps.
     # Keep the job ceiling for collection and recovery.
     timeout-minutes: 300
+    outputs:
+      ai_billing_blocked: ${{ steps.english_ai.outputs.billing_blocked == 'true' || steps.japanese_ai.outputs.billing_blocked == 'true' || steps.chinese_ai.outputs.billing_blocked == 'true' }}
 
     steps:
       - name: Check out repository
@@ -115,6 +117,7 @@ jobs:
       # ANTHROPIC_SUMMARY_MODEL: claude-sonnet-5-5 and `--batch` in place of
       # `--parallel 5`.
       - name: Maintain English summaries
+        id: english_ai
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           # Pin the model explicitly: relying on DEFAULT_MODEL let a
@@ -134,6 +137,10 @@ jobs:
             echo "### English summary maintenance (gpt-6.1-sol, Flex)"
             grep -E '^(model|api_calls|summarized_items|failed_items|refused_items|english_remaining|provider_status|provider_error_type|provider_aborted_items|cost_budget_skipped|input_tokens|output_tokens|cache_creation_input_tokens|cache_read_input_tokens|reasoning_tokens|flex_calls|estimated_cost_usd|max_cost_usd|duration_seconds)' english_summary_run.log || true
           } >> "$GITHUB_STEP_SUMMARY"
+          # Provider-wide billing/authentication failures affect all three stages.
+          if grep -Eq '^provider_error_type *: (insufficient_credit|authentication_error)[[:space:]]*$' english_summary_run.log; then
+            echo "billing_blocked=true" >> "$GITHUB_OUTPUT"
+          fi
           if grep -Eq '^provider_status *: unavailable' english_summary_run.log; then
             ptype=$(sed -n 's/^provider_error_type *: //p' english_summary_run.log | head -n 1)
             echo "::warning::English summary provider unavailable: ${ptype}"
@@ -149,6 +156,8 @@ jobs:
       # run. Revert: restore ANTHROPIC_API_KEY + ANTHROPIC_SUMMARY_MODEL:
       # claude-sonnet-5-5 and `--batch` in place of `--parallel 5`.
       - name: Maintain Japanese summaries
+        id: japanese_ai
+        if: steps.english_ai.outputs.billing_blocked != 'true'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           AI_SUMMARY_MODEL: gpt-6.1-sol
@@ -166,6 +175,10 @@ jobs:
             echo "### Japanese summary maintenance (gpt-6.1-sol, Flex)"
             grep -E '^(model|api_calls|japanese_summarized_items|japanese_failed_items|refused_items|japanese_remaining|provider_status|provider_error_type|provider_aborted_items|cost_budget_skipped|input_tokens|output_tokens|cache_creation_input_tokens|cache_read_input_tokens|reasoning_tokens|flex_calls|estimated_cost_usd|max_cost_usd|duration_seconds)' japanese_summary_run.log || true
           } >> "$GITHUB_STEP_SUMMARY"
+          # Provider-wide billing/authentication failures affect all three stages.
+          if grep -Eq '^provider_error_type *: (insufficient_credit|authentication_error)[[:space:]]*$' japanese_summary_run.log; then
+            echo "billing_blocked=true" >> "$GITHUB_OUTPUT"
+          fi
           if grep -Eq '^provider_status *: unavailable' japanese_summary_run.log; then
             ptype=$(sed -n 's/^provider_error_type *: //p' japanese_summary_run.log | head -n 1)
             echo "::warning::Japanese summary provider unavailable: ${ptype}"
@@ -215,6 +228,8 @@ jobs:
       # Pricing cache reads correctly would let the cap come back down; until
       # then the cap has to clear the inflated estimate or it silently trims.
       - name: Translate Simplified Chinese updates
+        id: chinese_ai
+        if: steps.english_ai.outputs.billing_blocked != 'true' && steps.japanese_ai.outputs.billing_blocked != 'true'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           # zh-Hans translation runs on gpt-6.1-sol via OpenAI Flex since
@@ -243,6 +258,10 @@ jobs:
             echo "### Simplified-Chinese translation maintenance (gpt-6.1-sol, Flex)"
             grep -E '^(batch_id|api_calls|reclaimed_batch_items|reclaim_skipped_items|reclaim_failed_items|blocked_by_running_batch|batch_succeeded|batch_errored|batch_expired|batch_canceled|batch_missing|batch_duration_seconds|translated_items|failed_items|refused_items|quality_rejected_items|quality_parked_items|rejection_records|rejections_pruned|title_reference_retries|title_reference_retry_successes|field_cache_hits|field_cache_seeded|field_cache_reviewed|field_cache_added|reviewed_refreshed_items|partial_field_requests|provider_status|provider_error_type|provider_aborted_items|cost_budget_skipped|preflight_cost_usd|preflight_ceiling_usd|preflight_trimmed|input_tokens|output_tokens|cache_creation_input_tokens|cache_read_input_tokens|reasoning_tokens|flex_calls|estimated_cost_usd|max_cost_usd)' translate_run.log || true
           } >> "$GITHUB_STEP_SUMMARY"
+          # Provider-wide billing/authentication failures affect all three stages.
+          if grep -Eq '^provider_error_type *: (insufficient_credit|authentication_error)[[:space:]]*$' translate_run.log; then
+            echo "billing_blocked=true" >> "$GITHUB_OUTPUT"
+          fi
           if grep -Eq '^(blocked_by_running_batch|preflight_trimmed) *: *[1-9]' translate_run.log; then
             echo "::warning::Translation batch deferred work this run (interlock or cost bound); it resumes next run."
           fi
@@ -302,6 +321,41 @@ jobs:
             logs/summary_value_comparison.md
           if-no-files-found: warn
           retention-days: 30
+
+      - name: Report multilingual coverage after quality gate
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from collections import Counter
+          from datetime import date
+          from pathlib import Path
+          items = json.loads(Path("docs/data/legal_updates.json").read_text(encoding="utf-8"))
+          counts = Counter()
+          oldest = {}
+          fields = ("summary", "business_impact", "recommended_action")
+          for item in items:
+              en = item.get("summary_source") not in (None, "rule_based") and all(item.get(f + "_en") for f in fields)
+              ja = all(item.get(f + "_ja") for f in fields)
+              zh = (item.get("translations") or {}).get("zh-Hans") or {}
+              zh_ok = all(zh.get(f) for f in ("title", *fields))
+              for lang, ok in (("EN", en), ("JA", ja), ("ZH", zh_ok)):
+                  if not ok:
+                      counts[lang] += 1
+                      d = item.get("first_seen_at") or item.get("published_at")
+                      if isinstance(d, str):
+                          try:
+                              d = date.fromisoformat(d[:10]).isoformat()
+                          except ValueError:
+                              continue
+                          oldest[lang] = min(oldest.get(lang, d), d)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
+              print("### Multilingual field coverage (after quality gate)", file=out)
+              print("| Language | Missing | Total | Oldest known missing date |", file=out)
+              print("| --- | ---: | ---: | --- |", file=out)
+              for lang in ("EN", "JA", "ZH"):
+                  print(f"| {lang} | {counts[lang]} | {len(items)} | {oldest.get(lang, '—')} |", file=out)
+          PY
 
       - name: Build yearly public archives
         run: python scripts/build_public_archives.py
@@ -467,3 +521,15 @@ jobs:
         env:
           SOURCE_HEALTH_PERSIST_STATE: ${{ github.event_name == 'schedule' && '1' || '0' }}
         run: python scripts/source_health.py gate
+
+  # Report AI outages separately, after the official-data update has finished.
+  ai_health_gate:
+    name: AI provider health gate
+    needs: update
+    if: always() && needs.update.outputs.ai_billing_blocked == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Flag degraded AI maintenance
+        run: |
+          echo "::error::AI provider billing/authentication outage; missing language fields will be retried on the next daily run."
+          exit 1
