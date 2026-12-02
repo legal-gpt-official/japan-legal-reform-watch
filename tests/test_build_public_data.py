@@ -799,6 +799,25 @@ class TestPublicCommentDeadlinePropagation(unittest.TestCase):
 
 
 class TestObservedClassificationRegressions(unittest.TestCase):
+    def test_prospective_cutover_preserves_legacy_inputs(self):
+        title = "マーレジャパン株式会社に対する下請法に基づく勧告が行われました"
+        raw = {"id": "test", "title_ja": title, "source_name": JFTC,
+               "source_type": "regulator_html", "source_url": "https://www.jftc.go.jp/test"}
+        with mock.patch.object(bpd, "current_jst_date", return_value="2026-12-03"):
+            for first_seen in (None, "", "2026-12-02", "2026-12-04", "invalid"):
+                with self.subTest(first_seen=first_seen):
+                    old = dict(raw, first_seen_at=first_seen)
+                    self.assertFalse(bpd.uses_precise_classification(old))
+                    item = bpd.build_public_item(old, "2026-12-03", 10)
+                    self.assertEqual(item["stage"], "Government Announcement")
+                    self.assertEqual(item["title_en"], bpd.generate_title_en(title, JFTC, "Government Announcement", item["area"]))
+            new = dict(raw, first_seen_at="2026-12-03")
+            self.assertTrue(bpd.uses_precise_classification(new))
+            self.assertEqual(bpd.build_public_item(new, "2026-12-03", 10)["stage"], "Enforcement Action")
+        self.assertFalse(bpd.is_hard_excluded("消費者物価指数 東京都区部", precise=False))
+        self.assertEqual(bpd.classify_area("ベースロード市場ガイドライン案", EGOV, precise=False), "Other")
+        self.assertEqual(bpd.classify_area("ベースロード市場ガイドライン案", EGOV), "Energy / Environment")
+
     def test_precise_subjects_precede_ambiguous_keywords(self):
         cases = (
             ("電気事業法第５２条に基づく火力設備に対する溶接自主検査ガイドの改正案", EGOV, "Energy / Environment"),
