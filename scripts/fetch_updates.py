@@ -643,10 +643,10 @@ def _fetch_jftc_current_year(source: dict, timeout: int) -> tuple[list[dict], st
         rows = parse_source_entries(content, parse_source)
         # The primary parser can match unrelated undated navigation links.
         # Monthly pages also have date-prefixed release anchors.
+        rows = [row for row in rows if row.get("published_iso")]
         if not rows:
             text = content.decode(str(source.get("encoding") or "utf-8"), errors="replace")
             rows = _parse_jftc_dated_links(text, url)
-        rows = [row for row in rows if row.get("published_iso")]
         if not rows:
             raise ValueError("JFTC listing contains no dated release entries")
         return rows
@@ -672,7 +672,7 @@ def _fetch_jftc_current_year(source: dict, timeout: int) -> tuple[list[dict], st
 def _parse_jftc_dated_links(text: str, base_url: str) -> list[dict]:
     """Only dated anchors pointing to an official JFTC release, never navigation."""
     rows = []
-    for match in re.finditer(r"<a\\b[^>]*\\bhref=[\"'](?P<href>[^\"']+)[\"'][^>]*>(?P<body>.*?)</a>",
+    for match in re.finditer(r"<a\b[^>]*\bhref=[\"'](?P<href>[^\"']+)[\"'][^>]*>(?P<body>.*?)</a>",
                              text, re.IGNORECASE | re.DOTALL):
         title = clean_text(match.group("body"))
         dated = _JFTC_DATE_TITLE_RE.match(title)
