@@ -327,11 +327,6 @@
         "raw-b71fb7e92c54bb72"
       ],
       "source_fingerprint": "sha256:4c3057e69e430983649bdefc2d14ed1b",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:54ad015331b380e7d9a7b9e6a4c41235",
-        "pack": "data/explainer_evidence/raw-650e4f27d85387d7.json"
-      },
       "pr": 186,
       "branch": "explainer/raw-650e4f27d85387d7",
       "head_sha": "7abb9b32ccd77ad97581e6acfc774b9e9c580de9",
@@ -354,14 +349,25 @@
         "duration_s": 94
       },
       "merged_at": "2026-12-02T03:52:05Z",
+      "publish": {
+        "run_id": 46850584737,
+        "completed_at": "2026-12-02T09:27:07Z"
+      },
+      "live": {
+        "run_id": 46851105928,
+        "completed_at": "2026-12-02T09:27:25Z",
+        "version": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b"
+      },
       "introduced": {
         "pr": 186,
         "drafted_at": "2026-12-02T03:20:15Z",
         "ci_passed_at": "2026-12-02T03:21:53Z",
-        "merged_at": "2026-12-02T03:52:05Z"
+        "merged_at": "2026-12-02T03:52:05Z",
+        "pages_at": "2026-12-02T09:27:07Z",
+        "live_at": "2026-12-02T09:27:25Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-02T03:20:15Z",
         "RESEARCH_REQUIRED": "2026-12-02T03:20:15Z",
@@ -370,7 +376,9 @@
         "JA_ZH_READY": "2026-12-02T03:22:51Z",
         "STAMPED_AND_SYNCED": "2026-12-02T03:22:51Z",
         "CI_PASSED": "2026-12-02T03:21:53Z",
-        "MERGED": "2026-12-02T03:52:05Z"
+        "MERGED": "2026-12-02T03:52:05Z",
+        "PAGES_DEPLOYED": "2026-12-02T09:27:07Z",
+        "LIVE_VERIFIED": "2026-12-02T09:27:25Z"
       },
       "sources": {
         "fetched": 7,
@@ -385,9 +393,9 @@
         "The full text of the companion notice was not read (notices are not in the e-Gov Law API); the functional addition for light motor vehicle tax is described from MIC's public-comment results document, not from the notice text itself."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-02T03:53:03Z",
-      "run_id": "46805708659"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-02T17:08:17Z",
+      "run_id": "46931637787"
     },
     "national-pension-childcare-exemption-procedure-2026": {
       "dossier_id": "national-pension-childcare-exemption-procedure-2026",
@@ -701,16 +709,6 @@
     }
   },
   "daily": {
-    "2026-11-19": {
-      "new": {
-        "drafted": 0,
-        "ci_passed": 0,
-        "merged": 0,
-        "pages_deployed": 0,
-        "live_verified": 0
-      },
-      "updates_merged": 0
-    },
     "2026-11-20": {
       "new": {
         "drafted": 1,
@@ -836,6 +834,16 @@
         "drafted": 1,
         "ci_passed": 1,
         "merged": 1,
+        "pages_deployed": 1,
+        "live_verified": 1
+      },
+      "updates_merged": 0
+    },
+    "2026-12-03": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
       },
@@ -898,8 +906,8 @@
       "draft_documents": true
     },
     "raw-2f0cae05538055e0": {
-      "status": "draft_only",
-      "instruments": 0,
+      "status": "partial",
+      "instruments": 2,
       "draft_documents": true
     },
     "raw-37f8e60f31a1169b": {
@@ -917,7 +925,7 @@
       "instruments": 0,
       "draft_documents": true
     },
-    "raw-650e4f27d85387d7": {
+    "raw-65580538b2985c30": {
       "status": "ready",
       "instruments": 1,
       "draft_documents": true
@@ -1232,6 +1240,38 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ]
+    ],
+    "46851836087:1": {
+      "dossiers": [
+        "fusion-energy-promotion-2026-bill",
+        "local-government-tax-system-standardization-2026",
+        "working-tax-social-insurance-relief-2026-bill"
+      ],
+      "dossier_versions": {
+        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
+        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b",
+        "working-tax-social-insurance-relief-2026-bill": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
+      },
+      "checked_started_at": "2026-12-02T09:31:37.218405+00:00",
+      "source_sha": "4e1cb588a037988c42ccfaca69f9c3e8db117771",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
+    "46851105928:1": {
+      "dossiers": [
+        "fusion-energy-promotion-2026-bill",
+        "local-government-tax-system-standardization-2026",
+        "working-tax-social-insurance-relief-2026-bill"
+      ],
+      "dossier_versions": {
+        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
+        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b",
+        "working-tax-social-insurance-relief-2026-bill": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
+      },
+      "checked_started_at": "2026-12-02T09:27:21.312390+00:00",
+      "source_sha": "4e1cb588a037988c42ccfaca69f9c3e8db117771",
+      "publish_run_id": "46850584737",
+      "pages_run_id": "46850838389"
+    }
   }
 }
