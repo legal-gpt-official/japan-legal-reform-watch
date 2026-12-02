@@ -7,7 +7,7 @@
     "raw-2f0cae05538055e0"
   ],
   "source_fingerprint": "sha256:3a9506bf1365d42c65ac293499a8e246",
-  "status": "partial",
+  "status": "ready",
   "instruments": [
     {
       "status": "ok",
@@ -37,7 +37,35 @@
         "sha256": "301419a500cf0b0ce20e38bee93cf371d5dcababfe53913b2a4a8aa9a8e4799f",
         "fetched_at": "2026-12-02T17:06:19Z"
       },
-      "text_status": "unavailable",
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/353M50000400006_20270101_508M60000400081?response_format=json&law_full_text_format=json",
+        "sha256": "a1a781270a25cd64b9776d3c7e283b5ab10b40bef82985ad42fe8a982bd0d709",
+        "fetched_at": "2026-12-02T22:49:51Z"
+      },
+      "supplementary_provisions": "附 則この省令は、令和九年一月一日から施行する。",
+      "effective_sentences": [
+        "附 則この省令は、令和九年一月一日から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/353M50000400006_20221101_504M60000400064?response_format=json&law_full_text_format=json",
+        "sha256": "23bc340ef8ba0045194fbf35b8df1e53b8f2bcb4aaa77e91c40d57d4116ea6d1",
+        "fetched_at": "2026-12-02T22:49:52Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 0,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [],
+      "modality_sentences": [],
       "raw_id": "raw-ccd7115cf37d212a"
     },
     {
@@ -68,7 +96,161 @@
         "sha256": "61231c75746ad210b8e7f707dc607a77a18545a499f3fb38536b0dd8209f32fa",
         "fetched_at": "2026-12-02T17:06:20Z"
       },
-      "text_status": "unavailable",
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000400050_20270101_508M60000400081?response_format=json&law_full_text_format=json",
+        "sha256": "5836a2aff5d2f93585c926de8d19428be7db59374fbf40ade538a9596c21a01c",
+        "fetched_at": "2026-12-02T22:49:52Z"
+      },
+      "supplementary_provisions": "附 則この省令は、令和九年一月一日から施行する。",
+      "effective_sentences": [
+        "附 則この省令は、令和九年一月一日から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000400050_20190306_431M60000400018?response_format=json&law_full_text_format=json",
+        "sha256": "23ccbf4ec0d5334b384d5d7283fc4e631c9992c2ac4d0f2563234e07963088a3",
+        "fetched_at": "2026-12-02T22:49:53Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "本則/第19条",
+            "label": "第19条",
+            "old": "（掛金の納付） 第十九条 掛金の納付は、受託金融機関若しくは受託事業者団体に対する現金による納付又は共済契約者の預金口座から機構の預金口座への振替の方法による納付のいずれかの方法により行わなければならない。\n２ 共済契約者が受託金融機関又は受託事業者団体に対して現金により掛金を納付しようとするときは、受託金融機関又は受託事業者団体にその旨を申し出なければならない。この場合において、受託金融機関又は受託事業者団体は、掛金を収納したときは、共済契約者に対し、掛金の納付状況を明らかにする書類を提出しなければならない。\n３ 預金口座から機構の預金口座への振替の方法による掛金の納付を希望する共済契約者は、その旨を機構に申し出なければならない。この場合において、機構は、掛金を収納したときは、共済契約者に対し、掛金の収納状況を明らかにする書類を送付しなければならない。",
+            "new": "（掛金の納付） 第十九条 掛金の納付は、共済契約者の預金口座から機構の預金口座への振替の方法による納付により行わなければならない。ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。\n２ 機構は、掛金を収納したときは、共済契約者に対し、掛金の収納状況を明らかにする書類を送付しなければならない。",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "delete",
+                "before": "（掛金の納付） 第十九条 掛金の納付は、",
+                "old": "受託金融機関若しくは受託事業者団体に対する現金による納付又は",
+                "new": "",
+                "after": "共済契約者の預金口座から機構の預金口座への振替の方法による納付により行わなければならない。ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができ",
+                "sentence": "（掛金の納付） 第十九条 掛金の納付は、共済契約者の預金口座から機構の預金口座への振替の方法による納付により行わなければならない。"
+              },
+              {
+                "op": "delete",
+                "before": "（掛金の納付） 第十九条 掛金の納付は、受託金融機関若しくは受託事業者団体に対する現金による納付又は共済契約者の預金口座から機構の預金口座への振替の方法による納付",
+                "old": "のいずれかの方法",
+                "new": "",
+                "after": "により行わなければならない。ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。\n２ 機構は、掛金を収納したときは、共済契約者に対し、掛金",
+                "sentence": "（掛金の納付） 第十九条 掛金の納付は、共済契約者の預金口座から機構の預金口座への振替の方法による納付により行わなければならない。"
+              },
+              {
+                "op": "replace",
+                "before": "（掛金の納付） 第十九条 掛金の納付は、受託金融機関若しくは受託事業者団体に対する現金による納付又は共済契約者の預金口座から機構の預金口座への振替の方法による納付のいずれかの方法により行わなければならない。",
+                "old": "\n２ 共済契約者が受託金融機関又は受託事業者団体に対",
+                "new": "ただ",
+                "after": "し、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。\n２ 機構は、掛金を収納したときは、共済契約者に対し、掛金の収納状況を明らかにする書類を送",
+                "sentence": "ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。"
+              },
+              {
+                "op": "replace",
+                "before": "九条 掛金の納付は、受託金融機関若しくは受託事業者団体に対する現金による納付又は共済契約者の預金口座から機構の預金口座への振替の方法による納付のいずれかの方法により行わなければならない。\n２ 共済契約者が受託金融機関又は受託事業者団体に対し",
+                "old": "て現金",
+                "new": "、口座振替の方法",
+                "after": "により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。\n２ 機構は、掛金を収納したときは、共済契約者に対し、掛金の収納状況を明らかにする書類を送付しなければならな",
+                "sentence": "ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。"
+              },
+              {
+                "op": "replace",
+                "before": "託金融機関若しくは受託事業者団体に対する現金による納付又は共済契約者の預金口座から機構の預金口座への振替の方法による納付のいずれかの方法により行わなければならない。\n２ 共済契約者が受託金融機関又は受託事業者団体に対して現金により掛金を納付",
+                "old": "しよう",
+                "new": "するこ",
+                "after": "とができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。\n２ 機構は、掛金を収納したときは、共済契約者に対し、掛金の収納状況を明らかにする書類を送付しなければならない。",
+                "sentence": "ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。"
+              },
+              {
+                "op": "replace",
+                "before": "関若しくは受託事業者団体に対する現金による納付又は共済契約者の預金口座から機構の預金口座への振替の方法による納付のいずれかの方法により行わなければならない。\n２ 共済契約者が受託金融機関又は受託事業者団体に対して現金により掛金を納付しようと",
+                "old": "す",
+                "new": "ができないやむを得ない事情があ",
+                "after": "るときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。\n２ 機構は、掛金を収納したときは、共済契約者に対し、掛金の収納状況を明らかにする書類を送付しなければならない。",
+                "sentence": "ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。"
+              },
+              {
+                "op": "insert",
+                "before": "託事業者団体に対する現金による納付又は共済契約者の預金口座から機構の預金口座への振替の方法による納付のいずれかの方法により行わなければならない。\n２ 共済契約者が受託金融機関又は受託事業者団体に対して現金により掛金を納付しようとするときは、",
+                "old": "",
+                "new": "機構の承認を",
+                "after": "受けて、機構の預金口座への振込みにより行うことができる。\n２ 機構は、掛金を収納したときは、共済契約者に対し、掛金の収納状況を明らかにする書類を送付しなければならない。",
+                "sentence": "ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。"
+              },
+              {
+                "op": "delete",
+                "before": "事業者団体に対する現金による納付又は共済契約者の預金口座から機構の預金口座への振替の方法による納付のいずれかの方法により行わなければならない。\n２ 共済契約者が受託金融機関又は受託事業者団体に対して現金により掛金を納付しようとするときは、受",
+                "old": "託金融機関又は受託事業者団体にその旨を申し出な",
+                "new": "",
+                "after": "けて、機構の預金口座への振込みにより行うことができる。\n２ 機構は、掛金を収納したときは、共済契約者に対し、掛金の収納状況を明らかにする書類を送付しなければならない。",
+                "sentence": "ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。"
+              },
+              {
+                "op": "delete",
+                "before": "預金口座から機構の預金口座への振替の方法による納付のいずれかの方法により行わなければならない。\n２ 共済契約者が受託金融機関又は受託事業者団体に対して現金により掛金を納付しようとするときは、受託金融機関又は受託事業者団体にその旨を申し出なけ",
+                "old": "ればならない。この場合におい",
+                "new": "",
+                "after": "て、機構の預金口座への振込みにより行うことができる。\n２ 機構は、掛金を収納したときは、共済契約者に対し、掛金の収納状況を明らかにする書類を送付しなければならない。",
+                "sentence": "ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。"
+              },
+              {
+                "op": "delete",
+                "before": "替の方法による納付のいずれかの方法により行わなければならない。\n２ 共済契約者が受託金融機関又は受託事業者団体に対して現金により掛金を納付しようとするときは、受託金融機関又は受託事業者団体にその旨を申し出なければならない。この場合において、",
+                "old": "受託金融機関又は受託事業者団体は、掛金を収納したときは、共済契約者に対し、掛金の納付状況を明らかにする書類を提出しなければならない。\n３ 預金口座から",
+                "new": "",
+                "after": "機構の預金口座への振込みにより行うことができる。\n２ 機構は、掛金を収納したときは、共済契約者に対し、掛金の収納状況を明らかにする書類を送付しなければならない。",
+                "sentence": "ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。"
+              },
+              {
+                "op": "replace",
+                "before": "又は受託事業者団体にその旨を申し出なければならない。この場合において、受託金融機関又は受託事業者団体は、掛金を収納したときは、共済契約者に対し、掛金の納付状況を明らかにする書類を提出しなければならない。\n３ 預金口座から機構の預金口座への振",
+                "old": "替の方法",
+                "new": "込み",
+                "after": "により行うことができる。\n２ 機構は、掛金を収納したときは、共済契約者に対し、掛金の収納状況を明らかにする書類を送付しなければならない。",
+                "sentence": "ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。"
+              },
+              {
+                "op": "insert",
+                "before": "者団体にその旨を申し出なければならない。この場合において、受託金融機関又は受託事業者団体は、掛金を収納したときは、共済契約者に対し、掛金の納付状況を明らかにする書類を提出しなければならない。\n３ 預金口座から機構の預金口座への振替の方法によ",
+                "old": "",
+                "new": "り行うことができ",
+                "after": "る。\n２ 機構は、掛金を収納したときは、共済契約者に対し、掛金の収納状況を明らかにする書類を送付しなければならない。",
+                "sentence": "ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。"
+              }
+            ],
+            "full_length": {
+              "old": 382,
+              "new": 198
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [],
+      "modality_sentences": [
+        {
+          "label": "第19条",
+          "kind": "obligation",
+          "sentence": "（掛金の納付） 第十九条 掛金の納付は、共済契約者の預金口座から機構の預金口座への振替の方法による納付により行わなければならない。"
+        },
+        {
+          "label": "第19条",
+          "kind": "permission",
+          "sentence": "ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。"
+        },
+        {
+          "label": "第19条",
+          "kind": "obligation",
+          "sentence": "２ 機構は、掛金を収納したときは、共済契約者に対し、掛金の収納状況を明らかにする書類を送付しなければならない。"
+        }
+      ],
       "raw_id": "raw-fd52d3dde365de1a"
     }
   ],
@@ -102,10 +284,7 @@
       "documents_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=640230000&Mode=1"
     }
   ],
-  "fetch_errors": [
-    "http_4xx https://laws.e-gov.go.jp/api/2/law_data/340M50000400050_20270101_508M60000400081?response_format=json&law_full_text_format=json",
-    "http_4xx https://laws.e-gov.go.jp/api/2/law_data/353M50000400006_20270101_508M60000400081?response_format=json&law_full_text_format=json"
-  ],
+  "fetch_errors": [],
   "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
   "facts": {
     "instrument_form": {
@@ -138,10 +317,24 @@
       "value": null,
       "note": "single commencement stage"
     },
-    "transitional_measures": {
+    "amended_provisions": {
+      "status": "machine_confirmed",
+      "value": [
+        "第19条"
+      ],
+      "evidence": [
+        "353M50000400006_20270101_508M60000400081",
+        "340M50000400050_20270101_508M60000400081"
+      ]
+    },
+    "old_vs_new": {
       "status": "requires_ai",
-      "value": null,
-      "note": "supplementary provisions not located"
+      "note": "diff below is exact; describe its legal effect from the quoted texts"
+    },
+    "transitional_measures": {
+      "status": "machine_confirmed",
+      "value": [],
+      "note": "the amending instrument's supplementary provisions contain no transitional sentence"
     },
     "delegation": {
       "status": "requires_ai",
@@ -153,7 +346,23 @@
     },
     "obligation_type": {
       "status": "requires_ai",
-      "hints": []
+      "hints": [
+        {
+          "label": "第19条",
+          "kind": "obligation",
+          "sentence": "（掛金の納付） 第十九条 掛金の納付は、共済契約者の預金口座から機構の預金口座への振替の方法による納付により行わなければならない。"
+        },
+        {
+          "label": "第19条",
+          "kind": "permission",
+          "sentence": "ただし、口座振替の方法により掛金を納付することができないやむを得ない事情があるときは、機構の承認を受けて、機構の預金口座への振込みにより行うことができる。"
+        },
+        {
+          "label": "第19条",
+          "kind": "obligation",
+          "sentence": "２ 機構は、掛金を収納したときは、共済契約者に対し、掛金の収納状況を明らかにする書類を送付しなければならない。"
+        }
+      ]
     },
     "policy_background": {
       "status": "requires_ai"
@@ -184,11 +393,55 @@
       },
       {
         "id": "s2",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/353M50000400006_20270101_508M60000400081?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-02T22:49:51Z",
+        "sha256": "a1a781270a25cd64b9776d3c7e283b5ab10b40bef82985ad42fe8a982bd0d709",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-2f0cae05538055e0"
+      },
+      {
+        "id": "s3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/353M50000400006_20221101_504M60000400064?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-02T22:49:52Z",
+        "sha256": "23bc340ef8ba0045194fbf35b8df1e53b8f2bcb4aaa77e91c40d57d4116ea6d1",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-2f0cae05538055e0"
+      },
+      {
+        "id": "s4",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/340M50000400050",
         "kind": "egov_law",
         "status": "fetched",
         "fetched_at": "2026-12-02T17:06:20Z",
         "sha256": "61231c75746ad210b8e7f707dc607a77a18545a499f3fb38536b0dd8209f32fa",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-2f0cae05538055e0"
+      },
+      {
+        "id": "s5",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000400050_20270101_508M60000400081?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-02T22:49:52Z",
+        "sha256": "5836a2aff5d2f93585c926de8d19428be7db59374fbf40ade538a9596c21a01c",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-2f0cae05538055e0"
+      },
+      {
+        "id": "s6",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000400050_20190306_431M60000400018?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-02T22:49:53Z",
+        "sha256": "23ccbf4ec0d5334b384d5d7283fc4e631c9992c2ac4d0f2563234e07963088a3",
         "error_class": null,
         "attempts": 1,
         "evidence_pack": "raw-2f0cae05538055e0"
@@ -201,7 +454,9 @@
         "status": "confirmed",
         "statement": "e-Gov records the amendment as promulgated (promulgated_instrument) as of the evidence date.",
         "source_ids": [
-          "s1"
+          "s1",
+          "s2",
+          "s3"
         ],
         "evidence_ref": "raw-2f0cae05538055e0#instrument_form",
         "value": "promulgated_instrument"
@@ -213,7 +468,11 @@
         "statement": "Promulgated 2026-11-17 (e-Gov revision record).",
         "source_ids": [
           "s1",
-          "s2"
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6"
         ],
         "evidence_ref": "raw-2f0cae05538055e0#promulgation_date"
       },
@@ -224,7 +483,11 @@
         "statement": "Effective 2027-01-01 (e-Gov revision record).",
         "source_ids": [
           "s1",
-          "s2"
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6"
         ],
         "evidence_ref": "raw-2f0cae05538055e0#effective_date"
       },
@@ -241,9 +504,17 @@
       {
         "id": "f5",
         "category": "amended_provisions",
-        "status": "unconfirmed",
-        "statement": "To be confirmed by the writer from the quoted official text.",
-        "source_ids": []
+        "status": "confirmed",
+        "statement": "Provisions changed (e-Gov old/new text): 第19条",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6"
+        ],
+        "evidence_ref": "raw-2f0cae05538055e0#amended_provisions"
       },
       {
         "id": "f6",
@@ -269,9 +540,12 @@
       {
         "id": "f9",
         "category": "transitional_measures",
-        "status": "unconfirmed",
-        "statement": "To be confirmed by the writer from the quoted official text.",
-        "source_ids": []
+        "status": "not_applicable",
+        "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-2f0cae05538055e0#transitional_measures"
       },
       {
         "id": "f10",
