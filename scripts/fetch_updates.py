@@ -246,7 +246,8 @@ SOURCES = [
     {
         "name": "公正取引委員会 (JFTC) 報道発表",
         "key": "jftc",
-        "url": "https://www.jftc.go.jp/houdou/pressrelease/shuyohodoR8.html",
+        "url": "https://www.jftc.go.jp/houdou/pressrelease/index.html",
+        "entry_fetcher": "jftc_current_year",
         "source_type": "regulator_html",
         "source_language": "ja",
         "html_parser": "jftc_pressrelease",
@@ -617,6 +618,77 @@ def _egov_update_dates(lookback_days: int, today: str | None = None) -> list[str
     return [(base - timedelta(days=offset)).strftime("%Y%m%d") for offset in range(1, lookback_days + 1)]
 
 
+def _fetch_jftc_current_year(source: dict, timeout: int) -> tuple[list[dict], str]:
+    """Use official annual major releases; fall back to official monthly listings.
+
+    Monthly fallback is bounded to current and previous month. It is a broader
+    listing than the primary one; existing downstream filtering/deduplication
+    still applies. Never report a partially fetched fallback as healthy.
+    """
+    today = datetime.strptime(current_jst_date(), "%Y-%m-%d").date()
+    root = source["url"].rsplit("/", 1)[0] + "/"
+    months = ("jan", "feb", "mar", "apr", "may", "jun",
+              "jul", "aug", "sep", "oct", "nov", "dec")
+    previous = today.replace(day=1) - timedelta(days=1)
+
+    def read(url: str) -> list[dict]:
+        content = http_get(
+            url, int(source.get("timeout", timeout)),
+            prefer_urllib=bool(source.get("prefer_urllib")),
+            accept_html=True, user_agent=str(source.get("user_agent") or USER_AGENT),
+        )
+        if is_maintenance_page(content):
+            raise SourceMaintenanceError("JFTC listing under maintenance")
+        parse_source = dict(source, url=url)
+        rows = parse_source_entries(content, parse_source)
+        # The primary parser can match unrelated undated navigation links.
+        # Monthly pages also have date-prefixed release anchors.
+        rows = [row for row in rows if row.get("published_iso")]
+        if not rows:
+            text = content.decode(str(source.get("encoding") or "utf-8"), errors="replace")
+            rows = _parse_jftc_dated_links(text, url)
+        if not rows:
+            raise ValueError("JFTC listing contains no dated release entries")
+        return rows
+
+    primary = urllib.parse.urljoin(root, f"shuyohodoR{today.year - 2018}.html")
+    try:
+        rows = read(primary)
+        if today.month == 1 and today.day <= 14:
+            prior = urllib.parse.urljoin(root, f"{previous.year}/dec/index.html")
+            rows.extend(read(prior))
+        return rows, primary
+    except Exception as exc:
+        logger.warning("JFTC primary route failed (%s); checking official monthly listings.",
+                       _fetch_error_label(exc))
+    urls = [urllib.parse.urljoin(root, f"{d.year}/{months[d.month - 1]}/index.html")
+            for d in (today, previous)]
+    rows = []
+    for url in urls:
+        rows.extend(read(url))
+    return rows, urls[0]
+
+
+def _parse_jftc_dated_links(text: str, base_url: str) -> list[dict]:
+    """Only dated anchors pointing to an official JFTC release, never navigation."""
+    rows = []
+    for match in re.finditer(r"<a\b[^>]*\bhref=[\"'](?P<href>[^\"']+)[\"'][^>]*>(?P<body>.*?)</a>",
+                             text, re.IGNORECASE | re.DOTALL):
+        title = clean_text(match.group("body"))
+        dated = _JFTC_DATE_TITLE_RE.match(title)
+        if not dated:
+            continue
+        published = _normalize_japanese_date(dated.group("date"))
+        url = urllib.parse.urljoin(base_url, html.unescape(match.group("href")).strip())
+        target = urllib.parse.urlsplit(url)
+        if (not published or target.scheme != "https" or target.hostname != "www.jftc.go.jp"
+                or not target.path.startswith("/houdou/pressrelease/")):
+            continue
+        rows.append({"title": dated.group("title").strip(), "link": url,
+                     "summary": "報道発表", "published_iso": published})
+    return rows
+
+
 def fetch_source_entries(source: dict, timeout: int) -> tuple[list[dict], str]:
     """Fetch and parse a configured source, including allow-listed adapters."""
     fetcher = source.get("entry_fetcher")
@@ -639,6 +711,8 @@ def fetch_source_entries(source: dict, timeout: int) -> tuple[list[dict], str]:
                 raise
             entries.extend(_parse_egov_updated_laws_xml(content, compact_date, today))
         return entries, source["url"]
+    if fetcher == "jftc_current_year":
+        return _fetch_jftc_current_year(source, timeout)
     if fetcher == "sesc_current_year":
         index_content = http_get(
             source["url"],
