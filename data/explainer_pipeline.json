@@ -317,6 +317,68 @@
       "updated_at": "2026-11-29T08:53:19Z",
       "run_id": "46244651122"
     },
+    "local-government-tax-system-standardization-2026": {
+      "dossier_id": "local-government-tax-system-standardization-2026",
+      "kind": "new",
+      "queue_id": "instrument:令和八年総務省令第百八号",
+      "seed_item_id": "raw-650e4f27d85387d7",
+      "related_item_ids": [
+        "raw-650e4f27d85387d7",
+        "raw-b71fb7e92c54bb72"
+      ],
+      "source_fingerprint": "sha256:4c3057e69e430983649bdefc2d14ed1b",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:54ad015331b380e7d9a7b9e6a4c41235",
+        "pack": "data/explainer_evidence/raw-650e4f27d85387d7.json"
+      },
+      "pr": 186,
+      "branch": "explainer/raw-650e4f27d85387d7",
+      "head_sha": "7abb9b32ccd77ad97581e6acfc774b9e9c580de9",
+      "pr_state": "open",
+      "pr_draft": true,
+      "labels": [],
+      "pr_created_at": "2026-12-02T03:20:15Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 46801816818,
+        "head_sha": "7abb9b32ccd77ad97581e6acfc774b9e9c580de9",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-02T03:21:53Z",
+        "duration_s": 94
+      },
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
+      "stage_history": {
+        "DRAFTED": "2026-12-02T03:20:15Z",
+        "RESEARCH_REQUIRED": "2026-12-02T03:20:15Z",
+        "SOURCES_VERIFIED": "2026-12-02T03:22:51Z",
+        "EN_READY": "2026-12-02T03:22:51Z",
+        "JA_ZH_READY": "2026-12-02T03:22:51Z",
+        "STAMPED_AND_SYNCED": "2026-12-02T03:22:51Z",
+        "CI_PASSED": "2026-12-02T03:21:53Z"
+      },
+      "sources": {
+        "fetched": 7,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "The companion MIC notice issued with the amendment (functional-requirement details, implementation categories and compliance dates) is identified in the public-comment results document only by subject matter; its notice number was not confirmed from an official source.",
+        "The date on which the public-comment results were published was not stated in the results document as read; only the comment period (17 July-20 August 2026) is confirmed.",
+        "The full text of the companion notice was not read (notices are not in the e-Gov Law API); the functional addition for light motor vehicle tax is described from MIC's public-comment results document, not from the notice text itself."
+      ],
+      "blockers": [],
+      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
+      "updated_at": "2026-12-02T03:22:51Z",
+      "run_id": "46802018464"
+    },
     "national-pension-childcare-exemption-procedure-2026": {
       "dossier_id": "national-pension-childcare-exemption-procedure-2026",
       "kind": "new",
@@ -761,8 +823,8 @@
     },
     "2026-12-02": {
       "new": {
-        "drafted": 0,
-        "ci_passed": 0,
+        "drafted": 1,
+        "ci_passed": 1,
         "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
