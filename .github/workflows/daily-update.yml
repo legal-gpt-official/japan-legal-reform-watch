@@ -322,6 +322,41 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
 
+      - name: Report multilingual coverage after quality gate
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from collections import Counter
+          from datetime import date
+          from pathlib import Path
+          items = json.loads(Path("docs/data/legal_updates.json").read_text(encoding="utf-8"))
+          counts = Counter()
+          oldest = {}
+          fields = ("summary", "business_impact", "recommended_action")
+          for item in items:
+              en = item.get("summary_source") not in (None, "rule_based") and all(item.get(f + "_en") for f in fields)
+              ja = all(item.get(f + "_ja") for f in fields)
+              zh = (item.get("translations") or {}).get("zh-Hans") or {}
+              zh_ok = all(zh.get(f) for f in ("title", *fields))
+              for lang, ok in (("EN", en), ("JA", ja), ("ZH", zh_ok)):
+                  if not ok:
+                      counts[lang] += 1
+                      d = item.get("first_seen_at") or item.get("published_at")
+                      if isinstance(d, str):
+                          try:
+                              d = date.fromisoformat(d[:10]).isoformat()
+                          except ValueError:
+                              continue
+                          oldest[lang] = min(oldest.get(lang, d), d)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
+              print("### Multilingual field coverage (after quality gate)", file=out)
+              print("| Language | Missing | Total | Oldest known missing date |", file=out)
+              print("| --- | ---: | ---: | --- |", file=out)
+              for lang in ("EN", "JA", "ZH"):
+                  print(f"| {lang} | {counts[lang]} | {len(items)} | {oldest.get(lang, '—')} |", file=out)
+          PY
+
       - name: Build yearly public archives
         run: python scripts/build_public_archives.py
 
