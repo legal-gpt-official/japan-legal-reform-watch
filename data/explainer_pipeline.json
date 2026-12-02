@@ -335,9 +335,11 @@
       "pr": 186,
       "branch": "explainer/raw-650e4f27d85387d7",
       "head_sha": "7abb9b32ccd77ad97581e6acfc774b9e9c580de9",
-      "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-02T03:20:15Z",
       "automerge_eligible_files": true,
       "ci": {
@@ -351,8 +353,15 @@
         "completed_at": "2026-12-02T03:21:53Z",
         "duration_s": 94
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-02T03:52:05Z",
+      "introduced": {
+        "pr": 186,
+        "drafted_at": "2026-12-02T03:20:15Z",
+        "ci_passed_at": "2026-12-02T03:21:53Z",
+        "merged_at": "2026-12-02T03:52:05Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-02T03:20:15Z",
         "RESEARCH_REQUIRED": "2026-12-02T03:20:15Z",
@@ -360,7 +369,8 @@
         "EN_READY": "2026-12-02T03:22:51Z",
         "JA_ZH_READY": "2026-12-02T03:22:51Z",
         "STAMPED_AND_SYNCED": "2026-12-02T03:22:51Z",
-        "CI_PASSED": "2026-12-02T03:21:53Z"
+        "CI_PASSED": "2026-12-02T03:21:53Z",
+        "MERGED": "2026-12-02T03:52:05Z"
       },
       "sources": {
         "fetched": 7,
@@ -375,9 +385,9 @@
         "The full text of the companion notice was not read (notices are not in the e-Gov Law API); the functional addition for light motor vehicle tax is described from MIC's public-comment results document, not from the notice text itself."
       ],
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-12-02T03:22:51Z",
-      "run_id": "46802018464"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-02T03:53:03Z",
+      "run_id": "46805708659"
     },
     "national-pension-childcare-exemption-procedure-2026": {
       "dossier_id": "national-pension-childcare-exemption-procedure-2026",
@@ -825,7 +835,7 @@
       "new": {
         "drafted": 1,
         "ci_passed": 1,
-        "merged": 0,
+        "merged": 1,
         "pages_deployed": 0,
         "live_verified": 0
       },
