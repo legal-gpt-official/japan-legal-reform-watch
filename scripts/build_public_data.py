@@ -245,6 +245,12 @@ def is_public_comment(source_type: str) -> bool:
 def is_hard_excluded(title_ja: str) -> bool:
     if any(kw in title_ja for kw in BOOST_STRONG) or any(kw in title_ja for kw in ADDITIONAL_BOOST_STRONG):
         return False  # rescued by a strong legal/regulatory signal
+    # Narrow administrative noise only; strong legal signals above still rescue.
+    if any(kw in title_ja for kw in (
+        "臨時事務補助員", "消費者物価指数", "美術展／デジタル写真展",
+        "マイナチャレンジ", "EXPO 2026に出展", "EXPO 2026にブース出展",
+    )):
+        return True
     return any(kw in title_ja for kw in HARD_EXCLUDE) or any(kw in title_ja for kw in ADDITIONAL_HARD_EXCLUDE)
 
 
@@ -533,7 +539,25 @@ ADDITIONAL_AREA_RULES: list[tuple[str, tuple[str, ...]]] = [
 ]
 
 
+# Specific statutory / regulatory subjects outrank ambiguous words such as
+# 環境 (employment environment), 災害 (workers' compensation) and 表示
+# (financial disclosures). Keep this list narrow and regression-tested.
+PRECISE_AREA_RULES = (
+    ("Labor / Employment", ("労働者災害補償保険", "労働政策審議会", "雇用環境・均等")),
+    ("Finance / AML", ("金融商品取引業者", "金融商品取引法")),
+    ("Energy / Environment", ("電気事業法", "ベースロード市場")),
+    ("Food / Agriculture", ("植物防疫法", "植物防疫")),
+    ("Healthcare / Pharmaceuticals", ("介護保険事業", "介護保険法")),
+    ("Transport / Infrastructure", ("港則法", "無人航空機", "自動車特定整備")),
+    ("Real Estate / Land Use", ("都市再生緊急整備地域",)),
+    ("Data / Privacy / AI", ("電波法", "無線局の免許")),
+)
+
+
 def classify_area(title_ja: str, source_name: str) -> str:
+    for area, keywords in PRECISE_AREA_RULES:
+        if any(kw in title_ja for kw in keywords):
+            return area
     if "NTA" in source_name or "National Tax Agency" in source_name:
         return "Finance / AML"
     if "PMDA" in source_name or "Pharmaceuticals and Medical Devices Agency" in source_name:
@@ -638,6 +662,20 @@ def is_public_comment_title(title_ja: str) -> bool:
 _DRAFT_NAMED_RESULT_RE = re.compile(r"結果[^（(。、「」]{0,30}?[（(]案[）)]")
 
 
+def _is_concrete_enforcement(title_ja: str) -> bool:
+    if any(word in title_ja for word in (
+        "案", "方針", "基準", "手続", "制度", "検討", "実施状況",
+        "件数", "統計", "予定", "取消訴訟", "取消しを求め",
+    )):
+        return False
+    return bool(re.search(
+        r"に対する(?:行政処分|排除措置命令|課徴金納付命令)"
+        r"|に対する[^。]{0,40}(?:法に基づく勧告|法に基づく措置命令)"
+        r"|に対し[^。]{0,40}(?:行政処分を行|排除措置命令を行|勧告を行)",
+        title_ja,
+    ))
+
+
 def classify_stage(title_ja: str, source_type: str) -> str:
     title_lower = title_ja.lower()
     pc_context = is_public_comment(source_type) or is_public_comment_title(title_ja)
@@ -649,6 +687,10 @@ def classify_stage(title_ja: str, source_type: str) -> str:
         return "Public Comment Closed"
     if pc_context:
         return "Public Comment Open"
+    # Only affirmative, case-specific enforcement announcements. A discussion,
+    # procedure, proposal, statistical report or future action is not an action.
+    if _is_concrete_enforcement(title_ja):
+        return "Enforcement Action"
     if any(m in title_ja for m in ("施行されました", "施行しました")):
         return "In Force"
     if any(m in title_ja for m in ("施行期日", "施行日", "施行予定")):
@@ -718,7 +760,7 @@ def classify_impact(title_ja: str, source_type: str) -> str:
             return "Low"
         return "Medium"
 
-    if source_type == "enforcement_html":
+    if source_type == "enforcement_html" or _is_concrete_enforcement(title_ja):
         return "Medium"
 
     level = "Medium" if any(k in title_ja for k in _IMPACT_MEDIUM_KEYWORDS) else "Low"
