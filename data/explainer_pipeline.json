@@ -906,7 +906,7 @@
       "draft_documents": true
     },
     "raw-2f0cae05538055e0": {
-      "status": "partial",
+      "status": "ready",
       "instruments": 2,
       "draft_documents": true
     },
@@ -1002,6 +1002,38 @@
     }
   },
   "live_report_index": {
+    "46851836087:1": {
+      "dossiers": [
+        "fusion-energy-promotion-2026-bill",
+        "local-government-tax-system-standardization-2026",
+        "working-tax-social-insurance-relief-2026-bill"
+      ],
+      "dossier_versions": {
+        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
+        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b",
+        "working-tax-social-insurance-relief-2026-bill": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
+      },
+      "checked_started_at": "2026-12-02T09:31:37.218405+00:00",
+      "source_sha": "4e1cb588a037988c42ccfaca69f9c3e8db117771",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
+    "46851105928:1": {
+      "dossiers": [
+        "fusion-energy-promotion-2026-bill",
+        "local-government-tax-system-standardization-2026",
+        "working-tax-social-insurance-relief-2026-bill"
+      ],
+      "dossier_versions": {
+        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
+        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b",
+        "working-tax-social-insurance-relief-2026-bill": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
+      },
+      "checked_started_at": "2026-12-02T09:27:21.312390+00:00",
+      "source_sha": "4e1cb588a037988c42ccfaca69f9c3e8db117771",
+      "publish_run_id": "46850584737",
+      "pages_run_id": "46850838389"
+    },
     "46620832978:1": {
       "dossiers": [
         "fusion-energy-promotion-2026-bill",
@@ -1240,38 +1272,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "46851836087:1": {
-      "dossiers": [
-        "fusion-energy-promotion-2026-bill",
-        "local-government-tax-system-standardization-2026",
-        "working-tax-social-insurance-relief-2026-bill"
-      ],
-      "dossier_versions": {
-        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
-        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b",
-        "working-tax-social-insurance-relief-2026-bill": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
-      },
-      "checked_started_at": "2026-12-02T09:31:37.218405+00:00",
-      "source_sha": "4e1cb588a037988c42ccfaca69f9c3e8db117771",
-      "publish_run_id": null,
-      "pages_run_id": null
-    },
-    "46851105928:1": {
-      "dossiers": [
-        "fusion-energy-promotion-2026-bill",
-        "local-government-tax-system-standardization-2026",
-        "working-tax-social-insurance-relief-2026-bill"
-      ],
-      "dossier_versions": {
-        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
-        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b",
-        "working-tax-social-insurance-relief-2026-bill": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
-      },
-      "checked_started_at": "2026-12-02T09:27:21.312390+00:00",
-      "source_sha": "4e1cb588a037988c42ccfaca69f9c3e8db117771",
-      "publish_run_id": "46850584737",
-      "pages_run_id": "46850838389"
-    }
+    ]
   }
 }
