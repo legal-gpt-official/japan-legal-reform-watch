@@ -76,6 +76,8 @@ RAW_PATH = REPO_ROOT / "data" / "raw_items.json"
 OUTPUT_PATH = REPO_ROOT / "docs" / "data" / "legal_updates.json"
 BACKUP_PATH = REPO_ROOT / "docs" / "data" / "legal_updates.backup.json"
 
+CLASSIFICATION_CUTOVER_JST = "2026-12-03"
+
 DEFAULT_OUTPUT_LIMIT = 0  # 0 = unlimited; yearly public shards keep browser loads bounded
 JST = ZoneInfo("Asia/Tokyo")  # display Japanese-source dates on the JST calendar
 
@@ -242,9 +244,15 @@ def is_public_comment(source_type: str) -> bool:
     return source_type in {"public_comment_rss", "public_comment_html", "public_comment_results_html"}
 
 
-def is_hard_excluded(title_ja: str) -> bool:
+def is_hard_excluded(title_ja: str, *, precise: bool = True) -> bool:
     if any(kw in title_ja for kw in BOOST_STRONG) or any(kw in title_ja for kw in ADDITIONAL_BOOST_STRONG):
         return False  # rescued by a strong legal/regulatory signal
+    # Narrow administrative noise only; strong legal signals above still rescue.
+    if precise and any(kw in title_ja for kw in (
+        "臨時事務補助員", "消費者物価指数", "美術展／デジタル写真展",
+        "マイナチャレンジ", "EXPO 2026に出展", "EXPO 2026にブース出展",
+    )):
+        return True
     return any(kw in title_ja for kw in HARD_EXCLUDE) or any(kw in title_ja for kw in ADDITIONAL_HARD_EXCLUDE)
 
 
@@ -533,7 +541,25 @@ ADDITIONAL_AREA_RULES: list[tuple[str, tuple[str, ...]]] = [
 ]
 
 
-def classify_area(title_ja: str, source_name: str) -> str:
+# Specific statutory / regulatory subjects outrank ambiguous words such as
+# 環境 (employment environment), 災害 (workers' compensation) and 表示
+# (financial disclosures). Keep this list narrow and regression-tested.
+PRECISE_AREA_RULES = (
+    ("Labor / Employment", ("労働者災害補償保険", "労働政策審議会", "雇用環境・均等")),
+    ("Finance / AML", ("金融商品取引業者", "金融商品取引法")),
+    ("Energy / Environment", ("電気事業法", "ベースロード市場")),
+    ("Food / Agriculture", ("植物防疫法", "植物防疫")),
+    ("Healthcare / Pharmaceuticals", ("介護保険事業", "介護保険法")),
+    ("Transport / Infrastructure", ("港則法", "無人航空機", "自動車特定整備")),
+    ("Real Estate / Land Use", ("都市再生緊急整備地域",)),
+    ("Data / Privacy / AI", ("電波法", "無線局の免許")),
+)
+
+
+def classify_area(title_ja: str, source_name: str, *, precise: bool = True) -> str:
+    for area, keywords in (PRECISE_AREA_RULES if precise else ()):
+        if any(kw in title_ja for kw in keywords):
+            return area
     if "NTA" in source_name or "National Tax Agency" in source_name:
         return "Finance / AML"
     if "PMDA" in source_name or "Pharmaceuticals and Medical Devices Agency" in source_name:
@@ -638,7 +664,21 @@ def is_public_comment_title(title_ja: str) -> bool:
 _DRAFT_NAMED_RESULT_RE = re.compile(r"結果[^（(。、「」]{0,30}?[（(]案[）)]")
 
 
-def classify_stage(title_ja: str, source_type: str) -> str:
+def _is_concrete_enforcement(title_ja: str) -> bool:
+    if any(word in title_ja for word in (
+        "案", "方針", "基準", "手続", "制度", "検討", "実施状況",
+        "件数", "統計", "予定", "取消訴訟", "取消しを求め",
+    )):
+        return False
+    return bool(re.search(
+        r"に対する(?:行政処分|排除措置命令|課徴金納付命令)"
+        r"|に対する[^。]{0,40}(?:法に基づく勧告|法に基づく措置命令)"
+        r"|に対し[^。]{0,40}(?:行政処分を行|排除措置命令を行|勧告を行)",
+        title_ja,
+    ))
+
+
+def classify_stage(title_ja: str, source_type: str, *, precise: bool = True) -> str:
     title_lower = title_ja.lower()
     pc_context = is_public_comment(source_type) or is_public_comment_title(title_ja)
     if contains_any(title_ja, _PC_RESULT_MARKERS_EXPLICIT) or contains_any(title_lower, _PC_RESULT_MARKERS_EN):
@@ -649,6 +689,10 @@ def classify_stage(title_ja: str, source_type: str) -> str:
         return "Public Comment Closed"
     if pc_context:
         return "Public Comment Open"
+    # Only affirmative, case-specific enforcement announcements. A discussion,
+    # procedure, proposal, statistical report or future action is not an action.
+    if precise and _is_concrete_enforcement(title_ja):
+        return "Enforcement Action"
     if any(m in title_ja for m in ("施行されました", "施行しました")):
         return "In Force"
     if any(m in title_ja for m in ("施行期日", "施行日", "施行予定")):
@@ -712,13 +756,13 @@ _BROAD_SCOPE = (
 )
 
 
-def classify_impact(title_ja: str, source_type: str) -> str:
+def classify_impact(title_ja: str, source_type: str, *, precise: bool = True) -> str:
     if is_public_comment(source_type):
         if any(k in title_ja for k in _NARROW_SECTOR) and not any(k in title_ja for k in _BROAD_SCOPE):
             return "Low"
         return "Medium"
 
-    if source_type == "enforcement_html":
+    if source_type == "enforcement_html" or (precise and _is_concrete_enforcement(title_ja)):
         return "Medium"
 
     level = "Medium" if any(k in title_ja for k in _IMPACT_MEDIUM_KEYWORDS) else "Low"
@@ -1490,6 +1534,12 @@ def structured_comment_deadline(raw: dict) -> tuple[str | None, str]:
     return (None, "missing")
 
 
+def uses_precise_classification(raw: dict) -> bool:
+    """Prospective rollout only; missing or invalid first detection is legacy."""
+    value = raw.get("first_seen_at")
+    return bool(valid_first_seen_at(value, current_jst_date()) and value >= CLASSIFICATION_CUTOVER_JST)
+
+
 def build_public_item(
     raw: dict,
     build_date: str,
@@ -1502,14 +1552,15 @@ def build_public_item(
     source_name = raw.get("source_name") or ""
     source_type = raw.get("source_type") or ""
     _, display_date = parse_published(raw.get("published_at", ""))
-    classified_stage = trusted_stage_hint(raw) or classify_stage(title_ja, source_type)
+    precise = uses_precise_classification(raw)
+    classified_stage = trusted_stage_hint(raw) or classify_stage(title_ja, source_type, precise=precise)
     comment_deadline, _ = structured_comment_deadline(raw)
     stage = resolve_public_comment_stage(
         classified_stage,
         comment_deadline,
         now=now or datetime.now(timezone.utc),
     )
-    area = classify_area(title_ja, source_name)
+    area = classify_area(title_ja, source_name, precise=precise)
     title_en = generate_title_en(title_ja, source_name, stage, area)
 
     item = {
@@ -1518,7 +1569,7 @@ def build_public_item(
         "title_ja": title_ja,
         "area": area,
         "stage": stage,
-        "impact_level": classify_impact(title_ja, source_type),
+        "impact_level": classify_impact(title_ja, source_type, precise=precise),
         "summary_en": SUMMARY_EN,
         "business_impact_en": BUSINESS_IMPACT_EN,
         "recommended_action_en": RECOMMENDED_ACTION_EN,
@@ -1719,7 +1770,7 @@ def main(argv: list[str] | None = None) -> int:
         pc = is_public_comment(source_type)
 
         # 1) Hard-exclude obvious noise (public comments are never hard-excluded).
-        if not pc and is_hard_excluded(title_ja):
+        if not pc and is_hard_excluded(title_ja, precise=uses_precise_classification(raw)):
             excluded_items += 1
             continue
 
@@ -1784,6 +1835,7 @@ def main(argv: list[str] | None = None) -> int:
         originally_open = classify_stage(
             raw.get("title_ja") or "",
             raw.get("source_type") or "",
+            precise=uses_precise_classification(raw),
         ) == "Public Comment Open"
         _, deadline_status = structured_comment_deadline(raw)
         if originally_open and item.get("stage") == "Public Comment Closed":
