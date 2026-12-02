@@ -1,0 +1,271 @@
+{
+  "author": "chatgpt",
+  "background": {
+    "paragraphs": [
+      "Japan's municipalities run their core administration on systems that were built separately by each local government, so the same tax procedure could look different in every city. The Act on Standardization of Local Government Information Systems (Act No. 40 of 2021) was enacted to end that fragmentation: it designates 20 core operations, including municipal tax administration, and requires municipalities to use systems that conform to nationally set standardization criteria, with migration targeted at the end of fiscal 2025.",
+      "The criteria have a three-layer structure. Article 6 of the Act requires the competent minister to set the criteria by ministerial ordinance; for tax affairs that is the Minister of Internal Affairs and Communications. The ordinance sets the functional and form requirements for tax systems, while Articles 11 and 18 leave the detailed particulars, implementation categories and compliance dates to a ministerial notice. Article 8 of the Act then requires municipal systems to conform to the criteria, and Article 19 of the ordinance prohibits implementing any function beyond the ordinance and its notices.",
+      "The base criteria ordinance for tax systems (MIC Ordinance No. 51) was promulgated on 31 March 2026 and took effect on 1 April 2026, the day after the fiscal-2025 migration target date. Because tax rules change and municipalities and vendors report problems in practice, the criteria are designed to be updated: the Basic Policy provides that when a legal amendment requires a system change, the government sets or changes the criteria so that municipalities do not each have to respond on their own.",
+      "This amendment is the first update of the tax criteria after they took effect. Its practical core is the printed forms that tax systems must produce: the ordinance adds 17 new standard forms for delinquency management, individual residence tax and fixed asset tax documents, most of them with a compliance date of 1 April 2028. The companion notice issued with the amendment adds a function to create and output payment-schedule information for prior-year light motor vehicle tax (including delinquency charges) for vehicles with no arrears, so that payment information is reflected immediately in the Light Motor Vehicle Tax Payment Confirmation System (軽JNKS) at continued vehicle inspection.",
+      "The amendment was put to public consultation from 17 July to 20 August 2026 and drew nine comments. The most pointed one objected that the ordinance took effect on promulgation, 31 August 2026, with no grace period for system changes, and asked for a delay of three to six months or transitional measures. The Ministry took the point as a reference for future operations but made no change to the draft, so the ordinance took effect immediately while the new forms themselves carry compliance dates up to 1 April 2028."
+    ],
+    "source_ids": [
+      "s1",
+      "s2",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ]
+  },
+  "business_impact": {
+    "checklist": [
+      "Confirm which of the 17 new standard forms your municipal tax system must produce, and the 1 April 2028 compliance date (1 April 2027 for Form 82).",
+      "Check the companion MIC notice for the functional-requirement details, including the light motor vehicle tax payment-schedule function for Kei-JNKS.",
+      "Do not add non-standard functions: Article 19 of the ordinance prohibits implementing anything beyond the ordinance and its notices."
+    ],
+    "paragraphs": [
+      "The amendment imposes no direct duty on private companies. The legal duty to use a conforming system falls on municipalities under Article 8 of the Standardization Act, so the commercially affected parties are the vendors that supply municipal tax systems and the municipalities that buy them. A vendor whose system cannot produce the new standard forms by the compliance dates risks losing conforming status for its municipal customers.",
+      "For vendors, the work is concrete: 17 new standard forms must be added, 16 of them by 1 April 2028, and Form 82's compliance date moves from 1 April 2026 to 1 April 2027. The companion notice's functional addition for prior-year light motor vehicle tax also has to be implemented. Because Article 19 bars any function beyond the ordinance and its notices, vendors cannot keep non-standard features as a differentiator; conformity itself becomes the product requirement.",
+      "The schedule is the main practical tension. The ordinance took effect on the day it was promulgated, which a public comment said left no time for design changes, testing and operational review. The compliance dates for the new forms are the real lead time, and the base ordinance's supplementary provisions allow transitional measures by ministerial notice for systems that the Minister recognises as unable to conform. Vendors and municipalities should confirm early whether their systems qualify for those measures rather than assuming the 2028 dates can slip."
+    ],
+    "source_ids": [
+      "s1",
+      "s2",
+      "s4",
+      "s5"
+    ]
+  },
+  "current_stage": "in_force",
+  "dossier_id": "local-government-tax-system-standardization-2026",
+  "history": {
+    "paragraphs": [
+      "The Standardization Act was promulgated on 19 May 2021 and entered into force on 1 September 2021. It covers 20 core municipal operations, from resident registration to tax administration, and requires the government to set a Basic Policy and the competent ministers to set standardization criteria. The Digital Agency and the Ministry of Internal Affairs and Communications have coordinated the programme through an inter-ministry meeting, which confirmed in December 2025 that migration to standard-compliant systems was targeted at the end of fiscal 2025.",
+      "For tax systems, the Ministry worked through a study group that published the Tax System Standard Specification, reaching version 4.0 in August 2024. The specification states the functional and form requirements that the criteria ordinance later turned into binding standards. The base criteria ordinance (MIC Ordinance No. 51) was promulgated on 31 March 2026 and took effect on 1 April 2026, converting the specification into the standard that municipal tax systems must meet.",
+      "The Ministry published a draft of this amendment and a companion notice for public consultation from 17 July to 20 August 2026, receiving nine comments. The comments raised the absence of a grace period, asked for a published comparison of the changes, and proposed wider data-standardisation measures; the Ministry recorded the points as references for future operations and made no change to the draft. The amendment ordinance was promulgated and took effect on 31 August 2026, the same day the Ministry published version 6.0 of the Tax System Standard Specification, which it corrected for typographical errors on 9 October 2026."
+    ],
+    "source_ids": [
+      "s1",
+      "s2",
+      "s4",
+      "s5",
+      "s6",
+      "s7"
+    ]
+  },
+  "instrument_type": "ministerial_ordinance",
+  "instruments": [
+    {
+      "name_en": "Ordinance Partially Amending the Ministerial Ordinance on Standardization Criteria for Local Government Information Systems (tax affairs)",
+      "name_ja": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第六条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める省令の一部を改正する省令",
+      "number": "令和八年総務省令第百八号"
+    }
+  ],
+  "key_dates": [
+    {
+      "date": "2021-05-19",
+      "instrument_number": "令和三年法律第四十号",
+      "kind": "promulgated",
+      "label": "Standardization Act promulgated (Act No. 40 of 2021)",
+      "source_ids": [
+        "s5"
+      ]
+    },
+    {
+      "date": "2021-09-01",
+      "instrument_number": "令和三年法律第四十号",
+      "kind": "effective",
+      "label": "Standardization Act enters into force",
+      "source_ids": [
+        "s5"
+      ]
+    },
+    {
+      "date": "2026-03-31",
+      "instrument_number": "令和八年総務省令第五十一号",
+      "kind": "promulgated",
+      "label": "Base criteria ordinance (MIC Ordinance No. 51) promulgated",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-04-01",
+      "instrument_number": "令和八年総務省令第五十一号",
+      "kind": "effective",
+      "label": "Base criteria ordinance enters into force",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "date": "2026-07-17",
+      "kind": "comment_opened",
+      "label": "Public consultation on the draft amendment opens",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "date": "2026-08-20",
+      "kind": "comment_deadline",
+      "label": "Public consultation on the draft amendment closes",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "instrument_number": "令和八年総務省令第百八号",
+      "kind": "promulgated",
+      "label": "Amendment ordinance (MIC Ordinance No. 108) promulgated",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "instrument_number": "令和八年総務省令第百八号",
+      "kind": "effective",
+      "label": "Amendment ordinance enters into force",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2027-04-01",
+      "kind": "other",
+      "label": "Form 82's new compliance date (deferred from 1 April 2026)",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2028-04-01",
+      "kind": "other",
+      "label": "Compliance date for 16 of the 17 new standard forms",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  ],
+  "next_steps": {
+    "confirmed": [
+      {
+        "source_ids": [
+          "s2"
+        ],
+        "text": "The amendment ordinance took effect on promulgation on 31 August 2026."
+      },
+      {
+        "source_ids": [
+          "s7"
+        ],
+        "text": "MIC published the Tax System Standard Specification version 6.0 on 31 August 2026."
+      },
+      {
+        "source_ids": [
+          "s7"
+        ],
+        "text": "MIC corrected typographical errors in Specification version 6.0 on 9 October 2026."
+      }
+    ],
+    "expected": [
+      "Municipalities and vendors will update tax systems so the new standard forms are in place by their compliance dates, 1 April 2028 for most new forms and 1 April 2027 for Form 82.",
+      "MIC will update the standardization criteria again when tax rules change, as the Basic Policy provides for criteria changes following legal amendments."
+    ],
+    "uncertainties": [
+      "The companion MIC notice's number and full text were not confirmed; the functional-requirement details it sets, beyond the light motor vehicle tax function described in the consultation results, are not established.",
+      "Whether any municipality will use the transitional measures in the base ordinance's supplementary provisions for systems that cannot yet conform is not established.",
+      "The date the consultation results were published is not established."
+    ]
+  },
+  "official_sources": [
+    {
+      "accessed_at": "2026-12-02",
+      "id": "s1",
+      "kind": "primary",
+      "publisher": "e-Gov Law Search",
+      "title": "Amendment history of the tax-system standardization criteria ordinance (MIC Ordinance No. 51)",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/508M60000008051"
+    },
+    {
+      "accessed_at": "2026-12-02",
+      "id": "s2",
+      "kind": "primary",
+      "publisher": "e-Gov Law Search",
+      "title": "Standardization criteria ordinance as amended by MIC Ordinance No. 108 (full text)",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/508M60000008051_20260831_508M60000008108?response_format=json&law_full_text_format=json"
+    },
+    {
+      "accessed_at": "2026-12-02",
+      "id": "s3",
+      "kind": "primary",
+      "publisher": "e-Gov Law Search",
+      "title": "Standardization criteria ordinance before the amendment (1 April 2026 version, full text)",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/508M60000008051_20260401_000000000000000?response_format=json&law_full_text_format=json"
+    },
+    {
+      "accessed_at": "2026-12-02",
+      "id": "s4",
+      "kind": "primary",
+      "publisher": "Ministry of Internal Affairs and Communications",
+      "title": "Comments on the draft amendment and MIC's responses (9 comments, 17 July-20 August 2026)",
+      "url": "https://www.soumu.go.jp/main_content/001089106.pdf"
+    },
+    {
+      "accessed_at": "2026-12-02",
+      "id": "s5",
+      "kind": "primary",
+      "publisher": "e-Gov Law Search",
+      "title": "Act on Standardization of Local Government Information Systems (Act No. 40 of 2021, full text)",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/503AC0000000040_20210901_000000000000000?response_format=json&law_full_text_format=json"
+    },
+    {
+      "accessed_at": "2026-12-02",
+      "id": "s6",
+      "kind": "primary",
+      "publisher": "Digital Agency",
+      "title": "6th inter-ministry meeting on local government system standardization (24 December 2025)",
+      "url": "https://www.digital.go.jp/councils/local-governments/94205823-8f13-4a9a-b6c8-7c19b27d8eb4"
+    },
+    {
+      "accessed_at": "2026-12-02",
+      "id": "s7",
+      "kind": "primary",
+      "publisher": "Ministry of Internal Affairs and Communications",
+      "title": "Correction of Tax System Standard Specification version 6.0 (9 October 2026)",
+      "url": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000677.html"
+    }
+  ],
+  "quick_take": {
+    "what_changed": "MIC Ordinance No. 108 of 2026 amends the standardization criteria for municipal tax systems: 17 new standard forms are added for delinquency management, residence tax and fixed asset and city planning tax documents, mostly due 1 April 2028, and one form's compliance date is deferred by a year. The ordinance took effect on promulgation, 31 August 2026.",
+    "what_to_do_now": "Vendors should schedule the new forms for the 1 April 2028 compliance date (Form 82 by 1 April 2027) and confirm the companion MIC notice's functional details; municipalities should check their migration plans against the updated criteria.",
+    "who_is_affected": "Municipalities and the vendors that supply their tax systems. The new forms change what municipal tax systems must output; private companies outside that supply chain are not directly affected."
+  },
+  "related_item_ids": [
+    "raw-650e4f27d85387d7",
+    "raw-b71fb7e92c54bb72"
+  ],
+  "review_notes": "Self-reviewed 2026-12-02 against the operations checklist. Old and new ordinance texts compared directly from the e-Gov Law API (17 new forms; 16 with a 1 April 2028 compliance date; Form 82 deferred to 1 April 2027; new Article 16 item 102-2; terminology corrections); the Standardization Act read in full; MIC's public-comment results read in full (9 comments, no change made). Review found and fixed: an unverified claim about the criteria's general effective date, an overstated mandatory reading of the Kei-JNKS function, and the omission of city planning tax from the quick take. The companion MIC notice's number and full text are not confirmed and are recorded as unresolved; the source_fingerprint is the research-packet closure value, which the local stub cannot reproduce.",
+  "review_state": "ai_checked",
+  "schema_version": 1,
+  "source_fingerprint": "sha256:4c3057e69e430983649bdefc2d14ed1b",
+  "status": "published",
+  "title_en": "Municipal tax systems: new standard forms under MIC Ordinance No. 108, due 1 April 2028",
+  "verified_at": "2026-12-02",
+  "watch_pages": [
+    {
+      "label": "MIC tax system standardization (specification and criteria)",
+      "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/zeimu_hyojunka/02zeimu02_04000501.html"
+    },
+    {
+      "label": "e-Gov amendment history of the criteria ordinance",
+      "url": "https://laws.e-gov.go.jp/law/508M60000008051"
+    },
+    {
+      "label": "Digital Agency local government system standardization",
+      "url": "https://www.digital.go.jp/councils/local-governments/94205823-8f13-4a9a-b6c8-7c19b27d8eb4"
+    }
+  ]
+}

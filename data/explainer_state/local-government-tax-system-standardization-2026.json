@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "dossier_id": "local-government-tax-system-standardization-2026",
+  "kind": "new",
+  "queue_id": "instrument:令和八年総務省令第百八号",
+  "seed_item_id": "raw-650e4f27d85387d7",
+  "hold": null,
+  "next_action": "Write the English explainer from the confirmed facts; then Japanese and Simplified-Chinese locales, sync-stamps, preflight, and PR.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/508M60000008051",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-24T11:05:47Z",
+      "sha256": "bb31060e5f5256d2fb46e10fa5b3f8245f228d64531f2dac8421b5cafde4a3c5",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-650e4f27d85387d7"
+    },
+    {
+      "id": "s2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/508M60000008051_20260831_508M60000008108?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-24T21:22:41Z",
+      "sha256": "332596e79f08547a5c812611f7d0d534a0c0b3e0edc39c22fd202094f15173c3",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-650e4f27d85387d7"
+    },
+    {
+      "id": "s3",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/508M60000008051_20260401_000000000000000?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-02T00:53:22Z",
+      "sha256": "85ed780f817fdc4c45668d8961664d1aef0dd92ef3a02957cb7ba659c635a120",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-650e4f27d85387d7"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.soumu.go.jp/main_content/001089106.pdf",
+      "kind": "ministry",
+      "status": "fetched",
+      "fetched_at": "2026-12-02T01:30:00Z",
+      "sha256": "41c598a87946d822408ca8c809c4254d8a7fd9e216ac53a5b61ee17f045cfb92",
+      "error_class": null,
+      "attempts": 1,
+      "excerpt": "MIC, comments on the draft ordinance and notice and MIC's responses (9 comments, 17 July-20 Aug 2026); the amendment package adds a function to create and output payment-schedule information for prior-year light motor vehicle tax for vehicles with no arrears, for immediate reflection in the Light Motor Vehicle Tax Payment Confirmation System at continued vehicle inspection."
+    },
+    {
+      "id": "s5",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/503AC0000000040_20210901_000000000000000?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-02T00:28:00Z",
+      "sha256": "4af86c3fdddf88966e213cbc33a28fdd4c045a2cacd21d1cc5f00833645a9114",
+      "error_class": null,
+      "attempts": 1,
+      "excerpt": "Act on Standardization of Local Government Information Systems (Act No. 40 of 2021): Article 6 (competent ministers set standardization criteria by ministerial ordinance), Article 8 (local government systems must conform to the criteria)."
+    },
+    {
+      "id": "s6",
+      "url": "https://www.digital.go.jp/councils/local-governments/94205823-8f13-4a9a-b6c8-7c19b27d8eb4",
+      "kind": "ministry",
+      "status": "fetched",
+      "fetched_at": "2026-12-02T00:32:00Z",
+      "sha256": "ccc72f7415026828c1c6d9442320eb39f7c9b9078c67df6c6f0c35c40c8dd557",
+      "error_class": null,
+      "attempts": 1,
+      "excerpt": "Digital Agency 6th inter-ministry meeting on local government system standardization (24 Dec 2025): migration to standard-compliant systems targeted at the end of FY2025; standardization criteria (ordinances and notices) to be set within FY2025."
+    },
+    {
+      "id": "s7",
+      "url": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000677.html",
+      "kind": "ministry",
+      "status": "fetched",
+      "fetched_at": "2026-12-02T00:32:00Z",
+      "sha256": "348b728bb8a3d86bc41a506a114739f787af92e4206e973dad12fa0cdb10ac98",
+      "error_class": null,
+      "attempts": 1,
+      "excerpt": "MIC notice (9 Oct 2026): the Tax System Standard Specification version 6.0 was published on 31 August 2026 and later corrected for typographical errors."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "category": "instrument_form",
+      "status": "confirmed",
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-650e4f27d85387d7#instrument_form",
+      "value": "in_force_instrument"
+    },
+    {
+      "id": "f2",
+      "category": "promulgation_date",
+      "status": "confirmed",
+      "statement": "Promulgated 2026-08-31 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-650e4f27d85387d7#promulgation_date"
+    },
+    {
+      "id": "f3",
+      "category": "effective_date",
+      "status": "confirmed",
+      "statement": "Effective 2026-08-31 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-650e4f27d85387d7#effective_date"
+    },
+    {
+      "id": "f4",
+      "category": "partial_effective_date",
+      "status": "not_applicable",
+      "statement": "Single commencement stage.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-650e4f27d85387d7#partial_effective_date"
+    },
+    {
+      "id": "f5",
+      "category": "amended_provisions",
+      "status": "confirmed",
+      "statement": "Provisions changed (e-Gov old/new text): 別表等[様式第七十九号の二], 別表等[様式第九十一号の二], 別表等[様式第八十一号の三], 別表等[様式第八十七号の二], 別表等[様式第八十九号の二], 別表等[様式第八十二号], 別表等[様式第八十五号の二], 別表等[様式第八十六号の二], 別表等[様式第八十四号の三], 別表等[様式第六十七号の二の二], 別表等[様式第六十三号の二の二], 別表等[様式第六十五号の二の二], 別表等[様式第六十六号の二の二], 別表等[様式第六十四号の二の二], 別表等[様式第百三十四号の二], 別表等[様式第百二十一号の二], 別表等[様式第百二十二号の二], 別表等[様式第百十三号の二], 第13条, 第14条, 第16条",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-650e4f27d85387d7#amended_provisions"
+    },
+    {
+      "id": "f6",
+      "category": "old_vs_new",
+      "status": "confirmed",
+      "statement": "Compared with the 1 April 2026 version of the criteria ordinance, the amendment adds 17 standard forms to the appended list: 16 with a compliance date (適合基準日) of 1 April 2028 and one (Form 134-2, Article 16 item 102-2) without a stated compliance date. It also adds Article 16 item 102-2 (certificate of no assets covering land, buildings and depreciable assets), defers Form 82's compliance date from 1 April 2026 to 1 April 2027, and corrects form names (inheritance estate administrator to liquidator; dependent relative to dependent relative etc.; two typographical fixes).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "quote": "様式第八十二号（第十三条第四百七十二号関係）（適合基準日：令和九年四月一日）",
+      "evidence_ref": "raw-650e4f27d85387d7#amended_provisions"
+    },
+    {
+      "id": "f7",
+      "category": "scope",
+      "status": "confirmed",
+      "statement": "The criteria apply to municipal tax systems (税務システム) for delinquency management (Article 13), individual residence tax (Article 14) and fixed asset tax and city planning tax (Article 16). The duty to use a conforming system falls on municipalities under Article 8 of the Standardization Act; system vendors are affected indirectly because their products must produce the standard forms by the compliance dates.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "quote": "地方公共団体情報システムは、標準化基準に適合するものでなければならない。",
+      "evidence_ref": "raw-650e4f27d85387d7#amended_provisions"
+    },
+    {
+      "id": "f8",
+      "category": "obligation_type",
+      "status": "confirmed",
+      "statement": "Obligation: the listed forms must be output in accordance with the appended standard forms (別記様式に従い出力するものとする), and Article 8 of the Standardization Act requires municipal systems to conform to the criteria. The ordinance imposes no direct duty on private companies; vendors' obligation is contractual/commercial (deliver conforming systems by the compliance dates). Article 19 of the ordinance prohibits implementing any function other than those in the ordinance and its notices.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "quote": "（第二号、第三号、第五号、第七号、第十一号から第十三号まで、第十八号、第二十号、第二十二号から第二十四号まで、第二十六号、第三十三号、第五十五号、第五十六号、第八十二号、第八十三号、第八十八号、第百二十五号、第百二十六号、第百三十号、第百三十四号、第百三十五号、第三百六号、第三百十号、第三百十四号、第三百三十四号、第三百三十六号、第四百四十号から第四百四十二号まで、第四百四十四号及び第四百七十二号に掲げる帳票については、別記様式に従い出力するものとする。）",
+      "evidence_ref": "raw-650e4f27d85387d7#amended_provisions",
+      "value": [
+        "obligation",
+        "prohibition"
+      ]
+    },
+    {
+      "id": "f9",
+      "category": "transitional_measures",
+      "status": "not_applicable",
+      "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-650e4f27d85387d7#transitional_measures"
+    },
+    {
+      "id": "f10",
+      "category": "delegation",
+      "status": "confirmed",
+      "statement": "Article 6(1) of the Standardization Act requires the competent minister to set the standardization criteria by ministerial ordinance; this ordinance is that instrument for MIC tax affairs. Articles 11 and 18 of the ordinance further delegate the detailed particulars, implementation categories and compliance dates of the functional and form requirements to notices by the Minister of Internal Affairs and Communications. The functional addition for prior-year light motor vehicle tax payment-schedule information was made in the companion notice issued with this amendment.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "quote": "（機能要件の標準の細目等）第十一条前七条に掲げる機能要件の標準の細目並びに実装区分及び適合基準日については総務大臣が告示で定める。",
+      "evidence_ref": "raw-650e4f27d85387d7#amended_provisions"
+    },
+    {
+      "id": "f11",
+      "category": "policy_background",
+      "status": "inference",
+      "statement": "The amendment is a routine update of the tax-system standardization criteria, made as municipalities migrate to standard-compliant systems (target: end of FY2025) and as tax rules and local-government and vendor feedback require adjustments. MIC published Tax System Standard Specification version 6.0 on the same day (31 August 2026). The light motor vehicle tax function responds to the practical need for payment information to be reflected immediately in the payment confirmation system (軽JNKS) at continued vehicle inspection.",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "id": "f12",
+      "category": "business_impact",
+      "status": "inference",
+      "statement": "Municipalities and their system vendors must plan changes so the new standard forms are in place by 1 April 2028 (Form 82 by 1 April 2027). The ordinance itself took effect on promulgation with no grace period, which one public comment criticised, but the new forms' compliance dates give lead time. Article 19 bars non-standard functions, limiting customisation. Companies outside the municipal-system supply chain are not directly affected.",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s6"
+      ]
+    }
+  ],
+  "unresolved": [
+    "The companion MIC notice issued with the amendment (functional-requirement details, implementation categories and compliance dates) is identified in the public-comment results document only by subject matter; its notice number was not confirmed from an official source.",
+    "The date on which the public-comment results were published was not stated in the results document as read; only the comment period (17 July-20 August 2026) is confirmed.",
+    "The full text of the companion notice was not read (notices are not in the e-Gov Law API); the functional addition for light motor vehicle tax is described from MIC's public-comment results document, not from the notice text itself."
+  ]
+}
