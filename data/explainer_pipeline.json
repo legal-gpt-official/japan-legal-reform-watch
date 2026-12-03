@@ -107,18 +107,24 @@
         "run_id": 47013609956,
         "completed_at": "2026-12-03T01:43:33Z"
       },
-      "stage": "PAGES_DEPLOYED",
-      "last_success_stage": "PAGES_DEPLOYED",
+      "live": {
+        "run_id": 47013928242,
+        "completed_at": "2026-12-03T01:43:56Z",
+        "version": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719"
+      },
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-03T01:39:31Z",
         "CI_PASSED": "2026-12-03T01:40:56Z",
         "MERGED": "2026-12-03T01:41:08Z",
-        "PAGES_DEPLOYED": "2026-12-03T01:43:33Z"
+        "PAGES_DEPLOYED": "2026-12-03T01:43:33Z",
+        "LIVE_VERIFIED": "2026-12-03T01:43:56Z"
       },
       "blockers": [],
-      "next_action": "LIVE verification pending: the pipeline re-dispatches it if it has not succeeded within 15 minutes.",
-      "updated_at": "2026-12-03T01:43:48Z",
-      "run_id": "47013803867"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-03T01:54:45Z",
+      "run_id": "47015301473"
     },
     "fusion-energy-promotion-2026-bill": {
       "dossier_id": "fusion-energy-promotion-2026-bill",
@@ -580,31 +586,33 @@
       },
       "pr": 189,
       "branch": "explainer/raw-2f0cae05538055e0",
-      "head_sha": "ecea1643319d68cfe7a069c873942c2ca424df68",
+      "head_sha": "9455c93110652e7eccb19225697718d9e40184fe",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
       "pr_created_at": "2026-12-03T01:40:58Z",
-      "automerge_eligible_files": false,
+      "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 1,
-        "run_id": 47013589977,
-        "head_sha": "ecea1643319d68cfe7a069c873942c2ca424df68",
+        "run_id": 47015136512,
+        "head_sha": "9455c93110652e7eccb19225697718d9e40184fe",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Run offline regression tests"
-        ],
-        "completed_at": "2026-12-03T01:42:32Z",
-        "duration_s": 90
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-03T01:53:45Z",
+        "duration_s": 72
       },
-      "stage": "SOURCES_VERIFIED",
-      "last_success_stage": "SOURCES_VERIFIED",
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
       "stage_history": {
         "DRAFTED": "2026-12-03T01:40:58Z",
         "RESEARCH_REQUIRED": "2026-12-03T01:40:58Z",
-        "SOURCES_VERIFIED": "2026-12-03T01:42:01Z"
+        "SOURCES_VERIFIED": "2026-12-03T01:42:01Z",
+        "EN_READY": "2026-12-03T01:54:45Z",
+        "JA_ZH_READY": "2026-12-03T01:54:45Z",
+        "STAMPED_AND_SYNCED": "2026-12-03T01:54:45Z",
+        "CI_PASSED": "2026-12-03T01:53:45Z"
       },
       "sources": {
         "fetched": 11,
@@ -618,12 +626,10 @@
         "The earlier amendment ordinance named inside Ordinance No. 81's title was not independently identified from an official source; the explainer describes No. 81's operative effects (Art. 19 rewrite; deletion of the 2011 transitional provision) without asserting that identity.",
         "'Unavoidable circumstances' for the bank-transfer exception are not enumerated in the ordinance. SMEA says enumeration is difficult and envisages urgent cases where transfer is difficult; approval criteria and method are to be published by SMRJ."
       ],
-      "blockers": [
-        "write the English explainer data/explainers/sme-mutual-aid-cash-payment-abolition-2026.json"
-      ],
-      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check sme-mutual-aid-cash-payment-abolition-2026. First: write the English explainer data/explainers/sme-mutual-aid-cash-payment-abolition-2026.json",
-      "updated_at": "2026-12-03T01:42:52Z",
-      "run_id": "47013612913"
+      "blockers": [],
+      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
+      "updated_at": "2026-12-03T01:54:45Z",
+      "run_id": "47015301473"
     },
     "tax-special-measures-research-designation-notice-2026": {
       "dossier_id": "tax-special-measures-research-designation-notice-2026",
@@ -952,7 +958,7 @@
     "2026-12-03": {
       "new": {
         "drafted": 1,
-        "ci_passed": 0,
+        "ci_passed": 1,
         "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
@@ -1382,6 +1388,22 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ]
+    ],
+    "47013928242:1": {
+      "dossiers": [
+        "building-pfas-drinking-water-tests-2026-draft",
+        "fusion-energy-promotion-2026-bill",
+        "local-government-tax-system-standardization-2026"
+      ],
+      "dossier_versions": {
+        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
+        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
+        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b"
+      },
+      "checked_started_at": "2026-12-03T01:43:52.414376+00:00",
+      "source_sha": "af2f58761d948868051826c158de19dd51e90316",
+      "publish_run_id": "47013609956",
+      "pages_run_id": "47013824290"
+    }
   }
 }
