@@ -644,6 +644,9 @@
       ],
       "blockers": [],
       "next_action": "LIVE verification pending: the pipeline re-dispatches it if it has not succeeded within 15 minutes.",
+      "dispatches": {
+        "live": 1
+      },
       "updated_at": "2026-12-03T05:42:44Z",
       "run_id": "47044458597"
     },
