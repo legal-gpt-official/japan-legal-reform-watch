@@ -103,17 +103,22 @@
         "duration_s": 82
       },
       "merged_at": "2026-12-03T01:41:08Z",
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "publish": {
+        "run_id": 47013609956,
+        "completed_at": "2026-12-03T01:43:33Z"
+      },
+      "stage": "PAGES_DEPLOYED",
+      "last_success_stage": "PAGES_DEPLOYED",
       "stage_history": {
         "DRAFTED": "2026-12-03T01:39:31Z",
         "CI_PASSED": "2026-12-03T01:40:56Z",
-        "MERGED": "2026-12-03T01:41:08Z"
+        "MERGED": "2026-12-03T01:41:08Z",
+        "PAGES_DEPLOYED": "2026-12-03T01:43:33Z"
       },
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-03T01:42:01Z",
-      "run_id": "47013586443"
+      "next_action": "LIVE verification pending: the pipeline re-dispatches it if it has not succeeded within 15 minutes.",
+      "updated_at": "2026-12-03T01:43:48Z",
+      "run_id": "47013803867"
     },
     "fusion-energy-promotion-2026-bill": {
       "dossier_id": "fusion-energy-promotion-2026-bill",
