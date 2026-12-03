@@ -71,6 +71,50 @@
       "updated_at": "2026-11-20T03:59:49Z",
       "run_id": "44671279107"
     },
+    "building-pfas-drinking-water-tests-2026-draft": {
+      "dossier_id": "building-pfas-drinking-water-tests-2026-draft",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-2632b152e1b19b63",
+      "related_item_ids": [
+        "raw-2632b152e1b19b63",
+        "raw-67f5bf1141f1d9b5"
+      ],
+      "source_fingerprint": "sha256:a767d7f0e1e98de8def6364f955b9ee7",
+      "pr": 188,
+      "branch": "update/building-pfas-drinking-water-tests-2026-draft",
+      "head_sha": "ad9a8d932cfb918d783ff7649a933e9a3c98af11",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-03T01:39:31Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 47013386761,
+        "head_sha": "ad9a8d932cfb918d783ff7649a933e9a3c98af11",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-03T01:40:56Z",
+        "duration_s": 82
+      },
+      "merged_at": "2026-12-03T01:41:08Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-03T01:39:31Z",
+        "CI_PASSED": "2026-12-03T01:40:56Z",
+        "MERGED": "2026-12-03T01:41:08Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-03T01:42:01Z",
+      "run_id": "47013586443"
+    },
     "fusion-energy-promotion-2026-bill": {
       "dossier_id": "fusion-energy-promotion-2026-bill",
       "kind": "new",
@@ -473,7 +517,7 @@
       "pr_created_at": "2026-11-17T01:56:53Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 3,
+        "failed_runs": 1,
         "run_id": 44520342120,
         "head_sha": "ed74a4757a18f92535ccb72ac6d9a8224cb19262",
         "status": "completed",
@@ -512,8 +556,67 @@
         "case file: hold.unblock_condition must be one of official_records_change, date, manual"
       ],
       "next_action": "ON HOLD (BLOCKED): Promulgated Forms 2–5 have not been independently checked against the full official final forms. Article 15/18 and supplementary clauses are supported by e-Gov, but public-comment summaries alone do not establish every final form field. Substantive EN/JA/zh-Hans review is incomplete. Skip until released; work on another candidate.",
-      "updated_at": "2026-12-02T02:27:52Z",
-      "run_id": "46795108512"
+      "updated_at": "2026-12-03T01:42:01Z",
+      "run_id": "47013586443"
+    },
+    "sme-mutual-aid-cash-payment-abolition-2026": {
+      "dossier_id": "sme-mutual-aid-cash-payment-abolition-2026",
+      "kind": "new",
+      "queue_id": "draft:raw-2f0cae05538055e0",
+      "seed_item_id": "raw-2f0cae05538055e0",
+      "related_item_ids": [
+        "raw-2f0cae05538055e0"
+      ],
+      "source_fingerprint": "sha256:3a9506bf1365d42c65ac293499a8e246",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:2f4c9651069519aaad8e6f007035ff6c",
+        "pack": "data/explainer_evidence/raw-2f0cae05538055e0.json"
+      },
+      "pr": 189,
+      "branch": "explainer/raw-2f0cae05538055e0",
+      "head_sha": "ecea1643319d68cfe7a069c873942c2ca424df68",
+      "pr_state": "open",
+      "pr_draft": true,
+      "labels": [],
+      "pr_created_at": "2026-12-03T01:40:58Z",
+      "automerge_eligible_files": false,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 47013589977,
+        "head_sha": "ecea1643319d68cfe7a069c873942c2ca424df68",
+        "status": "in_progress",
+        "conclusion": null,
+        "tests_ok": false,
+        "failed_steps": [],
+        "completed_at": null,
+        "duration_s": null
+      },
+      "stage": "SOURCES_VERIFIED",
+      "last_success_stage": "SOURCES_VERIFIED",
+      "stage_history": {
+        "DRAFTED": "2026-12-03T01:40:58Z",
+        "RESEARCH_REQUIRED": "2026-12-03T01:40:58Z",
+        "SOURCES_VERIFIED": "2026-12-03T01:42:01Z"
+      },
+      "sources": {
+        "fetched": 11,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "The e-Gov results-view page for case 640230000 states 0 submissions and 'will not establish the order', contradicting the linked official results PDF (8 submissions; 'amendment as drafted', dated 13 Oct 2026) and the promulgation record (METI Ordinance No. 81, 17 Nov 2026). Treated as a metadata inconsistency on the results-view page; the explainer relies on the PDF and the e-Gov promulgation record.",
+        "The earlier amendment ordinance named inside Ordinance No. 81's title was not independently identified from an official source; the explainer describes No. 81's operative effects (Art. 19 rewrite; deletion of the 2011 transitional provision) without asserting that identity.",
+        "'Unavoidable circumstances' for the bank-transfer exception are not enumerated in the ordinance. SMEA says enumeration is difficult and envisages urgent cases where transfer is difficult; approval criteria and method are to be published by SMRJ."
+      ],
+      "blockers": [
+        "write the English explainer data/explainers/sme-mutual-aid-cash-payment-abolition-2026.json"
+      ],
+      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check sme-mutual-aid-cash-payment-abolition-2026. First: write the English explainer data/explainers/sme-mutual-aid-cash-payment-abolition-2026.json",
+      "updated_at": "2026-12-03T01:42:01Z",
+      "run_id": "47013586443"
     },
     "tax-special-measures-research-designation-notice-2026": {
       "dossier_id": "tax-special-measures-research-designation-notice-2026",
@@ -841,13 +944,13 @@
     },
     "2026-12-03": {
       "new": {
-        "drafted": 0,
+        "drafted": 1,
         "ci_passed": 0,
         "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
       },
-      "updates_merged": 0
+      "updates_merged": 1
     }
   },
   "research_notes": {
