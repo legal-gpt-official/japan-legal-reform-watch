@@ -584,40 +584,34 @@
         "digest": "sha256:2f4c9651069519aaad8e6f007035ff6c",
         "pack": "data/explainer_evidence/raw-2f0cae05538055e0.json"
       },
-      "pr": 189,
-      "branch": "explainer/raw-2f0cae05538055e0",
-      "head_sha": "9455c93110652e7eccb19225697718d9e40184fe",
-      "pr_state": "merged",
+      "pr": 193,
+      "branch": "fix/sme-explainer-editorial-spaces-20261203",
+      "head_sha": "43427462ae8eb44e8c793cdd476ffb8b93eda72b",
+      "pr_state": "open",
       "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-03T01:40:58Z",
+      "labels": [],
+      "pr_created_at": "2026-12-03T05:54:08Z",
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 0,
-        "run_id": 47015136512,
-        "head_sha": "9455c93110652e7eccb19225697718d9e40184fe",
+        "run_id": 47045979212,
+        "head_sha": "43427462ae8eb44e8c793cdd476ffb8b93eda72b",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-12-03T01:53:45Z",
-        "duration_s": 72
-      },
-      "merged_at": "2026-12-03T05:31:40Z",
-      "publish": {
-        "run_id": 47043235877,
-        "completed_at": "2026-12-03T05:33:43Z"
+        "completed_at": "2026-12-03T05:56:00Z",
+        "duration_s": 108
       },
       "introduced": {
         "pr": 189,
         "drafted_at": "2026-12-03T01:40:58Z",
         "ci_passed_at": "2026-12-03T01:53:45Z",
         "merged_at": "2026-12-03T05:31:40Z",
-        "pages_at": "2026-12-03T05:33:43Z"
+        "pages_at": "2026-12-03T05:33:43Z",
+        "live_at": "2026-12-03T05:54:34Z"
       },
-      "stage": "PAGES_DEPLOYED",
+      "stage": "CI_PASSED",
       "last_success_stage": "PAGES_DEPLOYED",
       "stage_history": {
         "DRAFTED": "2026-12-03T01:40:58Z",
@@ -643,12 +637,12 @@
         "'Unavoidable circumstances' for the bank-transfer exception are not enumerated in the ordinance. SMEA says enumeration is difficult and envisages urgent cases where transfer is difficult; approval criteria and method are to be published by SMRJ."
       ],
       "blockers": [],
-      "next_action": "LIVE verification pending: the pipeline re-dispatches it if it has not succeeded within 15 minutes.",
+      "next_action": "Add legal-content-verified only after the substantive legal review is complete.",
       "dispatches": {
         "live": 1
       },
-      "updated_at": "2026-12-03T05:42:44Z",
-      "run_id": "47044458597"
+      "updated_at": "2026-12-03T05:56:55Z",
+      "run_id": "47046213201"
     },
     "tax-special-measures-research-designation-notice-2026": {
       "dossier_id": "tax-special-measures-research-designation-notice-2026",
@@ -980,7 +974,7 @@
         "ci_passed": 1,
         "merged": 1,
         "pages_deployed": 1,
-        "live_verified": 0
+        "live_verified": 1
       },
       "updates_merged": 1
     }
@@ -1423,6 +1417,18 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ]
+    ],
+    "47045965795:1": {
+      "dossiers": [
+        "sme-mutual-aid-cash-payment-abolition-2026"
+      ],
+      "dossier_versions": {
+        "sme-mutual-aid-cash-payment-abolition-2026": "6d18420a065bfa12019ded83c118a15a2682ad86ec81d1ad27fb6eb76a7f1afa"
+      },
+      "checked_started_at": "2026-12-03T05:54:28.660280+00:00",
+      "source_sha": "d12f3c894248a9e4814e599448bd8aaf21eb8466",
+      "publish_run_id": null,
+      "pages_run_id": null
+    }
   }
 }
