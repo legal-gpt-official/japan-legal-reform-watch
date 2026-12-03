@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "total_items": 6124,
+  "total_items": 6147,
   "latest_period": "2026",
   "periods": [
     {
       "value": "2026",
       "label": "2026",
       "file": "./data/archive/2026.json",
-      "count": 5164
+      "count": 5184
     },
     {
       "value": "2025",
@@ -97,12 +97,12 @@
       "value": "undated",
       "label": "Undated",
       "file": "./data/archive/undated.json",
-      "count": 222
+      "count": 225
     }
   ],
   "preview": {
     "period": "2026",
     "file": "./data/archive/preview.json",
-    "count": 118
+    "count": 113
   }
 }
