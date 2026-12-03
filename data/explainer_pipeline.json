@@ -587,7 +587,7 @@
       "pr": 193,
       "branch": "fix/sme-explainer-editorial-spaces-20261203",
       "head_sha": "43427462ae8eb44e8c793cdd476ffb8b93eda72b",
-      "pr_state": "open",
+      "pr_state": "merged",
       "pr_draft": false,
       "labels": [],
       "pr_created_at": "2026-12-03T05:54:08Z",
@@ -603,6 +603,16 @@
         "completed_at": "2026-12-03T05:56:00Z",
         "duration_s": 108
       },
+      "merged_at": "2026-12-03T06:12:35Z",
+      "publish": {
+        "run_id": 47048295149,
+        "completed_at": "2026-12-03T06:15:15Z"
+      },
+      "live": {
+        "run_id": 47048619746,
+        "completed_at": "2026-12-03T06:15:43Z",
+        "version": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
+      },
       "introduced": {
         "pr": 189,
         "drafted_at": "2026-12-03T01:40:58Z",
@@ -611,8 +621,8 @@
         "pages_at": "2026-12-03T05:33:43Z",
         "live_at": "2026-12-03T05:54:34Z"
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "PAGES_DEPLOYED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-03T01:40:58Z",
         "RESEARCH_REQUIRED": "2026-12-03T01:40:58Z",
@@ -622,7 +632,8 @@
         "STAMPED_AND_SYNCED": "2026-12-03T01:54:45Z",
         "CI_PASSED": "2026-12-03T01:53:45Z",
         "MERGED": "2026-12-03T05:31:40Z",
-        "PAGES_DEPLOYED": "2026-12-03T05:33:43Z"
+        "PAGES_DEPLOYED": "2026-12-03T05:33:43Z",
+        "LIVE_VERIFIED": "2026-12-03T06:15:43Z"
       },
       "sources": {
         "fetched": 11,
@@ -637,12 +648,12 @@
         "'Unavoidable circumstances' for the bank-transfer exception are not enumerated in the ordinance. SMEA says enumeration is difficult and envisages urgent cases where transfer is difficult; approval criteria and method are to be published by SMRJ."
       ],
       "blockers": [],
-      "next_action": "Add legal-content-verified only after the substantive legal review is complete.",
+      "next_action": "Done (LIVE_VERIFIED).",
       "dispatches": {
         "live": 1
       },
-      "updated_at": "2026-12-03T05:56:55Z",
-      "run_id": "47046213201"
+      "updated_at": "2026-12-03T06:16:15Z",
+      "run_id": "47048632139"
     },
     "tax-special-measures-research-designation-notice-2026": {
       "dossier_id": "tax-special-measures-research-designation-notice-2026",
@@ -976,7 +987,7 @@
         "pages_deployed": 1,
         "live_verified": 1
       },
-      "updates_merged": 1
+      "updates_merged": 2
     }
   },
   "research_notes": {
@@ -1131,6 +1142,18 @@
     }
   },
   "live_report_index": {
+    "47045965795:1": {
+      "dossiers": [
+        "sme-mutual-aid-cash-payment-abolition-2026"
+      ],
+      "dossier_versions": {
+        "sme-mutual-aid-cash-payment-abolition-2026": "6d18420a065bfa12019ded83c118a15a2682ad86ec81d1ad27fb6eb76a7f1afa"
+      },
+      "checked_started_at": "2026-12-03T05:54:28.660280+00:00",
+      "source_sha": "d12f3c894248a9e4814e599448bd8aaf21eb8466",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
     "47013928242:1": {
       "dossiers": [
         "building-pfas-drinking-water-tests-2026-draft",
@@ -1418,17 +1441,23 @@
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
     ],
-    "47045965795:1": {
+    "47048619746:1": {
       "dossiers": [
+        "building-pfas-drinking-water-tests-2026-draft",
+        "fusion-energy-promotion-2026-bill",
+        "local-government-tax-system-standardization-2026",
         "sme-mutual-aid-cash-payment-abolition-2026"
       ],
       "dossier_versions": {
-        "sme-mutual-aid-cash-payment-abolition-2026": "6d18420a065bfa12019ded83c118a15a2682ad86ec81d1ad27fb6eb76a7f1afa"
+        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
+        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
+        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b",
+        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
       },
-      "checked_started_at": "2026-12-03T05:54:28.660280+00:00",
-      "source_sha": "d12f3c894248a9e4814e599448bd8aaf21eb8466",
-      "publish_run_id": null,
-      "pages_run_id": null
+      "checked_started_at": "2026-12-03T06:15:39.142742+00:00",
+      "source_sha": "9623eeaeb88a3253e51acae7a452f5a5ae472f08",
+      "publish_run_id": "47048295149",
+      "pages_run_id": "47048483606"
     }
   }
 }
