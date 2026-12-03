@@ -624,6 +624,18 @@
         "CI_PASSED": "2026-12-03T01:53:45Z",
         "MERGED": "2026-12-03T05:31:40Z"
       },
+      "sources": {
+        "fetched": 11,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "The e-Gov results-view page for case 640230000 states 0 submissions and 'will not establish the order', contradicting the linked official results PDF (8 submissions; 'amendment as drafted', dated 13 Oct 2026) and the promulgation record (METI Ordinance No. 81, 17 Nov 2026). Treated as a metadata inconsistency on the results-view page; the explainer relies on the PDF and the e-Gov promulgation record.",
+        "The earlier amendment ordinance named inside Ordinance No. 81's title was not independently identified from an official source; the explainer describes No. 81's operative effects (Art. 19 rewrite; deletion of the 2011 transitional provision) without asserting that identity.",
+        "'Unavoidable circumstances' for the bank-transfer exception are not enumerated in the ordinance. SMEA says enumeration is difficult and envisages urgent cases where transfer is difficult; approval criteria and method are to be published by SMRJ."
+      ],
       "blockers": [],
       "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
       "updated_at": "2026-12-03T05:32:33Z",
