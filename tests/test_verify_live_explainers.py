@@ -75,8 +75,25 @@ class LiveExplainerTests(unittest.TestCase):
                 phrases = live.content_fragments(en, None if lang == "en" else tr["ja" if lang == "ja" else "zh-Hans"])
                 path.write_text("<html>" + " ".join(phrases) + "</html>", encoding="utf-8")
             with mock.patch.object(live, "LOCALE_DIR", locales), mock.patch.object(live, "DOCS_DIR", docs):
+                # The renderer collapses whitespace in JSON before escaping.
+                # Keep generated HTML fixed and alter only canonical whitespace.
+                en["title_en"] = "  English law  & rule "
+                en["quick_take"]["what_changed"] = "Change\t in legal scope."
+                en["background"]["paragraphs"][0] = "Evidence-based policy  background & limits.\n"
+                en["business_impact"]["paragraphs"][0] = "Contracts may\u00a0change."
+                tr["ja"]["history"][0] = " 審議会の検討 "
+                (locales / f"{dossier}.json").write_text(
+                    json.dumps({"translations": tr}, ensure_ascii=False), encoding="utf-8"
+                )
                 targets, errors = live.page_checks([en])
                 self.assertEqual((len(targets), errors), (3, []))
+                # A real English word change is still rejected, even when whitespace differs.
+                en["background"]["paragraphs"][0] = "Evidence-based policy  background & exceptions."
+                bad_targets, bad_errors = live.page_checks([en])
+                self.assertEqual(len(bad_targets), 2)
+                self.assertEqual(len(bad_errors), 1)
+                self.assertIn("stale", bad_errors[0])
+                en["background"]["paragraphs"][0] = "Evidence-based policy  background & limits.\n"
                 self.assertGreater(len(targets[0][1]), 10)
                 # A stale history paragraph must fail despite unchanged title and quick take.
                 ja_path = docs / item_id / "ja" / "index.html"
