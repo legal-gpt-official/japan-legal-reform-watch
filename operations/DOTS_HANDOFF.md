@@ -1,0 +1,47 @@
+# Dots 移管手順 — Japan Legal Reform Watch
+
+初版: 2026-12-03 JST。現段階は SHADOW（読取専用）準備。これは移管指示書であり、実行権限を付与する設定ではない。
+
+## 1. 目的・既存基盤
+
+中学受験教材AI自律運営システムと同じく、Dot は運営司令塔、既存の GitHub Actions と既存スクリプトは worker とする。新しい作問・要約・翻訳・公開エンジン、別の運用台帳、重複スケジューラーは作らない。
+
+- 対象: `legal-gpt-official/japan-legal-reform-watch` / `https://updates.legal-gpt.com/`
+- 現行の日次収集・要約・翻訳・公開: `.github/workflows/daily-update.yml`。現行 cron と費用制限を維持する。
+- 解説運用の正本: `operations/EXPLAINER_OPERATIONS.md`。執筆手順: `operations/CHATGPT_EXPLAINER_TASK_PROMPT_JA.md`。
+- 再開点: `data/explainer_pipeline.json`（生成済み台帳）、`data/explainer_queue.json`、案件別の `data/explainer_state/`、`data/explainer_evidence/`。生成台帳を手修正しない。
+- 解説の既存 worker: `explainer-evidence.yml`、`pr-checks.yml`、`explainer-safe-automerge.yml`、`publish-explainer-pages.yml`、`verify-live-explainers.yml`、`explainer-pipeline.yml`。
+- メール配信・週次 WordPress・アクセス報告は既存処理を利用し、移管中は設定・販売条件・Stripe・顧客データを変更しない。
+
+## 2. 第1段階: Dot の SHADOW 読取試験
+
+既存の運営者と worker は停止しない。Dot は同じ対象を観測するだけとする。
+
+1. 最新 main の SHA、日次更新 run ID と実際の終了状態、公開 manifest の件数、Pages のデプロイと公開表示を照合する。
+2. source health state と日次ログから JFTC 等の取得障害、API エラー、言語別バックログ、実測推定費用、品質審査、既存要約の維持件数を読む。独立した source gate の失敗と本体更新の成功を区別する。
+3. 解説台帳から resume → investigate → repair → new → update の順で次の候補を選び、証拠不足や HOLD を尊重する。最新 head の CI、審査ラベル、三言語同期、公開証跡を確認し、既存執筆者と二重処理しない。台帳の目標値と実際の所有者指示が相違する場合は記録し、自ら件数・スケジュールを変更しない。
+4. 障害時は最小の復旧案と対象 worker、対象コミット、現在状態、復旧後の確認方法を提示する。SHADOW では worker dispatch、書込、PR/label/merge、公開、メール送信、課金変更を実行しない。
+5. 報告は観測日時 JST、main SHA、run ID、対象 dossier ID、確認済み／未確認、推奨操作、承認が必要な事項を含める。既存記録で確定できない事実を補わない。認証情報や顧客情報は表示しない。
+
+## 3. 第2段階: 教材側と共通の接続方式を検証
+
+教材プロジェクトで検討している専用 Codex Cloud 環境と限定受付を参考にする。ただし教材側でも Dot 固有認証・都度承認なしの worker 起動は未実証であり、こちらで実証済みとみなさない。
+
+- 同じ設計を再利用しつつ、認証主体・対象リポジトリ・権限・実行記録を教材と分離する。所有者の個人認証や教材の秘密を流用しない。
+- まず Dot 自身から専用環境へ接続できるか、秘密を表示せず保持できるか、対象リポジトリの認証主体を識別できるか、承認不要の実行が可能かを確認する。
+- 専用短命認証と限定受付が利用可能な場合のみ、操作の許可リスト、対象リポジトリ、現在 head SHA、要求期限、運転世代、再送・排他を検証する。既存 Actions を実行するだけの最小構成とする。GitHub App の作成・秘密発行・権限付与・有料環境起動は別途所有者承認。
+- 読取のみの CHECK と、書込を伴うチェック・再起動・公開は区別する。実環境での試験は非公開・非課金・無送信の隔離手順から行う。実証できない権限は無効のままにする。
+
+## 4. 第3段階: 正式切替の条件
+
+専用認証と無人実行、旧運営者との排他、再送・二重公開／配信防止、CI と公開証跡、切戻しを実環境で確認した後、所有者承認で運営司令塔の役割を移管する。SHADOW → ACTIVE の切替は全体で一度に管理し、並行する運営者の書込は許可しない。定期の決定論的 worker は維持する。障害時は旧運営方式に戻せることを確認する。
+
+既存の一次資料・法的ステータス・日付・三言語整合性・人間審査の区別、検証済みラベル、最新 head CI と公開証跡のゲートを緩和しない。Dot は human_reviewed を設定しない。未確認の案件は HOLD。過去の成果物の一括再生成、API 予算増額、不要な Actions 再実行を禁止する。販売・税・配信設定の変更は移管対象外とし、別途承認と検証を要する。
+
+## 5. 初回観測の基準（2026-12-03）
+
+- 日次 run 46926953972: 本体 update は成功、独立 source gate は JFTC HTTP 403 で失敗。英語150件、日本語100件、中国語181件の処理成功、英日中の推定費用合計 1.001117 USD。既存要約5959件維持、脱落0。
+- 公開 manifest: 6124件。台帳では12月3日新規1件が merged、pages_deployed/live_verified は0。これは観測時点の台帳値であり、後続の実際の公開証跡を読み直す。
+- PR #190 は代替取得経路を main にマージ済み。本番の取得成功は未確認。
+- `pull_request_target` の自動マージ起動失敗4件、`workflow_run` 経路は成功あり。根本原因は未確定。監視を緩和しない。
+- 旧執筆者の実際の有効状態、Dot 専用環境、無人認証、課金・販売・配信の実動作は未確認。SHADOW で確認するまでは権限切替しない。
