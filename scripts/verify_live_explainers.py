@@ -21,6 +21,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from alert_common import clean_text
+
 ROOT = Path(__file__).resolve().parent.parent
 EN_DIR = ROOT / "data" / "explainers"
 LOCALE_DIR = ROOT / "data" / "explainer_locales"
@@ -49,31 +51,31 @@ def recent_dossiers(days: int, requested: set[str] | None = None) -> list[dict]:
 
 
 def content_fragments(en: dict, tr: dict | None) -> tuple[str, ...]:
-    """Return each canonical substantive statement to match in generated and live HTML."""
+    """Return canonical statements with the renderer's exact text normalization."""
     is_en = tr is None
     data = en if is_en else tr
     title = data.get("title_en" if is_en else "title")
-    if not isinstance(title, str) or not title:
+    if not clean_text(title):
         raise ValueError("Missing localized title")
     verified = en.get("verified_at")
     if not isinstance(verified, str) or not verified:
         raise ValueError("Missing verified_at")
-    parts = ['<h2 id="explainer-title">' + html.escape(title, quote=True) + "</h2>", verified]
+    parts = ['<h2 id="explainer-title">' + html.escape(clean_text(title), quote=True) + "</h2>", verified]
     quick = data.get("quick_take") or {}
     for key in ("what_changed", "who_is_affected", "what_to_do_now"):
         statement = quick.get(key)
-        if not isinstance(statement, str) or not statement:
+        if not clean_text(statement):
             raise ValueError("Missing quick_take." + key)
-        parts.append(html.escape(statement, quote=True))
+        parts.append(html.escape(clean_text(statement), quote=True))
 
     def push(values, label, key=None):
         if not isinstance(values, list):
             raise ValueError("Missing list: " + label)
         for obj in values:
             value = obj.get(key) if key and isinstance(obj, dict) else obj
-            if not isinstance(value, str) or not value:
+            if not clean_text(value):
                 raise ValueError("Invalid value in " + label)
-            parts.append(html.escape(value, quote=True))
+            parts.append(html.escape(clean_text(value), quote=True))
 
     for section in ("background", "history"):
         values = data.get(section)
