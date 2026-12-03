@@ -606,14 +606,19 @@
         "duration_s": 72
       },
       "merged_at": "2026-12-03T05:31:40Z",
+      "publish": {
+        "run_id": 47043235877,
+        "completed_at": "2026-12-03T05:33:43Z"
+      },
       "introduced": {
         "pr": 189,
         "drafted_at": "2026-12-03T01:40:58Z",
         "ci_passed_at": "2026-12-03T01:53:45Z",
-        "merged_at": "2026-12-03T05:31:40Z"
+        "merged_at": "2026-12-03T05:31:40Z",
+        "pages_at": "2026-12-03T05:33:43Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "PAGES_DEPLOYED",
+      "last_success_stage": "PAGES_DEPLOYED",
       "stage_history": {
         "DRAFTED": "2026-12-03T01:40:58Z",
         "RESEARCH_REQUIRED": "2026-12-03T01:40:58Z",
@@ -622,7 +627,8 @@
         "JA_ZH_READY": "2026-12-03T01:54:45Z",
         "STAMPED_AND_SYNCED": "2026-12-03T01:54:45Z",
         "CI_PASSED": "2026-12-03T01:53:45Z",
-        "MERGED": "2026-12-03T05:31:40Z"
+        "MERGED": "2026-12-03T05:31:40Z",
+        "PAGES_DEPLOYED": "2026-12-03T05:33:43Z"
       },
       "sources": {
         "fetched": 11,
@@ -637,9 +643,9 @@
         "'Unavoidable circumstances' for the bank-transfer exception are not enumerated in the ordinance. SMEA says enumeration is difficult and envisages urgent cases where transfer is difficult; approval criteria and method are to be published by SMRJ."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-03T05:32:33Z",
-      "run_id": "47043211604"
+      "next_action": "LIVE verification pending: the pipeline re-dispatches it if it has not succeeded within 15 minutes.",
+      "updated_at": "2026-12-03T05:42:44Z",
+      "run_id": "47044458597"
     },
     "tax-special-measures-research-designation-notice-2026": {
       "dossier_id": "tax-special-measures-research-designation-notice-2026",
@@ -970,7 +976,7 @@
         "drafted": 1,
         "ci_passed": 1,
         "merged": 1,
-        "pages_deployed": 0,
+        "pages_deployed": 1,
         "live_verified": 0
       },
       "updates_merged": 1
