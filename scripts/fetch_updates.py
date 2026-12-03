@@ -649,24 +649,51 @@ def _fetch_jftc_current_year(source: dict, timeout: int) -> tuple[list[dict], st
             rows = _parse_jftc_dated_links(text, url)
         if not rows:
             raise ValueError("JFTC listing contains no dated release entries")
-        return rows
+        canonical = []
+        for row in rows:
+            link = _jftc_canonical_release_url(row.get("link") or "")
+            if link:
+                canonical.append(dict(row, link=link))
+        if not canonical:
+            raise ValueError("JFTC listing contains no dated official release links")
+        return canonical
 
-    primary = urllib.parse.urljoin(root, f"shuyohodoR{today.year - 2018}.html")
+    def read_route(route_root: str) -> tuple[list[dict], str]:
+        primary = urllib.parse.urljoin(route_root, f"shuyohodoR{today.year - 2018}.html")
+        try:
+            rows = read(primary)
+            if today.month == 1 and today.day <= 14:
+                prior = urllib.parse.urljoin(route_root, f"{previous.year}/dec/index.html")
+                rows.extend(read(prior))
+            return rows, primary
+        except Exception as exc:
+            logger.warning("JFTC annual route failed (%s); checking official monthly listings.",
+                           _fetch_error_label(exc))
+        urls = [urllib.parse.urljoin(route_root, f"{d.year}/{months[d.month - 1]}/index.html")
+                for d in (today, previous)]
+        rows = []
+        for url in urls:
+            rows.extend(read(url))
+        return rows, urls[0]
+
     try:
-        rows = read(primary)
-        if today.month == 1 and today.day <= 14:
-            prior = urllib.parse.urljoin(root, f"{previous.year}/dec/index.html")
-            rows.extend(read(prior))
-        return rows, primary
+        return read_route(root)
     except Exception as exc:
-        logger.warning("JFTC primary route failed (%s); checking official monthly listings.",
+        # Public alternate official JFTC host; no proxy, credentials, changed
+        # user agent or repeated unbounded attempts. Keep canonical article URLs.
+        logger.warning("JFTC standard host unavailable (%s); checking alternate public official listing.",
                        _fetch_error_label(exc))
-    urls = [urllib.parse.urljoin(root, f"{d.year}/{months[d.month - 1]}/index.html")
-            for d in (today, previous)]
-    rows = []
-    for url in urls:
-        rows.extend(read(url))
-    return rows, urls[0]
+    return read_route("https://cms03.jftc.go.jp/houdou/pressrelease/")
+
+
+def _jftc_canonical_release_url(url: str) -> str:
+    target = urllib.parse.urlsplit(url)
+    if (target.scheme != "https"
+            or target.netloc not in {"www.jftc.go.jp", "cms03.jftc.go.jp"}
+            or not target.path.startswith("/houdou/pressrelease/")):
+        return ""
+    # make_id uses the URL: alternate host must not create new IDs or cache keys.
+    return urllib.parse.urlunsplit(target._replace(netloc="www.jftc.go.jp"))
 
 
 def _parse_jftc_dated_links(text: str, base_url: str) -> list[dict]:
@@ -680,11 +707,10 @@ def _parse_jftc_dated_links(text: str, base_url: str) -> list[dict]:
             continue
         published = _normalize_japanese_date(dated.group("date"))
         url = urllib.parse.urljoin(base_url, html.unescape(match.group("href")).strip())
-        target = urllib.parse.urlsplit(url)
-        if (not published or target.scheme != "https" or target.hostname != "www.jftc.go.jp"
-                or not target.path.startswith("/houdou/pressrelease/")):
+        canonical_url = _jftc_canonical_release_url(url)
+        if not published or not canonical_url:
             continue
-        rows.append({"title": dated.group("title").strip(), "link": url,
+        rows.append({"title": dated.group("title").strip(), "link": canonical_url,
                      "summary": "報道発表", "published_iso": published})
     return rows
 
