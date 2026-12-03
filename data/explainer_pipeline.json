@@ -587,13 +587,15 @@
       "pr": 189,
       "branch": "explainer/raw-2f0cae05538055e0",
       "head_sha": "9455c93110652e7eccb19225697718d9e40184fe",
-      "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-03T01:40:58Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
+        "failed_runs": 0,
         "run_id": 47015136512,
         "head_sha": "9455c93110652e7eccb19225697718d9e40184fe",
         "status": "completed",
@@ -603,8 +605,15 @@
         "completed_at": "2026-12-03T01:53:45Z",
         "duration_s": 72
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-03T05:31:40Z",
+      "introduced": {
+        "pr": 189,
+        "drafted_at": "2026-12-03T01:40:58Z",
+        "ci_passed_at": "2026-12-03T01:53:45Z",
+        "merged_at": "2026-12-03T05:31:40Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-03T01:40:58Z",
         "RESEARCH_REQUIRED": "2026-12-03T01:40:58Z",
@@ -612,24 +621,13 @@
         "EN_READY": "2026-12-03T01:54:45Z",
         "JA_ZH_READY": "2026-12-03T01:54:45Z",
         "STAMPED_AND_SYNCED": "2026-12-03T01:54:45Z",
-        "CI_PASSED": "2026-12-03T01:53:45Z"
+        "CI_PASSED": "2026-12-03T01:53:45Z",
+        "MERGED": "2026-12-03T05:31:40Z"
       },
-      "sources": {
-        "fetched": 11,
-        "failed": 0,
-        "not_fetched": 0,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "The e-Gov results-view page for case 640230000 states 0 submissions and 'will not establish the order', contradicting the linked official results PDF (8 submissions; 'amendment as drafted', dated 13 Oct 2026) and the promulgation record (METI Ordinance No. 81, 17 Nov 2026). Treated as a metadata inconsistency on the results-view page; the explainer relies on the PDF and the e-Gov promulgation record.",
-        "The earlier amendment ordinance named inside Ordinance No. 81's title was not independently identified from an official source; the explainer describes No. 81's operative effects (Art. 19 rewrite; deletion of the 2011 transitional provision) without asserting that identity.",
-        "'Unavoidable circumstances' for the bank-transfer exception are not enumerated in the ordinance. SMEA says enumeration is difficult and envisages urgent cases where transfer is difficult; approval criteria and method are to be published by SMRJ."
-      ],
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-12-03T01:54:45Z",
-      "run_id": "47015301473"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-03T05:32:33Z",
+      "run_id": "47043211604"
     },
     "tax-special-measures-research-designation-notice-2026": {
       "dossier_id": "tax-special-measures-research-designation-notice-2026",
@@ -959,7 +957,7 @@
       "new": {
         "drafted": 1,
         "ci_passed": 1,
-        "merged": 0,
+        "merged": 1,
         "pages_deployed": 0,
         "live_verified": 0
       },
@@ -1118,6 +1116,22 @@
     }
   },
   "live_report_index": {
+    "47013928242:1": {
+      "dossiers": [
+        "building-pfas-drinking-water-tests-2026-draft",
+        "fusion-energy-promotion-2026-bill",
+        "local-government-tax-system-standardization-2026"
+      ],
+      "dossier_versions": {
+        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
+        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
+        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b"
+      },
+      "checked_started_at": "2026-12-03T01:43:52.414376+00:00",
+      "source_sha": "af2f58761d948868051826c158de19dd51e90316",
+      "publish_run_id": "47013609956",
+      "pages_run_id": "47013824290"
+    },
     "46851836087:1": {
       "dossiers": [
         "fusion-energy-promotion-2026-bill",
@@ -1388,22 +1402,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "47013928242:1": {
-      "dossiers": [
-        "building-pfas-drinking-water-tests-2026-draft",
-        "fusion-energy-promotion-2026-bill",
-        "local-government-tax-system-standardization-2026"
-      ],
-      "dossier_versions": {
-        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
-        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
-        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b"
-      },
-      "checked_started_at": "2026-12-03T01:43:52.414376+00:00",
-      "source_sha": "af2f58761d948868051826c158de19dd51e90316",
-      "publish_run_id": "47013609956",
-      "pages_run_id": "47013824290"
-    }
+    ]
   }
 }
