@@ -570,11 +570,6 @@
         "raw-2f0cae05538055e0"
       ],
       "source_fingerprint": "sha256:3a9506bf1365d42c65ac293499a8e246",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:2f4c9651069519aaad8e6f007035ff6c",
-        "pack": "data/explainer_evidence/raw-2f0cae05538055e0.json"
-      },
       "pr": 193,
       "branch": "fix/sme-explainer-editorial-spaces-20261203",
       "head_sha": "43427462ae8eb44e8c793cdd476ffb8b93eda72b",
@@ -840,16 +835,6 @@
     }
   },
   "daily": {
-    "2026-11-20": {
-      "new": {
-        "drafted": 1,
-        "ci_passed": 0,
-        "merged": 0,
-        "pages_deployed": 0,
-        "live_verified": 0
-      },
-      "updates_merged": 0
-    },
     "2026-11-21": {
       "new": {
         "drafted": 0,
@@ -979,6 +964,16 @@
         "live_verified": 1
       },
       "updates_merged": 2
+    },
+    "2026-12-04": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
+      },
+      "updates_merged": 0
     }
   },
   "research_notes": {
@@ -1036,10 +1031,10 @@
       "instruments": 2,
       "draft_documents": true
     },
-    "raw-2f0cae05538055e0": {
+    "raw-2f8b00082baeecdb": {
       "status": "ready",
-      "instruments": 2,
-      "draft_documents": true
+      "instruments": 3,
+      "draft_documents": false
     },
     "raw-37f8e60f31a1169b": {
       "status": "draft_only",
@@ -1133,6 +1128,24 @@
     }
   },
   "live_report_index": {
+    "47120688470:1": {
+      "dossiers": [
+        "building-pfas-drinking-water-tests-2026-draft",
+        "fusion-energy-promotion-2026-bill",
+        "local-government-tax-system-standardization-2026",
+        "sme-mutual-aid-cash-payment-abolition-2026"
+      ],
+      "dossier_versions": {
+        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
+        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
+        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b",
+        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
+      },
+      "checked_started_at": "2026-12-03T13:54:48.224282+00:00",
+      "source_sha": "5903ec93838041563f936b20ce1d78c14724daa3",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
     "47120036472:1": {
       "dossiers": [
         "building-pfas-drinking-water-tests-2026-draft",
@@ -1467,24 +1480,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "47120688470:1": {
-      "dossiers": [
-        "building-pfas-drinking-water-tests-2026-draft",
-        "fusion-energy-promotion-2026-bill",
-        "local-government-tax-system-standardization-2026",
-        "sme-mutual-aid-cash-payment-abolition-2026"
-      ],
-      "dossier_versions": {
-        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
-        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
-        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b",
-        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
-      },
-      "checked_started_at": "2026-12-03T13:54:48.224282+00:00",
-      "source_sha": "5903ec93838041563f936b20ce1d78c14724daa3",
-      "publish_run_id": null,
-      "pages_run_id": null
-    }
+    ]
   }
 }
