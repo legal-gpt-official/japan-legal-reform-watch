@@ -211,11 +211,6 @@
         "raw-cc3121f31b874d31"
       ],
       "source_fingerprint": "sha256:496c2dbc279fbf2d37f747f20bf1b8c0",
-      "evidence": {
-        "status": "unresolved",
-        "digest": "sha256:27a888c9d5e6c6c2d1530d15680651f4",
-        "pack": "data/explainer_evidence/raw-58a9d2ac5849308f.json"
-      },
       "pr": 195,
       "branch": "update/energy-cargo-marine-insurance-2026-bill",
       "head_sha": "d8335267a8a644ab2eb6ea8a45549dbf4df3c20b",
@@ -1144,32 +1139,32 @@
     "raw-0549bdaf78bfe729": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-1123e5757d1ade6f": {
       "status": "ambiguous",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-15b5c5a72bfae0a1": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-270c6a4d45f8378f": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-2b9e935fe1dbc7d5": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-2c967ad9dce42ad4": {
       "status": "ready",
       "instruments": 2,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-2f8b00082baeecdb": {
       "status": "ready",
@@ -1179,100 +1174,113 @@
     "raw-37f8e60f31a1169b": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-48d7dfe44637ea30": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-4ce23364bd81184a": {
       "status": "draft_only",
-      "instruments": 0,
-      "draft_documents": true
-    },
-    "raw-58a9d2ac5849308f": {
-      "status": "unresolved",
       "instruments": 0,
       "draft_documents": false
     },
     "raw-65580538b2985c30": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-829e6e5e3e709150": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-9b23b040d93ee91a": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-a774a90138a1dcf2": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-aff984222acf65c3": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-b116141db6cb37a4": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-b2af6417a4c9ab61": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-bf2a03e94c5f01b1": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-c30223bca43e30a3": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-c8d78951b3642645": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-caf083e983e7ac19": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-cfdcf910c315e827": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-d27cba12376a209e": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-e4c43bb30b365821": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-ff15fcfddb634b01": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     }
   },
   "live_report_index": {
+    "47502157232:1": {
+      "dossiers": [
+        "building-pfas-drinking-water-tests-2026-draft",
+        "electricity-business-act-2026-amendment",
+        "energy-cargo-marine-insurance-2026-bill",
+        "sme-mutual-aid-cash-payment-abolition-2026"
+      ],
+      "dossier_versions": {
+        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
+        "electricity-business-act-2026-amendment": "55ba89169c3dab63d555f772dc642762f7fe7603278a740b31b2ef799ebd5fe4",
+        "energy-cargo-marine-insurance-2026-bill": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c",
+        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
+      },
+      "checked_started_at": "2026-12-05T09:02:54.398937+00:00",
+      "source_sha": "e7c58ee02a5a24c2020b82071e55a9032c99e7b1",
+      "publish_run_id": "47501939199",
+      "pages_run_id": "47502058650"
+    },
     "47476525693:1": {
       "dossiers": [
         "building-pfas-drinking-water-tests-2026-draft",
@@ -1669,24 +1677,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "47502157232:1": {
-      "dossiers": [
-        "building-pfas-drinking-water-tests-2026-draft",
-        "electricity-business-act-2026-amendment",
-        "energy-cargo-marine-insurance-2026-bill",
-        "sme-mutual-aid-cash-payment-abolition-2026"
-      ],
-      "dossier_versions": {
-        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
-        "electricity-business-act-2026-amendment": "55ba89169c3dab63d555f772dc642762f7fe7603278a740b31b2ef799ebd5fe4",
-        "energy-cargo-marine-insurance-2026-bill": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c",
-        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
-      },
-      "checked_started_at": "2026-12-05T09:02:54.398937+00:00",
-      "source_sha": "e7c58ee02a5a24c2020b82071e55a9032c99e7b1",
-      "publish_run_id": "47501939199",
-      "pages_run_id": "47502058650"
-    }
+    ]
   }
 }
