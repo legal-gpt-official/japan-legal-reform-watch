@@ -1,0 +1,315 @@
+{
+  "dossier_id": "electricity-business-act-2026-amendment",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "instrument_form",
+      "evidence_ref": "raw-2f8b00082baeecdb#instrument_form",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "e-Gov records the amendment as partially_in_force (in_force_instrument) as of the evidence date.",
+      "status": "confirmed",
+      "value": "in_force_instrument"
+    },
+    {
+      "id": "f2",
+      "category": "promulgation_date",
+      "evidence_ref": "raw-2f8b00082baeecdb#promulgation_date",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "statement": "Promulgated 2026-07-24 (e-Gov revision record).",
+      "status": "confirmed"
+    },
+    {
+      "id": "f3",
+      "category": "effective_date",
+      "evidence_ref": "raw-2f8b00082baeecdb#effective_date",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "statement": "Effective ['2026-07-24', '2026-08-03', '2026-12-02']; a stage is left to a Cabinet Order (outer limit 2027-07-23, 2027-04-23, 2027-07-23, not a fixed date) (e-Gov revision record).",
+      "status": "confirmed"
+    },
+    {
+      "id": "f4",
+      "category": "partial_effective_date",
+      "evidence_ref": "raw-2f8b00082baeecdb#partial_effective_date",
+      "source_ids": [
+        "s1"
+      ],
+      "statement": "Several commencement stages: 2026-07-24, 2026-08-03, 2026-12-02",
+      "status": "confirmed"
+    },
+    {
+      "id": "f5",
+      "category": "amended_provisions",
+      "evidence_ref": "raw-2f8b00082baeecdb#amended_provisions",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s11"
+      ],
+      "statement": "Provisions changed (e-Gov old/new text): 第108条, 第118条, 第124条, 第23条, 第27条の11の7, 第27条の28の2, 第27条の29の7, 第27条の29の8, 第27条の3の2, 第27条の3の3, 第28条の12, 第28条の40, 第28条の50の2, 第28条の50の3, 第28条の50の4, 第28条の54, 第28条の56, 第28条の56の2, 第2条, 第2条の10, 第2条の9, 第66条の11, 第85条, 第88条, 第99条の8. Deferred provisions (Arts. 40-2, 48-2, 69, 71(3), 80-6, 97-99-22, 106, 107, 107-2, 107-3, 108(2), 112-2, 114, 117-3, 117-4, 119-4, 120, 127) are in the enacted text and Supplementary Provisions Article 1(iii) but not in the current e-Gov revision diff.",
+      "status": "confirmed"
+    },
+    {
+      "id": "f6",
+      "category": "old_vs_new",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s7",
+        "s11"
+      ],
+      "statement": "New Articles 27-3-2, 27-3-3, 27-11-7, 27-28-2, 27-29-7, 27-29-8, 28-50-2, 28-50-3, 28-50-4 and 28-56-2; Article 28-40(1)(ix) and (x) added; Article 99-8 changed so the price-difference revenue goes to the energy special account instead of OCCTO; Article 2-9(2) added a registration-cancellation ground; Article 27-7-2(1) changed '十年' to '二十年' (the period within which a licensed transmission business must start operations); Article 118(iv) changed '発電' to '発電又は放電'.",
+      "status": "confirmed"
+    },
+    {
+      "id": "f7",
+      "category": "scope",
+      "source_ids": [
+        "s2",
+        "s7",
+        "s11"
+      ],
+      "statement": "Applies to general transmission and distribution businesses, transmission businesses, large generators (total output at or above an output set by METI ordinance, within a ceiling of 100,000 kW), retail electricity businesses, OCCTO, power exchanges, and solar facility manufacturers, importers and contractors. The certification schemes are voluntary; the consultation duty, the registration-cancellation ground and the solar cooperation duties are mandatory as stated.",
+      "status": "confirmed"
+    },
+    {
+      "id": "f8",
+      "category": "obligation_type",
+      "source_ids": [
+        "s2",
+        "s7",
+        "s11"
+      ],
+      "statement": "Obligation: large generators must consult before suspending or abolishing a large facility (Article 27-28-2, 協議をしなければならない); the consulted business must respond unless it has just cause; a retail registration may be cancelled for non-start or long suspension. Effort duty: solar manufacturers, importers and contractors must endeavour to cooperate on technical-standard measures (Article 40-2, 努めなければならない). Certification under Articles 27-3-2, 27-11-7 and 27-29-7 is voluntary (認定を受けることができる).",
+      "status": "confirmed",
+      "value": [
+        "obligation",
+        "effort_duty"
+      ]
+    },
+    {
+      "id": "f9",
+      "category": "transitional_measures",
+      "source_ids": [
+        "s7",
+        "s11"
+      ],
+      "statement": "Supplementary Provisions Articles 2-9: preparatory registrations and designations may be made before the deferred provisions take effect; the existing exchange operator is deemed designated as the short-term exchange; existing penalties and transitional treatment are preserved; further transitional measures are delegated to Cabinet Order (Supplementary Provisions Article 9).",
+      "status": "confirmed"
+    },
+    {
+      "id": "f10",
+      "category": "delegation",
+      "source_ids": [
+        "s7",
+        "s11"
+      ],
+      "statement": "Commencement dates to Cabinet Order (Supplementary Provisions Article 1); thresholds and criteria for certified plans and large generators, and the consultation deadline, to METI ordinance; OCCTO lending standards to the METI Minister after hearing the Finance Minister; the Article 99-8 payment method to Cabinet Order; transitional measures to Cabinet Order (Supplementary Provisions Article 9).",
+      "status": "confirmed"
+    },
+    {
+      "id": "f11",
+      "category": "policy_background",
+      "source_ids": [
+        "s8",
+        "s9"
+      ],
+      "statement": "METI states the background as changed international energy conditions (Russia's invasion of Ukraine, Middle East tensions) and expected growth in domestic power demand from DX and GX progress, including data centres; the aim is stable supply and energy security through large transmission and large power-source development, plus solar safety. (METI outline, April 2026, and Minister's press conference, 24 March 2026; read via browser 2026-12-04 - fetch to record content hashes.)",
+      "status": "inference"
+    },
+    {
+      "id": "f12",
+      "category": "business_impact",
+      "source_ids": [
+        "s8",
+        "s11"
+      ],
+      "statement": "Certified plans are the gateway to OCCTO lending; large generators must consult before suspending or abolishing large facilities; retail registrations may be cancelled for non-start or long suspension; the new exchanges and solar safety measures are not yet in force, so no immediate market or compliance change for traders and solar businesses; no new levy on businesses. (METI outline and enacted text; read via browser 2026-12-04.)",
+      "status": "inference"
+    }
+  ],
+  "hold": null,
+  "kind": "new",
+  "next_action": "Publish: push the corrected schema-v1 dossier (English explainer, ja/zh-Hans locales, this case file) on branch explainer/raw-2f8b00082baeecdb, open the PR, confirm required CI, un-draft with legal-content-verified, and verify Publish, Pages and LIVE. Follow-ups: verify the enforcement Cabinet Order number from the Official Gazette of 27 November 2026; watch for the METI ordinances setting the certification thresholds.",
+  "queue_id": "instrument:令和八年法律第六十八号",
+  "schema_version": 1,
+  "seed_item_id": "raw-2f8b00082baeecdb",
+  "sources": [
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-2f8b00082baeecdb",
+      "fetched_at": "2026-12-03T21:00:43Z",
+      "id": "s1",
+      "kind": "egov_law",
+      "sha256": "1b544573417127c3a1d897d3c08a8c1f5d1c8b2bf6569a7b1648e5a1cd86b97e",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/339AC0000000170"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-2f8b00082baeecdb",
+      "fetched_at": "2026-12-03T21:00:43Z",
+      "id": "s2",
+      "kind": "egov_law",
+      "sha256": "e0c7337fd826e21c6575604f9c02363bed763875232fc3e823ae90fa505f3e77",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20260803_508AC0000000068?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-2f8b00082baeecdb",
+      "fetched_at": "2026-12-03T21:00:43Z",
+      "id": "s3",
+      "kind": "egov_law",
+      "sha256": "4e0fa6b950022bc81929ae0e67306c7de5f5fb36e1c545ba052fc9bb2009d049",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20260724_508AC0000000068?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-2f8b00082baeecdb",
+      "fetched_at": "2026-12-03T21:00:44Z",
+      "id": "s4",
+      "kind": "egov_law",
+      "sha256": "77d5d566c3fa6a0b69ec2018a7ec60488360fe2a70f6917a25b15ef026dfd166",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/419AC0000000023"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-2f8b00082baeecdb",
+      "fetched_at": "2026-12-03T21:00:44Z",
+      "id": "s5",
+      "kind": "egov_law",
+      "sha256": "96cb0864eb87b3645600ac59258a8f84be8fa2c095504ef50f3ce2ab7f29c4a0",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419AC0000000023_20270423_508AC0000000068?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-2f8b00082baeecdb",
+      "fetched_at": "2026-12-03T21:00:45Z",
+      "id": "s6",
+      "kind": "egov_law",
+      "sha256": "d4f0ec09af4c8a8e472368975da0af84a64c2d305f135378b490e152f713ccef",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419AC0000000023_20270401_508AC0000000055?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-2f8b00082baeecdb",
+      "fetched_at": "2026-12-03T21:00:45Z",
+      "id": "s7",
+      "kind": "egov_law",
+      "sha256": "497f26cb05b9e5dea2588d2898acd3d6d7e49bbd8fae4ba348e10fc6cfdd27b9",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/339AC0000000170_20261202_508AC0000000068?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-2f8b00082baeecdb",
+      "fetched_at": "2026-12-04T03:42:56Z",
+      "id": "s8",
+      "kind": "ministry",
+      "sha256": "19a1d0dcf33c90e022a404307ff53ade076fb8f71de32334cc51fa2a9ff2f680",
+      "status": "fetched",
+      "url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/pdf/015_02_00.pdf",
+      "final_url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/pdf/015_02_00.pdf",
+      "http_status": 200,
+      "excerpt": "電気事業法の一部を改正する法律案について（令和8年4月、経済産業省）: 概要資料。背景として、ロシアによるウクライナ侵略や中東情勢の緊迫化による国際的なエネルギー情勢の変化と、国内のDX・GX進展による電力需要の増加を挙げる。"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-2f8b00082baeecdb",
+      "fetched_at": "2026-12-04T03:42:56Z",
+      "id": "s9",
+      "kind": "ministry",
+      "sha256": "cc72a0a8d9abfd32fd174fc13bd36391a77ef5fd5b1d17b36b1e10185a0be8f5",
+      "status": "fetched",
+      "url": "https://www.meti.go.jp/speeches/kaiken/2025/20260324001.html",
+      "final_url": "https://www.meti.go.jp/speeches/kaiken/2025/20260324001.html",
+      "http_status": 200,
+      "excerpt": "経済産業大臣の記者会見（2026年3月24日）: 電気事業法の一部を改正する法律案の閣議決定に関する発言を含む。"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-2f8b00082baeecdb",
+      "fetched_at": "2026-12-04T03:42:56Z",
+      "id": "s10",
+      "kind": "diet",
+      "sha256": "3f978367f704a05a587c1b2e9cb8aae41cc6a1de2e4a46ab4375ab1f1c4e268e",
+      "status": "fetched",
+      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE21C6.htm",
+      "final_url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE21C6.htm",
+      "http_status": 200,
+      "excerpt": "衆議院議案経過情報: 電気事業法の一部を改正する法律案（閣法第36号、第221回国会）の経過記録。"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-2f8b00082baeecdb",
+      "fetched_at": "2026-12-04T03:42:56Z",
+      "id": "s11",
+      "kind": "diet",
+      "sha256": "e65525bf54a93046bfdd15d24e05fc59fec008e1302940fcb577b8d545174795",
+      "status": "fetched",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260724068.htm",
+      "final_url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260724068.htm",
+      "http_status": 200,
+      "excerpt": "電気事業法の一部を改正する法律（令和八年法律第六十八号）の制定法律本文。附則第11条は特別会計に関する法律の一部改正（第88条第2項第1号への電気事業法第99条の8の納付金の追加等）を定める。"
+    },
+    {
+      "attempts": 1,
+      "error_class": "http_4xx",
+      "evidence_pack": "raw-2f8b00082baeecdb",
+      "fetched_at": null,
+      "id": "s12",
+      "kind": "egov_public_comment",
+      "sha256": null,
+      "status": "failed",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=620340014&Mode=1",
+      "http_status": 403,
+      "last_attempt_at": "2026-12-04T03:42:56Z",
+      "error_detail": "HTTP 403 from public-comment.e-gov.go.jp to the automated fetch on 2026-12-04; recorded once and not retried automatically. The same case 620340014 results were verified via the explainer's official source s7."
+    }
+  ],
+  "unresolved": [
+    "The thresholds for certified plans, large generators and the solar conformity confirmation are to be set by METI ordinance and are not yet fixed; the exact scope of the solar confirmation (METI material indicates 10 kW or more) is not yet in an ordinance.",
+    "The enforcement Cabinet Order promulgated on 27 November 2026 (basis: Supplementary Provisions Article 1, main clause; effective date 2 December 2026) is confirmed, but its Cabinet Order number has not been verified from the Official Gazette text of 27 November 2026.",
+    "Case-file source s12 (e-Gov public consultation 620340014) returned HTTP 403 to the automated fetch on 2026-12-04 and is recorded as failed (http_4xx); the consultation results are cited in the explainer via official source s7 (same results page, read 2026-12-04)."
+  ]
+}
