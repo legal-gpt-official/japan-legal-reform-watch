@@ -189,6 +189,11 @@
         "raw-cc3121f31b874d31"
       ],
       "source_fingerprint": "sha256:496c2dbc279fbf2d37f747f20bf1b8c0",
+      "evidence": {
+        "status": "unresolved",
+        "digest": "sha256:27a888c9d5e6c6c2d1530d15680651f4",
+        "pack": "data/explainer_evidence/raw-58a9d2ac5849308f.json"
+      },
       "pr": 195,
       "branch": "update/energy-cargo-marine-insurance-2026-bill",
       "head_sha": "d8335267a8a644ab2eb6ea8a45549dbf4df3c20b",
@@ -1102,32 +1107,32 @@
     "raw-0549bdaf78bfe729": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-1123e5757d1ade6f": {
       "status": "ambiguous",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-15b5c5a72bfae0a1": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-270c6a4d45f8378f": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-2b9e935fe1dbc7d5": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-2c967ad9dce42ad4": {
       "status": "ready",
       "instruments": 2,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-2f8b00082baeecdb": {
       "status": "ready",
@@ -1137,92 +1142,97 @@
     "raw-37f8e60f31a1169b": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-48d7dfe44637ea30": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-4ce23364bd81184a": {
       "status": "draft_only",
+      "instruments": 0,
+      "draft_documents": true
+    },
+    "raw-58a9d2ac5849308f": {
+      "status": "unresolved",
       "instruments": 0,
       "draft_documents": false
     },
     "raw-65580538b2985c30": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-829e6e5e3e709150": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-9b23b040d93ee91a": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-a774a90138a1dcf2": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-aff984222acf65c3": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-b116141db6cb37a4": {
       "status": "ready",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-b2af6417a4c9ab61": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-bf2a03e94c5f01b1": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-c30223bca43e30a3": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-c8d78951b3642645": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-caf083e983e7ac19": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-cfdcf910c315e827": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-d27cba12376a209e": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-e4c43bb30b365821": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-ff15fcfddb634b01": {
       "status": "draft_only",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     }
   },
   "live_report_index": {
