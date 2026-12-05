@@ -130,7 +130,7 @@
       },
       "pr": 194,
       "branch": "explainer/raw-2f8b00082baeecdb",
-      "head_sha": "3c522f869759824d6c0b250c7e767a479f16441a",
+      "head_sha": "94a837c26c3aba5daf3098ac512d701656f1f4ab",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
@@ -138,26 +138,25 @@
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 1,
-        "run_id": 47458226561,
-        "head_sha": "3c522f869759824d6c0b250c7e767a479f16441a",
+        "run_id": 47476756824,
+        "head_sha": "94a837c26c3aba5daf3098ac512d701656f1f4ab",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Run offline regression tests"
-        ],
-        "completed_at": "2026-12-05T01:00:11Z",
-        "duration_s": 85
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-05T04:07:14Z",
+        "duration_s": 105
       },
-      "stage": "STAMPED_AND_SYNCED",
-      "last_success_stage": "STAMPED_AND_SYNCED",
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
       "stage_history": {
         "DRAFTED": "2026-12-05T00:58:42Z",
         "RESEARCH_REQUIRED": "2026-12-05T00:58:42Z",
         "SOURCES_VERIFIED": "2026-12-05T01:01:10Z",
         "EN_READY": "2026-12-05T01:01:10Z",
         "JA_ZH_READY": "2026-12-05T01:01:10Z",
-        "STAMPED_AND_SYNCED": "2026-12-05T01:01:10Z"
+        "STAMPED_AND_SYNCED": "2026-12-05T01:01:10Z",
+        "CI_PASSED": "2026-12-05T04:07:14Z"
       },
       "sources": {
         "fetched": 11,
@@ -174,9 +173,9 @@
         "Case-file source s12 (e-Gov public consultation 620340014) returned HTTP 403 to the automated fetch on 2026-12-04 and is recorded as failed (http_4xx); the consultation results are cited in the explainer via official source s7 (same results page, read 2026-12-04)."
       ],
       "blockers": [],
-      "next_action": "Fix the failed Pull request checks run 47458226561 (Run offline regression tests); run explainer_preflight.py check electricity-business-act-2026-amendment before pushing.",
-      "updated_at": "2026-12-05T01:01:10Z",
-      "run_id": "47458390234"
+      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
+      "updated_at": "2026-12-05T04:08:00Z",
+      "run_id": "47476915695"
     },
     "energy-cargo-marine-insurance-2026-bill": {
       "dossier_id": "energy-cargo-marine-insurance-2026-bill",
@@ -1086,7 +1085,7 @@
     "2026-12-05": {
       "new": {
         "drafted": 1,
-        "ci_passed": 0,
+        "ci_passed": 1,
         "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
@@ -1251,6 +1250,22 @@
     }
   },
   "live_report_index": {
+    "47476525693:1": {
+      "dossiers": [
+        "building-pfas-drinking-water-tests-2026-draft",
+        "energy-cargo-marine-insurance-2026-bill",
+        "sme-mutual-aid-cash-payment-abolition-2026"
+      ],
+      "dossier_versions": {
+        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
+        "energy-cargo-marine-insurance-2026-bill": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c",
+        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
+      },
+      "checked_started_at": "2026-12-05T04:03:22.836986+00:00",
+      "source_sha": "255ad92c513375fb178c8bf6341dc7da2a4e6fa4",
+      "publish_run_id": "47476259763",
+      "pages_run_id": "47476449168"
+    },
     "47413296045:1": {
       "dossiers": [
         "building-pfas-drinking-water-tests-2026-draft",
@@ -1631,22 +1646,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "47476525693:1": {
-      "dossiers": [
-        "building-pfas-drinking-water-tests-2026-draft",
-        "energy-cargo-marine-insurance-2026-bill",
-        "sme-mutual-aid-cash-payment-abolition-2026"
-      ],
-      "dossier_versions": {
-        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
-        "energy-cargo-marine-insurance-2026-bill": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c",
-        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
-      },
-      "checked_started_at": "2026-12-05T04:03:22.836986+00:00",
-      "source_sha": "255ad92c513375fb178c8bf6341dc7da2a4e6fa4",
-      "publish_run_id": "47476259763",
-      "pages_run_id": "47476449168"
-    }
+    ]
   }
 }
