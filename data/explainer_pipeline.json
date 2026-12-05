@@ -111,6 +111,73 @@
       "updated_at": "2026-12-03T01:54:45Z",
       "run_id": "47015301473"
     },
+    "electricity-business-act-2026-amendment": {
+      "dossier_id": "electricity-business-act-2026-amendment",
+      "kind": "new",
+      "queue_id": "instrument:令和八年法律第六十八号",
+      "seed_item_id": "raw-2f8b00082baeecdb",
+      "related_item_ids": [
+        "raw-2f8b00082baeecdb",
+        "raw-4b399de406aea457",
+        "raw-cb43c85851cf9dd8",
+        "raw-d21055c83269773d"
+      ],
+      "source_fingerprint": "sha256:30b8082074f41a5201f36a9182988cfa",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:0c173dcc5ac455941de09282ce3b6ee2",
+        "pack": "data/explainer_evidence/raw-2f8b00082baeecdb.json"
+      },
+      "pr": 194,
+      "branch": "explainer/raw-2f8b00082baeecdb",
+      "head_sha": "3c522f869759824d6c0b250c7e767a479f16441a",
+      "pr_state": "open",
+      "pr_draft": true,
+      "labels": [],
+      "pr_created_at": "2026-12-05T00:58:42Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 1,
+        "run_id": 47458226561,
+        "head_sha": "3c522f869759824d6c0b250c7e767a479f16441a",
+        "status": "completed",
+        "conclusion": "failure",
+        "tests_ok": false,
+        "failed_steps": [
+          "Run offline regression tests"
+        ],
+        "completed_at": "2026-12-05T01:00:11Z",
+        "duration_s": 85
+      },
+      "stage": "STAMPED_AND_SYNCED",
+      "last_success_stage": "STAMPED_AND_SYNCED",
+      "stage_history": {
+        "DRAFTED": "2026-12-05T00:58:42Z",
+        "RESEARCH_REQUIRED": "2026-12-05T00:58:42Z",
+        "SOURCES_VERIFIED": "2026-12-05T01:01:10Z",
+        "EN_READY": "2026-12-05T01:01:10Z",
+        "JA_ZH_READY": "2026-12-05T01:01:10Z",
+        "STAMPED_AND_SYNCED": "2026-12-05T01:01:10Z"
+      },
+      "sources": {
+        "fetched": 11,
+        "failed": 1,
+        "not_fetched": 0,
+        "failed_by_error": {
+          "http_4xx": 1
+        }
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "The thresholds for certified plans, large generators and the solar conformity confirmation are to be set by METI ordinance and are not yet fixed; the exact scope of the solar confirmation (METI material indicates 10 kW or more) is not yet in an ordinance.",
+        "The enforcement Cabinet Order promulgated on 27 November 2026 (basis: Supplementary Provisions Article 1, main clause; effective date 2 December 2026) is confirmed, but its Cabinet Order number has not been verified from the Official Gazette text of 27 November 2026.",
+        "Case-file source s12 (e-Gov public consultation 620340014) returned HTTP 403 to the automated fetch on 2026-12-04 and is recorded as failed (http_4xx); the consultation results are cited in the explainer via official source s7 (same results page, read 2026-12-04)."
+      ],
+      "blockers": [],
+      "next_action": "Fix the failed Pull request checks run 47458226561 (Run offline regression tests); run explainer_preflight.py check electricity-business-act-2026-amendment before pushing.",
+      "updated_at": "2026-12-05T01:01:10Z",
+      "run_id": "47458390234"
+    },
     "fusion-energy-promotion-2026-bill": {
       "dossier_id": "fusion-energy-promotion-2026-bill",
       "kind": "new",
@@ -952,7 +1019,7 @@
     },
     "2026-12-05": {
       "new": {
-        "drafted": 0,
+        "drafted": 1,
         "ci_passed": 0,
         "merged": 0,
         "pages_deployed": 0,
