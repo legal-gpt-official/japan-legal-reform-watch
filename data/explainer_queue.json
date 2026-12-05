@@ -226,6 +226,38 @@
       "first_queued_on": "2026-11-10"
     },
     {
+      "queue_id": "explainer:lithium-battery-waste-fire-standards-2026",
+      "kind": "update",
+      "explainer_id": "lithium-battery-waste-fire-standards-2026",
+      "explainer_status": "published",
+      "priority": 50,
+      "reasons": [
+        "scheduled_recheck",
+        "stage_overtaken:comment_closed"
+      ],
+      "errors": [],
+      "review": {
+        "facts": "ai_checked",
+        "procedure": "ai_checked",
+        "outlook": "ai_checked",
+        "assessment": "ai_checked"
+      },
+      "verified_at": "2026-11-11",
+      "watch_pages": [
+        "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&Mode=0&id=195260077",
+        "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&Mode=0&id=195260074",
+        "https://www.env.go.jp/press/"
+      ],
+      "record_count": 2,
+      "item_ids": [
+        "raw-4affbbedc8612bb8",
+        "raw-fb3733c298e4f4aa"
+      ],
+      "new_related_item_ids": [],
+      "current_fingerprint": "sha256:8361178c8ea52bdeac7e257201634d52",
+      "first_queued_on": "2026-11-26"
+    },
+    {
       "queue_id": "explainer:national-health-insurance-child-levy-2026-draft",
       "kind": "update",
       "explainer_id": "national-health-insurance-child-levy-2026-draft",
@@ -950,37 +982,6 @@
       "new_related_item_ids": [],
       "current_fingerprint": "sha256:d6838128b2d749744e0fb9196a6f6819",
       "first_queued_on": "2026-11-15"
-    },
-    {
-      "queue_id": "explainer:lithium-battery-waste-fire-standards-2026",
-      "kind": "update",
-      "explainer_id": "lithium-battery-waste-fire-standards-2026",
-      "explainer_status": "published",
-      "priority": 20,
-      "reasons": [
-        "scheduled_recheck"
-      ],
-      "errors": [],
-      "review": {
-        "facts": "ai_checked",
-        "procedure": "ai_checked",
-        "outlook": "ai_checked",
-        "assessment": "ai_checked"
-      },
-      "verified_at": "2026-11-11",
-      "watch_pages": [
-        "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&Mode=0&id=195260077",
-        "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&Mode=0&id=195260074",
-        "https://www.env.go.jp/press/"
-      ],
-      "record_count": 2,
-      "item_ids": [
-        "raw-4affbbedc8612bb8",
-        "raw-fb3733c298e4f4aa"
-      ],
-      "new_related_item_ids": [],
-      "current_fingerprint": "sha256:8361178c8ea52bdeac7e257201634d52",
-      "first_queued_on": "2026-11-26"
     },
     {
       "queue_id": "explainer:long-chain-pfas-firefighting-foam-2026-draft",
