@@ -178,6 +178,52 @@
       "updated_at": "2026-12-05T01:01:10Z",
       "run_id": "47458390234"
     },
+    "energy-cargo-marine-insurance-2026-bill": {
+      "dossier_id": "energy-cargo-marine-insurance-2026-bill",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-58a9d2ac5849308f",
+      "related_item_ids": [
+        "raw-58a9d2ac5849308f",
+        "raw-b87e83d9a75a72e8",
+        "raw-cc3121f31b874d31"
+      ],
+      "source_fingerprint": "sha256:496c2dbc279fbf2d37f747f20bf1b8c0",
+      "pr": 195,
+      "branch": "update/energy-cargo-marine-insurance-2026-bill",
+      "head_sha": "d8335267a8a644ab2eb6ea8a45549dbf4df3c20b",
+      "pr_state": "open",
+      "pr_draft": true,
+      "labels": [],
+      "pr_created_at": "2026-12-05T02:08:28Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 47465723223,
+        "head_sha": "d8335267a8a644ab2eb6ea8a45549dbf4df3c20b",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-05T02:10:14Z",
+        "duration_s": 102
+      },
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
+      "stage_history": {
+        "DRAFTED": "2026-12-05T02:08:28Z",
+        "RESEARCH_REQUIRED": "2026-12-05T02:08:28Z",
+        "SOURCES_VERIFIED": "2026-12-05T02:11:08Z",
+        "EN_READY": "2026-12-05T02:11:08Z",
+        "JA_ZH_READY": "2026-12-05T02:11:08Z",
+        "STAMPED_AND_SYNCED": "2026-12-05T02:11:08Z",
+        "CI_PASSED": "2026-12-05T02:10:14Z"
+      },
+      "blockers": [],
+      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
+      "updated_at": "2026-12-05T02:11:08Z",
+      "run_id": "47465896429"
+    },
     "fusion-energy-promotion-2026-bill": {
       "dossier_id": "fusion-energy-promotion-2026-bill",
       "kind": "new",
