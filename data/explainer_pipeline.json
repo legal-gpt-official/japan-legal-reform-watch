@@ -51,25 +51,10 @@
         "active": true,
         "evidence_digest_at_hold": "sha256:97fed17b6296f0597226761416ee49e4"
       },
-      "sources": {
-        "fetched": 3,
-        "failed": 0,
-        "not_fetched": 0,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [
-        "delegation"
-      ],
-      "unresolved": [
-        "Potential substantive mismatch: available parent Act Article 10(2) text concerns permitted uses of reserve, whereas new regulation refers to Article 10(2) 繰入金. Confirm exact current text and institutional scope against official law before publication.",
-        "Full MAFF consultation response and its implications require independent review."
-      ],
-      "blockers": [
-        "confirm critical facts: delegation"
-      ],
+      "blockers": [],
       "next_action": "ON HOLD (BLOCKED): The current parent Act Article 10(2) and the added regulation's reference to 繰入金 have not been independently reconciled. Do not release this dossier until the authoritative parent statute and MAFF consultation response are fully checked. Skip until someone releases it; work on another candidate.",
-      "updated_at": "2026-11-20T03:59:49Z",
-      "run_id": "44671279107"
+      "updated_at": "2026-12-04T13:45:14Z",
+      "run_id": "47346680302"
     },
     "building-pfas-drinking-water-tests-2026-draft": {
       "dossier_id": "building-pfas-drinking-water-tests-2026-draft",
@@ -125,6 +110,139 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-03T01:54:45Z",
       "run_id": "47015301473"
+    },
+    "electricity-business-act-2026-amendment": {
+      "dossier_id": "electricity-business-act-2026-amendment",
+      "kind": "new",
+      "queue_id": "instrument:令和八年法律第六十八号",
+      "seed_item_id": "raw-2f8b00082baeecdb",
+      "related_item_ids": [
+        "raw-2f8b00082baeecdb",
+        "raw-4b399de406aea457",
+        "raw-cb43c85851cf9dd8",
+        "raw-d21055c83269773d"
+      ],
+      "source_fingerprint": "sha256:30b8082074f41a5201f36a9182988cfa",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:0c173dcc5ac455941de09282ce3b6ee2",
+        "pack": "data/explainer_evidence/raw-2f8b00082baeecdb.json"
+      },
+      "pr": 194,
+      "branch": "explainer/raw-2f8b00082baeecdb",
+      "head_sha": "3c522f869759824d6c0b250c7e767a479f16441a",
+      "pr_state": "open",
+      "pr_draft": true,
+      "labels": [],
+      "pr_created_at": "2026-12-05T00:58:42Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 1,
+        "run_id": 47458226561,
+        "head_sha": "3c522f869759824d6c0b250c7e767a479f16441a",
+        "status": "completed",
+        "conclusion": "failure",
+        "tests_ok": false,
+        "failed_steps": [
+          "Run offline regression tests"
+        ],
+        "completed_at": "2026-12-05T01:00:11Z",
+        "duration_s": 85
+      },
+      "stage": "STAMPED_AND_SYNCED",
+      "last_success_stage": "STAMPED_AND_SYNCED",
+      "stage_history": {
+        "DRAFTED": "2026-12-05T00:58:42Z",
+        "RESEARCH_REQUIRED": "2026-12-05T00:58:42Z",
+        "SOURCES_VERIFIED": "2026-12-05T01:01:10Z",
+        "EN_READY": "2026-12-05T01:01:10Z",
+        "JA_ZH_READY": "2026-12-05T01:01:10Z",
+        "STAMPED_AND_SYNCED": "2026-12-05T01:01:10Z"
+      },
+      "sources": {
+        "fetched": 11,
+        "failed": 1,
+        "not_fetched": 0,
+        "failed_by_error": {
+          "http_4xx": 1
+        }
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "The thresholds for certified plans, large generators and the solar conformity confirmation are to be set by METI ordinance and are not yet fixed; the exact scope of the solar confirmation (METI material indicates 10 kW or more) is not yet in an ordinance.",
+        "The enforcement Cabinet Order promulgated on 27 November 2026 (basis: Supplementary Provisions Article 1, main clause; effective date 2 December 2026) is confirmed, but its Cabinet Order number has not been verified from the Official Gazette text of 27 November 2026.",
+        "Case-file source s12 (e-Gov public consultation 620340014) returned HTTP 403 to the automated fetch on 2026-12-04 and is recorded as failed (http_4xx); the consultation results are cited in the explainer via official source s7 (same results page, read 2026-12-04)."
+      ],
+      "blockers": [],
+      "next_action": "Fix the failed Pull request checks run 47458226561 (Run offline regression tests); run explainer_preflight.py check electricity-business-act-2026-amendment before pushing.",
+      "updated_at": "2026-12-05T01:01:10Z",
+      "run_id": "47458390234"
+    },
+    "energy-cargo-marine-insurance-2026-bill": {
+      "dossier_id": "energy-cargo-marine-insurance-2026-bill",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-58a9d2ac5849308f",
+      "related_item_ids": [
+        "raw-58a9d2ac5849308f",
+        "raw-b87e83d9a75a72e8",
+        "raw-cc3121f31b874d31"
+      ],
+      "source_fingerprint": "sha256:496c2dbc279fbf2d37f747f20bf1b8c0",
+      "evidence": {
+        "status": "unresolved",
+        "digest": "sha256:27a888c9d5e6c6c2d1530d15680651f4",
+        "pack": "data/explainer_evidence/raw-58a9d2ac5849308f.json"
+      },
+      "pr": 195,
+      "branch": "update/energy-cargo-marine-insurance-2026-bill",
+      "head_sha": "d8335267a8a644ab2eb6ea8a45549dbf4df3c20b",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-05T02:08:28Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 47465723223,
+        "head_sha": "d8335267a8a644ab2eb6ea8a45549dbf4df3c20b",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-05T02:10:14Z",
+        "duration_s": 102
+      },
+      "merged_at": "2026-12-05T04:00:10Z",
+      "publish": {
+        "run_id": 47476259763,
+        "completed_at": "2026-12-05T04:03:04Z"
+      },
+      "live": {
+        "run_id": 47476525693,
+        "completed_at": "2026-12-05T04:03:26Z",
+        "version": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c"
+      },
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
+      "stage_history": {
+        "DRAFTED": "2026-12-05T02:08:28Z",
+        "RESEARCH_REQUIRED": "2026-12-05T02:08:28Z",
+        "SOURCES_VERIFIED": "2026-12-05T02:11:08Z",
+        "EN_READY": "2026-12-05T02:11:08Z",
+        "JA_ZH_READY": "2026-12-05T02:11:08Z",
+        "STAMPED_AND_SYNCED": "2026-12-05T02:11:08Z",
+        "CI_PASSED": "2026-12-05T02:10:14Z",
+        "MERGED": "2026-12-05T04:00:10Z",
+        "PAGES_DEPLOYED": "2026-12-05T04:03:04Z",
+        "LIVE_VERIFIED": "2026-12-05T04:03:26Z"
+      },
+      "blockers": [],
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-05T04:03:54Z",
+      "run_id": "47476537477"
     },
     "fusion-energy-promotion-2026-bill": {
       "dossier_id": "fusion-energy-promotion-2026-bill",
@@ -835,16 +953,6 @@
     }
   },
   "daily": {
-    "2026-11-21": {
-      "new": {
-        "drafted": 0,
-        "ci_passed": 0,
-        "merged": 0,
-        "pages_deployed": 0,
-        "live_verified": 0
-      },
-      "updates_merged": 0
-    },
     "2026-11-22": {
       "new": {
         "drafted": 0,
@@ -974,6 +1082,16 @@
         "live_verified": 0
       },
       "updates_merged": 0
+    },
+    "2026-12-05": {
+      "new": {
+        "drafted": 1,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
+      },
+      "updates_merged": 1
     }
   },
   "research_notes": {
@@ -1050,6 +1168,11 @@
       "status": "draft_only",
       "instruments": 0,
       "draft_documents": true
+    },
+    "raw-58a9d2ac5849308f": {
+      "status": "unresolved",
+      "instruments": 0,
+      "draft_documents": false
     },
     "raw-65580538b2985c30": {
       "status": "ready",
@@ -1128,6 +1251,34 @@
     }
   },
   "live_report_index": {
+    "47413296045:1": {
+      "dossiers": [
+        "building-pfas-drinking-water-tests-2026-draft",
+        "sme-mutual-aid-cash-payment-abolition-2026"
+      ],
+      "dossier_versions": {
+        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
+        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
+      },
+      "checked_started_at": "2026-12-04T19:55:43.207656+00:00",
+      "source_sha": "f23650e5009ef5fe8a215c485bd8fc65ff2ca0eb",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
+    "47413264885:1": {
+      "dossiers": [
+        "building-pfas-drinking-water-tests-2026-draft",
+        "sme-mutual-aid-cash-payment-abolition-2026"
+      ],
+      "dossier_versions": {
+        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
+        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
+      },
+      "checked_started_at": "2026-12-04T19:55:36.445509+00:00",
+      "source_sha": "f23650e5009ef5fe8a215c485bd8fc65ff2ca0eb",
+      "publish_run_id": "47412895578",
+      "pages_run_id": "47413122345"
+    },
     "47120688470:1": {
       "dossiers": [
         "building-pfas-drinking-water-tests-2026-draft",
@@ -1480,6 +1631,22 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ]
+    ],
+    "47476525693:1": {
+      "dossiers": [
+        "building-pfas-drinking-water-tests-2026-draft",
+        "energy-cargo-marine-insurance-2026-bill",
+        "sme-mutual-aid-cash-payment-abolition-2026"
+      ],
+      "dossier_versions": {
+        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
+        "energy-cargo-marine-insurance-2026-bill": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c",
+        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
+      },
+      "checked_started_at": "2026-12-05T04:03:22.836986+00:00",
+      "source_sha": "255ad92c513375fb178c8bf6341dc7da2a4e6fa4",
+      "publish_run_id": "47476259763",
+      "pages_run_id": "47476449168"
+    }
   }
 }
