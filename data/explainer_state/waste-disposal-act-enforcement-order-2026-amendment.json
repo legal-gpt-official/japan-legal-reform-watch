@@ -1,0 +1,488 @@
+{
+  "schema_version": 1,
+  "dossier_id": "waste-disposal-act-enforcement-order-2026-amendment",
+  "kind": "new",
+  "queue_id": "draft:raw-65580538b2985c30",
+  "seed_item_id": "raw-65580538b2985c30",
+  "hold": null,
+  "next_action": "Write the English explainer (EN), Japanese and Simplified Chinese locales, run preflight/validate, push on branch explainer/raw-65580538b2985c30, open Draft PR, confirm required CI, un-draft with legal-content-verified, merge, and verify Publish, Pages and LIVE.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/346CO0000000300",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-02T17:06:26Z",
+      "sha256": "6c7860a93ddc59676afba08d110e92e3d7ebf533a2039cd163477687dd8cc635",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-65580538b2985c30"
+    },
+    {
+      "id": "s2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/346CO0000000300_20260916_508CO0000000279?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-02T17:06:26Z",
+      "sha256": "880699101ded0e7ab27ba5f2ccd49d852955eaa5690af236661f0897fc8dd29b",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-65580538b2985c30"
+    },
+    {
+      "id": "s3",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/346CO0000000300_20260401_508CO0000000066?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-02T17:06:26Z",
+      "sha256": "8a505d55461e80c80bd95aefbbfc97ac64dde7c48eeb33326a2fd1d04f13d3d4",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-65580538b2985c30"
+    },
+    {
+      "id": "s4",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/345AC0000000137",
+      "kind": "egov_law",
+      "status": "fetched",
+      "attempts": 4,
+      "error_class": null,
+      "http_status": 200,
+      "fetched_at": "2026-12-06T00:28:18Z",
+      "sha256": "e9e3370ef8ae9eaee777e58be9643c2fa29a756c4d49bc7d2359bf89f9a17b5b",
+      "final_url": "https://laws.e-gov.go.jp/api/2/law_revisions/345AC0000000137",
+      "excerpt": "廃棄物の処理及び清掃に関する法律等の一部を改正する法律 / 2026-06-19 / 2028-12-18 / 公布の日から起算して二年六月を超えない範囲内において政令で定める日 | 廃棄物の処理及び清掃に関する法律等の一部を改正する法律 / 2026-06-19 / 2026-09-16 | 環境省設置法の一部を改正する法律 / 2026-05-22 / 2026-07-01 | 廃棄物の処理及び清掃に関する法律等の一部を改正する法律 / 2026-06-19 / 2026-06-19 | 刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律 / 2022-06-17 / 2025-06-01 | 刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律 / 2022-06-17 / 2022-06-17 | 廃棄物の処理及び清掃に関する法律の一部を改正する法律 / 2017-06-16 / 2020-04-01 | 成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律 / 2019-06-14 / 2019-12-14",
+      "version": {
+        "law_id": "345AC0000000137",
+        "law_num": "昭和四十五年法律第百三十七号",
+        "revisions": [
+          {
+            "law_revision_id": "345AC0000000137_20281218_508AC0000000043",
+            "amendment_law_title": "廃棄物の処理及び清掃に関する法律等の一部を改正する法律",
+            "amendment_law_num": "令和八年法律第四十三号",
+            "amendment_promulgate_date": "2026-06-19",
+            "amendment_enforcement_date": "2028-12-18",
+            "amendment_enforcement_comment": "公布の日から起算して二年六月を超えない範囲内において政令で定める日",
+            "current_revision_status": "UnEnforced"
+          },
+          {
+            "law_revision_id": "345AC0000000137_20260916_508AC0000000043",
+            "amendment_law_title": "廃棄物の処理及び清掃に関する法律等の一部を改正する法律",
+            "amendment_law_num": "令和八年法律第四十三号",
+            "amendment_promulgate_date": "2026-06-19",
+            "amendment_enforcement_date": "2026-09-16",
+            "current_revision_status": "CurrentEnforced"
+          },
+          {
+            "law_revision_id": "345AC0000000137_20260701_508AC0000000022",
+            "amendment_law_title": "環境省設置法の一部を改正する法律",
+            "amendment_law_num": "令和八年法律第二十二号",
+            "amendment_promulgate_date": "2026-05-22",
+            "amendment_enforcement_date": "2026-07-01",
+            "current_revision_status": "PreviousEnforced"
+          },
+          {
+            "law_revision_id": "345AC0000000137_20260619_508AC0000000043",
+            "amendment_law_title": "廃棄物の処理及び清掃に関する法律等の一部を改正する法律",
+            "amendment_law_num": "令和八年法律第四十三号",
+            "amendment_promulgate_date": "2026-06-19",
+            "amendment_enforcement_date": "2026-06-19",
+            "current_revision_status": "PreviousEnforced"
+          },
+          {
+            "law_revision_id": "345AC0000000137_20250601_504AC0000000068",
+            "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+            "amendment_law_num": "令和四年法律第六十八号",
+            "amendment_promulgate_date": "2022-06-17",
+            "amendment_enforcement_date": "2025-06-01",
+            "current_revision_status": "PreviousEnforced"
+          },
+          {
+            "law_revision_id": "345AC0000000137_20220617_504AC0000000068",
+            "amendment_law_title": "刑法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律",
+            "amendment_law_num": "令和四年法律第六十八号",
+            "amendment_promulgate_date": "2022-06-17",
+            "amendment_enforcement_date": "2022-06-17",
+            "current_revision_status": "PreviousEnforced"
+          },
+          {
+            "law_revision_id": "345AC0000000137_20200401_429AC0000000061",
+            "amendment_law_title": "廃棄物の処理及び清掃に関する法律の一部を改正する法律",
+            "amendment_law_num": "平成二十九年法律第六十一号",
+            "amendment_promulgate_date": "2017-06-16",
+            "amendment_enforcement_date": "2020-04-01",
+            "current_revision_status": "PreviousEnforced"
+          },
+          {
+            "law_revision_id": "345AC0000000137_20191214_501AC0000000037",
+            "amendment_law_title": "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律",
+            "amendment_law_num": "令和元年法律第三十七号",
+            "amendment_promulgate_date": "2019-06-14",
+            "amendment_enforcement_date": "2019-12-14",
+            "current_revision_status": "PreviousEnforced"
+          },
+          {
+            "law_revision_id": "345AC0000000137_20190914_501AC0000000037",
+            "amendment_law_title": "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律",
+            "amendment_law_num": "令和元年法律第三十七号",
+            "amendment_promulgate_date": "2019-06-14",
+            "amendment_enforcement_date": "2019-09-14",
+            "current_revision_status": "PreviousEnforced"
+          },
+          {
+            "law_revision_id": "345AC0000000137_20190614_501AC0000000037",
+            "amendment_law_title": "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律",
+            "amendment_law_num": "令和元年法律第三十七号",
+            "amendment_promulgate_date": "2019-06-14",
+            "amendment_enforcement_date": "2019-06-14",
+            "current_revision_status": "PreviousEnforced"
+          },
+          {
+            "law_revision_id": "345AC0000000137_20180401_429AC0000000061",
+            "amendment_law_title": "廃棄物の処理及び清掃に関する法律の一部を改正する法律",
+            "amendment_law_num": "平成二十九年法律第六十一号",
+            "amendment_promulgate_date": "2017-06-16",
+            "amendment_enforcement_date": "2018-04-01",
+            "current_revision_status": "PreviousEnforced"
+          },
+          {
+            "law_revision_id": "345AC0000000137_20170616_429AC0000000061",
+            "amendment_law_title": "廃棄物の処理及び清掃に関する法律の一部を改正する法律",
+            "amendment_law_num": "平成二十九年法律第六十一号",
+            "amendment_promulgate_date": "2017-06-16",
+            "amendment_enforcement_date": "2017-06-16",
+            "current_revision_status": "PreviousEnforced"
+          },
+          {
+            "law_revision_id": "345AC0000000137_20160401_426AC0000000069",
+            "amendment_law_title": "行政不服審査法の施行に伴う関係法律の整備等に関する法律",
+            "amendment_law_num": "平成二十六年法律第六十九号",
+            "amendment_promulgate_date": "2014-06-13",
+            "amendment_enforcement_date": "2016-04-01",
+            "current_revision_status": "PreviousEnforced"
+          }
+        ],
+        "as_of": "2026-12-06"
+      }
+    },
+    {
+      "id": "s5",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/345AC0000000137_20260916_508AC0000000043?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "attempts": 2,
+      "error_class": null,
+      "http_status": 200,
+      "fetched_at": "2026-12-06T00:28:20Z",
+      "sha256": "3b4cff35bbed2aa3a8b745609bdbd921fe0d373b669fbb49f535cd50c1ec0b25",
+      "final_url": "https://laws.e-gov.go.jp/api/2/law_data/345AC0000000137_20260916_508AC0000000043?response_format=json&law_full_text_format=json",
+      "excerpt": "昭和四十五年法律第百三十七号 廃棄物の処理及び清掃に関する法律 清掃法（昭和二十九年法律第七十二号）の全部を改正する。目次第一章 総則 （第一条―第五条の八）第二章 一般廃棄物 第一節 一般廃棄物の処理 （第六条―第六条の四）第二節 一般廃棄物処理業 （第七条―第七条の五）第三節 一般廃棄物処理施設 （第八条―第九条の七）第四節 一般廃棄物の処理に係る特例 （第九条の八―第九条の十）第五節 一般廃棄物の輸出 （第十条）第三章 産業廃棄物 第一節 産業廃棄物の処理 （第十一条―第十三条）第二節 情報処理センター及び産業廃棄物適正処理推進センター 第一款 情報処理センター （第十三条の二―第十三条の十一）第二款 産業廃棄物適正処理推進センター （第十三条の十二―第十三条の十六）第三節 産業廃棄物処理業 （第十四条―第十四条の三の三）第四節 特別管理産業廃棄物処理業 （第十四条の四―第十四条の七）第五節 産業廃棄物処理施設 （第十五条―第十五条の四）第六節 産業廃棄物の処理に係る特例 （第十五条の四の二―第十五条の四の四）第七節 産業廃棄物の輸入及び輸出 （第十五条の四の五―第十五条の四の七）第三章の二 廃棄物処理センター （第十五条の五―第十五条の十六）第三章の三 廃棄物が地下にある土地の形質の変更 （第十五条の十七―第十五条の十九）第四章 雑則 （第十六条―第二十四条の六）第五章 罰則 （第二十五条―第三十四条）附則第一章 総則 （目的） 第一条 この法律は、廃棄物の排出を抑制し、及び廃棄物の適正な分別、保管、収集、運搬、再生、処分等の処理をし、並びに生活環境を清潔にすることにより、生活環境の保全及び公衆衛生の向上を図ることを目的とする。 （定義） 第二条 この法律において「廃棄物」とは、ごみ、粗大ごみ、燃え殻、汚泥、ふん尿、廃油、廃酸、廃アルカリ、動物の死体その他の汚物又は不要物であつて、固形状又は液状のもの（放射性物質及びこれによつて汚染された物を除く。）をいう。 ２ この法律において「一般廃棄物」とは、産業廃棄物以外の廃棄物をいう。 ３ この法律において「特別管理一般廃棄物」とは、一般廃棄物のうち、爆発性、毒性、感染性その他の人の健康又は生活環境に係る被害を生ずるおそれがある性状を有するものとして政令で定めるものをいう。 ４ この法律において「産業廃棄物」とは、次に掲げる廃棄物をいう。一 事業活動に伴つて生じた廃棄物のうち、燃え殻、汚泥、廃油、廃酸、廃アルカリ、廃プラスチック類その他政令で定める廃棄物 二 輸入された廃棄物（前号に掲げる廃棄物、船舶及び航空機の航行に伴い生ずる廃棄物（政令で定めるものに限る。第十五条の四の五第一項において「航行廃棄物」という。）並びに本邦に入国する者が携帯する廃棄物（政令で定めるものに限る。同項において「携帯廃棄物」という。）を除く。） ５ この法律において「特別管理産業廃棄物」とは、産業廃棄物のうち、爆発性、毒性、感染性その他の人の健康又は生活環境に係る被害を生ずるおそれがある性状を有するものとして政令で定めるものをいう。 ６ この法律において「電子情報処理組織」とは、第十三条の二第一項に規定する情報処理センターの使用に係る電子計算機（入出力装置を含む。以下同じ。）と、第十二条の三第一項に規定する事業者、同条第三項に規定する運搬受託者及び同条第四項に規定する処分受託者の使用に係る入出力装置とを電気通信回線で接続した電子情報処理組織をいう。 （国内の処理等の原則） 第二条の二 国内において生じた廃棄物は、なるべ",
+      "version": {
+        "law_id": "345AC0000000137",
+        "law_num": "昭和四十五年法律第百三十七号",
+        "law_revision_id": "345AC0000000137_20260916_508AC0000000043",
+        "law_title": "廃棄物の処理及び清掃に関する法律",
+        "amendment_law_num": "令和八年法律第四十三号",
+        "amendment_promulgate_date": "2026-06-19",
+        "amendment_enforcement_date": "2026-09-16",
+        "as_of": "2026-12-06"
+      }
+    },
+    {
+      "id": "s6",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260048&Mode=1",
+      "kind": "egov_public_comment",
+      "status": "fetched",
+      "attempts": 1,
+      "fetched_at": "2026-12-06T00:28:32Z",
+      "sha256": "d8415419d685577f47528b842430b4945907eb1fa3b21968ccaef91a5091faee",
+      "final_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260048&Mode=1",
+      "http_status": 200,
+      "error_class": null,
+      "excerpt": "「廃棄物の処理及び清掃に関する法律施行令の一部を改正する政令案」に対する意見の募集（パブリックコメント）の結果について 定めようとする命令などの題名 廃棄物の処理及び清掃に関する法律施行令の一部を改正する政令（令和八年政令第●号） 廃棄物の処理及び清掃に関する法律第6条の2、第9条の3の3及び第9条の3の4 行政手続法に基づく手続か 行政手続法に基づく手続 2026年7月24日 2026年8月23日12時0分 2026年9月11日 提出意見を踏まえた案の修正の有無 結果概要 提出意見 意見の考慮 結果・理由等 意見募集の結果について PDF 問合せ先 （所管省庁・部局名等） 環境省環境再生・資源循環局 環境再生担当参事官付災害廃棄物対策室 電話：03-5521-8358"
+    },
+    {
+      "id": "s7",
+      "url": "https://www.env.go.jp/press/press_04100.html",
+      "kind": "ministry",
+      "status": "fetched",
+      "attempts": 1,
+      "fetched_at": "2026-12-06T00:28:34Z",
+      "sha256": "b678ea51d84e35cee651fac2057cc627ed102470d4bd30b971a855fbf4766abb",
+      "final_url": "https://www.env.go.jp/press/press_04100.html",
+      "http_status": 200,
+      "error_class": null,
+      "excerpt": "「廃棄物の処理及び清掃に関する法律等の一部を改正する法律案」の閣議決定について 本法律案は、以上のような背景を踏まえ、使用済みの金属・プラスチック物品の保管又は再生を行う事業に対する規制を導入するとともに、非常災害により生じた廃棄物の適正、円滑かつ迅速な処理を一層推進するための制度的な措置を講じようとするものです。 （１）スクラップヤードの規制強化 使用済みの金属・プラスチック物品の保管又は再生を行う事業について許可制を導入することとし、保管や再生に係る基準の遵守を求めることに加え、環境汚染のおそれのある物品について国内における再生を原則とし、その輸出について環境大臣の確認を要することとします。 （２）災害廃棄物の処理の推進 非常災害廃棄物に係る平時からの備えとして、市町村における災害廃棄物処理計画の策定、地方公共団体と事業者間の協定の締結、非常災害廃棄物の埋立処分に係る最終処分場を確保するための指定等の措置を講じることに加え、地方公共団体への安定的な支援体制の構築として、中間貯蔵・環境安全事業株式会社の事業の範囲に非常災害廃棄物に関する事業を追加する等の措置を講じることとします。 03-3581-3351 03-6206-1767"
+    },
+    {
+      "id": "s8",
+      "url": "https://www.env.go.jp/content/000430290.pdf",
+      "kind": "ministry",
+      "status": "fetched",
+      "attempts": 1,
+      "fetched_at": "2026-12-06T00:28:36Z",
+      "sha256": "c0e994e1cad99b50f54de86355dc1073d26966610d22a50f6aa300e759cf5c88",
+      "final_url": "https://www.env.go.jp/content/000430290.pdf",
+      "http_status": 200,
+      "error_class": null,
+      "excerpt": "[PDF page 1; excerpt] 1 環循適発第 2609151 号 環循規発第 2609155 号 環循再発第 2609152 号 令和８年９月 16 日 都道府県・政令市廃棄物主管部（局）長 殿 環境省環境再生・資源循環局 廃 棄物適正処理推進課 長 （公印省略） 廃 棄 物 規 制 担 当 参 事 官 （公印省略） 環境再生担当参事官付災害廃棄物対策室長 （公印省略） 廃棄物の処理及び清掃に関する法律等の一部を改正する法律等の施行について （通知） 廃棄物の処理及び清掃に関する法律等の一部を改正する法律（令和８年法律第 43 号。以 下「改正法」という。）は、令和８年６月19 日に公布され、そのうち災害廃棄物対策に関連 する制度については同年９月 16 日から施行される。また、改正法のうち、災害廃棄物対策 に関する規定等について、廃棄物の処理及び清掃に関する法律施行令の一部を改正する政令 （令和８年政令第 279 号）及び廃棄物の処理及び清掃に関する法律施行規則の一部を改正す る省令（令和８年環境省令第 25 号）が改正法の施行と同日に施行される。 本通知は改正法等の施行を受けて、災害廃棄物対策に関連する制度について記載するもの であり、改正内容の実施に当たっては、下記の事項に留意の上、その運用に当たり遺漏なき を期するとともに、都道府県におかれては、貴管内市町村等に対して周知願いたい。 なお、本通知は、地方自治法（昭和 22 年法律第 67 号）第245 条の４第１項の規定に基づ く技術的助言であることを申し添える。 記 [PDF page 2; excerpt] 2 １ 災害支援協定締結の努力義務の新設 非常災害により生じた廃棄物は、市町村の平時の廃棄物処理体制では対処できない規 模・種類となり、被災市町村による自己処理及び当該地方公共団体の区域内の民間事業者 のみでは対処できない場合もあることから、他の地方公共団体又は被災市町村の区域外の 民間事業者の協力を得ながら迅速に処理を行うことが望ましい。そのため、平時のうちに、 当該地方公共団体と廃棄物の収集、運搬又は処分を行う事業者の民間団体との間で、発災 時の役割分担、仮置場の管理・運営等について規定する災害支援協定を結ぶことが発災後 の迅速な対応に資する。 したがって、都道府県及び市町村は、非常災害廃棄物を円滑かつ迅速に処理することが できる体制を整備するため、当該地方公共団体の区域内の廃棄物処理業の許可を有してい る者等（以下「非常災害廃棄物適正処理業者」という。）との間において、当該地方公共団 体の長の求めに応じて非常災害廃棄物の処理を行うことをその内容に含む協定を締結す るよう努めなければならないものとした。（廃棄物の処理及び清掃に関する法律（昭和45 年法律第137号。以下「法」という。）第５条の６の２第１項、第６条の４第１項） また、都道府県は当該都道府県の区域内の市町村又は当該都道府県に隣接する都道府県 との間において、市町村は当該市町村の区域をその区域に含む都道府県又は当該都道府県 の区域内の他の市町村との間において、非常災害廃棄物の処理の知識を有する者の派遣の ほか、非常災害廃棄物の処理に関する内容を含む協定を締結するよう努めなければならな いものとした。（法第５条の６の２第２項、第６条の４第２項） これらの協定において記載すべき事項を、廃棄物の処理及び清掃に関する法律施行規則 （昭和46年厚生省令第35号。以下「施行規則」という。）に次のとおり新たに規定した"
+    },
+    {
+      "id": "s9",
+      "url": "https://www.env.go.jp/press/press_05564.html",
+      "kind": "ministry",
+      "status": "fetched",
+      "attempts": 2,
+      "error_class": null,
+      "http_status": 200,
+      "last_attempt_at": "2026-12-06T00:28:37Z",
+      "fetched_at": "2026-12-06T00:30:25Z",
+      "sha256": "8f9dbb7430d3937037cc20b8780ec0785509e0e4f3bb4a587f5efa13f68f5e86",
+      "final_url": "https://www.env.go.jp/press/press_05564.html",
+      "excerpt": "MOE press release 2026-09-11: Cabinet decision on the enforcement-date Cabinet Order and the Enforcement Order amendment; public comment results published."
+    },
+    {
+      "id": "s10",
+      "url": "https://www.env.go.jp/press/press_05576.html",
+      "kind": "ministry",
+      "status": "fetched",
+      "attempts": 2,
+      "error_class": null,
+      "http_status": 200,
+      "last_attempt_at": "2026-12-06T00:28:38Z",
+      "fetched_at": "2026-12-06T00:30:25Z",
+      "sha256": "f336df6c59341ad3f69178373edbb371ba4da728c5480fd3c50ce272f4da4a3d",
+      "final_url": "https://www.env.go.jp/press/press_05576.html",
+      "excerpt": "MOE press release 2026-09-15: promulgation of the Enforcement Rules amendment (MOE Ordinance No. 25 of 2026); agreement contents, designation procedures, stable-type final disposal sites."
+    },
+    {
+      "id": "s11",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260619043.htm",
+      "kind": "diet",
+      "status": "fetched",
+      "attempts": 1,
+      "fetched_at": "2026-12-06T00:28:40Z",
+      "sha256": "2e88fdc106ffe8b21bf0556a8951ba1f747d4fcb6003c095ff756fa22c61a995",
+      "final_url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260619043.htm",
+      "http_status": 200,
+      "error_class": null,
+      "excerpt": "衆議院トップページ > 第221回国会 制定法律の一覧 > 廃棄物の処理及び清掃に関する法律等の一部を改正する法律 法律第四十三号（令八・六・一九） ◎廃棄物の処理及び清掃に関する法律等の一部を改正する法律 （廃棄物の処理及び清掃に関する法律の一部改正） 第一条 廃棄物の処理及び清掃に関する法律（昭和四十五年法律第百三十七号）の一部を次のように改正する。 目次中「第六条の三」を「第六条の四」に、「第五章 罰則（第二十五条−第三十四条）」を 第四章の二 要適正保管使用済金属・プラスチック物品及び要適正再生使用済金属・プラスチック物品 第一節 要適正保管使用済金属・プラスチック物品保管業（第二十四条の七−第二十四条の十四） 第二節 要適正再生使用済金属・プラスチック物品再生業（第二十四条の十五−第二十四条の二十一） 第三節 雑則（第二十四条の二十二−第二十四条の三十六） 第五章 罰則（第二十五条−第三十四条） 第一条中「及び廃棄物」を「廃棄物並びに要適正保管使用済金属・プラスチック物品及び要適正再生使用済金属・プラスチック物品」に改める。 第二条に次の三項を加える。 ７ この法律において「使用済金属・プラスチック物品」とは、使用を終了し、収集された物品で、その全部又は一部が金属又はプラスチックから成るもの（廃棄物並びに放射性物質及びこれによつて汚染された物を除く。）をいう。 ８ この法律において「要適正保管使用済金属・プラスチック物品」とは、使用済金属・プラスチック物品であつて、適正でない保管（譲渡のためのものに限る。）が行われた場合には人の健康又は生活環境に係る被害を生ずるおそれがあるため、廃棄物の適正な保管と生活環境の保全上同等の保管（譲渡のためのものに限る。）を要するものをいう。 ９ この法律において「要適正再生使用済金属・プラスチック物品」とは、使用済金属・プラスチック物品であつて、適正でない再生及び当該再生のために行う保管が行われた場合には人の健康又は生活環境に係る被害を生ずるおそれがあるため、廃棄物の適正な再生及び保管と生活環境の保全上同等の再生及び当該再生のために行う保管を要するものをいう。 第二条の三の見出し中「非常災害により生じた廃棄物」を「非常災害廃棄物」に改め、同条第一項中「廃棄物」の下に「（以下「非常災害廃棄物」という。）」を加え、同条第二項中「非常災害により生じた廃棄物」を「非常災害廃棄物」に、「当該廃棄物の」を「その」に改める。 第四条の二中「非常災害時における廃棄物」を「非常災害廃棄物」に改める。 第五条の六の次に次の一条を加える。 （都道府県による非常災害廃棄物の処理に関する協定の締結） 第五条の六の二 都道府県は、非常災害廃棄物の適正な処理が円滑かつ迅速に行われるよう、第七条第十二項に規定する一般廃棄物収集運搬業者又は一般廃棄物処分業者その他の非常災害廃棄物の適正な収集、運搬又は処分を行うことができる者（これらの者を主たる構成員とする団体を含む。以下この項及び第六条の四第一項において「非常災害廃棄物適正処理業者」という。）との間において、当該都道府県の知事の求めに応じて当該非常災害廃棄物適正処理業者が当該都道府県の区域内における非常災害廃棄物を処理することその他環境省令で定める事項をその内容に含む協定を締結するよう努めなければならない。 ２ 都道府県は、非常災害廃棄物の適正な処理が円滑かつ迅速に行われるよう、当該都道府県の区域内の市町村又は当該都道府県に隣接する都道府県との間において、非常災害廃棄物の処理に関する知識"
+    },
+    {
+      "id": "s12",
+      "url": "https://www.env.go.jp/press/press_03657.html",
+      "kind": "ministry",
+      "status": "fetched",
+      "attempts": 2,
+      "error_class": null,
+      "http_status": 200,
+      "last_attempt_at": "2026-12-06T00:28:41Z",
+      "fetched_at": "2026-12-06T00:30:25Z",
+      "sha256": "94ebdce777f1a53627113bff2f53629956718146f7bd17aa1edb5d464d54844b",
+      "final_url": "https://www.env.go.jp/press/press_03657.html",
+      "excerpt": "MOE press release 2026-04-07: Central Environment Council opinion \"Future of the waste treatment system\" submitted to the Minister; subcommittee met 9 times Feb 2025-Mar 2026; 221 public comments on the draft opinion."
+    },
+    {
+      "id": "s13",
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/001722120260522010.htm",
+      "kind": "diet",
+      "status": "fetched",
+      "attempts": 2,
+      "error_class": null,
+      "http_status": 200,
+      "last_attempt_at": "2026-12-06T00:33:52Z",
+      "fetched_at": "2026-12-06T00:34:29Z",
+      "sha256": "69616b3567037a2a9ba534c03043d36fe9e21fd7a104b9574b9d12fe8ed1f84d",
+      "final_url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/001722120260522010.htm",
+      "excerpt": "House Environment Committee No. 10, 2026-05-22: questions on disaster waste plans (adoption ~90% nationwide, ~56% in Hokkaido; manpower/expertise shortage in small municipalities), specialist support body and +29 regional bureau staff; bill passed the committee as introduced (unanimous standing vote) with a supplementary resolution."
+    },
+    {
+      "id": "s14",
+      "url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/001722120260519009.htm",
+      "kind": "diet",
+      "status": "fetched",
+      "attempts": 2,
+      "error_class": null,
+      "http_status": 200,
+      "last_attempt_at": "2026-12-06T00:33:53Z",
+      "fetched_at": "2026-12-06T00:34:29Z",
+      "sha256": "ad40899cb9e87112a539642854989c83853c3113ba120d9dea881e62f997056a",
+      "final_url": "https://www.shugiin.go.jp/internet/itdb_kaigiroku.nsf/html/kaigiroku/001722120260519009.htm",
+      "excerpt": "House Environment Committee No. 9, 2026-05-19: questions on the bill (Cabinet Bill No. 59)."
+    },
+    {
+      "id": "s15",
+      "url": "https://www.env.go.jp/info/hoan/index2.html",
+      "kind": "ministry",
+      "status": "fetched",
+      "attempts": 1,
+      "fetched_at": "2026-12-06T00:33:55Z",
+      "sha256": "1315fd934f58beacee90123143861fa98b1fe9894ed3e5251e1384dba9d8a33a",
+      "final_url": "https://www.env.go.jp/info/hoan/index2.html",
+      "http_status": 200,
+      "error_class": null,
+      "excerpt": "過去の国会提出法律案 環境省が国会に提出した法律案を掲載しています。 第221回国会（令和８年特別国会） 環境省設置法の一部を改正する法律案 ：令和８年５月１５日（金）原案のまま成立 令和８年５月２２日（金）公布 太陽電池廃棄物の再資源化等の推進に関する法律案 ：令和８年５月２９日（金）原案のまま成立 令和８年６月５日（金）公布 南極地域の環境の保護に関する法律の一部を改正する法律案 ：令和８年６月２日（火）原案のまま成立 令和８年６月１０日（水）公布 廃棄物の処理及び清掃に関する法律等の一部を改正する法律案 ：令和８年６月１２日（金）原案のまま成立 令和８年６月１９日（金）公布 ポリ塩化ビフェニル廃棄物の適正な処理の推進に関する特別措置法及び中間貯蔵・環境安全事業株式会社法の一部を改正する法律案 ：令和８年６月１２日（金）原案のまま成立 令和８年６月１９日（金）公布 第217回国会（令和７年通常国会） 鳥獣の保護及び管理並びに狩猟の適正化に関する法律の一部を改正する法律案 ：令和７年４月１８日（金）原案のまま成立 ４月２５日（金）公布 環境影響評価法の一部を改正する法律案 ：令和７年６月１３日（金）原案のまま成立 ６月２０日（金）公布 第213回国会（令和６年通常国会） 地球温暖化対策の推進に関する法律の一部を改正する法律案 ：令和６年６月１２日（水）原案のまま成立 ６月１９日（水）公布 地域における生物の多様性の増進のための活動の促進等に関する法律案 ：令和６年４月１２日（金）原案のまま成立 ４月１９日（金）公布 資源循環の促進のための再資源化事業等の高度化に関する法律案 ：令和６年５月２２日（水）原案のまま成立 ５月２９日（水）公布 第211回国会（令和５年通常国会） 気候変動適応法及び独立行政法人環境再生保全機構法の一部を改正する法律案 ：令和５年４月２８日（金）原案のまま成立 ５月１２日（金）公布 第208回国会（令和４年通常国会） 地球温暖化対策の推進に関する法律の一部を改正する法律案 ：令和４年５月２５日（水）原案のまま成立 ６月１日（水）公布 特定外来生物による生態系等に係る被害の防止に関する法律の一部を改正する法律案 ：令和４年５月１１日（水）原案のまま成立 ５月１８日（水）公布 第204回国会（令和３年通常国会） 瀬戸内海環境保全特別措置法の一部を改正する法律案 ：令和３年６月３日（木）原案のまま成立 ６月９日（水）公布 地球温暖化対策の推進に関する法律の一部を改正する法律案 ※資料の一部に誤りがあったため、令和３年３月２６日に更新 ：令和３年５月２６日（水）原案のまま成立 ６月２日（水）公布 自然公園法の一部を改正する法律案 ：令和３年４月２３日（金）原案のまま成立 ５月６日（木）公布 プラスチックに係る資源循環の促進等に関する法律案 ：令和３年６月４日（金）原案のまま成立 ６月１１日（金）公布 第201回国会（令和２年通常国会） 大気汚染防止法の一部を改正する法律案 ：令和２年５月２９日（金）原案のまま成立 ６月５日（金）公布 第198回国会（平成３１年通常国会） 自然環境保全法の一部を改正する法律案 ：平成３１年４月２４日（水）原案のまま成立 ４月２６日（金）公布 フロン類の使用の合理化及び管理の適正化に関する法律の一部を改正する法律案 ：令和元年５月２９日（水）原案のまま成立 ６月５日（水）公布 第196回国会（平成３０年通常国会） 公害健康被害の補償等に関する法律の一部を改正する法律 ：平成３０年３月３０日（金）原案"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "category": "instrument_form",
+      "status": "confirmed",
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-65580538b2985c30#instrument_form",
+      "value": "in_force_instrument"
+    },
+    {
+      "id": "f2",
+      "category": "promulgation_date",
+      "status": "confirmed",
+      "statement": "Promulgated 2026-09-15 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-65580538b2985c30#promulgation_date"
+    },
+    {
+      "id": "f3",
+      "category": "effective_date",
+      "status": "confirmed",
+      "statement": "Effective 2026-09-16 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-65580538b2985c30#effective_date"
+    },
+    {
+      "id": "f4",
+      "category": "partial_effective_date",
+      "status": "not_applicable",
+      "statement": "Single commencement stage.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-65580538b2985c30#partial_effective_date"
+    },
+    {
+      "id": "f5",
+      "category": "amended_provisions",
+      "status": "confirmed",
+      "statement": "Provisions changed (e-Gov old/new text): 第4条, 第4条の2, 第4条の3, 第4条の4, 第5条の6, 第5条の6の2, 第5条の6の3, 第5条の6の4, 第6条の2",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-65580538b2985c30#amended_provisions"
+    },
+    {
+      "id": "f6",
+      "category": "old_vs_new",
+      "status": "confirmed",
+      "statement": "Old vs new (e-Gov old/new text): Art. 4 ties the sub-delegation exception to the defined term emergency disaster waste (Act Art. 6-2(3)), drops the former emergency allowance for a contractor to have others perform the work, adds an exception to advance notice to the host municipality for disposal at a designated final disposal site (Act Art. 9-3-4), and simplifies item 9(ii) to the contractor alone. Art. 4-2: citation 6-2(3) to (4). Art. 4-3: citation to 6-2(4); item 2 ties sub-delegation to Act Art. 6-2(5) emergency disaster waste; item 3 drops the termination trigger for a sub-contractor losing qualification. Art. 4-4: citation 6-2(7) to (9). Art. 5-6: cross-references to Act Art. 9-3-3(4)/(5). Art. 5-6-2 rewritten to list low-risk facilities under Act Art. 9-3-3(1) (waste from buildings damaged by a very serious disaster, by type and method). New Art. 5-6-3: Cabinet Order matters under Act Art. 9-3-3(3) (inspection facility types, place/period, document matters; para. 2: opinion addressee and deadline). New Art. 5-6-4: five-year renewal for designation under Act Art. 9-3-4(3). Art. 6-2: the final-disposal definition (Act Art. 12(5)) moves to Art. 5-6-2 and applies to Art. 6-2 item 4(ho) by reference.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s9"
+      ]
+    },
+    {
+      "id": "f7",
+      "category": "scope",
+      "status": "confirmed",
+      "statement": "Scope: municipalities that delegate general or specially controlled general waste collection, transport, disposal or recycling; their contractors (emergency disaster waste contractors and sub-contractors under Act Art. 6-2(3)/(5)) and the sub-contractors they engage; operators of general waste treatment facilities for emergency disaster waste who use the Art. 9-3-3 notification procedure; operators of final disposal sites designated under Act Art. 9-3-4; prefectural governors (designation); and businesses that delegate general waste (Art. 4-4) or industrial waste (Art. 6-2) transport or disposal. The Order itself creates no new direct duty for ordinary businesses; duties on private parties flow from the Act and the standards the Order sets.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5",
+        "s9"
+      ]
+    },
+    {
+      "id": "f8",
+      "category": "obligation_type",
+      "status": "confirmed",
+      "statement": "Obligation type: the Order sets standards (基準) municipalities must follow when delegating, the list of low-risk facilities, the Cabinet Order matters for the public-inspection/opinion procedure, and the five-year designation renewal period. It imposes no freestanding duty on private parties. Private-party duties flow from the Act: a contractor may sub-delegate emergency disaster waste work only if it follows the delegation standards (Act Art. 6-2(3)/(5)); a designated final disposal site operator must accept a municipality disposal request unless it has just cause (Act Art. 9-3-4(4)). The low-risk facility list is a relief (omission of the environmental survey document), not a duty. The effort duties to conclude agreements are in the Act (Arts. 5-6-2, 6-4), not in this Order.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "value": [
+        "obligation",
+        "effort_duty"
+      ]
+    },
+    {
+      "id": "f9",
+      "category": "transitional_measures",
+      "status": "not_applicable",
+      "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-65580538b2985c30#transitional_measures"
+    },
+    {
+      "id": "f10",
+      "category": "delegation",
+      "status": "confirmed",
+      "statement": "Delegation: this Order implements Act Art. 6-2(2) (general waste delegation standards, Order Art. 4), Art. 6-2(4) (specially controlled general waste, Arts. 4-2 and 4-3), Art. 6-2(9) (business delegation standards, Art. 4-4), Art. 9-3-3(1) (low-risk facilities, Art. 5-6-2), Art. 9-3-3(3) (public inspection and opinion matters, Art. 5-6-3), Art. 9-3-4(3) (renewal period, Art. 5-6-4) and Art. 12(6) (industrial waste delegation standards, Art. 6-2). Further delegation: the Art. 9-3-3 notification procedure and the Art. 9-3-4 designation procedure/standards are set by MOE ordinance (Enforcement Rules, MOE Ordinance No. 25 of 2026, Arts. 5-10-5 to 5-10-24); the public inspection and opinion procedure under Art. 9-3-3(3) is implemented as prescribed by municipal ordinance (条例) for the Cabinet Order matters in Art. 5-6-3; several Art. 4/4-2 details are left to MOE ordinance (e.g. Art. 4 item 9(ro) confirmation method).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5",
+        "s8",
+        "s10"
+      ]
+    },
+    {
+      "id": "f11",
+      "category": "policy_background",
+      "status": "inference",
+      "statement": "Policy background (inference from official statements): MOE states the 2026 amendment responds to lessons from recent disaster responses, including the 2024 Noto Peninsula earthquake: peacetime preparations (flood damage estimates, temporary storage site selection, agreements with private groups) were not always sufficient, and small municipalities in particular lacked personnel and expertise; heavy rain disasters are becoming more frequent and severe, and a Nankai Trough or Tokyo inland earthquake is expected to generate hundreds of millions of tonnes of emergency disaster waste, far exceeding the Great East Japan Earthquake (enforcement notice, 2026-09-16). The Central Environment Council subcommittee deliberated Feb 2025-Mar 2026 (9 meetings) and submitted its opinion on 2026-04-07; the Cabinet decided the bill on 2026-04-10. The design trades speed against safeguards: notification instead of permission, pre-designated final disposal sites and multi-level sub-delegation for speed, with environmental surveys, public inspection and written opinions retained for facilities that are not low-risk, and the five-year renewal tied to the periodic inspection cycle (public comment results).",
+      "source_ids": [
+        "s7",
+        "s8",
+        "s9",
+        "s12"
+      ]
+    },
+    {
+      "id": "f12",
+      "category": "business_impact",
+      "status": "inference",
+      "statement": "Business impact (inference): waste treatment businesses that receive municipal emergency disaster waste work can now sub-delegate (and sub-sub-delegate) only by following the delegation standards, and must check delegation contract terms (termination now turns only on the contractor own loss of qualification for specially controlled waste; advance notice to the host municipality is waived for designated sites). Facility operators whose plants treat only the listed low-risk waste types by the listed methods can install them by notification without the environmental survey document; other facilities still need the survey, public inspection and opinion procedure, and the municipality must have enacted the necessary ordinance in advance. Final disposal site operators may apply for designation, which brings a duty to accept municipal disposal requests (unless just cause) and exemption from the governor periodic inspection, with renewal every five years. Ordinary businesses face no new direct duty from this Order; the business delegation standards (Arts. 4-4, 6-2) are citation updates without substantive change to the standards themselves.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5",
+        "s6",
+        "s8",
+        "s9",
+        "s10"
+      ]
+    }
+  ],
+  "unresolved": [
+    "House of Representatives plenary passage date and Diet submission date for Cabinet Bill No. 59 (221st session): committee passage 2026-05-22 and enactment 2026-06-12 are confirmed; the plenary date was not confirmed from the sources read.",
+    "Cabinet Order number of the enforcement-date Cabinet Order (\"Order Fixing the Enforcement Date of Part of the Act Partially Amending the Waste Disposal Act\"): Cabinet decision 2026-09-11 confirmed; the number is not stated in the MOE release or the enforcement notice read.",
+    "Specific commencement date for the scrapyard-regulation part of Law No. 43 of 2026 (Supplementary Provisions Art. 1, main clause): 2028-12-18 in the e-Gov revision record is the outer limit set by the Act, not a fixed date.",
+    "Whether the public comment results led to any textual change to the draft Order: the results document (2026-09-11, 25 comments) records no change to the draft; no affirmative statement of \"no change\" was found, so this is recorded as no change recorded rather than confirmed unchanged.",
+    "The enforcement notice states the 5-year renewal rationale (periodic inspection cycle of 5 years 3 months) via the public comment results; the renewal period itself (5 years) is confirmed in the Order text."
+  ]
+}
