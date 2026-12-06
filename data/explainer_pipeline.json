@@ -970,6 +970,9 @@
       ],
       "blockers": [],
       "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "dispatches": {
+        "publish": 1
+      },
       "updated_at": "2026-12-06T12:11:58Z",
       "run_id": "47647815575"
     },
@@ -1036,16 +1039,6 @@
     }
   },
   "daily": {
-    "2026-11-23": {
-      "new": {
-        "drafted": 0,
-        "ci_passed": 0,
-        "merged": 0,
-        "pages_deployed": 0,
-        "live_verified": 0
-      },
-      "updates_merged": 0
-    },
     "2026-11-24": {
       "new": {
         "drafted": 0,
@@ -1171,6 +1164,16 @@
         "drafted": 1,
         "ci_passed": 1,
         "merged": 1,
+        "pages_deployed": 0,
+        "live_verified": 0
+      },
+      "updates_merged": 0
+    },
+    "2026-12-07": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
       },
