@@ -919,7 +919,7 @@
       "pr": 196,
       "branch": "explainer/raw-65580538b2985c30",
       "head_sha": "96698dc5c8626ed1e1d7907b344c4659e916b479",
-      "pr_state": "open",
+      "pr_state": "merged",
       "pr_draft": false,
       "labels": [],
       "pr_created_at": "2026-12-06T05:26:39Z",
@@ -935,8 +935,15 @@
         "completed_at": "2026-12-06T05:28:17Z",
         "duration_s": 96
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-06T11:56:52Z",
+      "introduced": {
+        "pr": 196,
+        "drafted_at": "2026-12-06T05:26:39Z",
+        "ci_passed_at": "2026-12-06T05:28:17Z",
+        "merged_at": "2026-12-06T11:56:52Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-06T05:26:39Z",
         "RESEARCH_REQUIRED": "2026-12-06T05:26:39Z",
@@ -944,7 +951,8 @@
         "EN_READY": "2026-12-06T05:29:19Z",
         "JA_ZH_READY": "2026-12-06T05:29:19Z",
         "STAMPED_AND_SYNCED": "2026-12-06T05:29:19Z",
-        "CI_PASSED": "2026-12-06T05:28:17Z"
+        "CI_PASSED": "2026-12-06T05:28:17Z",
+        "MERGED": "2026-12-06T11:56:52Z"
       },
       "sources": {
         "fetched": 15,
@@ -961,9 +969,9 @@
         "The enforcement notice states the 5-year renewal rationale (periodic inspection cycle of 5 years 3 months) via the public comment results; the renewal period itself (5 years) is confirmed in the Order text."
       ],
       "blockers": [],
-      "next_action": "Add legal-content-verified only after the substantive legal review is complete.",
-      "updated_at": "2026-12-06T09:30:15Z",
-      "run_id": "47633367724"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-06T12:11:58Z",
+      "run_id": "47647815575"
     },
     "working-tax-social-insurance-relief-2026-bill": {
       "dossier_id": "working-tax-social-insurance-relief-2026-bill",
@@ -1162,7 +1170,7 @@
       "new": {
         "drafted": 1,
         "ci_passed": 1,
-        "merged": 0,
+        "merged": 1,
         "pages_deployed": 0,
         "live_verified": 0
       },
