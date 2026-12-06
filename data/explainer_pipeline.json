@@ -123,11 +123,6 @@
         "raw-d21055c83269773d"
       ],
       "source_fingerprint": "sha256:30b8082074f41a5201f36a9182988cfa",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:0c173dcc5ac455941de09282ce3b6ee2",
-        "pack": "data/explainer_evidence/raw-2f8b00082baeecdb.json"
-      },
       "pr": 194,
       "branch": "explainer/raw-2f8b00082baeecdb",
       "head_sha": "94a837c26c3aba5daf3098ac512d701656f1f4ab",
@@ -1166,11 +1161,6 @@
       "instruments": 2,
       "draft_documents": true
     },
-    "raw-2f8b00082baeecdb": {
-      "status": "ready",
-      "instruments": 3,
-      "draft_documents": false
-    },
     "raw-37f8e60f31a1169b": {
       "status": "draft_only",
       "instruments": 0,
@@ -1251,6 +1241,11 @@
       "instruments": 0,
       "draft_documents": true
     },
+    "raw-d85227cfd20f3234": {
+      "status": "ready",
+      "instruments": 1,
+      "draft_documents": true
+    },
     "raw-e4c43bb30b365821": {
       "status": "draft_only",
       "instruments": 0,
@@ -1263,6 +1258,20 @@
     }
   },
   "live_report_index": {
+    "47560368845:1": {
+      "dossiers": [
+        "electricity-business-act-2026-amendment",
+        "energy-cargo-marine-insurance-2026-bill"
+      ],
+      "dossier_versions": {
+        "electricity-business-act-2026-amendment": "55ba89169c3dab63d555f772dc642762f7fe7603278a740b31b2ef799ebd5fe4",
+        "energy-cargo-marine-insurance-2026-bill": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c"
+      },
+      "checked_started_at": "2026-12-05T19:34:43.995624+00:00",
+      "source_sha": "14af61498d095b8860d5617a12dc3e3d269e1e7d",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
     "47560050006:1": {
       "dossiers": [
         "electricity-business-act-2026-amendment",
@@ -1691,20 +1700,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "47560368845:1": {
-      "dossiers": [
-        "electricity-business-act-2026-amendment",
-        "energy-cargo-marine-insurance-2026-bill"
-      ],
-      "dossier_versions": {
-        "electricity-business-act-2026-amendment": "55ba89169c3dab63d555f772dc642762f7fe7603278a740b31b2ef799ebd5fe4",
-        "energy-cargo-marine-insurance-2026-bill": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c"
-      },
-      "checked_started_at": "2026-12-05T19:34:43.995624+00:00",
-      "source_sha": "14af61498d095b8860d5617a12dc3e3d269e1e7d",
-      "publish_run_id": null,
-      "pages_run_id": null
-    }
+    ]
   }
 }
