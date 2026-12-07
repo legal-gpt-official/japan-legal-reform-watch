@@ -911,11 +911,6 @@
         "raw-65580538b2985c30"
       ],
       "source_fingerprint": "sha256:471145b49130fd21be6e5d8d5f49bf58",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:fc993082d3fd411970e4bba1c2917d0c",
-        "pack": "data/explainer_evidence/raw-65580538b2985c30.json"
-      },
       "pr": 196,
       "branch": "explainer/raw-65580538b2985c30",
       "head_sha": "96698dc5c8626ed1e1d7907b344c4659e916b479",
@@ -1263,11 +1258,6 @@
       "instruments": 0,
       "draft_documents": true
     },
-    "raw-65580538b2985c30": {
-      "status": "ready",
-      "instruments": 1,
-      "draft_documents": true
-    },
     "raw-829e6e5e3e709150": {
       "status": "draft_only",
       "instruments": 0,
@@ -1338,6 +1328,11 @@
       "instruments": 0,
       "draft_documents": true
     },
+    "raw-f150fec31e34aa29": {
+      "status": "draft_only",
+      "instruments": 0,
+      "draft_documents": true
+    },
     "raw-ff15fcfddb634b01": {
       "status": "draft_only",
       "instruments": 0,
@@ -1345,6 +1340,20 @@
     }
   },
   "live_report_index": {
+    "47693009475:1": {
+      "dossiers": [
+        "energy-cargo-marine-insurance-2026-bill",
+        "waste-disposal-act-enforcement-order-2026-amendment"
+      ],
+      "dossier_versions": {
+        "energy-cargo-marine-insurance-2026-bill": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c",
+        "waste-disposal-act-enforcement-order-2026-amendment": "3d46bcde835addaae2faf4c0727e03457c7b2eac2888a9d26cdb66e23e929273"
+      },
+      "checked_started_at": "2026-12-06T19:42:00.407616+00:00",
+      "source_sha": "354e004de4167b84caae560bc5b3cd179461bf74",
+      "publish_run_id": "47691746645",
+      "pages_run_id": "47692900324"
+    },
     "47560368845:1": {
       "dossiers": [
         "electricity-business-act-2026-amendment",
@@ -1787,20 +1796,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "47693009475:1": {
-      "dossiers": [
-        "energy-cargo-marine-insurance-2026-bill",
-        "waste-disposal-act-enforcement-order-2026-amendment"
-      ],
-      "dossier_versions": {
-        "energy-cargo-marine-insurance-2026-bill": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c",
-        "waste-disposal-act-enforcement-order-2026-amendment": "3d46bcde835addaae2faf4c0727e03457c7b2eac2888a9d26cdb66e23e929273"
-      },
-      "checked_started_at": "2026-12-06T19:42:00.407616+00:00",
-      "source_sha": "354e004de4167b84caae560bc5b3cd179461bf74",
-      "publish_run_id": "47691746645",
-      "pages_run_id": "47692900324"
-    }
+    ]
   }
 }
