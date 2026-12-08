@@ -1428,6 +1428,20 @@
     }
   },
   "live_report_index": {
+    "47994173319:1": {
+      "dossiers": [
+        "employment-insurance-rules-147-2026",
+        "waste-disposal-act-enforcement-order-2026-amendment"
+      ],
+      "dossier_versions": {
+        "employment-insurance-rules-147-2026": "a300d83fba70519e878199682da5e5b530c39faf52ff7db6718dc0fab2dbf617",
+        "waste-disposal-act-enforcement-order-2026-amendment": "3d46bcde835addaae2faf4c0727e03457c7b2eac2888a9d26cdb66e23e929273"
+      },
+      "checked_started_at": "2026-12-08T05:26:03.615861+00:00",
+      "source_sha": "596b3f69b368c1143544f89ae774c8c4bb0b3e63",
+      "publish_run_id": "47993689367",
+      "pages_run_id": "47993886379"
+    },
     "47957275450:1": {
       "dossiers": [
         "waste-disposal-act-enforcement-order-2026-amendment"
@@ -1896,20 +1910,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "47994173319:1": {
-      "dossiers": [
-        "employment-insurance-rules-147-2026",
-        "waste-disposal-act-enforcement-order-2026-amendment"
-      ],
-      "dossier_versions": {
-        "employment-insurance-rules-147-2026": "a300d83fba70519e878199682da5e5b530c39faf52ff7db6718dc0fab2dbf617",
-        "waste-disposal-act-enforcement-order-2026-amendment": "3d46bcde835addaae2faf4c0727e03457c7b2eac2888a9d26cdb66e23e929273"
-      },
-      "checked_started_at": "2026-12-08T05:26:03.615861+00:00",
-      "source_sha": "596b3f69b368c1143544f89ae774c8c4bb0b3e63",
-      "publish_run_id": "47993689367",
-      "pages_run_id": "47993886379"
-    }
+    ]
   }
 }
