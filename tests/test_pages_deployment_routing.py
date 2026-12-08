@@ -105,5 +105,21 @@ class PagesRoutingTests(unittest.TestCase):
         self.assertIn("name: Deploy to GitHub Pages\n        if: steps.mode.outputs.active == 'true'", w)
 
 
+    def test_pages_artifact_is_attempt_scoped_and_wait_precedes_freshness_check(self):
+        w = (ROOT / ".github/workflows/deploy-static-pages.yml").read_text()
+        name = "github-pages-${{ github.run_attempt }}"
+        self.assertIn("name: " + name, w)
+        self.assertIn("artifact_name: " + name, w)
+        upload = w.index("- name: Upload only the public docs tree")
+        wait = w.index("- name: Allow Pages artifact listing to converge")
+        recheck = w.index("- name: Recheck current docs before deployment")
+        deploy = w.index("- name: Deploy to GitHub Pages")
+        self.assertLess(upload, wait)
+        self.assertLess(wait, recheck)
+        self.assertLess(recheck, deploy)
+        self.assertIn("run: sleep 60", w[wait:recheck])
+        self.assertNotIn("continue-on-error: true", w)
+
+
 if __name__ == "__main__":
     unittest.main()
