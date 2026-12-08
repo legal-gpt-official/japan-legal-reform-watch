@@ -1,0 +1,552 @@
+{
+ "schema_version": 1,
+ "dossier_id": "employment-insurance-rules-147-2026",
+ "kind": "new",
+ "queue_id": "draft:raw-1123e5757d1ade6f",
+ "seed_item_id": "raw-1123e5757d1ade6f",
+ "hold": null,
+ "next_action": "Write the English explainer (EN), Japanese and Simplified Chinese locales, run preflight/validate, push on branch explainer/raw-1123e5757d1ade6f, open Draft PR, confirm required CI, un-draft with legal-content-verified, merge, and verify Publish, Pages and LIVE.",
+ "sources": [
+  {
+   "id": "s1",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260147&Mode=0",
+   "kind": "egov_public_comment",
+   "status": "not_fetched",
+   "attempts": 0
+  },
+  {
+   "id": "s2",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/350M50002000003",
+   "kind": "egov_law",
+   "status": "fetched",
+   "attempts": 2,
+   "error_class": null,
+   "http_status": 200,
+   "fetched_at": "2026-12-07T00:20:22Z",
+   "sha256": "53a875830e416a3bfc194f78879017b9b2e469df62cae1f6f5b86326b7d81668",
+   "final_url": "https://laws.e-gov.go.jp/api/2/law_revisions/350M50002000003",
+   "excerpt": "雇用保険法施行規則の一部を改正する省令 / 2026-10-22 / 2026-10-22 | 雇用保険法施行規則の一部を改正する省令 / 2026-10-01 / 2026-10-01 | 雇用保険法施行規則の一部を改正する省令 / 2026-09-30 / 2026-09-30 | 雇用保険法施行規則の一部を改正する省令 / 2026-08-25 / 2026-08-25 | 雇用保険法施行規則の一部を改正する省令 / 2026-03-24 / 2026-08-01 | 雇用保険法施行規則の一部を改正する省令 / 2026-06-10 / 2026-06-14 | 社会保険審査官及び社会保険審査会法施行規則等の一部を改正する省令 / 2026-04-28 / 2026-05-21 | 雇用保険法施行規則の一部を改正する省令 / 2026-05-12 / 2026-05-13",
+   "version": {
+    "law_id": "350M50002000003",
+    "law_num": "昭和五十年労働省令第三号",
+    "revisions": [
+     {
+      "law_revision_id": "350M50002000003_20261022_508M60000100149",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和八年厚生労働省令第百四十九号",
+      "amendment_promulgate_date": "2026-10-22",
+      "amendment_enforcement_date": "2026-10-22",
+      "current_revision_status": "CurrentEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20261001_508M60000100147",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和八年厚生労働省令第百四十七号",
+      "amendment_promulgate_date": "2026-10-01",
+      "amendment_enforcement_date": "2026-10-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20260930_508M60000100145",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和八年厚生労働省令第百四十五号",
+      "amendment_promulgate_date": "2026-09-30",
+      "amendment_enforcement_date": "2026-09-30",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20260825_508M60000100134",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和八年厚生労働省令第百三十四号",
+      "amendment_promulgate_date": "2026-08-25",
+      "amendment_enforcement_date": "2026-08-25",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20260801_508M60000100031",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和八年厚生労働省令第三十一号",
+      "amendment_promulgate_date": "2026-03-24",
+      "amendment_enforcement_date": "2026-08-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20260614_508M60000100100",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和八年厚生労働省令第百号",
+      "amendment_promulgate_date": "2026-06-10",
+      "amendment_enforcement_date": "2026-06-14",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20260521_508M60000100088",
+      "amendment_law_title": "社会保険審査官及び社会保険審査会法施行規則等の一部を改正する省令",
+      "amendment_law_num": "令和八年厚生労働省令第八十八号",
+      "amendment_promulgate_date": "2026-04-28",
+      "amendment_enforcement_date": "2026-05-21",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20260513_508M60000100092",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和八年厚生労働省令第九十二号",
+      "amendment_promulgate_date": "2026-05-12",
+      "amendment_enforcement_date": "2026-05-13",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20260501_508M60000100074",
+      "amendment_law_title": "雇用保険法施行規則等の一部を改正する省令",
+      "amendment_law_num": "令和八年厚生労働省令第七十四号",
+      "amendment_promulgate_date": "2026-04-01",
+      "amendment_enforcement_date": "2026-05-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20260408_508M60000100077",
+      "amendment_law_title": "雇用保険法施行規則及び建設労働者の雇用の改善等に関する法律施行規則の一部を改正する省令",
+      "amendment_law_num": "令和八年厚生労働省令第七十七号",
+      "amendment_promulgate_date": "2026-04-08",
+      "amendment_enforcement_date": "2026-04-08",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20260401_508M60000100074",
+      "amendment_law_title": "雇用保険法施行規則等の一部を改正する省令",
+      "amendment_law_num": "令和八年厚生労働省令第七十四号",
+      "amendment_promulgate_date": "2026-04-01",
+      "amendment_enforcement_date": "2026-04-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20260401_508M60000100052",
+      "amendment_law_title": "高次脳機能障害者支援法の施行に伴う厚生労働省関係省令の整備に関する省令",
+      "amendment_law_num": "令和八年厚生労働省令第五十二号",
+      "amendment_promulgate_date": "2026-03-31",
+      "amendment_enforcement_date": "2026-04-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20260202_508M60000100009",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和八年厚生労働省令第九号",
+      "amendment_promulgate_date": "2026-01-30",
+      "amendment_enforcement_date": "2026-02-02",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20251226_507M60000100126",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和七年厚生労働省令第百二十六号",
+      "amendment_promulgate_date": "2025-12-26",
+      "amendment_enforcement_date": "2025-12-26",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20251001_507M60000100059",
+      "amendment_law_title": "雇用保険法施行規則等の一部を改正する省令",
+      "amendment_law_num": "令和七年厚生労働省令第五十九号",
+      "amendment_promulgate_date": "2025-05-08",
+      "amendment_enforcement_date": "2025-10-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20251001_507M60000100054",
+      "amendment_law_title": "雇用保険法施行規則等の一部を改正する省令",
+      "amendment_law_num": "令和七年厚生労働省令第五十四号",
+      "amendment_promulgate_date": "2025-04-01",
+      "amendment_enforcement_date": "2025-10-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20251001_506M60000100125",
+      "amendment_law_title": "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律施行規則及び雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和六年厚生労働省令第百二十五号",
+      "amendment_promulgate_date": "2024-09-11",
+      "amendment_enforcement_date": "2025-10-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20250804_507M60000100082",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和七年厚生労働省令第八十二号",
+      "amendment_promulgate_date": "2025-08-01",
+      "amendment_enforcement_date": "2025-08-04",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20250701_507M60000100071",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和七年厚生労働省令第七十一号",
+      "amendment_promulgate_date": "2025-07-01",
+      "amendment_enforcement_date": "2025-07-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20250701_507M60000100070",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和七年厚生労働省令第七十号",
+      "amendment_promulgate_date": "2025-07-01",
+      "amendment_enforcement_date": "2025-07-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20250401_507M60000100054",
+      "amendment_law_title": "雇用保険法施行規則等の一部を改正する省令",
+      "amendment_law_num": "令和七年厚生労働省令第五十四号",
+      "amendment_promulgate_date": "2025-04-01",
+      "amendment_enforcement_date": "2025-04-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20250401_507M60000100047",
+      "amendment_law_title": "雇用保険法施行規則等の一部を改正する省令",
+      "amendment_law_num": "令和七年厚生労働省令第四十七号",
+      "amendment_promulgate_date": "2025-03-31",
+      "amendment_enforcement_date": "2025-04-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20250401_507M60000100039",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和七年厚生労働省令第三十九号",
+      "amendment_promulgate_date": "2025-03-31",
+      "amendment_enforcement_date": "2025-04-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20250401_507M60000100030",
+      "amendment_law_title": "高年齢者等の雇用の安定等に関する法律施行規則等の一部を改正する省令",
+      "amendment_law_num": "令和七年厚生労働省令第三十号",
+      "amendment_promulgate_date": "2025-03-28",
+      "amendment_enforcement_date": "2025-04-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20250401_506M60000100144",
+      "amendment_law_title": "雇用保険法施行規則等の一部を改正する省令",
+      "amendment_law_num": "令和六年厚生労働省令第百四十四号",
+      "amendment_promulgate_date": "2024-10-28",
+      "amendment_enforcement_date": "2025-04-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20250401_506M60000100142",
+      "amendment_law_title": "雇用保険法施行規則及び新型コロナウイルス感染症等の影響に対応するための雇用保険法の臨時特例等に関する法律施行規則の一部を改正する省令",
+      "amendment_law_num": "令和六年厚生労働省令第百四十二号",
+      "amendment_promulgate_date": "2024-10-23",
+      "amendment_enforcement_date": "2025-04-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20250401_506M60000100124",
+      "amendment_law_title": "育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律施行規則及び雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和六年厚生労働省令第百二十四号",
+      "amendment_promulgate_date": "2024-09-11",
+      "amendment_enforcement_date": "2025-04-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20250401_506M60000100047",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和六年厚生労働省令第四十七号",
+      "amendment_promulgate_date": "2024-03-25",
+      "amendment_enforcement_date": "2025-04-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20250401_506M60000100023",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和六年厚生労働省令第二十三号",
+      "amendment_promulgate_date": "2024-02-01",
+      "amendment_enforcement_date": "2025-04-01",
+      "current_revision_status": "PreviousEnforced"
+     },
+     {
+      "law_revision_id": "350M50002000003_20250128_507M60000100006",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "amendment_law_num": "令和七年厚生労働省令第六号",
+      "amendment_promulgate_date": "2025-01-28",
+      "amendment_enforcement_date": "2025-01-28",
+      "current_revision_status": "PreviousEnforced"
+     }
+    ],
+    "as_of": "2026-12-07"
+   }
+  },
+  {
+   "id": "s3",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/350M50002000003_20261001_508M60000100147?response_format=json&law_full_text_format=json",
+   "kind": "egov_law",
+   "status": "fetched",
+   "attempts": 2,
+   "error_class": null,
+   "http_status": 200,
+   "fetched_at": "2026-12-07T00:20:24Z",
+   "sha256": "a95e0d1fd2fb2ed73089c5fe6b1f18d7b4e5382ba8b2bf2886cad33a7833218e",
+   "final_url": "https://laws.e-gov.go.jp/api/2/law_data/350M50002000003_20261001_508M60000100147?response_format=json&law_full_text_format=json",
+   "excerpt": "昭和五十年労働省令第三号 雇用保険法施行規則 雇用保険法（昭和四十九年法律第百十六号）及び雇用保険法施行令（昭和五十年政令第二十五号）の規定に基づき、並びに同法及び同令を実施するため、雇用保険法施行規則を次のように定める。目次第一章 総則 （第一条―第三条）第二章 適用事業等 （第三条の二―第十七条）第三章 失業等給付 第一節 通則 （第十七条の二―第十七条の七）第二節 一般被保険者の求職者給付 第一款 基本手当 （第十八条―第五十五条）第二款 技能習得手当及び寄宿手当 （第五十六条―第六十二条）第三款 傷病手当 （第六十三条―第六十五条）第三節 高年齢被保険者の求職者給付 （第六十五条の二―第六十五条の十四）第四節 短期雇用特例被保険者の求職者給付 （第六十六条―第七十条）第五節 日雇労働被保険者の求職者給付 （第七十一条―第八十一条の二）第六節 就職促進給付 （第八十二条―第百一条の二）第六節の二 教育訓練給付 （第百一条の二の二―第百一条の二の三十）第七節 雇用継続給付 第一款 高年齢雇用継続給付 （第百一条の三―第百一条の十）第二款 削除 第三款 介護休業給付 （第百一条の十六―第百一条の二十）第三章の二 育児休業等給付 （第百一条の二十一―第百二条）第四章 雇用安定事業等 第一節 雇用安定事業 （第百二条の二―第百二十条の二）第二節 能力開発事業 （第百二十一条―第百三十九条の四）第三節 地域雇用活性化推進事業及び地域活性化雇用創造プロジェクト （第百四十条・第百四十条の二）第四節 返還命令等及び事業主名等の公表 （第百四十条の三・第百四十条の四）第五章 雑則 （第百四十一条―第百四十六条）附則第一章 総則 （事務の管轄） 第一条 雇用保険法（昭和四十九年法律第百十六号。以下「法」という。）第八十一条第一項の規定により、法第七条、第九条第一項、第三十七条の五第一項、第二項及び第四項並びに第三十八条第二項の規定による厚生労働大臣の権限は、都道府県労働局長に委任する。 ２ 前項の規定により都道府県労働局長に委任された権限は、法第八十一条第二項の規定により、公共職業安定所長に委任する。 ３ 雇用保険に関する事務（労働保険の保険料の徴収等に関する法律施行規則（昭和四十七年労働省令第八号）第一条第一項に規定する労働保険関係事務を除く。以下同じ。）のうち、都道府県知事が行う事務は、法第五条第一項に規定する適用事業（以下「適用事業」という。）の事業所の所在地を管轄する都道府県知事が行う。 ４ 雇用保険に関する事務のうち、都道府県労働局長が行う事務は、厚生労働大臣の指揮監督を受けて、適用事業の事業所の所在地を管轄する都道府県労働局長が行う。 ５ 雇用保険に関する事務のうち、公共職業安定所長が行う事務は、都道府県労働局長の指揮監督を受けて、適用事業の事業所の所在地を管轄する公共職業安定所（厚生労働省組織規則（平成十三年厚生労働省令第一号）第七百九十三条の規定により当該事務を取り扱わない公共職業安定所を除く。以下同じ。）の長（次の各号に掲げる事務にあつては、当該各号に定める公共職業安定所長）が行う。一 法第十四条第二項第一号に規定する受給資格（以下「受給資格」という。）を有する者（以下「受給資格者」という。）、法第三十七条の三第二項に規定する高年齢受給資格（以下「高年齢受給資格」という。）を有する者（以下「高年齢受給資格者」という。）及び高年齢求職者給付金の支給を受けた者であつて、当該高年齢受給資格に係る離職の日の翌日から起算して一年を経過していないもの（",
+   "version": {
+    "law_id": "350M50002000003",
+    "law_num": "昭和五十年労働省令第三号",
+    "law_revision_id": "350M50002000003_20261001_508M60000100147",
+    "law_title": "雇用保険法施行規則",
+    "amendment_law_num": "令和八年厚生労働省令第百四十七号",
+    "amendment_promulgate_date": "2026-10-01",
+    "amendment_enforcement_date": "2026-10-01",
+    "as_of": "2026-12-07"
+   }
+  },
+  {
+   "id": "s4",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/350M50002000003_20260930_508M60000100145?response_format=json&law_full_text_format=json",
+   "kind": "egov_law",
+   "status": "fetched",
+   "attempts": 2,
+   "error_class": null,
+   "http_status": 200,
+   "fetched_at": "2026-12-07T00:20:26Z",
+   "sha256": "b159a6e56e67272ab41244f96c9a8a2f4e3c7af604b0b60a072daf13ffa33bef",
+   "final_url": "https://laws.e-gov.go.jp/api/2/law_data/350M50002000003_20260930_508M60000100145?response_format=json&law_full_text_format=json",
+   "excerpt": "昭和五十年労働省令第三号 雇用保険法施行規則 雇用保険法（昭和四十九年法律第百十六号）及び雇用保険法施行令（昭和五十年政令第二十五号）の規定に基づき、並びに同法及び同令を実施するため、雇用保険法施行規則を次のように定める。目次第一章 総則 （第一条―第三条）第二章 適用事業等 （第三条の二―第十七条）第三章 失業等給付 第一節 通則 （第十七条の二―第十七条の七）第二節 一般被保険者の求職者給付 第一款 基本手当 （第十八条―第五十五条）第二款 技能習得手当及び寄宿手当 （第五十六条―第六十二条）第三款 傷病手当 （第六十三条―第六十五条）第三節 高年齢被保険者の求職者給付 （第六十五条の二―第六十五条の十四）第四節 短期雇用特例被保険者の求職者給付 （第六十六条―第七十条）第五節 日雇労働被保険者の求職者給付 （第七十一条―第八十一条の二）第六節 就職促進給付 （第八十二条―第百一条の二）第六節の二 教育訓練給付 （第百一条の二の二―第百一条の二の三十）第七節 雇用継続給付 第一款 高年齢雇用継続給付 （第百一条の三―第百一条の十）第二款 削除 第三款 介護休業給付 （第百一条の十六―第百一条の二十）第三章の二 育児休業等給付 （第百一条の二十一―第百二条）第四章 雇用安定事業等 第一節 雇用安定事業 （第百二条の二―第百二十条の二）第二節 能力開発事業 （第百二十一条―第百三十九条の四）第三節 地域雇用活性化推進事業及び地域活性化雇用創造プロジェクト （第百四十条・第百四十条の二）第四節 返還命令等及び事業主名等の公表 （第百四十条の三・第百四十条の四）第五章 雑則 （第百四十一条―第百四十六条）附則第一章 総則 （事務の管轄） 第一条 雇用保険法（昭和四十九年法律第百十六号。以下「法」という。）第八十一条第一項の規定により、法第七条、第九条第一項、第三十七条の五第一項、第二項及び第四項並びに第三十八条第二項の規定による厚生労働大臣の権限は、都道府県労働局長に委任する。 ２ 前項の規定により都道府県労働局長に委任された権限は、法第八十一条第二項の規定により、公共職業安定所長に委任する。 ３ 雇用保険に関する事務（労働保険の保険料の徴収等に関する法律施行規則（昭和四十七年労働省令第八号）第一条第一項に規定する労働保険関係事務を除く。以下同じ。）のうち、都道府県知事が行う事務は、法第五条第一項に規定する適用事業（以下「適用事業」という。）の事業所の所在地を管轄する都道府県知事が行う。 ４ 雇用保険に関する事務のうち、都道府県労働局長が行う事務は、厚生労働大臣の指揮監督を受けて、適用事業の事業所の所在地を管轄する都道府県労働局長が行う。 ５ 雇用保険に関する事務のうち、公共職業安定所長が行う事務は、都道府県労働局長の指揮監督を受けて、適用事業の事業所の所在地を管轄する公共職業安定所（厚生労働省組織規則（平成十三年厚生労働省令第一号）第七百九十三条の規定により当該事務を取り扱わない公共職業安定所を除く。以下同じ。）の長（次の各号に掲げる事務にあつては、当該各号に定める公共職業安定所長）が行う。一 法第十四条第二項第一号に規定する受給資格（以下「受給資格」という。）を有する者（以下「受給資格者」という。）、法第三十七条の三第二項に規定する高年齢受給資格（以下「高年齢受給資格」という。）を有する者（以下「高年齢受給資格者」という。）及び高年齢求職者給付金の支給を受けた者であつて、当該高年齢受給資格に係る離職の日の翌日から起算して一年を経過していないもの（",
+   "version": {
+    "law_id": "350M50002000003",
+    "law_num": "昭和五十年労働省令第三号",
+    "law_revision_id": "350M50002000003_20260930_508M60000100145",
+    "law_title": "雇用保険法施行規則",
+    "amendment_law_num": "令和八年厚生労働省令第百四十五号",
+    "amendment_promulgate_date": "2026-09-30",
+    "amendment_enforcement_date": "2026-09-30",
+    "as_of": "2026-12-07"
+   }
+  },
+  {
+   "id": "s5",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260147&Mode=1",
+   "kind": "egov_public_comment",
+   "status": "failed",
+   "attempts": 2,
+   "error_class": "blocked_or_waf",
+   "error_detail": "HTTP 403",
+   "http_status": 403,
+   "last_attempt_at": "2026-12-07T00:20:28Z"
+  },
+  {
+   "id": "s6",
+   "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000321666",
+   "kind": "egov_public_comment",
+   "status": "failed",
+   "attempts": 3,
+   "error_class": "transient_network",
+   "error_detail": "ProxyError",
+   "http_status": null,
+   "last_attempt_at": "2026-12-07T00:20:46Z"
+  },
+  {
+   "id": "s7",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/gaikokujin_youshiki_00.html",
+   "kind": "ministry",
+   "status": "fetched",
+   "attempts": 1,
+   "fetched_at": "2026-12-07T00:20:48Z",
+   "sha256": "378b060c261bc9cbdef759c260513e0f1b9468269c63ff0f6e9aaf872f582567",
+   "final_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/gaikokujin_youshiki_00.html",
+   "http_status": 200,
+   "error_class": null,
+   "excerpt": "分野別の政策一覧 > 事業主の方のための雇用関係助成金 > 人材確保等支援助成金（外国人労働者就労環境整備助成コース）様式 令和８年10月１日以降に「就労環境整備計画書」を提出する場合 令和８年10月１日以降に就労環境整備計画を提出する場合は、こちらの様式をダウンロードしてください。 就労環境整備計画（変更）書 Word［42KB］ PDF［193KB］ 様式ａ-１号 別紙１ 導入する就労環境整備措置の概要票 Word［38KB］ PDF［226KB］ 様式ａ-１号 別紙２ 事業所における外国人労働者名簿 Word［33KB］ PDF［100KB］ Word［38KB］ PDF［115KB］ Word［54KB］ PDF［255KB］ 様式ａ-６号 別紙１ 導入した就労環境整備措置の概要票 Word［35KB］ PDF［175KB］ 様式ａ-６号 別紙２ 雇用労務責任者による面談結果一覧表 Word［27KB］ 在留資格を証明する書面（申立書） Word［23KB］ 労働者10人未満の場合の就業規則への添付書面（申立書） Word［22KB］ 令和８年９月30日までに「就労環境整備計画書」を提出した場合 令和８年４月１日～令和８年９月30日に就労環境整備計画を提出した場合は、こちらの様式をダウンロードしてください。 就労環境整備計画（変更）書 Word［100KB］ PDF［207KB］ 様式ａ-１号 別紙１ 導入する「雇用労務責任者の選任」及び「就業規則等の多言語化」の概要票 Word［31KB］ PDF［167KB］ 様式ａ-１号 別紙２ 導入する「苦情・相談体制の整備」、「一時帰国のための休暇制度の整備」及び「社内マニュアル・標識類等の多言語化」の概要票 Word［37KB］ PDF［199KB］ 様式ａ-１号 別紙３ 事業所における外国人労働者名簿 Word［33KB］ PDF［103KB］ Word［37KB］ PDF［110KB］ Word［47KB］ PDF［271KB］ 様式ａ-６号 別紙１ 導入した「雇用労務責任者の選任」及び「就業規則等の多言語化」の概要票 Word［30KB］ PDF［130KB］ 様式ａ-６号 別紙２ 導入した「苦情・相談体制の整備」、「一時帰国のための休暇制度の整備」及び「社内マニュアル・標識類等の多言語化」の概要票 Word［34KB］ PDF［172KB］ 様式ａ-６号 別紙３ 雇用労務責任者による面談結果一覧表 Word［25KB］ 在留資格を証明する書面（申立書） Word［23KB］ 労働者10人未満の場合の就業規則への添付書面（申立書） Word［23KB］ 令和７年度中に「就労環境整備計画書」を提出した場合 令和７年４月１日～令和８年３月31日に就労環境整備計画を提出した場合は、こちらの様式をダウンロードしてください。 就労環境整備計画（変更）書 Word［95KB］ PDF［2.0MB］ 様式ａ-１号 別紙１ 導入する「雇用労務責任者の選任」及び「就業規則等の多言語化」の概要票 Word［29KB］ PDF［939KB］ 様式ａ-１号 別紙２ 導入する「苦情・相談体制の整備」、「一時帰国のための休暇制度の整備」及び「社内マニュアル・標識類等の多言語化」の概要票 Word［34KB］ PDF［1.8MB］ 様式ａ-１号 別紙３ 事業所における外国人労働者名簿 Word［31KB］ PDF［587KB］ Word［37KB］ PDF［1.1MB］ Word［44KB］ PDF［2.5MB］ 様"
+  },
+  {
+   "id": "s8",
+   "url": "https://www.mhlw.go.jp/content/11650000/001754772.pdf",
+   "kind": "ministry",
+   "status": "fetched",
+   "attempts": 1,
+   "fetched_at": "2026-12-07T00:20:52Z",
+   "sha256": "9ce2d703126a76bd1cbcf6db77a7e1ef306b5671e66bb311a8572d00da694779",
+   "final_url": "https://www.mhlw.go.jp/content/11650000/001754772.pdf",
+   "http_status": 200,
+   "error_class": null,
+   "excerpt": "[PDF page 1; excerpt] 人材確保等支援助成金 外国人労働者就労環境 整備助成コース 記入マニュアル 【注意事項】 ○ 申請書類の作成に当たっては、本記入マニュアルの他、 支給要領及び申請書類の注意書きもご確認ください。 ○ 記載例によらない場合があります。労働局から補正の指示 があれば、その指示に従い、申請書類を作成してください。 ○ 申請の際は、必要書類とあわせて提出をお願いします。 ○ 労働局が立ち入り検査等を行うことがありますので、ご協 力ください。なお、助成金の審査にご協力いただけない場合 は、助成金を支給できないことがあります。 ○ この助成金は国の会計検査の対象となることがあります。 都道府県労働局に提出した申請書類、添付書類等は、支給決 定されたときから５年間保管してください。 令和８年10月版 PL081001外02 [PDF page 3; excerpt] ２ 記入例（様式第ａ-１号） 就労環境整備計画提出時 １ この計画書は、事業主（企業単位）の主たる事業所（通常、本社となります。）の所在地を業務担当 区域とする都道府県労働局に、就労環境整備措置を最初に導入する月の初日から６か月前の日から１か 月前の日までに提出してください。なお、その労働局の管轄下にある公共職業安定所(ハローワーク)に提 出できる場合がありますので、管轄労働局にお問い合わせください。 ２ ③欄には、就労環境整備計画の期間（計画申請時に最初に就労環境整備措置を導入するとした月の初 日を起算日とする３か月以上１年以内の期間）を記入してください。なお、この期間内に就労環境整備 措置を導入し、対象事業所における外国人労働者に実施することが必要です。 ３ ④欄は、「一時帰国のための休暇制度の整備」を導入・実施する場合、当該欄に「 」してください。 ４ この計画書の提出日において、国、特別の法律に基づいて設立された法人等からの補助金、助成金等 （本助成金を含む。）を受給している（予定を含む。）場合は、本助成金の支給対象とならない場合が あります。⑤欄には、受給の有無及び受給している（予定を含む。）補助金等のすべてについてその名 称を記入してください。書ききれない場合は別紙に記入して添付してください。 [PDF page 4; excerpt] ３ 記入例（様式第ａ-１号 別紙１） 就労環境整備計画提出時 １ 雇用労務責任者とは、就労環境整備措置への取組、外国人労働者からの苦情・相談への対応、その 他外国人労働者の就労環境の整備等に関する事項の管理業務担当者です。 ２ 本助成金を申請する場合は、雇用労務責任者を雇用保険適用事業所ごとに選任し、当該雇用労務責 任者の氏名及び当該雇用労務責任者が苦情又は相談に応じることについて、外国人労働者に周知する とともに、以下の全てを実施する必要があります。 ア 雇用労務責任者が、全ての外国人労働者と３か月ごとに１回以上の面談を行い、その結果を書面 により作成する イ 外国人労働者が労働基準法その他の労働に関する法令違反を受けた場合に相談できる関係行政機 関の案内を周知する ウ 全ての雇用労務責任者が外国人労働者雇用労務責任者講習を受講する ３ Ⅰの③欄は、選任する予定の雇用労務責任者の氏名及び当該雇用労務責任者が苦情又は相談に応じ ることについて、外国人労働者に周知を予定する年月日を記入してください。 なお、雇用労務責任者を複数選任する場合は、最も遅い周知予定日を記入してください。 ４ Ⅰの④欄は、選任する雇用労"
+  },
+  {
+   "id": "s9",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/349AC0000000116",
+   "kind": "egov_law",
+   "status": "fetched",
+   "attempts": 1,
+   "fetched_at": "2026-12-07T00:20:53Z",
+   "sha256": "aa4434fe094c4a3d551804785da18a5655ade5f02c704d5fc8e1779d84930172",
+   "final_url": "https://laws.e-gov.go.jp/api/2/law_data/349AC0000000116",
+   "http_status": 200,
+   "error_class": null,
+   "excerpt": "昭和四十九年法律第百十六号 雇用保険法 目次第一章 総則 （第一条―第四条）第二章 適用事業等 （第五条―第九条）第三章 失業等給付 第一節 通則 （第十条―第十二条）第二節 一般被保険者の求職者給付 第一款 基本手当 （第十三条―第三十五条）第二款 技能習得手当及び寄宿手当 （第三十六条）第三款 傷病手当 （第三十七条）第二節の二 高年齢被保険者の求職者給付 （第三十七条の二―第三十七条の六）第三節 短期雇用特例被保険者の求職者給付 （第三十八条―第四十一条）第四節 日雇労働被保険者の求職者給付 （第四十二条―第五十六条の二）第五節 就職促進給付 （第五十六条の三―第六十条）第五節の二 教育訓練給付 （第六十条の二―第六十条の五）第六節 雇用継続給付 第一款 高年齢雇用継続給付 （第六十一条―第六十一条の三）第二款 介護休業給付 （第六十一条の四・第六十一条の五）第三章の二 育児休業等給付 第一節 通則 （第六十一条の六）第二節 育児休業給付 （第六十一条の七―第六十一条の九）第三節 出生後休業支援給付 （第六十一条の十・第六十一条の十一）第四節 育児時短就業給付 （第六十一条の十二・第六十一条の十三）第四章 雇用安定事業等 （第六十二条―第六十五条）第五章 費用の負担 （第六十六条―第六十八条の二）第六章 不服申立て及び訴訟 （第六十九条―第七十一条）第七章 雑則 （第七十二条―第八十二条）第八章 罰則 （第八十三条―第八十六条）附則第一章 総則 （目的） 第一条 雇用保険は、労働者が失業した場合及び労働者について雇用の継続が困難となる事由が生じた場合に必要な給付を行うほか、労働者が自ら職業に関する教育訓練を受けた場合並びに労働者が子を養育するための休業及び所定労働時間を短縮することによる就業をした場合に必要な給付を行うことにより、労働者の生活及び雇用の安定を図るとともに、求職活動を容易にする等その就職を促進し、あわせて、労働者の職業の安定に資するため、失業の予防、雇用状態の是正及び雇用機会の増大、労働者の能力の開発及び向上その他労働者の福祉の増進を図ることを目的とする。 （管掌） 第二条 雇用保険は、政府が管掌する。 ２ 雇用保険の事務の一部は、政令で定めるところにより、都道府県知事が行うこととすることができる。 （雇用保険事業） 第三条 雇用保険は、第一条の目的を達成するため、失業等給付及び育児休業等給付を行うほか、雇用安定事業及び能力開発事業を行うことができる。 （定義） 第四条 この法律において「被保険者」とは、適用事業に雇用される労働者であつて、第六条各号に掲げる者以外のものをいう。 ２ この法律において「離職」とは、被保険者について、事業主との雇用関係が終了することをいう。 ３ この法律において「失業」とは、被保険者が離職し、労働の意思及び能力を有するにもかかわらず、職業に就くことができない状態にあることをいう。 ４ この法律において「賃金」とは、賃金、給料、手当、賞与その他名称のいかんを問わず、労働の対償として事業主が労働者に支払うもの（通貨以外のもので支払われるものであつて、厚生労働省令で定める範囲外のものを除く。）をいう。 ５ 賃金のうち通貨以外のもので支払われるものの評価に関して必要な事項は、厚生労働省令で定める。 第二章 適用事業等 （適用事業） 第五条 この法律においては、労働者が雇用される事業を適用事業とする。 ２ 適用事業についての保険関係の成立及び消滅については、労働保険の保険料の徴収等に関する法律（昭和四十四年",
+   "version": {
+    "law_id": "349AC0000000116",
+    "law_num": "昭和四十九年法律第百十六号",
+    "law_revision_id": "349AC0000000116_20260513_507AC0000000032",
+    "law_title": "雇用保険法",
+    "amendment_law_num": "令和七年法律第三十二号",
+    "amendment_promulgate_date": "2025-05-14",
+    "amendment_enforcement_date": "2026-05-13",
+    "as_of": "2026-12-07"
+   }
+  },
+  {
+   "id": "s10",
+   "url": "https://www.mhlw.go.jp/content/11655000/001646130.pdf",
+   "kind": "ministry",
+   "status": "fetched",
+   "attempts": 1,
+   "fetched_at": "2026-12-07T00:21:03Z",
+   "sha256": "f721a210a940ec81732183d27c93ec25430697171dfcc1ed96ccfea7f527b5eb",
+   "final_url": "https://www.mhlw.go.jp/content/11655000/001646130.pdf",
+   "http_status": 200,
+   "error_class": null,
+   "excerpt": "[PDF page 1; excerpt] 【別添２】 3 「外国人雇用状況」の届出状況まとめ【本文】 （令和７年 10 月末時点） Ⅰ 趣旨 外国人雇用状況の届出制度は、労働施策の総合的な推進並びに労働者の雇用の安定 及び職業生活の充実等に関する法律に基づき、すべての事業主に対して、外国人の雇 入れ・離職時に、氏名、在留資格、在留期間等を確認し、厚生労働大臣（ハローワー ク）へ届け出ることを義務付けており、ハローワークは当該届出に基づいて、事業主 に対する外国人労働者の雇用管理改善や再就職支援等の指導・助言等を行っている。 なお、届出対象となるのは、事業主に雇用される外国人労働者（特別永住者、在留 資格「外交」・「公用」の者を除く。）で、今回公表の数値は、事業主から提出のあった 届出件数であり、令和７年 10 月末時点の雇用状況を集計したものである1。 Ⅱ 届出状況のまとめ １ 外国人労働者及び外国人を雇用する事業所の状況 令和７年 10 月末時点で、外国人労働者数は 2,571,037 人、外国人を雇用する事 業所数は 371,215 所であり、令和６年 10 月末時点（2,302,587 人、342,087 所）に 比べ、268,450 人、29,128 所増加している。 外国人労働者数及び外国人を雇用する事業所数ともに、届出が義務化された平成 19 年以降、過去最多となった。対前年増加率は、外国人労働者数で 11.7％と前年の 12.4％から 0.7 ポイント減少、事業所数で 8.5％と前年 7.3％から 1.2 ポイント上 昇している。【図１-１、参考-１】 産業別外国人労働者数をみると、「製造業」が最も多く、全体の 24.7％を占める。 対前年増加率をみると、「医療、福祉」が 25.6％となっている。【図２－２、図６、 参考-６】 1 各図の数値は単位未満を、各図の割合の数値は小数点以下第二位を、それぞれ四捨五入しているた め、合計が一致しない場合がある。 [PDF page 5; excerpt] 7 （２） 外国人労働者数を在留資格別にみると、「専門的・技術的分野の在留資格2」 が最も多く 865,588 人（外国人労働者数全体の 33.7％）であり、次いで、「身 分に基づく在留資格3」が 645,590 人（同 25.1％）、「技能実習」が 499,394 人 （同 19.4％）となっている。【図４、別表１】 前年比では「特定活動」が 25,388 人（29.6％）、「専門的・技術的分野の在留 資格」は 146,776 人（20.4％）、「資格外活動」は 51,157 人（12.8％）それぞれ 増加している。【参考-５】 なお、「専門的・技術的分野の在留資格」のうち、「特定技能」の外国人労働 者数は 286,225 人4（前年比で 79,230 人（38.3％）増加）となっている。【参考 -５】 2 「専門的・技術的分野の在留資格」には、在留資格「教授」、「芸術」、「宗教」、「報道」、「高度専門職１ 号・２号」、「経営・管理」、「法律・会計業務」、「医療」、「研究」、「教育」、「技術・人文知識・国際業務」、 「企業内転勤」、「介護」、「興行」、「技能」、「特定技能１号・２号」が含まれる。 3 「身分に基づく在留資格」には、在留資格「永住者」、「日本人の配偶者等」、「永住者の配偶者等」、 「定住者」が含まれる。 4 在留資格が「技能実習」等から「特定技能」へ移行しても、離職を伴わずに、同一の事業主に引き続き 雇用される場合には、外"
+  }
+ ],
+ "facts": [
+  {
+   "id": "f1",
+   "category": "instrument_form",
+   "status": "confirmed",
+   "statement": "Ministerial ordinance (MHLW Order No. 147 of 2026, 令和八年厚生労働省令第百四十七号) amending the Employment Insurance Act Enforcement Rules; recorded in_force by e-Gov.",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "evidence_ref": "raw-1123e5757d1ade6f#instrument_form",
+   "value": "in_force_instrument"
+  },
+  {
+   "id": "f2",
+   "category": "promulgation_date",
+   "status": "confirmed",
+   "statement": "Promulgated 2026-10-01 (e-Gov revision record for the Rules; Order No. 147).",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "evidence_ref": "raw-1123e5757d1ade6f#promulgation_date"
+  },
+  {
+   "id": "f3",
+   "category": "effective_date",
+   "status": "confirmed",
+   "statement": "In force 2026-10-01, from the day of promulgation (supplementary provisions of Order No. 147).",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "evidence_ref": "raw-1123e5757d1ade6f#effective_date"
+  },
+  {
+   "id": "f4",
+   "category": "partial_effective_date",
+   "status": "not_applicable",
+   "statement": "Single commencement stage; no staggered effective dates in the supplementary provisions.",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "evidence_ref": "raw-1123e5757d1ade6f#partial_effective_date"
+  },
+  {
+   "id": "f5",
+   "category": "amended_provisions",
+   "status": "confirmed",
+   "statement": "Only Article 118, paragraph 2, item 1 (一) ハ of the Rules (the foreign-worker track of the 人材確保等支援助成金) is changed; the evidence-pack diff shows 1 article changed, 0 added/removed.",
+   "source_ids": [
+    "s3",
+    "s4"
+   ],
+   "evidence_ref": "raw-1123e5757d1ade6f#amended_provisions"
+  },
+  {
+   "id": "f6",
+   "category": "old_vs_new",
+   "status": "confirmed",
+   "statement": "Old ハ (1)-(6): both a labour-management officer and multilingual/plain-Japanese work rules, plus any one of complaints system / home-return leave / multilingual manuals, plan + certification, no dismissals, documentation, and a separation-rate target measured from the day after implementation over 6 months; ¥200,000 per category, five categories, cap ¥800,000; a designated-certificate exemption from the separation-rate condition existed. New ハ (1)-(5): tier (i) both officer + multilingual work rules (¥200,000) or tier (ii) tier (i) plus paid home-return leave (¥250,000); plan + certification; no dismissals; documentation; separation-rate target measured from the day after the plan period ends over 6 months. The standalone complaints-system and multilingual-manuals options and the certificate exemption are abolished.",
+   "source_ids": [
+    "s3",
+    "s4"
+   ],
+   "evidence_ref": "raw-1123e5757d1ade6f#old_vs_new"
+  },
+  {
+   "id": "f7",
+   "category": "scope",
+   "status": "confirmed",
+   "statement": "Employers who employ or plan to employ foreign workers and have filed the foreign-worker employment status notification under Article 28(1) of the Act on Comprehensive Promotion of Labour Policies; the grant is one-off, not monthly.",
+   "source_ids": [
+    "s3",
+    "s4",
+    "s8"
+   ],
+   "evidence_ref": "raw-1123e5757d1ade6f#scope"
+  },
+  {
+   "id": "f8",
+   "category": "obligation_type",
+   "status": "confirmed",
+   "statement": "No new legal duty on employers. The amendment changes eligibility conditions for a discretionary government subsidy (employment stabilization program under Employment Insurance Act Article 62(1)(vi)); employers choose whether to apply.",
+   "source_ids": [
+    "s3",
+    "s9"
+   ],
+   "evidence_ref": "raw-1123e5757d1ade6f#obligation_type",
+   "value": [
+    "none"
+   ]
+  },
+  {
+   "id": "f9",
+   "category": "transitional_measures",
+   "status": "confirmed",
+   "statement": "Employers who submitted a 就労環境整備計画 under old Article 118(2)(i)(ハ)(3) before enforcement keep the old rules for the grant (なお従前の例による).",
+   "source_ids": [
+    "s3"
+   ],
+   "evidence_ref": "raw-1123e5757d1ade6f#transitional_measures"
+  },
+  {
+   "id": "f10",
+   "category": "delegation",
+   "status": "confirmed",
+   "statement": "Legal basis: Employment Insurance Act Article 62(1)(vi) (government may conduct employment-stabilization programs designated by MHLW Order) and Article 62(2) (implementation standards set by MHLW Order). The Rules Article 118 sets those standards.",
+   "source_ids": [
+    "s9"
+   ],
+   "evidence_ref": "raw-1123e5757d1ade6f#delegation"
+  },
+  {
+   "id": "f11",
+   "category": "policy_background",
+   "status": "inference",
+   "statement": "MHLW states the aim is that more employers undertake workplace improvements and foreign-worker retention is promoted. Foreign workers reached record highs: 2,571,037 at end-October 2025 (+11.7% YoY) at 371,215 workplaces (MHLW statistics, s10). The stated aim is from the public-comment results document, read via browser on 2026-12-07 (local fetch blocked by HTTP 403).",
+   "source_ids": [
+    "s10"
+   ],
+   "evidence_ref": "raw-1123e5757d1ade6f#policy_background"
+  },
+  {
+   "id": "f12",
+   "category": "business_impact",
+   "status": "inference",
+   "statement": "Employers meeting the new tier (i) or (ii) conditions can claim a one-off ¥200,000 or ¥250,000. Employers who planned on stacking the old five categories (up to ¥800,000) face a lower ceiling. Employers with a plan submitted before 2026-10-01 keep the old rules. No new compliance duty is created.",
+   "source_ids": [
+    "s3",
+    "s4",
+    "s8"
+   ],
+   "evidence_ref": "raw-1123e5757d1ade6f#business_impact"
+  }
+ ],
+ "unresolved": [
+  "Order-number disambiguation: the evidence pack lists three candidate revisions of the same Rules (No. 145 of 2026-09-30, No. 147 of 2026-10-01, No. 149 of 2026-10-22) and stays ambiguous. The public-comment results document (case 495260147, read via browser 2026-12-07) names Order No. 147 as the order to be made; No. 149 is a separate later amendment (supplementary provisions on 附則第十五条の四の六 and secondment) and must not be conflated with this dossier.",
+  "Old amount-table cross-references as printed (e.g. ハ（３）（ｉ）) do not cleanly map to the old ハ sub-items; the ¥200,000 per category x5 and ¥800,000 cap figures are directly in the text, the per-item mapping is not asserted.",
+  "Public-comment results page and results PDF could not be fetched by the local fetch tool (HTTP 403, WAF block from this VM); both were read via browser on 2026-12-07 and are recorded in the explainer official_sources.",
+  "Commenter criticisms in the results document (maximum cut, abolition of the certificate exemption, sudden implementation, weaker rights protection) are comments, not MHLW positions; attribute accordingly."
+ ],
+ "created_on": "2026-12-07"
+}
