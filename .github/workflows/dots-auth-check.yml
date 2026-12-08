@@ -1,0 +1,39 @@
+name: Dots isolated authentication check
+
+# Disabled unless the owner sets dedicated repository variables.
+# No schedule, write token, secrets, paid API, email, or production worker.
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: read
+  issues: read
+
+jobs:
+  check:
+    if: >-
+      github.repository == 'legal-gpt-official/japan-legal-reform-watch' &&
+      github.ref == 'refs/heads/main' && github.run_attempt == 1 &&
+      vars.JLRW_DOTS_CHECK_ENABLED == 'true' &&
+      vars.JLRW_DOTS_BOT_ID != '' &&
+      github.event.sender.type == 'Bot' &&
+      format('{0}', github.event.sender.id) == vars.JLRW_DOTS_BOT_ID &&
+      github.event.issue.title == 'JLRW_DOTS_CHECK_V1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    concurrency:
+      group: jlrw-dots-isolated-check
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Verify dedicated bot, exact grant, issue and current main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          JLRW_DOTS_CHECK_ENABLED: ${{ vars.JLRW_DOTS_CHECK_ENABLED }}
+          JLRW_DOTS_BOT_ID: ${{ vars.JLRW_DOTS_BOT_ID }}
+          JLRW_DOTS_CHECK_GRANT: ${{ vars.JLRW_DOTS_CHECK_GRANT }}
+        run: python scripts/dots_auth_check.py
