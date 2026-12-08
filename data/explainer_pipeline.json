@@ -249,6 +249,22 @@
         "CI_PASSED": "2026-12-08T01:47:22Z",
         "MERGED": "2026-12-08T05:21:56Z"
       },
+      "sources": {
+        "fetched": 7,
+        "failed": 2,
+        "not_fetched": 1,
+        "failed_by_error": {
+          "blocked_or_waf": 1,
+          "transient_network": 1
+        }
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Order-number disambiguation: the evidence pack lists three candidate revisions of the same Rules (No. 145 of 2026-09-30, No. 147 of 2026-10-01, No. 149 of 2026-10-22) and stays ambiguous. The public-comment results document (case 495260147, read via browser 2026-12-07) names Order No. 147 as the order to be made; No. 149 is a separate later amendment (supplementary provisions on 附則第十五条の四の六 and secondment) and must not be conflated with this dossier.",
+        "Old amount-table cross-references as printed (e.g. ハ（３）（ｉ）) do not cleanly map to the old ハ sub-items; the ¥200,000 per category x5 and ¥800,000 cap figures are directly in the text, the per-item mapping is not asserted.",
+        "Public-comment results page and results PDF could not be fetched by the local fetch tool (HTTP 403, WAF block from this VM); both were read via browser on 2026-12-07 and are recorded in the explainer official_sources.",
+        "Commenter criticisms in the results document (maximum cut, abolition of the certificate exemption, sudden implementation, weaker rights protection) are comments, not MHLW positions; attribute accordingly."
+      ],
       "blockers": [],
       "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
       "updated_at": "2026-12-08T05:22:38Z",
