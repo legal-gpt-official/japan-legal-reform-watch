@@ -45,3 +45,16 @@
 - PR #190 は代替取得経路を main にマージ済み。本番の取得成功は未確認。
 - `pull_request_target` の自動マージ起動失敗4件、`workflow_run` 経路は成功あり。根本原因は未確定。監視を緩和しない。
 - 旧執筆者の実際の有効状態、Dot 専用環境、無人認証、課金・販売・配信の実動作は未確認。SHADOW で確認するまでは権限切替しない。
+
+
+## 6. 2026-12-08: 専用認証の隔離CHECK候補
+
+教材側には GitHub App を利用した限定受付と認証済み操作経路の実装が存在する（note-recall-publisher の deploy/dots-browser/operation-pilot.php 等）。こちらの認証は別途実証する。既存の第3・4節の切替条件は維持する。日次収集の正規起動は06:17 JST（PR #199）。
+
+- 新しい dots-auth-check.yml は既定無効。定時起動なし、GitHub token は contents/issues read のみ、秘密・AI・メール・公開・他 worker 起動なし。運転は SHADOW、epoch 1 のまま。
+- 所有者が専用 GitHub App をこのリポジトリのみにインストールし、受付で必要な最小権限（Issues write、Metadata read）と専用の短命認証を用意した後に限り、実環境試験を検討する。教材の認証情報は使わない。
+- Repository variables JLRW_DOTS_CHECK_ENABLED（true）、JLRW_DOTS_BOT_ID（専用 Bot の数値ID）、JLRW_DOTS_CHECK_GRANT（下記JSON）を所有者が管理する。設定未確認、期限切れ、main変更は拒否。試験後は無効に戻す。
+- public Issue を使うため、本文は下記非機密の構造化データだけ。秘密・顧客情報・法務資料を含めない。Issue 作成による GitHub 通知があり得るが、配信サービスは実行しない。
+- grant は version=1, operation=CHECK, epoch=1, repository=legal-gpt-official/japan-legal-reform-watch, head=現行mainの40桁SHA, request_id=一意の32桁小文字16進数, issued_at/expires_at=UTC秒精度Z形式（最大30分）。Bot は grant と同一のJSONをタイトル JLRW_DOTS_CHECK_V1 の Issue に送る。イベント時の実行元・Issue現物・最新main・期限を検証し、ログの JLRW_DOTS_CHECK_RECEIPT_V1 を照合する。
+- CHECK の成功は認証接続の証拠のみ。dispatch_allowed=false, write_allowed=false。run_attempt > 1 は拒否する。同じgrantの複数Issueを永続claimで防ぐ仕組みは未実装（read-onlyなので本番副作用なし）。本番起動には永続claim、最新権限の再確認、既存workerとの排他・結果照合・旧運営者停止・切戻しを別途実証する。
+- 実際の専用App発行、Bot ID、環境変数設定、ブラウザ受付の設置、Dotからの無人実行は未実施。CI成功は実接続の証拠ではない。
