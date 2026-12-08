@@ -5,7 +5,8 @@ on:
   # Paid summary/translation stages run on the daily schedule or an explicit
   # operator request, never merely because a maintenance PR was merged.
   schedule:
-    - cron: "0 21 * * *"
+    # 06:17 JST; avoid the top-of-hour Actions scheduling load.
+    - cron: "17 21 * * *"
 
 permissions:
   contents: write
