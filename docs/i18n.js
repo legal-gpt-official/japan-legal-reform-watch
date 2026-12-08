@@ -143,7 +143,7 @@
       alert_plan_subscribe_monthly: "Subscribe monthly",
       alert_plan_subscribe_yearly: "Subscribe yearly",
       alert_plan_unavailable:
-        "Email subscriptions are not open yet. The free feeds below are available now.",
+        "Subscription options are shown when available. The free feeds below are available now.",
       alert_plan_compare:
         "The free feeds below carry the same updates for you to check yourself; the digest delivers them to your inbox and adds deadline reminders by email.",
       alert_plan_note:
@@ -445,7 +445,7 @@
         "決済後、次回の日次更新から開始。解約、月払い・年払いの切替、配信先メールの変更はいつでもご自身で可能",
       alert_plan_subscribe_monthly: "月払いで申し込む",
       alert_plan_subscribe_yearly: "年払いで申し込む",
-      alert_plan_unavailable: "メール配信のお申し込みはまだ受け付けていません。下の無料フィードは現在ご利用いただけます。",
+      alert_plan_unavailable: "お申し込みが可能な場合は、申込方法が表示されます。下の無料フィードは現在ご利用いただけます。",
       alert_plan_compare:
         "下の無料フィードでも同じ更新をご自身で確認できます。有料のダイジェストは、それを毎朝メールでお届けし、締切リマインダーもメールでお送りします。",
       alert_plan_note: "決済と請求はStripeが処理します。アラートメールはモニタリング補助であり、法的助言ではありません。日本語の公式情報源が優先します。",
@@ -712,7 +712,7 @@
         "结账后从下一次每日更新开始；可随时自行取消、切换按月或按年付费、更改接收邮箱",
       alert_plan_subscribe_monthly: "按月订阅",
       alert_plan_subscribe_yearly: "按年订阅",
-      alert_plan_unavailable: "邮件订阅尚未开放。下方的免费订阅源现已可用。",
+      alert_plan_unavailable: "开放订阅时将显示订阅方式。下方的免费订阅源现已可用。",
       alert_plan_compare:
         "下方的免费订阅源包含相同的更新，供您自行查看；付费摘要则每天上午发送到您的邮箱，并通过邮件提醒截止日期。",
       alert_plan_note: "结账和计费由 Stripe 处理。提醒邮件仅供监测参考，不构成法律建议；应以日文官方原始来源为准。",

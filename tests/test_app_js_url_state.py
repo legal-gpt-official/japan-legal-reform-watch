@@ -34,7 +34,7 @@ ALERTS_CONFIG_CACHE_BUSTER = "professional-20261201-sales"
 STYLE_CACHE_BUSTER = "trilingual-20261021"
 # i18n.js is busted independently so dictionary-only changes ship without
 # re-fetching app.js / style.css.
-I18N_CACHE_BUSTER = "professional-20261130"
+I18N_CACHE_BUSTER = "professional-20261208"
 
 
 def object_body(name: str) -> str:

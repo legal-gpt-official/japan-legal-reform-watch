@@ -79,3 +79,19 @@ class TestProfessionalStorefront(unittest.TestCase):
         self.assertIn(".professional-banner[hidden]",css)
         self.assertIn(".alert-plan-details[hidden]",css)
         self.assertNotIn(".professional-banner[hidden]",shared)
+
+    def test_fallback_copy_does_not_claim_sales_are_closed(self):
+        html=(ROOT/"docs/index.html").read_text()
+        i18n=(ROOT/"docs/i18n.js").read_text()
+        neutral="Subscription options are shown when available. The free feeds below are available now."
+        for content in (html,i18n):
+            self.assertIn(neutral,content)
+            self.assertNotIn("Email subscriptions are not open yet.",content)
+        self.assertNotIn("メール配信のお申し込みはまだ受け付けていません。",i18n)
+        self.assertNotIn("邮件订阅尚未开放。",i18n)
+        offer="https://legal-gpt.com/japan-legal-reform-watch-professional/#en"
+        for key in ("professional_details","professional_banner_cta"):
+            self.assertIn(f'href="{offer}" data-i18n="{key}"',html)
+        self.assertIn('id="professional-banner" class="professional-banner" hidden',html)
+        self.assertIn('id="professional-plan-details" hidden',html)
+        self.assertIn("i18n.js?v=professional-20261208",html)
