@@ -212,9 +212,11 @@
       "pr": 197,
       "branch": "explainer/raw-1123e5757d1ade6f",
       "head_sha": "73e9e664a6884a5a710388bc6e536b2e18a7b4bc",
-      "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-08T01:45:49Z",
       "automerge_eligible_files": true,
       "ci": {
@@ -228,8 +230,15 @@
         "completed_at": "2026-12-08T01:47:22Z",
         "duration_s": 90
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-08T05:21:56Z",
+      "introduced": {
+        "pr": 197,
+        "drafted_at": "2026-12-08T01:45:49Z",
+        "ci_passed_at": "2026-12-08T01:47:22Z",
+        "merged_at": "2026-12-08T05:21:56Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-08T01:45:49Z",
         "RESEARCH_REQUIRED": "2026-12-08T01:45:49Z",
@@ -237,28 +246,13 @@
         "EN_READY": "2026-12-08T01:48:27Z",
         "JA_ZH_READY": "2026-12-08T01:48:27Z",
         "STAMPED_AND_SYNCED": "2026-12-08T01:48:27Z",
-        "CI_PASSED": "2026-12-08T01:47:22Z"
+        "CI_PASSED": "2026-12-08T01:47:22Z",
+        "MERGED": "2026-12-08T05:21:56Z"
       },
-      "sources": {
-        "fetched": 7,
-        "failed": 2,
-        "not_fetched": 1,
-        "failed_by_error": {
-          "blocked_or_waf": 1,
-          "transient_network": 1
-        }
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "Order-number disambiguation: the evidence pack lists three candidate revisions of the same Rules (No. 145 of 2026-09-30, No. 147 of 2026-10-01, No. 149 of 2026-10-22) and stays ambiguous. The public-comment results document (case 495260147, read via browser 2026-12-07) names Order No. 147 as the order to be made; No. 149 is a separate later amendment (supplementary provisions on 附則第十五条の四の六 and secondment) and must not be conflated with this dossier.",
-        "Old amount-table cross-references as printed (e.g. ハ（３）（ｉ）) do not cleanly map to the old ハ sub-items; the ¥200,000 per category x5 and ¥800,000 cap figures are directly in the text, the per-item mapping is not asserted.",
-        "Public-comment results page and results PDF could not be fetched by the local fetch tool (HTTP 403, WAF block from this VM); both were read via browser on 2026-12-07 and are recorded in the explainer official_sources.",
-        "Commenter criticisms in the results document (maximum cut, abolition of the certificate exemption, sudden implementation, weaker rights protection) are comments, not MHLW positions; attribute accordingly."
-      ],
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-12-08T01:48:27Z",
-      "run_id": "47965502125"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-08T05:22:38Z",
+      "run_id": "47993656008"
     },
     "energy-cargo-marine-insurance-2026-bill": {
       "dossier_id": "energy-cargo-marine-insurance-2026-bill",
@@ -1246,7 +1240,7 @@
       "new": {
         "drafted": 1,
         "ci_passed": 1,
-        "merged": 0,
+        "merged": 1,
         "pages_deployed": 0,
         "live_verified": 0
       },
