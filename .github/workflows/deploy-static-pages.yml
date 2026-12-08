@@ -74,6 +74,16 @@ jobs:
         with:
           path: docs
           include-hidden-files: true
+          name: github-pages-${{ github.run_attempt }}
+
+      # Artifact finalization can precede visibility in deploy-pages' internal
+      # listing API (actions/deploy-pages#451). REST listing is not equivalent.
+      # Give that service time to converge; do not re-upload or blindly retry
+      # a deployment that may already have been accepted. Attempt-specific names
+      # also prevent duplicate-name lookup on a manual rerun of this job.
+      - name: Allow Pages artifact listing to converge
+        if: steps.mode.outputs.active == 'true'
+        run: sleep 60
 
       - name: Recheck current docs before deployment
         if: steps.mode.outputs.active == 'true'
@@ -86,3 +96,5 @@ jobs:
         if: steps.mode.outputs.active == 'true'
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
