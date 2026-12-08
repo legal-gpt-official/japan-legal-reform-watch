@@ -195,6 +195,71 @@
       "updated_at": "2026-12-05T09:03:34Z",
       "run_id": "47502163486"
     },
+    "employment-insurance-rules-147-2026": {
+      "dossier_id": "employment-insurance-rules-147-2026",
+      "kind": "new",
+      "queue_id": "draft:raw-1123e5757d1ade6f",
+      "seed_item_id": "raw-1123e5757d1ade6f",
+      "related_item_ids": [
+        "raw-1123e5757d1ade6f"
+      ],
+      "source_fingerprint": "sha256:4872a35d316ae072dab98cbe2403879d",
+      "evidence": {
+        "status": "ambiguous",
+        "digest": "sha256:56407bdc58e3a7026da2990e00bf0693",
+        "pack": "data/explainer_evidence/raw-1123e5757d1ade6f.json"
+      },
+      "pr": 197,
+      "branch": "explainer/raw-1123e5757d1ade6f",
+      "head_sha": "73e9e664a6884a5a710388bc6e536b2e18a7b4bc",
+      "pr_state": "open",
+      "pr_draft": true,
+      "labels": [],
+      "pr_created_at": "2026-12-08T01:45:49Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 47965284545,
+        "head_sha": "73e9e664a6884a5a710388bc6e536b2e18a7b4bc",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-08T01:47:22Z",
+        "duration_s": 90
+      },
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
+      "stage_history": {
+        "DRAFTED": "2026-12-08T01:45:49Z",
+        "RESEARCH_REQUIRED": "2026-12-08T01:45:49Z",
+        "SOURCES_VERIFIED": "2026-12-08T01:48:27Z",
+        "EN_READY": "2026-12-08T01:48:27Z",
+        "JA_ZH_READY": "2026-12-08T01:48:27Z",
+        "STAMPED_AND_SYNCED": "2026-12-08T01:48:27Z",
+        "CI_PASSED": "2026-12-08T01:47:22Z"
+      },
+      "sources": {
+        "fetched": 7,
+        "failed": 2,
+        "not_fetched": 1,
+        "failed_by_error": {
+          "blocked_or_waf": 1,
+          "transient_network": 1
+        }
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Order-number disambiguation: the evidence pack lists three candidate revisions of the same Rules (No. 145 of 2026-09-30, No. 147 of 2026-10-01, No. 149 of 2026-10-22) and stays ambiguous. The public-comment results document (case 495260147, read via browser 2026-12-07) names Order No. 147 as the order to be made; No. 149 is a separate later amendment (supplementary provisions on 附則第十五条の四の六 and secondment) and must not be conflated with this dossier.",
+        "Old amount-table cross-references as printed (e.g. ハ（３）（ｉ）) do not cleanly map to the old ハ sub-items; the ¥200,000 per category x5 and ¥800,000 cap figures are directly in the text, the per-item mapping is not asserted.",
+        "Public-comment results page and results PDF could not be fetched by the local fetch tool (HTTP 403, WAF block from this VM); both were read via browser on 2026-12-07 and are recorded in the explainer official_sources.",
+        "Commenter criticisms in the results document (maximum cut, abolition of the certificate exemption, sudden implementation, weaker rights protection) are comments, not MHLW positions; attribute accordingly."
+      ],
+      "blockers": [],
+      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
+      "updated_at": "2026-12-08T01:48:27Z",
+      "run_id": "47965502125"
+    },
     "energy-cargo-marine-insurance-2026-bill": {
       "dossier_id": "energy-cargo-marine-insurance-2026-bill",
       "kind": "update",
@@ -1179,8 +1244,8 @@
     },
     "2026-12-08": {
       "new": {
-        "drafted": 0,
-        "ci_passed": 0,
+        "drafted": 1,
+        "ci_passed": 1,
         "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
