@@ -231,14 +231,25 @@
         "duration_s": 90
       },
       "merged_at": "2026-12-08T05:21:56Z",
+      "publish": {
+        "run_id": 47993689367,
+        "completed_at": "2026-12-08T05:25:43Z"
+      },
+      "live": {
+        "run_id": 47994173319,
+        "completed_at": "2026-12-08T05:26:07Z",
+        "version": "a300d83fba70519e878199682da5e5b530c39faf52ff7db6718dc0fab2dbf617"
+      },
       "introduced": {
         "pr": 197,
         "drafted_at": "2026-12-08T01:45:49Z",
         "ci_passed_at": "2026-12-08T01:47:22Z",
-        "merged_at": "2026-12-08T05:21:56Z"
+        "merged_at": "2026-12-08T05:21:56Z",
+        "pages_at": "2026-12-08T05:25:43Z",
+        "live_at": "2026-12-08T05:26:07Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-08T01:45:49Z",
         "RESEARCH_REQUIRED": "2026-12-08T01:45:49Z",
@@ -247,7 +258,9 @@
         "JA_ZH_READY": "2026-12-08T01:48:27Z",
         "STAMPED_AND_SYNCED": "2026-12-08T01:48:27Z",
         "CI_PASSED": "2026-12-08T01:47:22Z",
-        "MERGED": "2026-12-08T05:21:56Z"
+        "MERGED": "2026-12-08T05:21:56Z",
+        "PAGES_DEPLOYED": "2026-12-08T05:25:43Z",
+        "LIVE_VERIFIED": "2026-12-08T05:26:07Z"
       },
       "sources": {
         "fetched": 7,
@@ -266,9 +279,9 @@
         "Commenter criticisms in the results document (maximum cut, abolition of the certificate exemption, sudden implementation, weaker rights protection) are comments, not MHLW positions; attribute accordingly."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-08T05:22:38Z",
-      "run_id": "47993656008"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-08T05:28:15Z",
+      "run_id": "47994395863"
     },
     "energy-cargo-marine-insurance-2026-bill": {
       "dossier_id": "energy-cargo-marine-insurance-2026-bill",
@@ -1257,8 +1270,8 @@
         "drafted": 1,
         "ci_passed": 1,
         "merged": 1,
-        "pages_deployed": 0,
-        "live_verified": 0
+        "pages_deployed": 1,
+        "live_verified": 1
       },
       "updates_merged": 0
     }
@@ -1883,6 +1896,20 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ]
+    ],
+    "47994173319:1": {
+      "dossiers": [
+        "employment-insurance-rules-147-2026",
+        "waste-disposal-act-enforcement-order-2026-amendment"
+      ],
+      "dossier_versions": {
+        "employment-insurance-rules-147-2026": "a300d83fba70519e878199682da5e5b530c39faf52ff7db6718dc0fab2dbf617",
+        "waste-disposal-act-enforcement-order-2026-amendment": "3d46bcde835addaae2faf4c0727e03457c7b2eac2888a9d26cdb66e23e929273"
+      },
+      "checked_started_at": "2026-12-08T05:26:03.615861+00:00",
+      "source_sha": "596b3f69b368c1143544f89ae774c8c4bb0b3e63",
+      "publish_run_id": "47993689367",
+      "pages_run_id": "47993886379"
+    }
   }
 }
