@@ -204,11 +204,6 @@
         "raw-1123e5757d1ade6f"
       ],
       "source_fingerprint": "sha256:4872a35d316ae072dab98cbe2403879d",
-      "evidence": {
-        "status": "ambiguous",
-        "digest": "sha256:56407bdc58e3a7026da2990e00bf0693",
-        "pack": "data/explainer_evidence/raw-1123e5757d1ade6f.json"
-      },
       "pr": 197,
       "branch": "explainer/raw-1123e5757d1ade6f",
       "head_sha": "73e9e664a6884a5a710388bc6e536b2e18a7b4bc",
@@ -606,30 +601,21 @@
       },
       "pr": 203,
       "branch": "explainer/raw-d85227cfd20f3234",
-      "head_sha": "4d4d8155412a3ce107d01f7ee853942723b0d1f8",
+      "head_sha": "39c7523809db98dc2a9b07789b40de4e79d64e04",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
       "pr_created_at": "2026-12-09T05:52:29Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 48239338125,
-        "head_sha": "4d4d8155412a3ce107d01f7ee853942723b0d1f8",
-        "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-09T05:52:56Z",
-        "duration_s": 24
+        "failed_runs": 1
       },
-      "stage": "RESEARCH_REQUIRED",
-      "last_success_stage": "RESEARCH_REQUIRED",
+      "stage": "SOURCES_VERIFIED",
+      "last_success_stage": "SOURCES_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-09T05:52:29Z",
-        "RESEARCH_REQUIRED": "2026-12-09T05:52:29Z"
+        "RESEARCH_REQUIRED": "2026-12-09T05:52:29Z",
+        "SOURCES_VERIFIED": "2026-12-09T06:05:34Z"
       },
       "sources": {
         "fetched": 3,
@@ -644,11 +630,11 @@
         "The Sakai pilot and the capacity (6-19) and Type A-equivalent standards for the new childcare category are taken from the Itoigawa City council record of 11 September 2026, a municipal record explaining the national change, not from a Children and Families Agency source."
       ],
       "blockers": [
-        "case file: facts[7].value must list one or more of obligation, prohibition, effort_duty, recommendation, none"
+        "official_sources[9]: a primary source must be a government, Diet, Official Gazette or e-Gov page (*.go.jp); cite JPX or JSDA as self_regulatory"
       ],
-      "next_action": "Confirm the critical legal facts from official sources (python scripts/explainer_sources.py fetch local-government-childcare-system-forms-2026). First: case file: facts[7].value must list one or more of obligation, prohibition, effort_duty, recommendation, none Writer note: Write the English explainer (EN), Japanese and Simplified Chinese locales, run preflight/validate, push on branch explainer/raw-d85227cfd20f3234, open Draft PR, confirm required CI, un-draft with legal-content-verified, merge, and verify Publish, Pages and LIVE.",
-      "updated_at": "2026-12-09T05:53:58Z",
-      "run_id": "48239393947"
+      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check local-government-childcare-system-forms-2026. First: official_sources[9]: a primary source must be a government, Diet, Official Gazette or e-Gov page (*.go.jp); cite JPX or JSDA as self_regulatory",
+      "updated_at": "2026-12-09T06:05:34Z",
+      "run_id": "48240839902"
     },
     "local-government-tax-system-standardization-2026": {
       "dossier_id": "local-government-tax-system-standardization-2026",
@@ -1366,11 +1352,6 @@
       "instruments": 0,
       "draft_documents": true
     },
-    "raw-1123e5757d1ade6f": {
-      "status": "ambiguous",
-      "instruments": 0,
-      "draft_documents": true
-    },
     "raw-15b5c5a72bfae0a1": {
       "status": "ready",
       "instruments": 1,
@@ -1422,8 +1403,8 @@
       "draft_documents": true
     },
     "raw-aff984222acf65c3": {
-      "status": "draft_only",
-      "instruments": 0,
+      "status": "partial",
+      "instruments": 1,
       "draft_documents": true
     },
     "raw-b116141db6cb37a4": {
@@ -1474,6 +1455,11 @@
     "raw-e4c43bb30b365821": {
       "status": "draft_only",
       "instruments": 0,
+      "draft_documents": true
+    },
+    "raw-ef8e373fd6a24953": {
+      "status": "ready",
+      "instruments": 1,
       "draft_documents": true
     },
     "raw-f150fec31e34aa29": {
