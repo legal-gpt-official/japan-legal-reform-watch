@@ -1,0 +1,311 @@
+{
+ "author": "muse",
+ "background": {
+  "paragraphs": [
+   "Before the standardization law, each of Japan's roughly 1,800 local governments built, customized and maintained its own core administrative systems, even for work prescribed uniformly by national law. The Digital Agency notes that this produced heavy staffing and budget costs for maintenance and for every legal change, made cloud adoption difficult because systems differed, and slowed the nationwide spread of better resident services. With the working-age population projected to fall to 52.75 million by 2050, the government concluded that local services could not be sustained if every municipality kept developing systems on its own.",
+   "The answer was the Act on Standardization of Local Government Information Systems (Act No. 40 of 2021), enacted on the basis of a report by the 32nd Local Government System Research Council, an advisory body to the Prime Minister. It designates 20 core administrative functions — including childcare support, child allowance, resident registration and taxation — and requires the systems municipalities use for them to conform to criteria set by ministerial ordinance, with the details set by the Prime Minister. Municipalities are to migrate to conforming systems, in principle by the end of fiscal 2025, and to use the Government Cloud. The stated aims are lower running costs — a target of at least a 30% reduction against fiscal 2018 once migration is complete — an end to vendor lock-in, and a base for spreading online applications nationwide.",
+   "Migration has run behind the original timetable. As of the end of March 2026, 10,013 of 34,366 systems subject to migration — 29.1% — are designated as systems needing special migration support, with extended deadlines of roughly five years, because of mainframe or bespoke systems, vendor withdrawal, or developer resource shortages. The basic policy was revised by Cabinet decision in December 2024, and September 2026 marked five years since the Act took effect, triggering the statutory five-year review: a panel on the programme's problems and future direction held its first meeting on 12 November 2026.",
+   "The childcare support system is one of the 20 functions, and its standard specification is maintained by the Children and Families Agency. The specification has been revised repeatedly as childcare law changes: version 1.0 in August 2022, version 2.0 on 30 January 2026, and version 2.1 on 31 August 2026. The criteria order (Cabinet Office Order No. 17 of 2026, effective 1 April 2026) gives the standard legal force as a ministerial order: its Article 5 lists the forms a conforming system must be able to output, while the Prime Minister's notices set the implementation categories, conformance dates, form layouts and details.",
+   "The August 2026 specification revision follows a change in the underlying childcare law. The Child Welfare Act amendment (Act No. 29 of 2025) added a new category — small-scale childcare limited to children aged three and over — to the Child and Childcare Support Act (Article 7(7)), in force from 1 April 2026. Until then, small-scale childcare covered children aged up to two, who then moved to nursery schools or other settings; the new category lets small providers serve only three-year-olds and above. Municipalities must plan capacity for the new category separately, and the Children and Families Agency issued guidance and a question-and-answer document in autumn 2025. The new category was piloted in Sakai City, Osaka, under the National Strategic Special Zones before being rolled out nationwide."
+  ],
+  "source_ids": [
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7",
+   "s8",
+   "s10"
+  ]
+ },
+ "business_impact": {
+  "checklist": [
+   "Check which version of the childcare support system standard specification the municipality's system implements, and whether it includes the two new form outputs (items 176-2 and 176-3).",
+   "Confirm the implementation category and conformance date for the new forms in the Prime Minister's notice.",
+   "For municipalities offering the new small-scale category, confirm the system can issue the new benefit claim form before accepting claims for it.",
+   "Note the corrected wording of item 153 (education and childcare benefit certification result registration list) when updating form catalogues.",
+   "Watch the Digital Agency's standardization review panel (first meeting 12 November 2026) for future changes to the criteria framework."
+  ],
+  "paragraphs": [
+   "The amendment creates no new legal duty for private businesses. It sets the standard that the systems municipalities use for childcare support must meet: a conforming system must be able to output the listed forms. Municipalities must use conforming systems under the standardization law, and vendors must implement the updated form list to keep their systems conforming.",
+   "For vendors, the practical work is small but concrete: add two form outputs (items 176-2 and 176-3) to the childcare support system — the benefit claim form and the payment-claim details and enrolled-children list for the new small-scale category — and confirm the implementation category and conformance date for each in the Prime Minister's notice. The correction to item 153 is a wording fix (adding the missing characters for 'education and childcare') with no functional effect.",
+   "For municipalities, the effect depends on timing. Those that offer, or plan to offer, the new small-scale category need a system that can issue the two new claim forms before they can process benefit claims for it. Municipalities whose systems are among the delayed migration cases are on extended timetables set in the criteria orders, so the conformance dates in the notice — not the order's effective date alone — determine when each system must comply.",
+   "Childcare providers are affected only indirectly. Benefit claims are filed by providers with the municipality, and the new forms are the municipality's system outputs; providers using the new category will see the new claim forms once their municipality's system is updated. The order imposes no obligation on providers themselves, and it does not change benefit amounts, eligibility, or the conditions for the new category."
+  ],
+  "source_ids": [
+   "s1",
+   "s2",
+   "s6",
+   "s7",
+   "s9"
+  ]
+ },
+ "current_stage": "in_force",
+ "dossier_id": "local-government-childcare-system-forms-2026",
+ "history": {
+  "paragraphs": [
+   "The standardization law was promulgated on 19 May 2021 and took effect on 1 September 2021. The 20 functions were designated in January 2022, and the ministries published the standard specifications for each by the end of fiscal 2022. The basic policy for the programme was set by Cabinet decision and revised in December 2024.",
+   "For childcare support, the Children and Families Agency published the standard specification version 1.0 in August 2022 and revised it through versions 1.1 (March 2023) and 1.2 (December 2024) to version 2.0 on 30 January 2026. The criteria order itself (Cabinet Office Order No. 17 of 2026) was promulgated on 31 March 2026 and took effect on 1 April 2026, setting the functional standard (Article 4) and the form standard (Article 5) for childcare support systems.",
+   "The new childcare category was created by the Child Welfare Act amendment (Act No. 29 of 2025), promulgated on 25 April 2025, with the relevant provisions taking effect on 1 April 2026. The Children and Families Agency issued implementation guidance on 29 September 2025 and a question-and-answer document on 27 October 2025, and municipalities began amending their ordinances in 2026 to set the standards for the new category.",
+   "The Children and Families Agency published the draft amendment to the criteria order for public comment on 24 July 2026 (case 141000233), with a deadline of 6 August 2026. The draft overview explains that the amendment follows the August 2026 revision of the standard specification, which was developed through the childcare system study group and a nationwide consultation of stakeholders. The draft had envisaged promulgation in August 2026 and effect from 31 August 2026; in the event, the order was promulgated and brought into force on 14 September 2026, two weeks later. The results of the consultation could not be confirmed: the results page returned an error when checked on 9 December 2026, so the number of comments received and whether the draft was changed are unconfirmed.",
+   "In parallel, the Prime Minister's notices that carry the detailed specifications under the order were also amended: their consultation (case 141000232) ran over the same period, its results were published on 14 September 2026, and 8 comments were received, with the results table showing no entry for whether the draft was changed. The notices set the implementation categories and conformance dates for the new forms. The standardization programme itself is now under its statutory five-year review, whose panel first met on 12 November 2026."
+  ],
+  "source_ids": [
+   "s1",
+   "s2",
+   "s3",
+   "s4",
+   "s5",
+   "s6",
+   "s7",
+   "s8",
+   "s9",
+   "s10"
+  ]
+ },
+ "instrument_type": "ministerial_ordinance",
+ "instruments": [
+  {
+   "name_en": "Order Partially Amending the Cabinet Office Order on Standardization Criteria for Local Government Childcare Support Systems",
+   "name_ja": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第二条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める内閣府令の一部を改正する内閣府令",
+   "number": "令和八年内閣府令第七十七号"
+  },
+  {
+   "name_en": "Cabinet Office Order on Standardization Criteria for Local Government Childcare Support Systems",
+   "name_ja": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第二条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める内閣府令",
+   "number": "令和八年内閣府令第十七号"
+  },
+  {
+   "name_en": "Act on Standardization of Local Government Information Systems",
+   "name_ja": "地方公共団体情報システムの標準化に関する法律",
+   "number": "令和三年法律第四十号"
+  }
+ ],
+ "key_dates": [
+  {
+   "date": "2021-05-19",
+   "kind": "promulgated",
+   "label": "Standardization Act promulgated (Act No. 40 of 2021)",
+   "source_ids": [
+    "s3"
+   ]
+  },
+  {
+   "date": "2021-09-01",
+   "kind": "effective",
+   "label": "Standardization Act in force",
+   "source_ids": [
+    "s3"
+   ]
+  },
+  {
+   "date": "2025-04-25",
+   "kind": "promulgated",
+   "label": "Child Welfare Act amendment (Act No. 29 of 2025) promulgated",
+   "source_ids": [
+    "s4"
+   ]
+  },
+  {
+   "date": "2026-04-01",
+   "kind": "effective",
+   "label": "Cabinet Office Order No. 17 in force",
+   "source_ids": [
+    "s1"
+   ]
+  },
+  {
+   "date": "2026-04-01",
+   "kind": "effective",
+   "label": "New small-scale childcare category provisions in force",
+   "source_ids": [
+    "s4"
+   ]
+  },
+  {
+   "date": "2026-07-24",
+   "kind": "comment_opened",
+   "label": "Draft amendment published for public comment (case 141000233)",
+   "source_ids": [
+    "s5"
+   ]
+  },
+  {
+   "date": "2026-08-06",
+   "kind": "comment_deadline",
+   "label": "Public comment deadline, 23:59 (case 141000233)",
+   "source_ids": [
+    "s5"
+   ]
+  },
+  {
+   "date": "2026-08-31",
+   "kind": "other",
+   "label": "Childcare system standard specification version 2.1 published",
+   "source_ids": [
+    "s7"
+   ]
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "promulgated",
+   "label": "Promulgated as Cabinet Office Order No. 77 of 2026",
+   "source_ids": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "date": "2026-09-14",
+   "kind": "effective",
+   "label": "In force from the day of promulgation",
+   "source_ids": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "next_steps": {
+  "confirmed": [
+   {
+    "source_ids": [
+     "s1",
+     "s2"
+    ],
+    "text": "The order is in force from 14 September 2026; standard-compliant childcare systems must be able to output the two new forms, subject to the implementation categories and conformance dates set by the Prime Minister's notice."
+   },
+   {
+    "source_ids": [
+     "s7"
+    ],
+    "text": "The Children and Families Agency published version 2.1 of the childcare system standard specification on 31 August 2026."
+   }
+  ],
+  "expected": [
+   "Further revisions of the standard specification as childcare law and benefit rules change, with corresponding amendments to the criteria order.",
+   "Municipalities to complete migration to standard-compliant systems, with extended deadlines for systems designated as needing special migration support."
+  ],
+  "uncertainties": [
+   "The results of the public consultation on the draft order (case 141000233) could not be confirmed: the results page returned an error when checked on 9 December 2026, so the number of comments received and whether the draft was changed are unconfirmed.",
+   "The conformance dates for the two new form outputs are set by the Prime Minister's notice; the dates in the notice as amended were not independently verified in this dossier.",
+   "Whether the standardization review panel (first meeting 12 November 2026) will propose changes to the criteria-setting framework is not confirmed in the sources read."
+  ]
+ },
+ "official_sources": [
+  {
+   "accessed_at": "2026-12-09",
+   "id": "s1",
+   "kind": "primary",
+   "publisher": "e-Gov Law Search",
+   "title": "Standardization criteria order for childcare support systems — revision history (Cabinet Office Order No. 77 of 2026; promulgated and effective 14 September 2026)",
+   "url": "https://laws.e-gov.go.jp/law/508M60000002017"
+  },
+  {
+   "accessed_at": "2026-12-09",
+   "id": "s2",
+   "kind": "primary",
+   "publisher": "e-Gov Law Search",
+   "title": "Standardization criteria order as amended by Cabinet Office Order No. 77 of 2026 (law_data, revision 20260914)",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/508M60000002017_20260914_508M60000002077?response_format=json&law_full_text_format=json"
+  },
+  {
+   "accessed_at": "2026-12-09",
+   "id": "s3",
+   "kind": "primary",
+   "publisher": "e-Gov Law Search",
+   "title": "Act on Standardization of Local Government Information Systems (Act No. 40 of 2021; promulgated 19 May 2021, effective 1 September 2021)",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/503AC0000000040"
+  },
+  {
+   "accessed_at": "2026-12-09",
+   "id": "s4",
+   "kind": "primary",
+   "publisher": "e-Gov Law Search",
+   "title": "Child and Childcare Support Act — revision history (Act No. 29 of 2025 provisions in force 1 April 2026)",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/424AC0000000065"
+  },
+  {
+   "accessed_at": "2026-12-09",
+   "id": "s5",
+   "kind": "primary",
+   "publisher": "e-Gov Public Comment / Children and Families Agency",
+   "title": "Public consultation on the draft amendment (case 141000233; opened 24 July 2026, deadline 6 August 2026; results page not accessible on 9 December 2026)",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000233&Mode=0"
+  },
+  {
+   "accessed_at": "2026-12-09",
+   "id": "s6",
+   "kind": "primary",
+   "publisher": "Digital Agency",
+   "title": "Unification and standardization of local government core business systems (20 functions; migration progress; five-year review)",
+   "url": "https://www.digital.go.jp/policies/local_governments"
+  },
+  {
+   "accessed_at": "2026-12-09",
+   "id": "s7",
+   "kind": "primary",
+   "publisher": "Children and Families Agency",
+   "title": "Standard specification for childcare support systems (version 2.1, 31 August 2026)",
+   "url": "https://www.cfa.go.jp/jichitaijoho_system/shien/"
+  },
+  {
+   "accessed_at": "2026-12-09",
+   "id": "s8",
+   "kind": "primary",
+   "publisher": "Children and Families Agency",
+   "title": "Questions and answers on small-scale childcare limited to children aged three and over (second edition, 27 October 2025)",
+   "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/da77d98d-fba0-40c0-895d-34b1bdbcb940/cbe81e1c/20251027_policies_hoiku_Revised-Child-Welfare-Actr7_16.pdf"
+  },
+  {
+   "accessed_at": "2026-12-09",
+   "id": "s9",
+   "kind": "primary",
+   "publisher": "e-Gov Public Comment / Children and Families Agency",
+   "title": "Results of public consultation 141000232 on the Prime Minister's notices (results published 14 September 2026; 8 comments)",
+   "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&id=141000232&Mode=1"
+  },
+  {
+   "accessed_at": "2026-12-09",
+   "id": "s10",
+   "kind": "primary",
+   "publisher": "Itoigawa City Council",
+   "title": "Record of the General Affairs and Education Committee, 11 September 2026 (new childcare category; Sakai pilot; capacity 6 to 19; Type A-equivalent standards)",
+   "url": "https://www.city.itoigawa.lg.jp/uploaded/attachment/20867.pdf"
+  }
+ ],
+ "quick_take": {
+  "what_changed": "Cabinet Office Order No. 77 of 2026, in force from 14 September 2026, adds two form outputs to the standardization criteria for local-government childcare support systems: the benefit claim form and the payment-claim details and enrolled-children list for small-scale childcare limited to children aged three and over.",
+  "what_to_do_now": "Vendors should add the two new form outputs and confirm the implementation categories and conformance dates set by the Prime Minister's notice. Municipalities planning to offer the new childcare category should confirm their systems can issue the new forms before accepting benefit claims.",
+  "who_is_affected": "Municipalities that run childcare support services on standard-compliant systems, and the vendors that build and maintain those systems; childcare providers offering the new small-scale category for children aged three and over."
+ },
+ "related_item_ids": [
+  "raw-d85227cfd20f3234"
+ ],
+ "review_notes": "Self-reviewed 2026-12-09 against the operations checklist. The amendment was identified from the evidence pack (runner-fetched e-Gov data, 6 December 2026) and re-verified directly against the e-Gov API and the law page on 9 December 2026: Order No. 77 of 2026, promulgated and in force 14 September 2026, amends only Article 5. The two new items (176-2, 176-3) and the corrected item 153 were confirmed in the current Article 5 text. The draft overview's planned dates (promulgation August 2026, effect 31 August 2026) differ from the actual dates and are not used. Self-review corrections: the Prime Minister's notice number (Cabinet Office Notice No. 22 of 2026) was removed from the checklist because it could not be verified — neither the consultation results page for case 141000232 nor its results PDF states a notice number, and the evidence pack contains no notice number; the conformance dates in the notice as amended remain unconfirmed. The item numbers (176-2, 176-3) were added to the business-impact paragraph for precision. The results PDF for case 141000232 was read on 9 December 2026: it confirms the two form names as added by case 141000233 and records the Children and Families Agency's response that the specification page publishes diff lists and that no action was required by 31 August 2026. Unconfirmed: the results of consultation case 141000233 (the results page returns an error; the comment count and any change to the draft are not confirmed); the conformance dates in the Prime Minister's notice as amended. The Sakai pilot and capacity details for the new childcare category are attributed to the Itoigawa City council record. The source_fingerprint is the evidence pack OfficialIndex fingerprint for the closure (raw-d85227cfd20f3234).",
+ "review_state": "ai_checked",
+ "schema_version": 1,
+ "source_fingerprint": "sha256:e2b1cd2942f9cfbf6b5cc8ce171dfff2",
+ "status": "published",
+ "title_en": "2026 childcare system standardization amendment: two new standard forms for small-scale childcare for ages three and over",
+ "verified_at": "2026-12-09",
+ "watch_pages": [
+  {
+   "label": "e-Gov standardization criteria order for childcare support systems",
+   "url": "https://laws.e-gov.go.jp/law/508M60000002017"
+  },
+  {
+   "label": "Digital Agency local government system standardization",
+   "url": "https://www.digital.go.jp/policies/local_governments"
+  },
+  {
+   "label": "Children and Families Agency childcare system standard specification",
+   "url": "https://www.cfa.go.jp/jichitaijoho_system/shien/"
+  },
+  {
+   "label": "e-Gov public comment list",
+   "url": "https://public-comment.e-gov.go.jp/pcm/list"
+  }
+ ]
+}
