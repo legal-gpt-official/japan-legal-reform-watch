@@ -590,6 +590,66 @@
       "updated_at": "2026-11-29T08:53:19Z",
       "run_id": "46244651122"
     },
+    "local-government-childcare-system-forms-2026": {
+      "dossier_id": "local-government-childcare-system-forms-2026",
+      "kind": "new",
+      "queue_id": "draft:raw-d85227cfd20f3234",
+      "seed_item_id": "raw-d85227cfd20f3234",
+      "related_item_ids": [
+        "raw-d85227cfd20f3234"
+      ],
+      "source_fingerprint": "sha256:e2b1cd2942f9cfbf6b5cc8ce171dfff2",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:b1add0570cb70054021dee8edcb2fbb6",
+        "pack": "data/explainer_evidence/raw-d85227cfd20f3234.json"
+      },
+      "pr": 203,
+      "branch": "explainer/raw-d85227cfd20f3234",
+      "head_sha": "4d4d8155412a3ce107d01f7ee853942723b0d1f8",
+      "pr_state": "open",
+      "pr_draft": true,
+      "labels": [],
+      "pr_created_at": "2026-12-09T05:52:29Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 1,
+        "run_id": 48239338125,
+        "head_sha": "4d4d8155412a3ce107d01f7ee853942723b0d1f8",
+        "status": "completed",
+        "conclusion": "failure",
+        "tests_ok": false,
+        "failed_steps": [
+          "Dossier preflight (changed explainers)"
+        ],
+        "completed_at": "2026-12-09T05:52:56Z",
+        "duration_s": 24
+      },
+      "stage": "RESEARCH_REQUIRED",
+      "last_success_stage": "RESEARCH_REQUIRED",
+      "stage_history": {
+        "DRAFTED": "2026-12-09T05:52:29Z",
+        "RESEARCH_REQUIRED": "2026-12-09T05:52:29Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 7,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Public consultation results for case 141000233 could not be confirmed: the results page (PCM1040) returns an e-Gov system error page when checked on 9 December 2026 (both URL forms, after reload). The number of comments received and whether the draft was changed are unconfirmed; the draft overview's planned dates (promulgation August 2026, effect 31 August 2026) differ from the actual dates (14 September 2026) and are not used.",
+        "The conformance dates for the two new form outputs are set by the Prime Minister's notice; the notice number and the notice text as amended were not independently verified in this dossier. (A notice number cited in an earlier draft was removed during self-review on 2026-12-09 because neither the consultation results page for case 141000232 nor its results PDF states a notice number.)",
+        "The Sakai pilot and the capacity (6-19) and Type A-equivalent standards for the new childcare category are taken from the Itoigawa City council record of 11 September 2026, a municipal record explaining the national change, not from a Children and Families Agency source."
+      ],
+      "blockers": [
+        "case file: facts[7].value must list one or more of obligation, prohibition, effort_duty, recommendation, none"
+      ],
+      "next_action": "Confirm the critical legal facts from official sources (python scripts/explainer_sources.py fetch local-government-childcare-system-forms-2026). First: case file: facts[7].value must list one or more of obligation, prohibition, effort_duty, recommendation, none Writer note: Write the English explainer (EN), Japanese and Simplified Chinese locales, run preflight/validate, push on branch explainer/raw-d85227cfd20f3234, open Draft PR, confirm required CI, un-draft with legal-content-verified, merge, and verify Publish, Pages and LIVE.",
+      "updated_at": "2026-12-09T05:53:58Z",
+      "run_id": "48239393947"
+    },
     "local-government-tax-system-standardization-2026": {
       "dossier_id": "local-government-tax-system-standardization-2026",
       "kind": "new",
@@ -1267,7 +1327,7 @@
     },
     "2026-12-09": {
       "new": {
-        "drafted": 0,
+        "drafted": 1,
         "ci_passed": 0,
         "merged": 0,
         "pages_deployed": 0,
@@ -1428,6 +1488,18 @@
     }
   },
   "live_report_index": {
+    "48179073233:1": {
+      "dossiers": [
+        "employment-insurance-rules-147-2026"
+      ],
+      "dossier_versions": {
+        "employment-insurance-rules-147-2026": "a300d83fba70519e878199682da5e5b530c39faf52ff7db6718dc0fab2dbf617"
+      },
+      "checked_started_at": "2026-12-08T22:41:56.004891+00:00",
+      "source_sha": "652082471c3c010a72bc762860ae06743b9ad86e",
+      "publish_run_id": "48178252247",
+      "pages_run_id": "48178583134"
+    },
     "48178744679:1": {
       "dossiers": [
         "employment-insurance-rules-147-2026"
@@ -1922,18 +1994,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "48179073233:1": {
-      "dossiers": [
-        "employment-insurance-rules-147-2026"
-      ],
-      "dossier_versions": {
-        "employment-insurance-rules-147-2026": "a300d83fba70519e878199682da5e5b530c39faf52ff7db6718dc0fab2dbf617"
-      },
-      "checked_started_at": "2026-12-08T22:41:56.004891+00:00",
-      "source_sha": "652082471c3c010a72bc762860ae06743b9ad86e",
-      "publish_run_id": "48178252247",
-      "pages_run_id": "48178583134"
-    }
+    ]
   }
 }
