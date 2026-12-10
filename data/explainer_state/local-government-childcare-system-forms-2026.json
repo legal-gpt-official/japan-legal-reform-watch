@@ -119,9 +119,10 @@
         "s6",
         "s7",
         "s8",
-        "s10"
+        "s10",
+        "s13"
       ],
-      "statement": "Standardization programme: 20 functions, migration target end of FY2025, 29.1% of systems delayed as of March 2026, five-year review from November 2026. The August 2026 specification revision (v2.1) follows the new childcare category created by Act No. 29 of 2025 (in force 1 April 2026); the category was piloted in Sakai City under the National Strategic Special Zones.",
+      "statement": "Standardization programme: 20 functions, migration target end of FY2025, 29.1% of systems designated for special migration support as of March 2026, five-year review from November 2026. CFA confirms the new preschool childcare category under Act No. 29 of 2025 extends the special-zone exception nationwide.",
       "status": "inference"
     },
     {
@@ -249,11 +250,19 @@
       "status": "not_fetched",
       "attempts": 0,
       "excerpt": "2026-12-10 browser PDF text and page 7 screenshot reviewed: rows 0280201 and 0280202 both external, required implementation, 2029-04-01; municipality- or facility-prepared claim routes. No raw PDF hash captured."
+    },
+    {
+      "id": "s13",
+      "kind": "ministry",
+      "url": "https://www.cfa.go.jp/policies/hoiku/Revised-Child-Welfare-Actr7/shokibo",
+      "status": "not_fetched",
+      "attempts": 0,
+      "excerpt": "2026-12-10 browser review of official CFA page: Act No. 29 of 2025 extends the earlier special-zone category for ages 3–5 nationwide; no raw response hash captured."
     }
   ],
   "unresolved": [
     "Public consultation results for case 141000233 could not be confirmed: the results page (PCM1040) returns an e-Gov system error page when checked on 9 December 2026 (both URL forms, after reload). The number of comments received and whether the draft was changed are unconfirmed; the draft overview's planned dates (promulgation August 2026, effect 31 August 2026) differ from the actual dates (14 September 2026) and are not used.",
     "CFA page and annex table 2 p.7 checked 2026-12-10: Notice 116/2026 amends 22/2026; both new forms are required external outputs with conformance date 2029-04-01. Municipality-specific migration and actual implementation dates remain unconfirmed. Browser inspection only; raw PDF hash not captured.",
-    "The Sakai pilot and the capacity (6-19) and Type A-equivalent standards for the new childcare category are taken from the Itoigawa City council record of 11 September 2026, a municipal record explaining the national change, not from a Children and Families Agency source."
+    "The nationwide extension of the special-zone model for ages 3–5 is confirmed by CFA's dedicated page. Specific pilot-city details and facility capacity are not asserted in the revised public article."
   ]
 }
