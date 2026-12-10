@@ -118,11 +118,12 @@
       "seed_item_id": "raw-2f8b00082baeecdb",
       "related_item_ids": [
         "raw-2f8b00082baeecdb",
+        "raw-308f29ac2e3d9013",
         "raw-4b399de406aea457",
         "raw-cb43c85851cf9dd8",
         "raw-d21055c83269773d"
       ],
-      "source_fingerprint": "sha256:30b8082074f41a5201f36a9182988cfa",
+      "source_fingerprint": "sha256:ba1d0b90e5f5fa8f51ed8daaf5eadc9d",
       "pr": 194,
       "branch": "explainer/raw-2f8b00082baeecdb",
       "head_sha": "94a837c26c3aba5daf3098ac512d701656f1f4ab",
@@ -594,11 +595,6 @@
         "raw-d85227cfd20f3234"
       ],
       "source_fingerprint": "sha256:e2b1cd2942f9cfbf6b5cc8ce171dfff2",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:b1add0570cb70054021dee8edcb2fbb6",
-        "pack": "data/explainer_evidence/raw-d85227cfd20f3234.json"
-      },
       "pr": 203,
       "branch": "explainer/raw-d85227cfd20f3234",
       "head_sha": "8ff2926fad2ba3935f67419d90b7e09dc6dce6b2",
@@ -1049,86 +1045,6 @@
       "updated_at": "2026-11-29T08:53:19Z",
       "run_id": "46244651122"
     },
-    "trade-insurance-special-underwriting-2026": {
-      "dossier_id": "trade-insurance-special-underwriting-2026",
-      "kind": "new",
-      "queue_id": "instrument:令和八年経済産業省令第六十四号",
-      "seed_item_id": "raw-1087de7d2a09a138",
-      "related_item_ids": [
-        "raw-1087de7d2a09a138",
-        "raw-7b7aa9727a6ff549"
-      ],
-      "source_fingerprint": "sha256:936ef11d24c8507130a8fa5e41cdd686",
-      "pr": 149,
-      "branch": "explainer/trade-insurance-special-underwriting-2026",
-      "head_sha": "aed0762040039210f0148178c22e4e5fec539b6e",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-11-13T03:57:41Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 45770207891,
-        "head_sha": "aed0762040039210f0148178c22e4e5fec539b6e",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-11-26T06:45:21Z",
-        "duration_s": 94
-      },
-      "merged_at": "2026-11-26T06:48:09Z",
-      "publish": {
-        "run_id": 45770726528,
-        "completed_at": "2026-11-26T06:50:27Z"
-      },
-      "live": {
-        "run_id": 45794298085,
-        "completed_at": "2026-11-26T09:41:44Z"
-      },
-      "introduced": {
-        "pr": 149,
-        "drafted_at": "2026-11-13T03:57:41Z",
-        "ci_passed_at": "2026-11-26T06:45:21Z",
-        "merged_at": "2026-11-26T06:48:09Z",
-        "pages_at": "2026-11-26T06:50:27Z",
-        "live_at": "2026-11-26T09:41:44Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-11-13T03:57:41Z",
-        "RESEARCH_REQUIRED": "2026-11-13T03:57:41Z",
-        "SOURCES_VERIFIED": "2026-11-26T06:44:54Z",
-        "EN_READY": "2026-11-26T06:44:54Z",
-        "JA_ZH_READY": "2026-11-26T06:44:54Z",
-        "STAMPED_AND_SYNCED": "2026-11-26T06:44:54Z",
-        "CI_PASSED": "2026-11-26T06:45:21Z",
-        "MERGED": "2026-11-26T06:48:09Z",
-        "PAGES_DEPLOYED": "2026-11-26T06:50:27Z",
-        "LIVE_VERIFIED": "2026-11-26T09:41:44Z"
-      },
-      "sources": {
-        "fetched": 5,
-        "failed": 0,
-        "not_fetched": 0,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "The operative texts of METI Notices Nos. 96, 97 and 98 of 2026 were not separately re-inspected article by article in this slot. The e-Gov results publication of 31 July 2026 records their promulgation, two submitted comments, no comment-driven changes and only non-substantive technical revisions to the five instruments; the explainer states the designation of the Japan-United States memorandum only as what the consultation proposed and METI designed for, and flags the point in its uncertainties."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "dispatches": {
-        "live": 1
-      },
-      "updated_at": "2026-11-26T10:04:09Z",
-      "run_id": "45797689400"
-    },
     "waste-disposal-act-enforcement-order-2026-amendment": {
       "dossier_id": "waste-disposal-act-enforcement-order-2026-amendment",
       "kind": "new",
@@ -1440,11 +1356,41 @@
     ]
   },
   "evidence_index": {
+    "raw-01e68fae9a6a2a17": {
+      "status": "ready",
+      "source_fingerprint": "sha256:16b7f925579445bbc939dc989d4f7b14",
+      "instruments": 6,
+      "draft_documents": false
+    },
     "raw-0549bdaf78bfe729": {
       "status": "draft_only",
       "source_fingerprint": "sha256:3f51bc7f7e99fdcda9bc2d2059ed7c02",
       "instruments": 0,
       "draft_documents": true
+    },
+    "raw-05cc97a90eac2544": {
+      "status": "ready",
+      "source_fingerprint": "sha256:3e5e839e7623b5472ec11b42a4bec983",
+      "instruments": 1,
+      "draft_documents": false
+    },
+    "raw-0688c3250939ab49": {
+      "status": "ready",
+      "source_fingerprint": "sha256:8893e5f2d95e1b0673c48197ee1c6b20",
+      "instruments": 3,
+      "draft_documents": false
+    },
+    "raw-087e2870c3c93bf0": {
+      "status": "ready",
+      "source_fingerprint": "sha256:d858817facbaf6340790fa2baaaf45f6",
+      "instruments": 1,
+      "draft_documents": false
+    },
+    "raw-13e8ec9c622f3a8a": {
+      "status": "ready",
+      "source_fingerprint": "sha256:e475be5f0dea97682e5e315feee36a21",
+      "instruments": 4,
+      "draft_documents": false
     },
     "raw-15b5c5a72bfae0a1": {
       "status": "ready",
@@ -1476,15 +1422,33 @@
       "instruments": 0,
       "draft_documents": true
     },
+    "raw-478aed8d187d97e4": {
+      "status": "ready",
+      "source_fingerprint": "sha256:dcd5ac47c4d3f640308230b414c3e21e",
+      "instruments": 1,
+      "draft_documents": false
+    },
     "raw-48d7dfe44637ea30": {
       "status": "draft_only",
       "source_fingerprint": "sha256:9432d033ad4ba96ff0f504dc6a4788f5",
       "instruments": 0,
       "draft_documents": true
     },
+    "raw-4a1a034224662fee": {
+      "status": "ready",
+      "source_fingerprint": "sha256:b594018a9ff5f23eb4f8837a969cb8cf",
+      "instruments": 4,
+      "draft_documents": false
+    },
     "raw-4ce23364bd81184a": {
       "status": "draft_only",
       "source_fingerprint": "sha256:f7707847d40ee0b8c0c8d7325d6cd87e",
+      "instruments": 0,
+      "draft_documents": true
+    },
+    "raw-682fbcf915ef0c60": {
+      "status": "draft_only",
+      "source_fingerprint": "sha256:4b97bc91fe5c43b37416077cb118ab6d",
       "instruments": 0,
       "draft_documents": true
     },
@@ -1494,11 +1458,29 @@
       "instruments": 0,
       "draft_documents": true
     },
+    "raw-943ab0688b1fff9e": {
+      "status": "ready",
+      "source_fingerprint": "sha256:5e2f9eb030a262720b43278915f76545",
+      "instruments": 2,
+      "draft_documents": false
+    },
+    "raw-972590644c56ca31": {
+      "status": "ready",
+      "source_fingerprint": "sha256:a178bacb10932c492f7273516688e810",
+      "instruments": 1,
+      "draft_documents": false
+    },
     "raw-9b23b040d93ee91a": {
       "status": "draft_only",
       "source_fingerprint": "sha256:8c4c994ad00195d827052257f164c191",
       "instruments": 0,
       "draft_documents": true
+    },
+    "raw-9f83cf57517175c1": {
+      "status": "ready",
+      "source_fingerprint": "sha256:12a085cbb238864fa9ac135699ecf01a",
+      "instruments": 1,
+      "draft_documents": false
     },
     "raw-a774a90138a1dcf2": {
       "status": "ready",
@@ -1536,6 +1518,12 @@
       "instruments": 0,
       "draft_documents": true
     },
+    "raw-c774005f8ac03a1d": {
+      "status": "partial",
+      "source_fingerprint": "sha256:cc5880e3e5462ffa4103875e0c6b66d1",
+      "instruments": 2,
+      "draft_documents": false
+    },
     "raw-c8d78951b3642645": {
       "status": "draft_only",
       "source_fingerprint": "sha256:31b8ffc296c1508c81c6412676a68ba1",
@@ -1547,6 +1535,12 @@
       "source_fingerprint": "sha256:3eed54ddb70bffa8c1f3fd982c1b6298",
       "instruments": 0,
       "draft_documents": true
+    },
+    "raw-ccd7115cf37d212a": {
+      "status": "ready",
+      "source_fingerprint": "sha256:426c17555b0d769fe15e49768cc6470f",
+      "instruments": 2,
+      "draft_documents": false
     },
     "raw-cfdcf910c315e827": {
       "status": "draft_only",
@@ -1560,15 +1554,15 @@
       "instruments": 0,
       "draft_documents": true
     },
-    "raw-d85227cfd20f3234": {
-      "status": "ready",
-      "source_fingerprint": "sha256:e2b1cd2942f9cfbf6b5cc8ce171dfff2",
-      "instruments": 1,
-      "draft_documents": true
-    },
     "raw-e4c43bb30b365821": {
       "status": "draft_only",
       "source_fingerprint": "sha256:5f50ddc5fdd35521763bcefc097babfa",
+      "instruments": 0,
+      "draft_documents": true
+    },
+    "raw-e9c26a34823f35f9": {
+      "status": "draft_only",
+      "source_fingerprint": "sha256:ca43bf743120b2f79284e0efc4be3298",
       "instruments": 0,
       "draft_documents": true
     },
@@ -1592,6 +1586,20 @@
     }
   },
   "live_report_index": {
+    "48505220424:1": {
+      "dossiers": [
+        "local-government-childcare-system-forms-2026",
+        "long-chain-pfas-firefighting-foam-2026-draft"
+      ],
+      "dossier_versions": {
+        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
+        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10"
+      },
+      "checked_started_at": "2026-12-10T08:30:40.351464+00:00",
+      "source_sha": "4238b6745e0593dec27e2377df0ef7da0d0b490a",
+      "publish_run_id": "48504921568",
+      "pages_run_id": "48500360079"
+    },
     "48500686455:1": {
       "dossiers": [
         "local-government-childcare-system-forms-2026",
@@ -2140,20 +2148,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "48505220424:1": {
-      "dossiers": [
-        "local-government-childcare-system-forms-2026",
-        "long-chain-pfas-firefighting-foam-2026-draft"
-      ],
-      "dossier_versions": {
-        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
-        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10"
-      },
-      "checked_started_at": "2026-12-10T08:30:40.351464+00:00",
-      "source_sha": "4238b6745e0593dec27e2377df0ef7da0d0b490a",
-      "publish_run_id": "48504921568",
-      "pages_run_id": "48500360079"
-    }
+    ]
   }
 }
