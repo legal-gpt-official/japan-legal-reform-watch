@@ -6,10 +6,11 @@ on:
   workflow_run:
     workflows: ["Pull request checks"]
     types: [completed]
-  # Catch PRs that become eligible only after CI has finished: label or
-  # ready-for-review events must re-evaluate the *same* current head.
-  pull_request_target:
-    types: [labeled, ready_for_review, reopened, synchronize]
+  # Public-repository pull_request_target is blocked by GitHub's default
+  # policy. A trusted owner can request re-evaluation after label/ready.
+  # Only a fixed command on the PR itself can start the privileged job.
+  issue_comment:
+    types: [created]
   workflow_dispatch:
   # Catch missed webhooks without needing another user-initiated chat turn.
   schedule:
@@ -19,6 +20,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: read
   actions: write
 
 concurrency:
@@ -28,13 +30,18 @@ concurrency:
 jobs:
   merge:
     if: >-
+      github.repository == 'legal-gpt-official/japan-legal-reform-watch' &&
+      github.ref == 'refs/heads/main' &&
       (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success') &&
-      (github.event_name != 'pull_request_target' ||
-        (!github.event.pull_request.draft &&
-         github.event.pull_request.base.ref == 'main' &&
-         github.event.pull_request.head.repo.full_name == github.repository &&
-         contains(github.event.pull_request.labels.*.name, 'legal-content-verified') &&
-         (github.event.action != 'labeled' || github.event.label.name == 'legal-content-verified')))
+      (github.event_name != 'issue_comment' ||
+        (github.event.action == 'created' &&
+         github.event.issue.pull_request &&
+         github.event.issue.state == 'open' &&
+         github.event.comment.author_association == 'OWNER' &&
+         github.event.comment.user.type == 'User' &&
+         format('{0}', github.event.comment.user.id) == '262509054' &&
+         format('{0}', github.event.sender.id) == '262509054' &&
+         startsWith(github.event.comment.body, 'JLRW_MERGE_VERIFIED ')))
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -43,10 +50,38 @@ jobs:
         with:
           script: |
             const {owner, repo} = context.repo;
-            const pulls = await github.paginate(github.rest.pulls.list, {owner, repo, state:'open', per_page:100});
+            let requestedHead = null;
+            let pulls;
+            if (context.eventName === 'issue_comment') {
+              const event = context.payload;
+              const c = event.comment || {};
+              const issue = event.issue || {};
+              const command = /^JLRW_MERGE_VERIFIED ([0-9a-f]{40})$/.exec(c.body || '');
+              const ownerId = 262509054;
+              if (owner !== 'legal-gpt-official' || repo !== 'japan-legal-reform-watch' ||
+                  event.action !== 'created' || !issue.pull_request || issue.state !== 'open' ||
+                  !Number.isSafeInteger(issue.number) || issue.number <= 0 ||
+                  !Number.isSafeInteger(c.id) || c.id <= 0 ||
+                  c.author_association !== 'OWNER' || c.user?.type !== 'User' ||
+                  c.user?.id !== ownerId || event.sender?.id !== ownerId || !command) {
+                core.warning('Refusing untrusted or malformed merge request'); return;
+              }
+              const saved = (await github.rest.issues.getComment({owner,repo,comment_id:c.id})).data;
+              if (saved.id !== c.id || saved.body !== c.body || saved.user?.id !== ownerId ||
+                  saved.user?.type !== 'User' || saved.author_association !== 'OWNER' ||
+                  saved.issue_url !== `https://api.github.com/repos/${owner}/${repo}/issues/${issue.number}`) {
+                core.warning('Merge request changed or belongs to another PR'); return;
+              }
+              requestedHead = command[1];
+              pulls = [(await github.rest.pulls.get({owner,repo,pull_number:issue.number})).data];
+              if (pulls[0].number !== issue.number) return;
+            } else {
+              pulls = await github.paginate(github.rest.pulls.list, {owner, repo, state:'open', per_page:100});
+            }
             const mergedPRs = [];
             for (const pr of pulls) {
-              if (pr.draft || pr.base.ref !== 'main') continue;
+              if (pr.draft || pr.state !== 'open' || pr.base.ref !== 'main') continue;
+              if (requestedHead !== null && requestedHead !== pr.head.sha) continue;
               // No privileged workflow may accept fork-authored code for merge.
               if (pr.head.repo?.full_name !== `${owner}/${repo}`) continue;
               const labels = new Set(pr.labels.map(x => x.name));
