@@ -76,7 +76,7 @@
 
 専用AppのIssues write/Metadata readは変更しない。新規定期起動なし。新規 workflow dots-operations.yml は JLRW_DOTS_OPERATIONS_ENABLED=true, JLRW_DOTS_OPERATIONS_EPOCH=2, 固定Bot ID 366357047, JLRW_DOTS_OPERATIONS_MODE=SHADOW/ACTIVE の全条件でのみ動作する。既定無効、既存CHECKは無効のまま。epoch 2は新しい操作要求形式の世代であり、旧運営者停止や本番移管の実績を意味しない。
 
-- Issue titleは JLRW_DOTS_VERIFY_V1 / JLRW_DOTS_RECOVER_DAILY_V1 の二択。本文は version=1, operation, epoch=2, repository, head, request_id, issued_at, expires_at, date_jst のみ。期限最大30分、現在JST日、最新main SHA、Bot ID、Issue現物一致、初回attemptを検証する。秘密・顧客情報を記載しない。
+- Issue titleは JLRW_DOTS_VERIFY_V1 / JLRW_DOTS_RECOVER_DAILY_V1 の二択。本文は version=1, operation, epoch=2, repository, head, request_id, issued_at, expires_at, date_jst, mode のみ。modeは現在の設定と厳密一致（SHADOW要求をACTIVEに昇格させない）。期限最大30分、現在JST日、最新main SHA、Bot ID、Issue現物一致、初回attemptを検証する。秘密・顧客情報を記載しない。
 - VERIFY は両modeで読取専用、日次run履歴の確認に限る（LIVE公開確認や法的品質保証とは異なる）。SHADOW RECOVER_DAILY は適格性の判定のみ、書込権限なし。
-- ACTIVE RECOVER_DAILY は両日次guard変数true、08:00以降、今日の日次runが一件もなく、前日以前のactive runもない場合に限定。日付別の永続タグ refs/tags/jlrw-dots-recovery/YYYY-MM-DD を原子的に確保し、mainと履歴を再確認して既存workerへ一回だけdispatchする。worker側の独立claimを必須とする。受付成功はworker成功ではない。
+- ACTIVE RECOVER_DAILY は両日次guard変数true、08:00以降、今日の日次runが一件もなく、前日以前のactive runもない場合に限定。日付別の永続タグ refs/tags/jlrw-dots-recovery/YYYY-MM-DD を原子的に確保し、main・履歴・Issue現物・時刻を再確認して既存workerへ一回だけdispatchする。worker側の独立claimを必須とする。受付成功はworker成功ではない。
 - claim取得後の不明・競合・head変化・dispatch応答不明は再送せず調査。自動タグ削除禁止。ACTIVEへの切替、PHP受付の追加、SHADOWの実環境試験は別途。今のV3ログインを壊さないよう、別実行の認証再確認より前に受付PHPの置換を要求しない。

@@ -24,7 +24,7 @@ class OperationsTests(unittest.TestCase):
         self.req = {"version": 1, "operation": "RECOVER_DAILY", "epoch": 2,
                     "repository": d.REPO, "head": self.sha, "request_id": "b" * 32,
                     "issued_at": "2026-12-10T07:10:00Z", "expires_at": "2026-12-10T07:40:00Z",
-                    "date_jst": "2026-12-10"}
+                    "date_jst": "2026-12-10", "mode": "SHADOW"}
         self.issue = {"number": 12, "id": 100, "title": "JLRW_DOTS_RECOVER_DAILY_V1",
                       "user": self.bot, "state": "open", "created_at": "2026-12-10T07:11:00Z"}
         self.event = {"action": "opened", "repository": {"full_name": d.REPO}, "sender": self.bot}
@@ -36,6 +36,8 @@ class OperationsTests(unittest.TestCase):
     def read_result(self, path):
         if path.endswith("/git/ref/heads/main"):
             return {"object": {"sha": self.sha}}
+        if path.endswith("/issues/12"):
+            return self.issue
         return self.history
 
     def sync(self):
@@ -47,6 +49,7 @@ class OperationsTests(unittest.TestCase):
         return d.operate(self.event, self.issue, self.env, self.now, self.read, self.write)
 
     def active(self):
+        self.req["mode"] = "ACTIVE"
         self.env.update(JLRW_DOTS_OPERATIONS_MODE="ACTIVE", JLRW_DAILY_CLAIM_ENABLED="true",
                         JLRW_DAILY_RECOVERY_ENABLED="true")
 
@@ -103,6 +106,22 @@ class OperationsTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.operate()
         self.write.assert_not_called()
+
+    def test_shadow_request_cannot_be_promoted_to_active(self):
+        self.active()
+        self.req["mode"] = "SHADOW"
+        with self.assertRaises(ValueError):
+            self.operate()
+        self.write.assert_not_called()
+
+    def test_expiry_during_claim_blocks_dispatch(self):
+        self.active()
+        self.sync()
+        expired = datetime(2026, 12, 10, 7, 41, tzinfo=timezone.utc)
+        with self.assertRaises(ValueError):
+            d.operate(self.event, self.issue, self.env, self.now, self.read, self.write,
+                      clock=lambda: expired)
+        self.assertEqual(self.write.call_count, 1)
 
     def test_worker_disabled_blocks_active(self):
         self.active()

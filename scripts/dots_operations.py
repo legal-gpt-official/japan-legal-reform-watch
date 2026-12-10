@@ -62,11 +62,12 @@ def authenticate(event, issue, env, current_head, now):
     request = parse_json(body)
     require(isinstance(request, dict) and set(request) == {
         "version", "operation", "epoch", "repository", "head", "request_id",
-        "issued_at", "expires_at", "date_jst"
+        "issued_at", "expires_at", "date_jst", "mode"
     }, "INVALID_SCHEMA")
     require(type(request["version"]) is int and request["version"] == 1
             and type(request["epoch"]) is int and request["epoch"] == 2
             and request["operation"] == operation and request["repository"] == REPO
+            and request["mode"] == mode
             and request["head"] == sha and isinstance(request["request_id"], str)
             and re.fullmatch(r"[a-f0-9]{32}", request["request_id"]), "INVALID_SCOPE")
     start, end, created = utc(request["issued_at"]), utc(request["expires_at"]), utc(issue["created_at"])
@@ -104,7 +105,8 @@ def inspect_daily(read, now):
     return ("TOO_EARLY" if local.hour < 8 else "NO_DAILY_RUN"), []
 
 
-def operate(event, issue, env, now, read, write):
+def operate(event, issue, env, now, read, write, clock=None):
+    clock = clock or (lambda: now)
     head_path = f"{ROOT}/git/ref/heads/main"
     mode, req = authenticate(event, issue, env, read(head_path)["object"]["sha"], now)
     reason, ids = inspect_daily(read, now)
@@ -129,12 +131,15 @@ def operate(event, issue, env, now, read, write):
     require(isinstance(created, dict) and created.get("ref") == ref
             and created.get("object", {}).get("sha") == req["head"], "CLAIM_UNCONFIRMED")
     require(read(head_path)["object"]["sha"] == req["head"], "HEAD_CHANGED_AFTER_CLAIM")
-    reason, ids = inspect_daily(read, now)
+    reason, ids = inspect_daily(read, clock())
     if reason != "NO_DAILY_RUN":
         return dict(receipt, result="RUN_APPEARED_AFTER_CLAIM", daily_state=reason, daily_run_ids=ids)
     # GitHub may return 204 or an explicit workflow-run response. Neither is
     # proof of successful collection/publication. The worker itself still
     # requires its independent atomic date claim before any paid operation.
+    # A delayed broker must not act on a request that expired while checking.
+    authenticate(event, read(f"{ROOT}/issues/{issue[\'number\']}"), env,
+                 read(head_path)["object"]["sha"], clock())
     response = write(f"{ROOT}/actions/workflows/{WORKFLOW}/dispatches",
                      {"ref": "main", "inputs": {"recovery_date": req["date_jst"]}})
     if response is not None:
@@ -151,7 +156,8 @@ def main():
         require(type(number) is int and number > 0, "INVALID_ISSUE")
         issue = api(f"{ROOT}/issues/{number}")
         receipt = operate(event, issue, os.environ, datetime.now(timezone.utc), api,
-                          lambda path, body: api(path, body=body))
+                          lambda path, body: api(path, body=body),
+                          clock=lambda: datetime.now(timezone.utc))
         print("JLRW_DOTS_OPERATION_RECEIPT_V1 " + json.dumps(receipt, sort_keys=True))
     except (ValueError, KeyError, TypeError, AttributeError, OSError, subprocess.SubprocessError):
         # No untrusted bodies, credentials, or raw response. If a claim or
