@@ -727,6 +727,51 @@
       "updated_at": "2026-12-02T17:08:17Z",
       "run_id": "46931637787"
     },
+    "long-chain-pfas-firefighting-foam-2026-draft": {
+      "dossier_id": "long-chain-pfas-firefighting-foam-2026-draft",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-9ae05cd3f553ee1c",
+      "related_item_ids": [
+        "raw-9ae05cd3f553ee1c",
+        "raw-cec428fbe81eb8b7"
+      ],
+      "source_fingerprint": "sha256:9ae4215813115f90c380d87f8733a4ae",
+      "pr": 204,
+      "branch": "update/long-chain-pfas-firefighting-foam-2026-draft",
+      "head_sha": "3c97c9dd492a4347d6b564ed495b641b893a8848",
+      "pr_state": "open",
+      "pr_draft": true,
+      "labels": [],
+      "pr_created_at": "2026-12-10T01:08:38Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 48445888186,
+        "head_sha": "3c97c9dd492a4347d6b564ed495b641b893a8848",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-10T01:10:13Z",
+        "duration_s": 91
+      },
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
+      "stage_history": {
+        "DRAFTED": "2026-12-10T01:08:38Z",
+        "RESEARCH_REQUIRED": "2026-12-10T01:08:38Z",
+        "SOURCES_VERIFIED": "2026-12-10T01:11:27Z",
+        "EN_READY": "2026-12-10T01:11:27Z",
+        "JA_ZH_READY": "2026-12-10T01:11:27Z",
+        "STAMPED_AND_SYNCED": "2026-12-10T01:11:27Z",
+        "CI_PASSED": "2026-12-10T01:10:13Z"
+      },
+      "blockers": [],
+      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
+      "updated_at": "2026-12-10T01:11:27Z",
+      "run_id": "48446106755"
+    },
     "national-pension-childcare-exemption-procedure-2026": {
       "dossier_id": "national-pension-childcare-exemption-procedure-2026",
       "kind": "new",
@@ -1192,16 +1237,6 @@
     }
   },
   "daily": {
-    "2026-11-26": {
-      "new": {
-        "drafted": 0,
-        "ci_passed": 1,
-        "merged": 1,
-        "pages_deployed": 1,
-        "live_verified": 1
-      },
-      "updates_merged": 0
-    },
     "2026-11-27": {
       "new": {
         "drafted": 0,
@@ -1325,6 +1360,16 @@
     "2026-12-09": {
       "new": {
         "drafted": 1,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
+      },
+      "updates_merged": 0
+    },
+    "2026-12-10": {
+      "new": {
+        "drafted": 0,
         "ci_passed": 0,
         "merged": 0,
         "pages_deployed": 0,
