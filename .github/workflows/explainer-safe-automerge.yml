@@ -47,6 +47,8 @@ jobs:
     steps:
       - name: Merge only reviewed, green, current-head explainer PRs
         uses: actions/github-script@v7
+        env:
+          JLRW_REQUIRE_PINNED_REVIEW: ${{ vars.JLRW_REQUIRE_PINNED_REVIEW }}
         with:
           script: |
             const {owner, repo} = context.repo;
@@ -78,6 +80,24 @@ jobs:
             } else {
               pulls = await github.paginate(github.rest.pulls.list, {owner, repo, state:'open', per_page:100});
             }
+            // Future Dots cutover guard. Disabled for the existing Muse operator.
+            // A persistent label alone is not tied to the content it reviewed.
+            const pinRequired = process.env.JLRW_REQUIRE_PINNED_REVIEW === 'true';
+            const findReviewPin = async (pr) => {
+              const rows = await github.paginate(github.rest.issues.listComments,
+                {owner,repo,issue_number:pr.number,per_page:100});
+              const exact = 'JLRW_MERGE_VERIFIED ' + pr.head.sha;
+              const issueURL = `https://api.github.com/repos/${owner}/${repo}/issues/${pr.number}`;
+              const isExact = c => c.body === exact && c.user?.type === 'User' &&
+                c.user?.id === 262509054 && c.author_association === 'OWNER' &&
+                c.issue_url === issueURL && typeof c.created_at === 'string' &&
+                Number.isFinite(Date.parse(c.created_at)) && c.created_at === c.updated_at;
+              const matched = rows.filter(isExact).sort((a,b) => Date.parse(b.created_at)-Date.parse(a.created_at));
+              if (!matched.length) return false;
+              // Read the actual comment again, not just the listing snapshot.
+              const saved = (await github.rest.issues.getComment({owner,repo,comment_id:matched[0].id})).data;
+              return saved.id === matched[0].id && isExact(saved);
+            };
             const mergedPRs = [];
             for (const pr of pulls) {
               if (pr.draft || pr.state !== 'open' || pr.base.ref !== 'main') continue;
@@ -107,6 +127,11 @@ jobs:
               if (current.head.sha !== pr.head.sha || current.draft || current.state !== 'open' ||
                   current.base.ref !== 'main' || current.head.repo?.full_name !== `${owner}/${repo}` ||
                   !current.labels.some(l => l.name === 'legal-content-verified')) continue;
+              // Apply the same exact-head review requirement on every
+              // trigger, including scheduled scans and workflow_run.
+              if (pinRequired && !(await findReviewPin(current))) {
+                core.info('No current-head review pin for PR #' + pr.number); continue;
+              }
               try {
                 const response = await github.rest.pulls.merge({owner,repo,pull_number:pr.number,sha:pr.head.sha,merge_method:'squash'});
                 if (response.data.merged) {

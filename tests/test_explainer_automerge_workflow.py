@@ -112,6 +112,54 @@ class SafeAutoMergeWorkflowTests(unittest.TestCase):
                                 text=True, capture_output=True, check=False)
         self.assertEqual(result.returncode, 0, result.stderr)
 
+    def test_pinned_review_gate_is_opt_in_and_applies_to_all_paths(self):
+        source = github_script()
+        harness = """
+          const source=SCRIPT_SOURCE;
+          const AsyncFunction=Object.getPrototypeOf(async function(){}).constructor;
+          const fn=new AsyncFunction("github","context","core",source);
+          const owner="legal-gpt-official",repo="japan-legal-reform-watch";
+          const head="a".repeat(40), old="b".repeat(40);
+          const pr={number:17,state:"open",draft:false,base:{ref:"main"},
+            head:{sha:head,repo:{full_name:owner+"/"+repo}},labels:[{name:"legal-content-verified"}]};
+          const stamp="2026-12-10T08:00:00Z";
+          const pin={id:9,body:"JLRW_MERGE_VERIFIED "+head,user:{type:"User",id:262509054},
+            author_association:"OWNER",issue_url:"https://api.github.com/repos/"+owner+"/"+repo+"/issues/17",
+            created_at:stamp,updated_at:stamp};
+          let rows=[],saved=pin;
+          const calls=[];
+          const gh={rest:{
+            pulls:{get:async()=>({data:pr}),list:()=>{},listFiles:()=>{},merge:async(a)=>{calls.push(a);return {data:{merged:true}};}},
+            issues:{listComments:()=>{},getComment:async()=>({data:saved})},
+            actions:{listWorkflowRunsForRepo:()=>{},listJobsForWorkflowRun:()=>{},listWorkflowRuns:async()=>({data:{workflow_runs:[]}}),
+            createWorkflowDispatch:async()=>{}}
+          },paginate:async function(action){
+            if(action===this.rest.pulls.list)return [pr];
+            if(action===this.rest.pulls.listFiles)return [{filename:"data/explainers/mock.json"}];
+            if(action===this.rest.actions.listWorkflowRunsForRepo)return [{id:1,name:"Pull request checks",head_sha:head,status:"completed",conclusion:"success",created_at:stamp}];
+            if(action===this.rest.actions.listJobsForWorkflowRun)return [{name:"tests",conclusion:"success"}];
+            if(action===this.rest.issues.listComments)return rows;
+            throw Error("Unexpected API");
+          }};
+          const run=async(eventName)=>fn(gh,{repo:{owner,repo},eventName},{info:()=>{},warning:()=>{}});
+          delete process.env.JLRW_REQUIRE_PINNED_REVIEW;
+          await run("schedule");
+          if(calls.length!==1)throw Error("Legacy Muse path changed");
+          calls.length=0;process.env.JLRW_REQUIRE_PINNED_REVIEW="true";
+          for(const trigger of ["schedule","workflow_run","workflow_dispatch"])await run(trigger);
+          rows=[{...pin,body:"JLRW_MERGE_VERIFIED "+old}];await run("schedule");
+          rows=[{...pin,user:{type:"User",id:7}}];await run("schedule");
+          rows=[{...pin,updated_at:"2026-12-10T08:01:00Z"}];await run("schedule");
+          rows=[pin];saved={...pin,body:"revoked"};await run("schedule");
+          if(calls.length)throw Error("Unpinned or changed review merged");
+          saved=pin;
+          await run("schedule");await run("workflow_run");await run("workflow_dispatch");
+          if(calls.length!==3||calls.some(c=>c.sha!==head))throw Error("Exact head review not accepted");
+        """.replace("SCRIPT_SOURCE", json.dumps(source))
+        result = subprocess.run(["node", "--input-type=module"], input=harness,
+                                text=True, capture_output=True, check=False)
+        self.assertEqual(result.returncode, 0, result.stderr)
+
     def test_policy_with_mocked_github_api(self):
         source = github_script()
         # Run the real script through mocked API methods. A labelled, same-repo,
