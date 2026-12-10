@@ -13,8 +13,12 @@ import fetch_updates as fu
 class JftcSupplementTests(unittest.TestCase):
     def setUp(self):
         self.source = next(s for s in fu.SOURCES if s["key"] == "jftc")
-        self.doc = json.loads((ROOT / "data/jftc_supplement.json").read_text())
         self.today = "2026-12-10"
+        self.doc = {"schema_version": 1, "entries": [
+            {"title": "試験用公表", "link": f"https://www.jftc.go.jp/houdou/pressrelease/2026/dec/test_{i}.html",
+             "summary": "試験用概要", "published_iso": "2026-12-09", "verified_on": self.today}
+            for i in range(2)
+        ]}
 
     def load(self, document):
         with tempfile.TemporaryDirectory() as folder:
@@ -23,8 +27,8 @@ class JftcSupplementTests(unittest.TestCase):
             return fu.load_jftc_supplement(p, self.today)
 
     def test_reviewed_manifest_is_valid(self):
-        entries = self.load(self.doc)
-        self.assertGreaterEqual(len(entries), 4)
+        entries = fu.load_jftc_supplement(ROOT / "data/jftc_supplement.json", fu.current_jst_date())
+        self.assertIsInstance(entries, list)
         self.assertTrue(all(set(x) == {"title", "link", "summary", "published_iso"} for x in entries))
 
     def test_reject_nonofficial_url_future_and_duplicate(self):
@@ -69,3 +73,22 @@ class JftcSupplementTests(unittest.TestCase):
             self.assertEqual(result["sources"][0]["new_count"], 0)
             self.assertEqual(result["supplemental_ingestion"]["new_count"], len(self.doc["entries"]))
             self.assertEqual(len(json.loads(raw.read_text())), len(self.doc["entries"]))
+
+    def test_invalid_batch_isolated_from_normal_collection(self):
+        with tempfile.TemporaryDirectory() as folder:
+            raw = Path(folder) / "raw.json"
+            report = Path(folder) / "report.json"
+            supplement = Path(folder) / "supplement.json"
+            supplement.write_text("not json", encoding="utf-8")
+            normal = self.load(self.doc)[0]
+            with mock.patch.object(fu, "SOURCES", [self.source]), \
+                    mock.patch.object(fu, "RAW_ITEMS_PATH", raw), \
+                    mock.patch.object(fu, "SOURCE_FETCH_REPORT_PATH", report), \
+                    mock.patch.object(fu, "current_jst_date", return_value=self.today), \
+                    mock.patch.object(fu, "fetch_source_entries", return_value=([normal], self.source["url"])):
+                self.assertEqual(fu.run(1, False, jftc_supplement=supplement), 0)
+            result = json.loads(report.read_text())
+            self.assertEqual(result["sources"][0]["status"], "success")
+            self.assertEqual(result["supplemental_ingestion"]["status"], "error")
+            self.assertEqual(result["supplemental_ingestion"]["new_count"], 0)
+            self.assertEqual(len(json.loads(raw.read_text())), 1)

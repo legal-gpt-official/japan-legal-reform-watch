@@ -510,6 +510,11 @@ def gate_failures(report: Any, state: Any, enforce_streaks: bool = True) -> list
         return failures
 
     rows_by_key = {row["source_key"]: row for row in report["sources"]}
+    supplement = report.get("supplemental_ingestion")
+    if supplement is not None and (not isinstance(supplement, dict)
+                                   or supplement.get("source_key") != "jftc"
+                                   or supplement.get("status") != "success"):
+        failures.append("JFTC reviewed supplement rejected or unconfirmed; inspect the separate ingestion report.")
     current_statuses = [source_current_status(rows_by_key[key]) for key in configured_keys()]
     if current_statuses and all(status != "healthy" for status in current_statuses):
         failures.append("All configured sources returned errors or zero parsed items in this run.")

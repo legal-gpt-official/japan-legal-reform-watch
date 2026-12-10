@@ -1971,7 +1971,16 @@ def run(timeout: int, dry_run: bool, first_seen_date: str | None = None,
     detected_date = first_seen_date or current_jst_date()
     logger.info("=== fetch_updates run start (fetched_at=%s, dry_run=%s) ===", fetched_at, dry_run)
 
-    supplement_entries = load_jftc_supplement(jftc_supplement, current_jst_date()) if jftc_supplement else []
+    supplement_entries = []
+    supplement_error = None
+    if jftc_supplement is not None:
+        try:
+            supplement_entries = load_jftc_supplement(jftc_supplement, current_jst_date())
+        except (OSError, ValueError, UnicodeError) as exc:
+            # Reject the entire supplemental batch but preserve the ordinary
+            # collection. Independent source gate reports this separate error.
+            supplement_error = type(exc).__name__
+            logger.error("JFTC supplement rejected (%s); ordinary collection continues", supplement_error)
     existing = load_existing(RAW_ITEMS_PATH)
     seen_ids = {it["id"] for it in existing if it.get("id")}
     seen_urls = {it["source_url"] for it in existing if it.get("source_url")}
@@ -2067,7 +2076,8 @@ def run(timeout: int, dry_run: bool, first_seen_date: str | None = None,
         "sources": source_reports,
     }
     if jftc_supplement is not None:
-        report["supplemental_ingestion"] = {"source_key": "jftc", "reviewed_count": len(supplement_entries),
+        report["supplemental_ingestion"] = {"source_key": "jftc", "status": "error" if supplement_error else "success",
+                                            "error_type": supplement_error, "reviewed_count": len(supplement_entries),
                                             "new_count": len(supplement_added),
                                             "new_ids": [item["id"] for item in supplement_added]}
     save_json_document(SOURCE_FETCH_REPORT_PATH, report)
