@@ -55,6 +55,62 @@ class SafeAutoMergeWorkflowTests(unittest.TestCase):
         ):
             self.assertIn(fragment, source)
 
+    def test_default_branch_owner_comment_only(self):
+        workflow = WORKFLOW.read_text(encoding="utf-8")
+        self.assertNotIn("  pull_request_target:", workflow)
+        self.assertIn("  issue_comment:\n    types: [created]", workflow)
+        self.assertIn("github.ref == 'refs/heads/main'", workflow)
+        self.assertIn("github.event.comment.author_association == 'OWNER'", workflow)
+        self.assertIn("format('{0}', github.event.sender.id) == '262509054'", workflow)
+        self.assertIn("workflow_dispatch:", workflow)
+        self.assertIn('cron: "10 */4 * * *"', workflow)
+
+    def test_comment_requests_are_owner_only_and_sha_bound(self):
+        source = github_script()
+        harness = """
+          const source = SCRIPT_SOURCE;
+          const AsyncFunction = Object.getPrototypeOf(async function(){}).constructor;
+          const fn = new AsyncFunction("github","context","core",source);
+          const owner="legal-gpt-official", repo="japan-legal-reform-watch";
+          const head="a".repeat(40), other="b".repeat(40);
+          const pr={number:17, state:"open", draft:false, base:{ref:"main"},
+            head:{sha:head, repo:{full_name:owner+"/"+repo}}, labels:[{name:"legal-content-verified"}]};
+          const c={id:22,body:"JLRW_MERGE_VERIFIED "+head,user:{type:"User",id:262509054},author_association:"OWNER"};
+          const event={action:"created",sender:{id:262509054},issue:{number:17,state:"open",pull_request:{}},comment:c};
+          let saved={...c,issue_url:"https://api.github.com/repos/"+owner+"/"+repo+"/issues/17"};
+          const calls=[], dispatches=[];
+          const gh={rest:{
+            issues:{getComment:async()=>({data:saved})},
+            pulls:{get:async()=>({data:pr}),list:()=>{},listFiles:()=>{},merge:async(a)=>{calls.push(a);return {data:{merged:true}};}},
+            actions:{listWorkflowRunsForRepo:()=>{},listJobsForWorkflowRun:()=>{},listWorkflowRuns:async()=>({data:{workflow_runs:[]}}),
+              createWorkflowDispatch:async(a)=>{dispatches.push(a);}}
+          },paginate:async function(action){
+            if(action===this.rest.pulls.list)throw Error("Comment must never scan unrelated PRs");
+            if(action===this.rest.pulls.listFiles)return [{filename:"data/explainers/sample.json"}];
+            if(action===this.rest.actions.listWorkflowRunsForRepo)return [{id:1,name:"Pull request checks",head_sha:head,status:"completed",conclusion:"success",created_at:"2026-12-10T00:00:00Z"}];
+            if(action===this.rest.actions.listJobsForWorkflowRun)return [{name:"tests",conclusion:"success"}];
+            throw Error("Unexpected API");
+          }};
+          const run=async()=>fn(gh,{repo:{owner,repo},eventName:"issue_comment",payload:event},{info:()=>{},warning:()=>{}});
+          await run();
+          if(calls.length!==1||calls[0].pull_number!==17||calls[0].sha!==head||dispatches.length!==2)throw Error("Valid command failed");
+          calls.length=0;dispatches.length=0;
+          event.sender.id=8;await run();event.sender.id=262509054;
+          c.author_association="MEMBER";await run();c.author_association="OWNER";
+          c.user.type="Bot";await run();c.user.type="User";
+          c.body="JLRW_MERGE_VERIFIED "+other;saved={...saved,body:c.body};await run();
+          c.body="JLRW_MERGE_VERIFIED "+head;saved={...saved,body:"edited"};await run();
+          saved={...saved,body:c.body,issue_url:saved.issue_url.replace("/17","/18")};await run();
+          saved={...saved,issue_url:saved.issue_url.replace("/18","/17")};
+          pr.draft=true;await run();pr.draft=false;
+          pr.labels=[];await run();pr.labels=[{name:"legal-content-verified"}];
+          c.body+=" extra";saved={...saved,body:c.body};await run();
+          if(calls.length||dispatches.length)throw Error("Rejected command caused a write");
+        """.replace("SCRIPT_SOURCE", json.dumps(source))
+        result = subprocess.run(["node", "--input-type=module"], input=harness,
+                                text=True, capture_output=True, check=False)
+        self.assertEqual(result.returncode, 0, result.stderr)
+
     def test_policy_with_mocked_github_api(self):
         source = github_script()
         # Run the real script through mocked API methods. A labelled, same-repo,
