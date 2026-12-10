@@ -64,6 +64,56 @@ class OperationsTests(unittest.TestCase):
         self.assertEqual(self.operate()["result"], "VERIFIED_RUN_HISTORY")
         self.write.assert_not_called()
 
+    def test_verify_reports_update_success_separately_from_gate_failure(self):
+        self.req["operation"] = "VERIFY"
+        self.issue["title"] = "JLRW_DOTS_VERIFY_V1"
+        row = {"id": 7, "head_branch": "main", "status": "completed", "conclusion": "failure",
+               "path": ".github/workflows/daily-update.yml", "run_attempt": 1}
+        self.history = {"total_count": 1, "workflow_runs": [row]}
+        jobs = [{"id": i, "name": name, "run_id": 7, "status": "completed", "conclusion": conclusion}
+                for i, (name, conclusion) in enumerate(
+                    [("update", "success"), ("Source health gate", "failure"),
+                     ("AI provider health gate", "skipped")], start=100)]
+        def read(path):
+            if path.endswith("/runs/7"):
+                return row
+            if "/runs/7/jobs?" in path:
+                return {"total_count": len(jobs), "jobs": jobs}
+            return self.read_result(path)
+        self.read.side_effect = read
+        result = self.operate()
+        obs = result["daily_observations"][0]
+        self.assertEqual(obs["worker_state"], "UPDATE_JOB_SUCCEEDED")
+        self.assertEqual(obs["conclusion"], "failure")
+        self.assertEqual(obs["jobs"]["Source health gate"]["conclusion"], "failure")
+        self.assertEqual(obs["jobs"]["AI provider health gate"]["conclusion"], "skipped")
+        self.assertIsNone(obs["jobs"]["admission"])
+        self.write.assert_not_called()
+
+    def test_verify_rejects_incomplete_or_wrong_job_evidence(self):
+        run = {"id": 7, "head_branch": "main", "status": "completed", "conclusion": "success",
+               "path": ".github/workflows/daily-update.yml", "run_attempt": 1}
+        job = {"id": 100, "name": "update", "run_id": 8, "status": "completed", "conclusion": "success"}
+        for result in ({"total_count": 2, "jobs": [job]}, {"total_count": 1, "jobs": [job]}):
+            reader = Mock(side_effect=[run, result])
+            with self.assertRaises(ValueError):
+                d.verify_run_jobs(reader, [7])
+
+    def test_verify_never_infers_success_from_missing_job(self):
+        run = {"id": 7, "head_branch": "main", "status": "completed", "conclusion": "success",
+               "path": ".github/workflows/daily-update.yml", "run_attempt": 1}
+        reader = Mock(side_effect=[run, {"total_count": 0, "jobs": []}, run])
+        self.assertEqual(d.verify_run_jobs(reader, [7])[0]["worker_state"], "UPDATE_JOB_NOT_OBSERVED")
+        with self.assertRaises(ValueError):
+            d.verify_run_jobs(Mock(), list(range(1, 12)))
+
+    def test_verify_rejects_rerun_during_observation(self):
+        run = {"id": 7, "head_branch": "main", "status": "completed", "conclusion": "failure",
+               "path": ".github/workflows/daily-update.yml", "run_attempt": 1}
+        reader = Mock(side_effect=[run, {"total_count": 0, "jobs": []}, {**run, "run_attempt": 2}])
+        with self.assertRaises(ValueError):
+            d.verify_run_jobs(reader, [7])
+
     def test_active_dispatch_only_after_claim(self):
         self.active()
         receipt = self.operate()

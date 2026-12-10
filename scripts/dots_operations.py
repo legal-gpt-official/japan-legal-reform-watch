@@ -105,6 +105,57 @@ def inspect_daily(read, now):
     return ("TOO_EARLY" if local.hour < 8 else "NO_DAILY_RUN"), []
 
 
+def verify_run_jobs(read, run_ids):
+    """Read actual worker and gate conclusions, never equate run failure with update failure."""
+    require(len(run_ids) <= 10 and len(set(run_ids)) == len(run_ids), "VERIFY_HISTORY_TOO_LARGE")
+    observations = []
+    for run_id in run_ids:
+        path = f"{ROOT}/actions/runs/{run_id}"
+        run = read(path)
+        require(run.get("id") == run_id and run.get("head_branch") == "main"
+                and run.get("path") == ".github/workflows/" + WORKFLOW
+                and isinstance(run.get("status"), str)
+                and type(run.get("run_attempt")) is int and run["run_attempt"] >= 1,
+                "VERIFY_RUN_MISMATCH")
+        result = read(path + "/jobs?filter=latest&per_page=100")
+        jobs = result["jobs"]
+        require(isinstance(jobs, list) and type(result["total_count"]) is int
+                and result["total_count"] == len(jobs) and len(jobs) < 100,
+                "VERIFY_JOBS_INCOMPLETE")
+        expected = ("admission", "update", "Source health gate", "AI provider health gate")
+        by_name = {}
+        for job in jobs:
+            name = job.get("name")
+            if name not in expected:
+                continue
+            require(name not in by_name and type(job.get("id")) is int
+                    and job.get("run_id") == run_id
+                    and isinstance(job.get("status"), str)
+                    and (job.get("conclusion") is None or isinstance(job["conclusion"], str)),
+                    "VERIFY_JOB_MISMATCH")
+            by_name[name] = {key: job.get(key) for key in ("id", "status", "conclusion")}
+        latest = read(path)
+        require(latest.get("run_attempt") == run["run_attempt"] and latest.get("id") == run_id
+                and latest.get("status") == run["status"] and latest.get("conclusion") == run.get("conclusion"),
+                "VERIFY_RUN_CHANGED")
+        update = by_name.get("update")
+        if update and update["status"] == "completed" and update["conclusion"] == "success":
+            worker_state = "UPDATE_JOB_SUCCEEDED"
+        elif update and update["status"] == "completed" and update["conclusion"] == "skipped":
+            worker_state = "UPDATE_SKIPPED"
+        elif update and update["status"] == "completed":
+            worker_state = "UPDATE_NOT_SUCCESSFUL"
+        elif update:
+            worker_state = "UPDATE_NOT_COMPLETED"
+        else:
+            worker_state = "UPDATE_JOB_NOT_OBSERVED"
+        observations.append({"run_id": run_id, "run_attempt": run["run_attempt"],
+                             "status": run["status"], "conclusion": run.get("conclusion"),
+                             "worker_state": worker_state,
+                             "jobs": {name: by_name.get(name) for name in expected}})
+    return observations
+
+
 def operate(event, issue, env, now, read, write, clock=None):
     clock = clock or (lambda: now)
     head_path = f"{ROOT}/git/ref/heads/main"
@@ -117,7 +168,7 @@ def operate(event, issue, env, now, read, write, clock=None):
                "dispatch_attempted": False, "dispatch_accepted": False,
                "write_allowed": False}
     if req["operation"] == "VERIFY":
-        return dict(receipt, result="VERIFIED_RUN_HISTORY")
+        return dict(receipt, result="VERIFIED_RUN_HISTORY", daily_observations=verify_run_jobs(read, ids))
     if reason != "NO_DAILY_RUN":
         return dict(receipt, result="RECOVERY_NOT_NEEDED_OR_NOT_ALLOWED")
     if mode == "SHADOW":
