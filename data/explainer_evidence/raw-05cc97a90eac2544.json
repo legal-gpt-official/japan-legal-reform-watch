@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "seed_item_id": "raw-05cc97a90eac2544",
+  "queue_id": "instrument:令和八年総務省令第六十八号",
+  "title_ja": "地方公共団体金融機構の財務及び会計に関する省令の一部を改正する省令",
+  "related_item_ids": [
+    "raw-05cc97a90eac2544"
+  ],
+  "source_fingerprint": "sha256:3e5e839e7623b5472ec11b42a4bec983",
+  "status": "ready",
+  "instruments": [
+    {
+      "status": "ok",
+      "law_id": "420M60000008087",
+      "law_title": "地方公共団体金融機構の財務及び会計に関する省令",
+      "law_num": "平成二十年総務省令第八十七号",
+      "revision_id": "420M60000008087_20260430_508M60000008068",
+      "previous_revision_id": "420M60000008087_20240329_506M60000008032",
+      "amendment_law_id": "508M60000008068",
+      "amendment_law_num": "令和八年総務省令第六十八号",
+      "amendment_law_title": "地方公共団体金融機構の財務及び会計に関する省令の一部を改正する省令",
+      "promulgation_date": "2026-04-30",
+      "effective_stages": [
+        {
+          "revision_id": "420M60000008087_20260430_508M60000008068",
+          "effective_date": "2026-04-30",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "PreviousEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/420M60000008087",
+        "sha256": "83e9c6443b5b420aee0f085c5f86c0ff7efaf127cb5b96026699db71999790b8",
+        "fetched_at": "2026-12-10T09:57:17Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/420M60000008087_20260430_508M60000008068?response_format=json&law_full_text_format=json",
+        "sha256": "86b6b81474c06c389acecc855bcecadac8db16b32997df974f23f6a3f272b81f",
+        "fetched_at": "2026-12-10T09:57:18Z"
+      },
+      "supplementary_provisions": "附 則この省令は、公布の日から施行する。",
+      "effective_sentences": [
+        "附 則この省令は、公布の日から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/420M60000008087_20240329_506M60000008032?response_format=json&law_full_text_format=json",
+        "sha256": "e04570a5d45e5b5daec50d402877408bf7caa309c68bc0922c22076349e1311c",
+        "fetched_at": "2026-12-10T09:57:18Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 0,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [],
+      "modality_sentences": [],
+      "raw_id": "raw-05cc97a90eac2544"
+    }
+  ],
+  "drafts": [],
+  "fetch_errors": [],
+  "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+  "facts": {
+    "instrument_form": {
+      "status": "machine_confirmed",
+      "value": "in_force_instrument",
+      "stage": "in_force",
+      "evidence": [
+        "420M60000008087_20260430_508M60000008068"
+      ]
+    },
+    "promulgation_date": {
+      "status": "machine_confirmed",
+      "value": "2026-04-30",
+      "evidence": [
+        "420M60000008087_20260430_508M60000008068"
+      ]
+    },
+    "effective_date": {
+      "status": "machine_confirmed",
+      "value": "2026-04-30",
+      "delegated": [],
+      "evidence": [
+        "420M60000008087_20260430_508M60000008068"
+      ]
+    },
+    "partial_effective_date": {
+      "status": "machine_confirmed",
+      "value": null,
+      "note": "single commencement stage"
+    },
+    "amended_provisions": {
+      "status": "machine_confirmed",
+      "value": [],
+      "evidence": [
+        "420M60000008087_20260430_508M60000008068"
+      ]
+    },
+    "old_vs_new": {
+      "status": "requires_ai",
+      "note": "diff below is exact; describe its legal effect from the quoted texts"
+    },
+    "transitional_measures": {
+      "status": "machine_confirmed",
+      "value": [],
+      "note": "the amending instrument's supplementary provisions contain no transitional sentence"
+    },
+    "delegation": {
+      "status": "requires_ai",
+      "value": [],
+      "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+    },
+    "scope": {
+      "status": "requires_ai"
+    },
+    "obligation_type": {
+      "status": "requires_ai",
+      "hints": []
+    },
+    "policy_background": {
+      "status": "requires_ai"
+    },
+    "business_impact": {
+      "status": "requires_ai"
+    }
+  },
+  "case_file_template": {
+    "schema_version": 1,
+    "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+    "kind": "new",
+    "queue_id": "instrument:令和八年総務省令第六十八号",
+    "seed_item_id": "raw-05cc97a90eac2544",
+    "hold": null,
+    "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+    "sources": [
+      {
+        "id": "s1",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/420M60000008087",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-10T09:57:17Z",
+        "sha256": "83e9c6443b5b420aee0f085c5f86c0ff7efaf127cb5b96026699db71999790b8",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-05cc97a90eac2544"
+      },
+      {
+        "id": "s2",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/420M60000008087_20260430_508M60000008068?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-10T09:57:18Z",
+        "sha256": "86b6b81474c06c389acecc855bcecadac8db16b32997df974f23f6a3f272b81f",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-05cc97a90eac2544"
+      },
+      {
+        "id": "s3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/420M60000008087_20240329_506M60000008032?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-10T09:57:18Z",
+        "sha256": "e04570a5d45e5b5daec50d402877408bf7caa309c68bc0922c22076349e1311c",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-05cc97a90eac2544"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "category": "instrument_form",
+        "status": "confirmed",
+        "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-05cc97a90eac2544#instrument_form",
+        "value": "in_force_instrument"
+      },
+      {
+        "id": "f2",
+        "category": "promulgation_date",
+        "status": "confirmed",
+        "statement": "Promulgated 2026-04-30 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-05cc97a90eac2544#promulgation_date"
+      },
+      {
+        "id": "f3",
+        "category": "effective_date",
+        "status": "confirmed",
+        "statement": "Effective 2026-04-30 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-05cc97a90eac2544#effective_date"
+      },
+      {
+        "id": "f4",
+        "category": "partial_effective_date",
+        "status": "not_applicable",
+        "statement": "Single commencement stage.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-05cc97a90eac2544#partial_effective_date"
+      },
+      {
+        "id": "f5",
+        "category": "amended_provisions",
+        "status": "not_applicable",
+        "statement": "Provisions changed (e-Gov old/new text): ",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-05cc97a90eac2544#amended_provisions"
+      },
+      {
+        "id": "f6",
+        "category": "old_vs_new",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f7",
+        "category": "scope",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f8",
+        "category": "obligation_type",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f9",
+        "category": "transitional_measures",
+        "status": "not_applicable",
+        "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-05cc97a90eac2544#transitional_measures"
+      },
+      {
+        "id": "f10",
+        "category": "delegation",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f11",
+        "category": "policy_background",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f12",
+        "category": "business_impact",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      }
+    ],
+    "unresolved": []
+  }
+}
