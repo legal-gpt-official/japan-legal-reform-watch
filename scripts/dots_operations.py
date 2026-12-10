@@ -138,7 +138,8 @@ def operate(event, issue, env, now, read, write, clock=None):
     # proof of successful collection/publication. The worker itself still
     # requires its independent atomic date claim before any paid operation.
     # A delayed broker must not act on a request that expired while checking.
-    authenticate(event, read(f"{ROOT}/issues/{issue[\'number\']}"), env,
+    number = issue["number"]
+    authenticate(event, read(f"{ROOT}/issues/{number}"), env,
                  read(head_path)["object"]["sha"], clock())
     response = write(f"{ROOT}/actions/workflows/{WORKFLOW}/dispatches",
                      {"ref": "main", "inputs": {"recovery_date": req["date_jst"]}})
