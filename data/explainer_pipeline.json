@@ -601,25 +601,45 @@
       },
       "pr": 203,
       "branch": "explainer/raw-d85227cfd20f3234",
-      "head_sha": "99b6788cac43a13b4f5a1244b958f6274ed0dd95",
-      "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "head_sha": "8ff2926fad2ba3935f67419d90b7e09dc6dce6b2",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-09T05:52:29Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 3,
-        "run_id": 48486682103,
-        "head_sha": "99b6788cac43a13b4f5a1244b958f6274ed0dd95",
+        "failed_runs": 0,
+        "run_id": 48499499470,
+        "head_sha": "8ff2926fad2ba3935f67419d90b7e09dc6dce6b2",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-12-10T06:22:55Z",
-        "duration_s": 89
+        "completed_at": "2026-12-10T07:54:43Z",
+        "duration_s": 105
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-10T07:57:09Z",
+      "publish": {
+        "run_id": 48500113077,
+        "completed_at": "2026-12-10T08:01:08Z"
+      },
+      "live": {
+        "run_id": 48500686455,
+        "completed_at": "2026-12-10T08:01:40Z",
+        "version": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518"
+      },
+      "introduced": {
+        "pr": 203,
+        "drafted_at": "2026-12-09T05:52:29Z",
+        "ci_passed_at": "2026-12-10T07:54:43Z",
+        "merged_at": "2026-12-10T07:57:09Z",
+        "pages_at": "2026-12-10T08:01:08Z",
+        "live_at": "2026-12-10T08:01:40Z"
+      },
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-09T05:52:29Z",
         "RESEARCH_REQUIRED": "2026-12-09T05:52:29Z",
@@ -627,24 +647,27 @@
         "EN_READY": "2026-12-09T06:11:18Z",
         "JA_ZH_READY": "2026-12-09T06:11:18Z",
         "STAMPED_AND_SYNCED": "2026-12-09T06:11:18Z",
-        "CI_PASSED": "2026-12-10T06:22:55Z"
+        "CI_PASSED": "2026-12-10T06:22:55Z",
+        "MERGED": "2026-12-10T07:57:09Z",
+        "PAGES_DEPLOYED": "2026-12-10T08:01:08Z",
+        "LIVE_VERIFIED": "2026-12-10T08:01:40Z"
       },
       "sources": {
         "fetched": 3,
         "failed": 0,
-        "not_fetched": 7,
+        "not_fetched": 10,
         "failed_by_error": {}
       },
       "unconfirmed": [],
       "unresolved": [
         "Public consultation results for case 141000233 could not be confirmed: the results page (PCM1040) returns an e-Gov system error page when checked on 9 December 2026 (both URL forms, after reload). The number of comments received and whether the draft was changed are unconfirmed; the draft overview's planned dates (promulgation August 2026, effect 31 August 2026) differ from the actual dates (14 September 2026) and are not used.",
-        "The conformance dates for the two new form outputs are set by the Prime Minister's notice; the notice number and the notice text as amended were not independently verified in this dossier. (A notice number cited in an earlier draft was removed during self-review on 2026-12-09 because neither the consultation results page for case 141000232 nor its results PDF states a notice number.)",
-        "The Sakai pilot and the capacity (6-19) and Type A-equivalent standards for the new childcare category are taken from the Itoigawa City council record of 11 September 2026, a municipal record explaining the national change, not from a Children and Families Agency source."
+        "CFA page and annex table 2 p.7 checked 2026-12-10: Notice 116/2026 amends 22/2026; both new forms are required external outputs with conformance date 2029-04-01. Municipality-specific migration and actual implementation dates remain unconfirmed. Browser inspection only; raw PDF hash not captured.",
+        "The nationwide extension of the special-zone model for ages 3–5 is confirmed by CFA's dedicated page. Specific pilot-city details and facility capacity are not asserted in the revised public article."
       ],
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-12-10T06:24:06Z",
-      "run_id": "48486887771"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-10T08:02:15Z",
+      "run_id": "48500703962"
     },
     "local-government-tax-system-standardization-2026": {
       "dossier_id": "local-government-tax-system-standardization-2026",
@@ -1385,9 +1408,9 @@
       "new": {
         "drafted": 0,
         "ci_passed": 1,
-        "merged": 0,
-        "pages_deployed": 0,
-        "live_verified": 0
+        "merged": 1,
+        "pages_deployed": 1,
+        "live_verified": 1
       },
       "updates_merged": 1
     }
@@ -2078,6 +2101,20 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ]
+    ],
+    "48500686455:1": {
+      "dossiers": [
+        "local-government-childcare-system-forms-2026",
+        "long-chain-pfas-firefighting-foam-2026-draft"
+      ],
+      "dossier_versions": {
+        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
+        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10"
+      },
+      "checked_started_at": "2026-12-10T08:01:34.591549+00:00",
+      "source_sha": "24fa92843b11fc6755620a34ccfff2b2d8c735ae",
+      "publish_run_id": "48500113077",
+      "pages_run_id": "48500360079"
+    }
   }
 }
