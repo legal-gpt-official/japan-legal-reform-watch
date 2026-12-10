@@ -431,6 +431,15 @@ class SlotPlanTests(unittest.TestCase):
         self.assertEqual(len(seeds), len(set(seeds)))
         self.assertTrue(all(p["branch"] == f"explainer/{p['seed_item_id']}" for p in news))
 
+    def test_published_validation_blocker_precedes_unrelated_resume(self):
+        ledger = {"dossiers": {
+            "a": {"dossier_id": "a", "stage": "EN_READY", "next_action": "translate", "related_item_ids": ["raw-1"]},
+        }}
+        queue = {"entries": [{"kind": "update", "explainer_id": "missing-test-dossier",
+                              "reasons": ["validation_errors"], "errors": ["stage mismatch"]}]}
+        plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR, today=TODAY, top=0)
+        self.assertEqual([p["tier"] for p in plan[:2]], ["repair", "resume"])
+
     def test_report_names_shortfall_and_plan(self):
         scn = Scenario()
         led, _ = run(scn, None, scn.t0)
