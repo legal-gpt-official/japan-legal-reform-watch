@@ -712,12 +712,24 @@ def slot_plan(
                 max((e.get("dispatches") or {}).values()) >= MAX_DISPATCHES_PER_DOSSIER:
             plan.append({"tier": "investigate", "dossier_id": e["dossier_id"], "stage": e["stage"],
                          "action": "Automatic Publish/LIVE recovery exhausted: read the failed run logs and fix the cause."})
+    current_reports = None
     for q in queue.get("entries") or []:
         if q.get("kind") == "update" and "validation_errors" in (q.get("reasons") or []):
             if q.get("explainer_id") in dossiers and dossiers[q["explainer_id"]].get("stage") in WORK_ORDER:
                 continue
-            plan.append({"tier": "repair", "dossier_id": q.get("explainer_id"), "stage": "PUBLISHED_INVALID",
-                         "action": "A published explainer fails validation and is withheld: fix " + "; ".join(q.get("errors") or [])[:300]})
+            # The daily queue can be stale. Use the full validator, not a
+            # single-dossier check: duplicate coverage is a global constraint.
+            dossier_id = q.get("explainer_id")
+            errors = q.get("errors") or []
+            if current_reports is None:
+                current_reports = ex.validate_all(ex.load_explainers(), index, today)
+            report = current_reports.get(dossier_id)
+            if report is not None:
+                if not report.errors:
+                    continue
+                errors = report.errors
+            plan.append({"tier": "repair", "dossier_id": dossier_id, "stage": "PUBLISHED_INVALID",
+                         "action": "A published explainer fails validation and is withheld: fix " + "; ".join(errors)[:300]})
     for q in queue.get("entries") or []:
         if q.get("kind") != "new":
             continue
@@ -742,6 +754,9 @@ def slot_plan(
             "action": prior + new_candidate_action(seed, q.get("queue_id"), evidence),
         })
         claimed |= closure
+    # A stale published dossier can block every PR through the global CI gate.
+    # Resolve these before resuming unrelated drafts, without weakening validation.
+    plan.sort(key=lambda p: 0 if p["tier"] == "repair" else 1)
     # Candidates whose official text is already in hand come first: a writer can finish
     # them without any network access. Queue order breaks ties.
     news = [p for p in plan if p["tier"] == "new"]
