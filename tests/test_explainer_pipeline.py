@@ -556,7 +556,9 @@ class WorkflowTests(unittest.TestCase):
         merge = (ROOT / ".github/workflows/explainer-safe-automerge.yml").read_text(encoding="utf-8")
         self.assertNotIn('"Safely merge verified reform explainer PRs"', ledger)
         self.assertIn('10 */4 * * *', merge)
-        self.assertIn("github.event.label.name == 'legal-content-verified'", merge)
+        self.assertIn("github.event.comment.author_association == 'OWNER'", merge)
+        self.assertIn("current.labels.some(l => l.name === 'legal-content-verified')", merge)
+        self.assertNotIn("  pull_request_target:", merge)
         self.assertIn("current.labels.some", merge)
         self.assertGreater(merge.index("workflow_id:'explainer-pipeline.yml'"),
                            merge.index("if (mergedPRs.length > 0)"))

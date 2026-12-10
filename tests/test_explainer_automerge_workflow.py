@@ -36,7 +36,8 @@ class SafeAutoMergeWorkflowTests(unittest.TestCase):
     def test_javascript_parses_before_release(self):
         result = subprocess.run(
             ["node", "--input-type=module", "--check"],
-            input=github_script(), text=True, capture_output=True, check=False,
+            input="async function githubScript(github, context, core) {\n" + github_script() + "\n}\n",
+            text=True, capture_output=True, check=False,
         )
         self.assertEqual(result.returncode, 0, result.stderr)
 
