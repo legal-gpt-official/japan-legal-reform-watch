@@ -601,7 +601,7 @@
       },
       "pr": 203,
       "branch": "explainer/raw-d85227cfd20f3234",
-      "head_sha": "377fcedc33dc65e109f834bfeba635189aeca729",
+      "head_sha": "99b6788cac43a13b4f5a1244b958f6274ed0dd95",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
@@ -609,26 +609,25 @@
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 3,
-        "run_id": 48241437824,
-        "head_sha": "377fcedc33dc65e109f834bfeba635189aeca729",
+        "run_id": 48486682103,
+        "head_sha": "99b6788cac43a13b4f5a1244b958f6274ed0dd95",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Run offline regression tests"
-        ],
-        "completed_at": "2026-12-09T06:10:16Z",
-        "duration_s": 79
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-10T06:22:55Z",
+        "duration_s": 89
       },
-      "stage": "STAMPED_AND_SYNCED",
-      "last_success_stage": "STAMPED_AND_SYNCED",
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
       "stage_history": {
         "DRAFTED": "2026-12-09T05:52:29Z",
         "RESEARCH_REQUIRED": "2026-12-09T05:52:29Z",
         "SOURCES_VERIFIED": "2026-12-09T06:05:34Z",
         "EN_READY": "2026-12-09T06:11:18Z",
         "JA_ZH_READY": "2026-12-09T06:11:18Z",
-        "STAMPED_AND_SYNCED": "2026-12-09T06:11:18Z"
+        "STAMPED_AND_SYNCED": "2026-12-09T06:11:18Z",
+        "CI_PASSED": "2026-12-10T06:22:55Z"
       },
       "sources": {
         "fetched": 3,
@@ -643,9 +642,9 @@
         "The Sakai pilot and the capacity (6-19) and Type A-equivalent standards for the new childcare category are taken from the Itoigawa City council record of 11 September 2026, a municipal record explaining the national change, not from a Children and Families Agency source."
       ],
       "blockers": [],
-      "next_action": "Fix the failed Pull request checks run 48241437824 (Run offline regression tests); run explainer_preflight.py check local-government-childcare-system-forms-2026 before pushing.",
-      "updated_at": "2026-12-09T06:11:18Z",
-      "run_id": "48241618008"
+      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
+      "updated_at": "2026-12-10T06:24:06Z",
+      "run_id": "48486887771"
     },
     "local-government-tax-system-standardization-2026": {
       "dossier_id": "local-government-tax-system-standardization-2026",
@@ -759,8 +758,17 @@
         "duration_s": 91
       },
       "merged_at": "2026-12-10T02:55:45Z",
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "publish": {
+        "run_id": 48460404858,
+        "completed_at": "2026-12-10T02:59:05Z"
+      },
+      "live": {
+        "run_id": 48460811453,
+        "completed_at": "2026-12-10T02:59:27Z",
+        "version": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10"
+      },
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-10T01:08:38Z",
         "RESEARCH_REQUIRED": "2026-12-10T01:08:38Z",
@@ -769,12 +777,14 @@
         "JA_ZH_READY": "2026-12-10T01:11:27Z",
         "STAMPED_AND_SYNCED": "2026-12-10T01:11:27Z",
         "CI_PASSED": "2026-12-10T01:10:13Z",
-        "MERGED": "2026-12-10T02:55:45Z"
+        "MERGED": "2026-12-10T02:55:45Z",
+        "PAGES_DEPLOYED": "2026-12-10T02:59:05Z",
+        "LIVE_VERIFIED": "2026-12-10T02:59:27Z"
       },
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-10T02:56:51Z",
-      "run_id": "48460407396"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-10T06:24:06Z",
+      "run_id": "48486887771"
     },
     "national-pension-childcare-exemption-procedure-2026": {
       "dossier_id": "national-pension-childcare-exemption-procedure-2026",
@@ -1374,7 +1384,7 @@
     "2026-12-10": {
       "new": {
         "drafted": 0,
-        "ci_passed": 0,
+        "ci_passed": 1,
         "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
@@ -2056,6 +2066,18 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ]
+    ],
+    "48460811453:1": {
+      "dossiers": [
+        "long-chain-pfas-firefighting-foam-2026-draft"
+      ],
+      "dossier_versions": {
+        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10"
+      },
+      "checked_started_at": "2026-12-10T02:59:22.563453+00:00",
+      "source_sha": "195e8a73da13313ee8d43815c1293bdfdc79a2ff",
+      "publish_run_id": "48460404858",
+      "pages_run_id": "48460588700"
+    }
   }
 }
