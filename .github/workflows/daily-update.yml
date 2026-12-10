@@ -2,6 +2,11 @@ name: Daily update legal reform data
 
 on:
   workflow_dispatch:
+    inputs:
+      recovery_date:
+        description: "Guarded recovery only: current JST date (YYYY-MM-DD); blank = existing manual operation"
+        required: false
+        type: string
   # Paid summary/translation stages run on the daily schedule or an explicit
   # operator request, never merely because a maintenance PR was merged.
   schedule:
@@ -21,7 +26,44 @@ concurrency:
   queue: max
 
 jobs:
+  admission:
+    if: >-
+      github.repository == 'legal-gpt-official/japan-legal-reform-watch' &&
+      github.ref == 'refs/heads/main' &&
+      (vars.JLRW_DAILY_CLAIM_ENABLED == 'true' || (inputs.recovery_date || '') != '')
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+      actions: read
+    outputs:
+      allowed: ${{ steps.claim.outputs.allowed }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: Guard the daily paid worker before any network collection or AI
+        id: claim
+        env:
+          GH_TOKEN: ${{ github.token }}
+          JLRW_DAILY_CLAIM_ENABLED: ${{ vars.JLRW_DAILY_CLAIM_ENABLED }}
+          JLRW_DAILY_RECOVERY_ENABLED: ${{ vars.JLRW_DAILY_RECOVERY_ENABLED }}
+          RECOVERY_DATE: ${{ inputs.recovery_date || '' }}
+        run: python3 scripts/daily_admission.py
+
   update:
+    needs: admission
+    # A failed-jobs rerun can reuse the first attempt's successful admission.
+    # Recheck attempt at the worker boundary, not just inside the claim job.
+    if: >-
+      !cancelled() &&
+      github.repository == 'legal-gpt-official/japan-legal-reform-watch' &&
+      github.ref == 'refs/heads/main' &&
+      (
+        (needs.admission.result == 'success' && needs.admission.outputs.allowed == 'true' && github.run_attempt == 1) ||
+        (needs.admission.result == 'skipped' && vars.JLRW_DAILY_CLAIM_ENABLED != 'true' && (inputs.recovery_date || '') == '')
+      )
     runs-on: ubuntu-latest
     # Direct OpenAI Flex calls are bounded by the existing per-stage caps.
     # Keep the job ceiling for collection and recovery.
@@ -59,7 +101,7 @@ jobs:
         run: python -m unittest discover -s tests
 
       - name: Fetch raw updates
-        run: python scripts/fetch_updates.py
+        run: python scripts/fetch_updates.py --jftc-supplement data/jftc_supplement.json
 
       - name: Evaluate source health
         env:

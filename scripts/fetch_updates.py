@@ -1909,12 +1909,78 @@ def source_report_row(
 # Main
 # --------------------------------------------------------------------------- #
 
-def run(timeout: int, dry_run: bool, first_seen_date: str | None = None) -> int:
+def load_jftc_supplement(path: Path, today: str) -> list[dict]:
+    """Read bounded, PR-reviewed official-release metadata; no external fetch.
+    
+    A supplement is not proof that the automatic JFTC route is healthy.
+    Reuse normal build_item and URL/id deduplication. Never accept arbitrary
+    URLs, source labels, HTML, dates in the future, or overwrite raw records.
+    """
+    if path.stat().st_size > 200_000:
+        raise ValueError("JFTC supplement exceeds size limit")
+    document = json.loads(path.read_text(encoding="utf-8"))
+    if (not isinstance(document, dict) or set(document) != {"schema_version", "entries"}
+            or type(document["schema_version"]) is not int or document["schema_version"] != 1):
+        raise ValueError("Invalid JFTC supplement schema")
+    entries = document["entries"]
+    if not isinstance(entries, list) or len(entries) > 100:
+        raise ValueError("Invalid JFTC supplement count")
+    seen = set()
+    result = []
+    for entry in entries:
+        if not isinstance(entry, dict) or set(entry) != {"title", "link", "summary", "published_iso", "verified_on"}:
+            raise ValueError("Invalid JFTC supplement entry")
+        if any(not isinstance(v, str) or not v.strip() or v != v.strip() for v in entry.values()):
+            raise ValueError("Invalid JFTC supplement field")
+        url, published, verified = entry["link"], entry["published_iso"], entry["verified_on"]
+        if not re.fullmatch(r"https://www\.jftc\.go\.jp/houdou/pressrelease/20[0-9]{2}/[A-Za-z]{3}/[A-Za-z0-9_-]+\.html", url):
+            raise ValueError("JFTC supplement URL is not an official release")
+        for value in (published, verified):
+            if not re.fullmatch(r"20[0-9]{2}-[0-9]{2}-[0-9]{2}", value):
+                raise ValueError("Invalid JFTC supplement date")
+            datetime.strptime(value, "%Y-%m-%d")
+        if not published <= verified <= today:
+            raise ValueError("JFTC supplement chronology mismatch")
+        if (len(entry["title"]) > 500 or len(entry["summary"]) > 2000
+                or any(c in entry["title"] + entry["summary"] for c in "<>\n\r")
+                or url in seen):
+            raise ValueError("Invalid or duplicate JFTC supplement metadata")
+        seen.add(url)
+        result.append({k: entry[k] for k in ("title", "link", "summary", "published_iso")})
+    return result
+
+
+def append_jftc_supplement(entries, source, existing_ids, existing_urls, fetched_at, detected_date):
+    """Normal identity rules; preserve the existing raw item even on a conflict."""
+    added = []
+    for entry in entries:
+        item = build_item(entry, source, fetched_at)
+        if item is None or item["id"] in existing_ids or item["source_url"] in existing_urls:
+            continue
+        item["first_seen_at"] = detected_date
+        existing_ids.add(item["id"])
+        existing_urls.add(item["source_url"])
+        added.append(item)
+    return added
+
+
+def run(timeout: int, dry_run: bool, first_seen_date: str | None = None,
+        jftc_supplement: Path | None = None) -> int:
     started_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     fetched_at = started_at
     detected_date = first_seen_date or current_jst_date()
     logger.info("=== fetch_updates run start (fetched_at=%s, dry_run=%s) ===", fetched_at, dry_run)
 
+    supplement_entries = []
+    supplement_error = None
+    if jftc_supplement is not None:
+        try:
+            supplement_entries = load_jftc_supplement(jftc_supplement, current_jst_date())
+        except (OSError, ValueError, UnicodeError) as exc:
+            # Reject the entire supplemental batch but preserve the ordinary
+            # collection. Independent source gate reports this separate error.
+            supplement_error = type(exc).__name__
+            logger.error("JFTC supplement rejected (%s); ordinary collection continues", supplement_error)
     existing = load_existing(RAW_ITEMS_PATH)
     seen_ids = {it["id"] for it in existing if it.get("id")}
     seen_urls = {it["source_url"] for it in existing if it.get("source_url")}
@@ -1983,6 +2049,17 @@ def run(timeout: int, dry_run: bool, first_seen_date: str | None = None) -> int:
                 )
             )
 
+    # Supplement only after normal collection so the normal record wins.
+    # Do not alter source_reports or failed_sources: automatic health remains
+    # independently observable. The supplement is additive, not a recovery claim.
+    supplement_added = []
+    if supplement_entries:
+        jftc = next(source for source in SOURCES if source["key"] == "jftc")
+        supplement_added = append_jftc_supplement(supplement_entries, jftc, seen_ids, seen_urls,
+                                                 fetched_at, detected_date)
+        new_items.extend(supplement_added)
+        logger.info("JFTC reviewed supplement: %d new of %d entries",
+                    len(supplement_added), len(supplement_entries))
     combined = existing + new_items
     if dry_run:
         logger.info("DRY-RUN: not writing %s (%d new, %d total).", RAW_ITEMS_PATH.name, len(new_items), len(combined))
@@ -1998,6 +2075,11 @@ def run(timeout: int, dry_run: bool, first_seen_date: str | None = None) -> int:
         "configured_source_count": len(SOURCES),
         "sources": source_reports,
     }
+    if jftc_supplement is not None:
+        report["supplemental_ingestion"] = {"source_key": "jftc", "status": "error" if supplement_error else "success",
+                                            "error_type": supplement_error, "reviewed_count": len(supplement_entries),
+                                            "new_count": len(supplement_added),
+                                            "new_ids": [item["id"] for item in supplement_added]}
     save_json_document(SOURCE_FETCH_REPORT_PATH, report)
     logger.info("Wrote %s (%d source rows).", SOURCE_FETCH_REPORT_PATH.name, len(source_reports))
 
@@ -2035,11 +2117,12 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Fetch raw Japanese legal/regulatory feed items.")
     parser.add_argument("--timeout", type=int, default=DEFAULT_TIMEOUT_SECONDS, help="Per-request timeout (seconds).")
     parser.add_argument("--dry-run", action="store_true", help="Fetch and report, but do not write raw_items.json.")
+    parser.add_argument("--jftc-supplement", type=Path, help="PR-reviewed JFTC supplement JSON")
     args = parser.parse_args(argv)
 
     setup_logging()
     try:
-        return run(timeout=args.timeout, dry_run=args.dry_run)
+        return run(timeout=args.timeout, dry_run=args.dry_run, jftc_supplement=args.jftc_supplement)
     except Exception as exc:  # noqa: BLE001 — last-resort guard so we always log
         logger.exception("Unexpected fatal error: %s", exc)
         print(f"FATAL: {exc}", file=sys.stderr)

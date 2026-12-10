@@ -19,7 +19,7 @@
 
 1. 最新 main の SHA、日次更新 run ID と実際の終了状態、公開 manifest の件数、Pages のデプロイと公開表示を照合する。
 2. source health state と日次ログから JFTC 等の取得障害、API エラー、言語別バックログ、実測推定費用、品質審査、既存要約の維持件数を読む。独立した source gate の失敗と本体更新の成功を区別する。
-3. 解説台帳から resume → investigate → repair → new → update の順で次の候補を選び、証拠不足や HOLD を尊重する。最新 head の CI、審査ラベル、三言語同期、公開証跡を確認し、既存執筆者と二重処理しない。台帳の目標値と実際の所有者指示が相違する場合は記録し、自ら件数・スケジュールを変更しない。
+3. 解説台帳から repair → resume → investigate → new → update の順で次の候補を選び、証拠不足や HOLD を尊重する。最新 head の CI、審査ラベル、三言語同期、公開証跡を確認し、既存執筆者と二重処理しない。台帳の目標値と実際の所有者指示が相違する場合は記録し、自ら件数・スケジュールを変更しない。
 4. 障害時は最小の復旧案と対象 worker、対象コミット、現在状態、復旧後の確認方法を提示する。SHADOW では worker dispatch、書込、PR/label/merge、公開、メール送信、課金変更を実行しない。
 5. 報告は観測日時 JST、main SHA、run ID、対象 dossier ID、確認済み／未確認、推奨操作、承認が必要な事項を含める。既存記録で確定できない事実を補わない。認証情報や顧客情報は表示しない。
 
@@ -58,3 +58,32 @@
 - grant は version=1, operation=CHECK, epoch=1, repository=legal-gpt-official/japan-legal-reform-watch, head=現行mainの40桁SHA, request_id=一意の32桁小文字16進数, issued_at/expires_at=UTC秒精度Z形式（最大30分）。Bot は grant と同一のJSONをタイトル JLRW_DOTS_CHECK_V1 の Issue に送る。イベント時の実行元・Issue現物・最新main・期限を検証し、ログの JLRW_DOTS_CHECK_RECEIPT_V1 を照合する。
 - CHECK の成功は認証接続の証拠のみ。dispatch_allowed=false, write_allowed=false。run_attempt > 1 は拒否する。同じgrantの複数Issueを永続claimで防ぐ仕組みは未実装（read-onlyなので本番副作用なし）。本番起動には永続claim、最新権限の再確認、既存workerとの排他・結果照合・旧運営者停止・切戻しを別途実証する。
 - 実際の専用App発行、Bot ID、環境変数設定、ブラウザ受付の設置、Dotからの無人実行は未実施。CI成功は実接続の証拠ではない。
+
+
+## 7. 2026-12-10: 日次復旧の前提となる日付claim（候補）
+
+12月8日の専用CHECKは Issue #202 / run 48015893353 で合格。12月10日のV3同一ブラウザー内認証は合格、別実行・30日/7日条件は未実証。運転は引き続き SHADOW / epoch 1。既存CHECKは無効のまま。
+
+日次workerの既存workflow全体のconcurrencyに加え、admission jobを入口に追加する。JLRW_DAILY_CLAIM_ENABLED と JLRW_DAILY_RECOVERY_ENABLED は未設定/falseを既定とし、前者が無効なら従来の通常起動を維持し、recovery_date付きdispatchは拒否。新しいcronは追加しない。
+
+- 有効化後は同日JSTの初回実行だけ、公開・非機密の軽量タグ refs/tags/jlrw-daily-admission/YYYY-MM-DD をGitHub APIで原子的に新規作成する。更新・削除・自動再利用はしない。タグは試行の証拠であり成功の証拠ではない。
+- 同日既存update開始済み（成功/失敗問わず）、再実行、日付不一致、API不明、claim競合は停止する。08:00 JSTより前の復旧は拒否。既存のsource gateと有料API上限・配信条件は変更しない。復旧dispatchは従来の手動実行同様メール配信せず、source health永続化は定時のみ。
+- 運用開始後は失敗したclaimを自動解除しない。部分的成功・有料呼出の有無を確認し、所有者判断で別途復旧手順を設計する。手動通常起動も同日一回に制限されるので、有効化前に明示確認する。
+- これはworker側の前提実装であり、Dotからの恒常dispatch権限はまだ付与しない。実環境で排他・claim・遅延定時との競合を非課金で実証してから有効化する。
+
+
+## 8. 限定操作broker候補（2026-12-10）
+
+専用AppのIssues write/Metadata readは変更しない。新規定期起動なし。新規 workflow dots-operations.yml は JLRW_DOTS_OPERATIONS_ENABLED=true, JLRW_DOTS_OPERATIONS_EPOCH=2, 固定Bot ID 366357047, JLRW_DOTS_OPERATIONS_MODE=SHADOW/ACTIVE の全条件でのみ動作する。既定無効、既存CHECKは無効のまま。epoch 2は新しい操作要求形式の世代であり、旧運営者停止や本番移管の実績を意味しない。
+
+- Issue titleは JLRW_DOTS_VERIFY_V1 / JLRW_DOTS_RECOVER_DAILY_V1 の二択。本文は version=1, operation, epoch=2, repository, head, request_id, issued_at, expires_at, date_jst, mode のみ。modeは現在の設定と厳密一致（SHADOW要求をACTIVEに昇格させない）。期限最大30分、現在JST日、最新main SHA、Bot ID、Issue現物一致、初回attemptを検証する。秘密・顧客情報を記載しない。
+- VERIFY は両modeで読取専用、日次run履歴の確認に限る（LIVE公開確認や法的品質保証とは異なる）。SHADOW RECOVER_DAILY は適格性の判定のみ、書込権限なし。
+- ACTIVE RECOVER_DAILY は両日次guard変数true、08:00以降、今日の日次runが一件もなく、前日以前のactive runもない場合に限定。日付別の永続タグ refs/tags/jlrw-dots-recovery/YYYY-MM-DD を原子的に確保し、main・履歴・Issue現物・時刻を再確認して既存workerへ一回だけdispatchする。worker側の独立claimを必須とする。受付成功はworker成功ではない。
+- claim取得後の不明・競合・head変化・dispatch応答不明は再送せず調査。自動タグ削除禁止。ACTIVEへの切替、PHP受付の追加、SHADOWの実環境試験は別途。今のV3ログインを壊さないよう、別実行の認証再確認より前に受付PHPの置換を要求しない。
+
+
+## 9. 公取委の補完取込（2026-12-10）
+
+既存の日次更新の fetch_updates.py に PR 審査済みの data/jftc_supplement.json を渡す。既存の source_name/source_type と URL 由来 ID、first_seen_at、重複排除を利用し、既存原本を上書きしない。通常取得後に補完するので通常取得を優先。外部URL・HTML・日付不整合・重複・件数超過を拒否する。補完ファイルは公開情報のみ、一次資料本文を実際に読んだ案件をPRで追加する（verified_onは閲覧日、human_reviewedではない）。100件までの小さなバッチを維持し、消化済み行の整理もPRで行う。補完で自動取得障害を正常扱いしない。source_fetch_report.json の supplemental_ingestion は別記録。公取委の通常取得・独立source gate・費用上限・公開品質ゲートは維持。新規cronなし。4件を収録したが日次worker成功と公開は別途確認する。
+
+補完ファイルが不正・読取不能の場合は補完バッチ全体を拒否し、通常収集は続行する。独立source gateで補完エラーを別途検出し、通常取得の健全性と混同しない。回帰試験の固定データは実バッチから分離し、将来の追記・整理が過去の固定日付試験を壊さないようにする。

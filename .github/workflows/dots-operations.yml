@@ -1,0 +1,81 @@
+name: Dots limited operation broker
+
+# Disabled by default. No new schedule and no expanded GitHub App rights.
+on:
+  issues:
+    types: [opened]
+
+permissions: {}
+
+jobs:
+  observe:
+    if: >-
+      github.repository == 'legal-gpt-official/japan-legal-reform-watch' &&
+      github.ref == 'refs/heads/main' && github.run_attempt == 1 &&
+      vars.JLRW_DOTS_OPERATIONS_ENABLED == 'true' &&
+      vars.JLRW_DOTS_OPERATIONS_EPOCH == '2' &&
+      github.event.sender.type == 'Bot' &&
+      format('{0}', github.event.sender.id) == '366357047' &&
+      vars.JLRW_DOTS_BOT_ID == '366357047' &&
+      ((vars.JLRW_DOTS_OPERATIONS_MODE == 'SHADOW' &&
+        (github.event.issue.title == 'JLRW_DOTS_VERIFY_V1' ||
+         github.event.issue.title == 'JLRW_DOTS_RECOVER_DAILY_V1')) ||
+       (vars.JLRW_DOTS_OPERATIONS_MODE == 'ACTIVE' &&
+        github.event.issue.title == 'JLRW_DOTS_VERIFY_V1'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      contents: read
+      issues: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Read-only admission and observation
+        env:
+          GH_TOKEN: ${{ github.token }}
+          JLRW_DOTS_OPERATIONS_ENABLED: ${{ vars.JLRW_DOTS_OPERATIONS_ENABLED }}
+          JLRW_DOTS_OPERATIONS_EPOCH: ${{ vars.JLRW_DOTS_OPERATIONS_EPOCH }}
+          JLRW_DOTS_OPERATIONS_MODE: ${{ vars.JLRW_DOTS_OPERATIONS_MODE }}
+          JLRW_DOTS_BOT_ID: ${{ vars.JLRW_DOTS_BOT_ID }}
+        run: python3 scripts/dots_operations.py
+
+  recover:
+    if: >-
+      github.repository == 'legal-gpt-official/japan-legal-reform-watch' &&
+      github.ref == 'refs/heads/main' && github.run_attempt == 1 &&
+      vars.JLRW_DOTS_OPERATIONS_ENABLED == 'true' &&
+      vars.JLRW_DOTS_OPERATIONS_EPOCH == '2' &&
+      vars.JLRW_DOTS_OPERATIONS_MODE == 'ACTIVE' &&
+      vars.JLRW_DAILY_CLAIM_ENABLED == 'true' &&
+      vars.JLRW_DAILY_RECOVERY_ENABLED == 'true' &&
+      github.event.sender.type == 'Bot' &&
+      format('{0}', github.event.sender.id) == '366357047' &&
+      vars.JLRW_DOTS_BOT_ID == '366357047' &&
+      github.event.issue.title == 'JLRW_DOTS_RECOVER_DAILY_V1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    concurrency:
+      group: jlrw-dots-daily-broker
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      issues: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Admit one guarded recovery request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          JLRW_DOTS_OPERATIONS_ENABLED: ${{ vars.JLRW_DOTS_OPERATIONS_ENABLED }}
+          JLRW_DOTS_OPERATIONS_EPOCH: ${{ vars.JLRW_DOTS_OPERATIONS_EPOCH }}
+          JLRW_DOTS_OPERATIONS_MODE: ${{ vars.JLRW_DOTS_OPERATIONS_MODE }}
+          JLRW_DOTS_BOT_ID: ${{ vars.JLRW_DOTS_BOT_ID }}
+          JLRW_DAILY_CLAIM_ENABLED: ${{ vars.JLRW_DAILY_CLAIM_ENABLED }}
+          JLRW_DAILY_RECOVERY_ENABLED: ${{ vars.JLRW_DAILY_RECOVERY_ENABLED }}
+        run: python3 scripts/dots_operations.py
