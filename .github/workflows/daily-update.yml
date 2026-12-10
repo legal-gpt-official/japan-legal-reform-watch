@@ -27,7 +27,10 @@ concurrency:
 
 jobs:
   admission:
-    if: github.repository == 'legal-gpt-official/japan-legal-reform-watch' && github.ref == 'refs/heads/main'
+    if: >-
+      github.repository == 'legal-gpt-official/japan-legal-reform-watch' &&
+      github.ref == 'refs/heads/main' &&
+      (vars.JLRW_DAILY_CLAIM_ENABLED == 'true' || (inputs.recovery_date || '') != '')
     runs-on: ubuntu-latest
     timeout-minutes: 3
     permissions:
@@ -51,7 +54,16 @@ jobs:
 
   update:
     needs: admission
-    if: needs.admission.outputs.allowed == 'true'
+    # A failed-jobs rerun can reuse the first attempt's successful admission.
+    # Recheck attempt at the worker boundary, not just inside the claim job.
+    if: >-
+      !cancelled() &&
+      github.repository == 'legal-gpt-official/japan-legal-reform-watch' &&
+      github.ref == 'refs/heads/main' &&
+      (
+        (needs.admission.result == 'success' && needs.admission.outputs.allowed == 'true' && github.run_attempt == 1) ||
+        (needs.admission.result == 'skipped' && vars.JLRW_DAILY_CLAIM_ENABLED != 'true' && (inputs.recovery_date || '') == '')
+      )
     runs-on: ubuntu-latest
     # Direct OpenAI Flex calls are bounded by the existing per-stage caps.
     # Keep the job ceiling for collection and recovery.

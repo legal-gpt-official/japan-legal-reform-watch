@@ -77,7 +77,9 @@ class AdmissionTests(unittest.TestCase):
     def test_workflow_admission_precedes_existing_worker(self):
         w = (ROOT / ".github/workflows/daily-update.yml").read_text()
         self.assertIn("needs: admission", w)
-        self.assertIn("if: needs.admission.outputs.allowed == 'true'", w)
+        self.assertIn("needs.admission.outputs.allowed == 'true' && github.run_attempt == 1", w)
+        self.assertIn("needs.admission.result == 'skipped' && vars.JLRW_DAILY_CLAIM_ENABLED != 'true'", w)
+        self.assertIn("vars.JLRW_DAILY_CLAIM_ENABLED == 'true' || (inputs.recovery_date || '') != ''", w)
         self.assertIn("group: japan-legal-reform-data-writer", w)
         self.assertIn("github.event_name == 'schedule' && github.run_attempt == 1", w)
         self.assertNotIn("  push:", w)
