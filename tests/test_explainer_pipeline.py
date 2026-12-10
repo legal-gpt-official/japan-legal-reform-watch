@@ -442,6 +442,36 @@ class SlotPlanTests(unittest.TestCase):
         plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR, today=TODAY, top=0)
         self.assertEqual([p["tier"] for p in plan[:2]], ["repair", "resume"])
 
+    def test_stale_queue_does_not_offer_completed_or_canonical_dossiers(self):
+        en, _, _, state = fixture()
+        covered = state["seed_item_id"]
+        other = "raw-0000000000000001"
+        queue = {"entries": [
+            {"kind": "new", "queue_id": "stale", "suggested_seed_item_id": covered},
+            {"kind": "new", "queue_id": "other", "suggested_seed_item_id": other},
+        ]}
+        for stage in ("MERGED", "PAGES_DEPLOYED", "LIVE_VERIFIED"):
+            ledger = {"dossiers": {NEW_ID: {"dossier_id": NEW_ID, "stage": stage,
+                       "related_item_ids": en["related_item_ids"], "seed_item_id": covered}}}
+            plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR,
+                                today=TODAY, top=0, main_explainers={})
+            self.assertEqual([p["queue_id"] for p in plan if p["tier"] == "new"], ["other"])
+        # A completed dossier may have aged out of the ledger.
+        plan = ep.slot_plan({"dossiers": {}}, queue, index=INDEX, research_dir=es.RESEARCH_DIR,
+                            today=TODAY, top=0, main_explainers={NEW_ID: en})
+        self.assertEqual([p["queue_id"] for p in plan if p["tier"] == "new"], ["other"])
+
+    def test_explicitly_withdrawn_canonical_dossier_does_not_block_new_work(self):
+        en, _, _, state = fixture()
+        covered = state["seed_item_id"]
+        en["status"] = "withdrawn"
+        ledger = {"dossiers": {NEW_ID: {"dossier_id": NEW_ID, "stage": "LIVE_VERIFIED",
+                   "related_item_ids": en["related_item_ids"], "seed_item_id": covered}}}
+        queue = {"entries": [{"kind": "new", "queue_id": "replacement", "suggested_seed_item_id": covered}]}
+        plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR,
+                            today=TODAY, top=0, main_explainers={NEW_ID: en})
+        self.assertEqual([p["queue_id"] for p in plan if p["tier"] == "new"], ["replacement"])
+
     def test_report_names_shortfall_and_plan(self):
         scn = Scenario()
         led, _ = run(scn, None, scn.t0)
@@ -456,7 +486,7 @@ class ResearchNotesAndCauseTests(unittest.TestCase):
         queue = {"entries": [{"kind": "new", "queue_id": "draft:raw-056b16304cad2bfc",
                               "suggested_seed_item_id": "raw-056b16304cad2bfc"}]}
         ledger = {"dossiers": {}, "research_notes": {"raw-056b16304cad2bfc": [147]}}
-        plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR, today=TODAY)
+        plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR, today=TODAY, main_explainers={})
         self.assertEqual(plan[0]["prior_research_issues"], [147])
         self.assertTrue(plan[0]["action"].startswith("Prior research exists in issue(s) #147"))
 

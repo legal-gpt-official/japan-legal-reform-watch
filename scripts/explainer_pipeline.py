@@ -692,15 +692,31 @@ def slot_plan(
     research_dir: Path,
     today: date,
     top: int = 8,
+    main_explainers: Mapping[str, Mapping[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
-    """What the next writing slot should do, most advanced unfinished work first."""
+    """Prioritize repairs, resume unfinished work, then unclaimed candidates."""
     plan: list[dict[str, Any]] = []
     dossiers = ledger.get("dossiers") or {}
+    canonical = ex.load_explainers() if main_explainers is None else main_explainers
     claimed: set[str] = set()
-    for entry in dossiers.values():
-        if entry.get("stage") in ("MERGED", "PAGES_DEPLOYED", "LIVE_VERIFIED") and not (entry.get("hold") or {}).get("active"):
+
+    def reserve(ids: Iterable[str]) -> None:
+        related = {item_id for item_id in ids if isinstance(item_id, str) and item_id}
+        claimed.update(related)
+        claimed.update(index.closure(sorted(related)))
+
+    # The daily queue can be older than a newly merged dossier, and the ledger
+    # prunes old completed entries. Apply the same coverage rule as build_queue
+    # to the current canonical files, not merely the unfinished ledger entries.
+    for entry in canonical.values():
+        if entry.get("status") != "withdrawn":
+            reserve(entry.get("related_item_ids") or [])
+    for dossier_id, entry in dossiers.items():
+        if (entry.get("stage") in ("MERGED", "PAGES_DEPLOYED", "LIVE_VERIFIED")
+                and not (entry.get("hold") or {}).get("active")
+                and (canonical.get(dossier_id) or {}).get("status") == "withdrawn"):
             continue
-        claimed.update(entry.get("related_item_ids") or [])
+        reserve([*(entry.get("related_item_ids") or []), entry.get("seed_item_id")])
     active = [e for e in dossiers.values()
               if e.get("stage") in WORK_ORDER and not (e.get("hold") or {}).get("active")]
     active.sort(key=lambda e: (WORK_ORDER.index(e["stage"]), str(e.get("pr_created_at") or ""), e["dossier_id"]))
@@ -722,7 +738,7 @@ def slot_plan(
             dossier_id = q.get("explainer_id")
             errors = q.get("errors") or []
             if current_reports is None:
-                current_reports = ex.validate_all(ex.load_explainers(), index, today)
+                current_reports = ex.validate_all(canonical, index, today)
             report = current_reports.get(dossier_id)
             if report is not None:
                 if not report.errors:
@@ -736,7 +752,7 @@ def slot_plan(
         seed = q.get("suggested_seed_item_id") or (q.get("item_ids") or [None])[0]
         if not seed:
             continue
-        closure = set(index.closure([seed])) or {seed}
+        closure = set(index.closure([seed])) | {seed}
         if closure & claimed:
             continue
         packet = research_dir / f"{seed}.json"
