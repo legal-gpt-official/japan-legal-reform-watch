@@ -1544,6 +1544,18 @@
     }
   },
   "live_report_index": {
+    "48460811453:1": {
+      "dossiers": [
+        "long-chain-pfas-firefighting-foam-2026-draft"
+      ],
+      "dossier_versions": {
+        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10"
+      },
+      "checked_started_at": "2026-12-10T02:59:22.563453+00:00",
+      "source_sha": "195e8a73da13313ee8d43815c1293bdfdc79a2ff",
+      "publish_run_id": "48460404858",
+      "pages_run_id": "48460588700"
+    },
     "48451311844:1": {
       "dossiers": [],
       "dossier_versions": {},
@@ -2066,18 +2078,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "48460811453:1": {
-      "dossiers": [
-        "long-chain-pfas-firefighting-foam-2026-draft"
-      ],
-      "dossier_versions": {
-        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10"
-      },
-      "checked_started_at": "2026-12-10T02:59:22.563453+00:00",
-      "source_sha": "195e8a73da13313ee8d43815c1293bdfdc79a2ff",
-      "publish_run_id": "48460404858",
-      "pages_run_id": "48460588700"
-    }
+    ]
   }
 }
