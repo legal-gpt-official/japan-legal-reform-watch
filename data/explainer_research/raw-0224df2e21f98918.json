@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "notice": "Repository-derived context ONLY, not independently verified. Reopen and read original government/Diet/e-Gov sources, including later results and enforcement instruments. A truncated raw_summary is never evidence that its omitted portion is unimportant.",
+  "queue_id": "instrument:令和八年経済産業省令第八十六号",
+  "kind": "new",
+  "priority": 5,
+  "first_queued_on": "2026-12-10",
+  "seed_item_id": "raw-0224df2e21f98918",
+  "related_item_ids": [
+    "raw-0224df2e21f98918",
+    "raw-1846a3b0f0f1ffbd"
+  ],
+  "record_count": 2,
+  "source_fingerprint": "sha256:026859aaed4ef3af2e8adb81d4e5d319",
+  "e_gov_law_api": [
+    "https://laws.e-gov.go.jp/api/2/law_revisions/424M60000400046",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/427M60000400012",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/508M60000400086"
+  ],
+  "records": [
+    {
+      "id": "raw-0224df2e21f98918",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "電気事業法施行規則等の一部を改正する省令",
+      "published_at": "2026-12-01",
+      "first_seen_at": "2026-12-10",
+      "stage_hint": "In Force",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=424M60000400046_20261202_508M60000400086",
+      "raw_summary": "更新一覧日: 20261209; 対象法令: 再生可能エネルギー電気の利用の促進に関する特別措置法施行規則; 法令番号: 平成二十四年経済産業省令第四十六号; 改正法令: 電気事業法施行規則等の一部を改正する省令; 改正法令番号: 令和八年経済産業省令第八十六号; 公布日: 2026-12-01; 施行日: 2026-12-02",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-1846a3b0f0f1ffbd",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "電気事業法施行規則等の一部を改正する省令",
+      "published_at": "2026-12-01",
+      "first_seen_at": "2026-12-10",
+      "stage_hint": "In Force",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=427M60000400012_20261202_508M60000400086",
+      "raw_summary": "更新一覧日: 20261209; 対象法令: 広域的運営推進機関の財務及び会計に関する省令; 法令番号: 平成二十七年経済産業省令第十二号; 改正法令: 電気事業法施行規則等の一部を改正する省令; 改正法令番号: 令和八年経済産業省令第八十六号; 公布日: 2026-12-01; 施行日: 2026-12-02",
+      "raw_summary_truncated": false
+    }
+  ]
+}

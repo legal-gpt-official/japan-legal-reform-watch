@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "notice": "Repository-derived context ONLY, not independently verified. Reopen and read original government/Diet/e-Gov sources, including later results and enforcement instruments. A truncated raw_summary is never evidence that its omitted portion is unimportant.",
+  "queue_id": "instrument:令和八年経済産業省令第八十一号",
+  "kind": "new",
+  "priority": 5,
+  "first_queued_on": "2026-12-10",
+  "seed_item_id": "raw-ccd7115cf37d212a",
+  "related_item_ids": [
+    "raw-ccd7115cf37d212a",
+    "raw-fd52d3dde365de1a"
+  ],
+  "record_count": 2,
+  "source_fingerprint": "sha256:426c17555b0d769fe15e49768cc6470f",
+  "e_gov_law_api": [
+    "https://laws.e-gov.go.jp/api/2/law_revisions/340M50000400050",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/353M50000400006",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/508M60000400081"
+  ],
+  "records": [
+    {
+      "id": "raw-ccd7115cf37d212a",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "小規模企業共済法施行規則及び中小企業倒産防止共済法施行規則の一部を改正する省令の一部を改正する省令",
+      "published_at": "2026-11-17",
+      "first_seen_at": "2026-12-03",
+      "stage_hint": "Scheduled to Take Effect",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=353M50000400006_20270101_508M60000400081",
+      "raw_summary": "更新一覧日: 20261202; 対象法令: 中小企業倒産防止共済法施行規則; 法令番号: 昭和五十三年通商産業省令第六号; 改正法令: 小規模企業共済法施行規則及び中小企業倒産防止共済法施行規則の一部を改正する省令の一部を改正する省令; 改正法令番号: 令和八年経済産業省令第八十一号; 公布日: 2026-11-17; 施行日: 2027-01-01",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-fd52d3dde365de1a",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "小規模企業共済法施行規則及び中小企業倒産防止共済法施行規則の一部を改正する省令の一部を改正する省令",
+      "published_at": "2026-11-17",
+      "first_seen_at": "2026-12-03",
+      "stage_hint": "Scheduled to Take Effect",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=340M50000400050_20270101_508M60000400081",
+      "raw_summary": "更新一覧日: 20261202; 対象法令: 小規模企業共済法施行規則; 法令番号: 昭和四十年通商産業省令第五十号; 改正法令: 小規模企業共済法施行規則及び中小企業倒産防止共済法施行規則の一部を改正する省令の一部を改正する省令; 改正法令番号: 令和八年経済産業省令第八十一号; 公布日: 2026-11-17; 施行日: 2027-01-01",
+      "raw_summary_truncated": false
+    }
+  ]
+}

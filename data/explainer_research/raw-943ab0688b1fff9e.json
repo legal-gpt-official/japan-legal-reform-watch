@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "notice": "Repository-derived context ONLY, not independently verified. Reopen and read original government/Diet/e-Gov sources, including later results and enforcement instruments. A truncated raw_summary is never evidence that its omitted portion is unimportant.",
+  "queue_id": "instrument:令和五年法律第八十号",
+  "kind": "new",
+  "priority": 5,
+  "first_queued_on": "2026-12-10",
+  "seed_item_id": "raw-943ab0688b1fff9e",
+  "related_item_ids": [
+    "raw-943ab0688b1fff9e",
+    "raw-b31f92554c2e2b70"
+  ],
+  "record_count": 2,
+  "source_fingerprint": "sha256:5e2f9eb030a262720b43278915f76545",
+  "e_gov_law_api": [
+    "https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000103",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/505AC0000000080"
+  ],
+  "records": [
+    {
+      "id": "raw-943ab0688b1fff9e",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "情報通信技術の進展等の環境変化に対応するための社債、株式等の振替に関する法律等の一部を改正する法律",
+      "published_at": "2023-11-29",
+      "first_seen_at": "2026-12-01",
+      "stage_hint": "In Force",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=323AC0000000103_20261130_505AC0000000080",
+      "raw_summary": "更新一覧日: 20261130; 対象法令: 公認会計士法; 法令番号: 昭和二十三年法律第百三号; 改正法令: 情報通信技術の進展等の環境変化に対応するための社債、株式等の振替に関する法律等の一部を改正する法律; 改正法令番号: 令和五年法律第八十号; 公布日: 2023-11-29; 施行日: 2026-11-30",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-b31f92554c2e2b70",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "情報通信技術の進展等の環境変化に対応するための社債、株式等の振替に関する法律等の一部を改正する法律",
+      "published_at": "2023-11-29",
+      "first_seen_at": "2026-09-26",
+      "stage_hint": "Scheduled to Take Effect",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=323AC0000000103_20261130_505AC0000000080",
+      "raw_summary": "更新一覧日: 20260925; 対象法令: 公認会計士法; 法令番号: 昭和二十三年法律第百三号; 改正法令: 情報通信技術の進展等の環境変化に対応するための社債、株式等の振替に関する法律等の一部を改正する法律; 改正法令番号: 令和五年法律第八十号; 公布日: 2023-11-29; 施行日: 2026-11-30",
+      "raw_summary_truncated": false
+    }
+  ]
+}

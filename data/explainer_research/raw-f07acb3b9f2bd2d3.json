@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "notice": "Repository-derived context ONLY, not independently verified. Reopen and read original government/Diet/e-Gov sources, including later results and enforcement instruments. A truncated raw_summary is never evidence that its omitted portion is unimportant.",
+  "queue_id": "instrument:令和八年経済産業省令第八十四号",
+  "kind": "new",
+  "priority": 5,
+  "first_queued_on": "2026-12-10",
+  "seed_item_id": "raw-f07acb3b9f2bd2d3",
+  "related_item_ids": [
+    "raw-f07acb3b9f2bd2d3"
+  ],
+  "record_count": 1,
+  "source_fingerprint": "sha256:d634d01b1f496b25a50b39610d344e1a",
+  "e_gov_law_api": [
+    "https://laws.e-gov.go.jp/api/2/law_revisions/337M50000400014",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/508M60000400084"
+  ],
+  "records": [
+    {
+      "id": "raw-f07acb3b9f2bd2d3",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "中小企業信用保険法施行規則の一部を改正する省令",
+      "published_at": "2026-11-20",
+      "first_seen_at": "2026-12-09",
+      "stage_hint": "In Force",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=337M50000400014_20261120_508M60000400084",
+      "raw_summary": "更新一覧日: 20261208; 対象法令: 中小企業信用保険法施行規則; 法令番号: 昭和三十七年通商産業省令第十四号; 改正法令: 中小企業信用保険法施行規則の一部を改正する省令; 改正法令番号: 令和八年経済産業省令第八十四号; 公布日: 2026-11-20; 施行日: 2026-11-20",
+      "raw_summary_truncated": false
+    }
+  ]
+}
