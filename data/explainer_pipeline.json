@@ -1567,6 +1567,20 @@
     }
   },
   "live_report_index": {
+    "48500686455:1": {
+      "dossiers": [
+        "local-government-childcare-system-forms-2026",
+        "long-chain-pfas-firefighting-foam-2026-draft"
+      ],
+      "dossier_versions": {
+        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
+        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10"
+      },
+      "checked_started_at": "2026-12-10T08:01:34.591549+00:00",
+      "source_sha": "24fa92843b11fc6755620a34ccfff2b2d8c735ae",
+      "publish_run_id": "48500113077",
+      "pages_run_id": "48500360079"
+    },
     "48460811453:1": {
       "dossiers": [
         "long-chain-pfas-firefighting-foam-2026-draft"
@@ -2101,20 +2115,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "48500686455:1": {
-      "dossiers": [
-        "local-government-childcare-system-forms-2026",
-        "long-chain-pfas-firefighting-foam-2026-draft"
-      ],
-      "dossier_versions": {
-        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
-        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10"
-      },
-      "checked_started_at": "2026-12-10T08:01:34.591549+00:00",
-      "source_sha": "24fa92843b11fc6755620a34ccfff2b2d8c735ae",
-      "publish_run_id": "48500113077",
-      "pages_run_id": "48500360079"
-    }
+    ]
   }
 }
