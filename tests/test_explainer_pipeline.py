@@ -592,6 +592,14 @@ class EvidenceIntegrationTests(unittest.TestCase):
         hold = released["dossiers"][NEW_ID]["hold"]
         self.assertEqual((hold["active"], hold.get("released_by")), (False, "evidence_changed"))
 
+    def test_retained_stale_pack_is_not_ready(self):
+        seed = "raw-0000000000000001"
+        queue = {"entries": [{"kind": "new", "queue_id": "q", "suggested_seed_item_id": seed}]}
+        ledger = {"dossiers": {}, "evidence_index": {seed: {"status": "ready", "source_fingerprint": "sha256:old"}}}
+        plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR, today=TODAY, main_explainers={})
+        self.assertEqual(plan[0]["evidence_status"], "stale")
+        self.assertIn("refresh and recheck official sources", plan[0]["action"])
+
     def test_plan_puts_evidence_ready_candidates_first(self):
         queue = {"entries": [
             {"kind": "new", "queue_id": "q1", "suggested_seed_item_id": "raw-0000000000000001"},

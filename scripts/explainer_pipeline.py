@@ -564,6 +564,7 @@ def evidence_index(packs: Mapping[str, Mapping[str, Any]]) -> dict[str, dict[str
         drafts = [d for d in pack.get("drafts") or [] if isinstance(d, Mapping)]
         out[seed] = {
             "status": pack.get("status"),
+            "source_fingerprint": pack.get("source_fingerprint"),
             "instruments": len([i for i in pack.get("instruments") or [] if i.get("status") == "ok"]),
             "draft_documents": any(d.get("document_excerpt") for d in drafts),
         }
@@ -674,6 +675,9 @@ def new_candidate_action(seed: str, queue_id: Any, evidence: Mapping[str, Any]) 
         return claim + (f"Copy case_file_template from data/explainer_evidence/{seed}.json into "
                         "data/explainer_state/<dossier-id>.json (record-data facts are already confirmed from e-Gov), "
                         "then interpret scope, obligation type, old vs new and delegation from the quoted texts.")
+    if status == "stale":
+        return claim + ("The retained evidence pack predates the current official-record fingerprint; "
+                        "refresh and recheck official sources before treating any fact as current.")
     if status == "ambiguous":
         return claim + (f"data/explainer_evidence/{seed}.json lists several promulgated candidates for this draft; "
                         "identify the right one from the quoted texts and record why, or hold it.")
@@ -757,6 +761,10 @@ def slot_plan(
             continue
         packet = research_dir / f"{seed}.json"
         evidence = (ledger.get("evidence_index") or {}).get(seed) or {}
+        if evidence.get("source_fingerprint") and evidence["source_fingerprint"] != index.fingerprint([seed]):
+            # Historical evidence remains available, but do not advertise a
+            # stale pack as ready for immediate drafting.
+            evidence = {**evidence, "status": "stale"}
         notes = sorted({n for raw in closure for n in (ledger.get("research_notes") or {}).get(raw, [])})
         prior = (f"Prior research exists in issue(s) {', '.join('#' + str(n) for n in notes)}: read it first, "
                  "carry its verified sources into the case file, and do not repeat what it already established. ") if notes else ""

@@ -214,7 +214,7 @@ MOVING_STAGE_VERIFICATION_DAYS = 14
 SETTLED_STAGES = frozenset({"in_force", "in_effect", "lapsed", "withdrawn", "not_adopted"})
 _MARKUP_RE = re.compile(r"<\s*[A-Za-z/!]|```|\]\(")
 
-QUEUE_NEW_LIMIT = 25
+QUEUE_NEW_LIMIT = 50
 QUEUE_ITEM_IDS_SHOWN = 12  # the full list comes from ``context``; this keeps the queue file small
 PRIORITY_AREAS = (
     "Economic Security / FDI",
@@ -1132,7 +1132,10 @@ def build_queue(
 
     for entry in entries:
         entry["first_queued_on"] = previous_first.get(entry["queue_id"]) or today.isoformat()
-    entries.sort(key=lambda e: (-e["priority"], e["kind"] != "update", e["queue_id"]))
+    # Preserve the priority/newest/id ordering of new candidates above.
+    # Sorting by raw queue ID here previously discarded the recency tie-break.
+    entries.sort(key=lambda e: (-e["priority"], e["kind"] != "update",
+                                e["queue_id"] if e["kind"] == "update" else ""))
     return {
         "schema_version": SCHEMA_VERSION,
         "note": (

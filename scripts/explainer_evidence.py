@@ -1271,9 +1271,28 @@ def load_pack(seed: str, directory: Path = EVIDENCE_DIR) -> dict[str, Any] | Non
 # ------------------------------------------------------------------ CLI
 
 
-def wanted_seeds(queue: Mapping[str, Any], ledger: Mapping[str, Any] | None, top: int, include_ledger: bool) -> list[tuple[str, dict]]:
+def wanted_seeds(queue: Mapping[str, Any], ledger: Mapping[str, Any] | None,
+                 top: int | None, include_ledger: bool, *,
+                 rotation_day: date | None = None,
+                 index: ex.OfficialIndex | None = None,
+                 canonical: Mapping[str, Mapping[str, Any]] | None = None) -> list[tuple[str, dict]]:
+    """Keep unfinished evidence, then select bounded new candidates.
+
+    The first ten eligible new candidates remain high priority; the rest of
+    the same per-run quota rotates by JST date. No new timer or API allowance.
+    top=None returns the retention set, not an additional fetch request.
+    """
     out: list[tuple[str, dict]] = []
-    seen = set()
+    seen: set[str] = set()
+    reserved: set[str] = set()
+
+    def closure(ids: Iterable[str]) -> set[str]:
+        clean = {v for v in ids if isinstance(v, str) and v}
+        return clean | set(index.closure(sorted(clean))) if index is not None else clean
+
+    for entry in (canonical or {}).values():
+        if entry.get("status") != "withdrawn":
+            reserved.update(closure(entry.get("related_item_ids") or []))
     if include_ledger and ledger:
         for entry in (ledger.get("dossiers") or {}).values():
             if entry.get("stage") in ("MERGED", "PAGES_DEPLOYED", "LIVE_VERIFIED"):
@@ -1281,15 +1300,40 @@ def wanted_seeds(queue: Mapping[str, Any], ledger: Mapping[str, Any] | None, top
             seed = entry.get("seed_item_id")
             if seed and seed not in seen:
                 seen.add(seed)
+                reserved.update(closure([seed, *(entry.get("related_item_ids") or [])]))
                 out.append((seed, {"queue_id": entry.get("queue_id")}))
+    candidates = []
     for entry in (queue.get("entries") or []):
-        if entry.get("kind") != "new" or len([s for s in out if s[1].get("from_queue")]) >= top:
+        if entry.get("kind") != "new":
             continue
         seed = entry.get("suggested_seed_item_id") or (entry.get("item_ids") or [None])[0]
-        if seed and seed not in seen:
-            seen.add(seed)
-            out.append((seed, {**entry, "from_queue": True}))
-    return out
+        if not seed or seed in seen:
+            continue
+        related = closure([seed])
+        if related & reserved:
+            continue
+        seen.add(seed)
+        reserved.update(related)
+        candidates.append((seed, {**entry, "from_queue": True}))
+    if top is None:
+        return out + candidates
+    if top <= 0:
+        return out
+    if rotation_day is None or len(candidates) <= top or top <= 1:
+        return out + candidates[:top]
+    core_size = min(10, max(1, top // 2))
+    core, tail = candidates[:core_size], candidates[core_size:]
+    count = top - core_size
+    offset = rotation_day.toordinal() * count % len(tail)
+    rotating = (tail[offset:] + tail[:offset])[:count]
+    # Interleave so a tight API budget does not always starve the rotation.
+    selected = []
+    for i in range(max(len(core), len(rotating))):
+        if i < len(core):
+            selected.append(core[i])
+        if i < len(rotating):
+            selected.append(rotating[i])
+    return out + selected
 
 
 def main(argv: Sequence[str] | None = None) -> int:
@@ -1323,9 +1367,18 @@ def main(argv: Sequence[str] | None = None) -> int:
     ledger_path = ex.REPO_ROOT / "data" / "explainer_pipeline.json"
     ledger = ex.load_json(ledger_path) if ledger_path.is_file() else None
     targets = [(s.strip(), {}) for s in args.seeds.split(",") if s.strip()]
+    retention = {s for s, _ in targets}
     if args.from_queue or args.include_ledger:
-        targets += [t for t in wanted_seeds(queue, ledger, args.from_queue, args.include_ledger)
-                    if t[0] not in {x[0] for x in targets}]
+        canonical = ex.load_explainers()
+        eligible = wanted_seeds(queue, ledger, args.from_queue, args.include_ledger,
+                                rotation_day=today, index=index, canonical=canonical)
+        targets += [t for t in eligible if t[0] not in {x[0] for x in targets}]
+        # Unselected candidates retain their previous packs until they leave
+        # the bounded queue. They are not counted as newly fetched today.
+        retention.update(s for s, _ in wanted_seeds(
+            queue, ledger, None if args.from_queue > 0 else 0, args.include_ledger,
+            index=index, canonical=canonical))
+    retention.update(s for s, _ in targets)
     documents = None
     if args.with_documents:
         import official_source_evidence as ose
@@ -1362,7 +1415,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         print(f"{seed}: {pack['status']} instruments={len(pack['instruments'])} drafts={len(pack['drafts'])}")
     if args.prune and args.dir.is_dir():
         for path in args.dir.glob("raw-*.json"):
-            if path.stem not in kept and path.stem not in {t[0] for t in targets}:
+            if path.stem not in kept and path.stem not in retention:
                 path.unlink()
     print("evidence " + json.dumps({"packs": len(kept), "changed": written, "api_calls": client.calls, "historical_cache_hits": client.historical_hits, **counts}))
     return 0
