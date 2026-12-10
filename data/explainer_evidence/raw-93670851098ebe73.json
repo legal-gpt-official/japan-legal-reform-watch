@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "seed_item_id": "raw-93670851098ebe73",
+  "queue_id": "instrument:令和八年経済産業省令第八十二号",
+  "title_ja": "独立行政法人中小企業基盤整備機構の産業基盤整備業務を除く業務に係る業務運営、財務及び会計並びに人事管理に関する省令の一部を改正する省令",
+  "related_item_ids": [
+    "raw-93670851098ebe73"
+  ],
+  "source_fingerprint": "sha256:8cdfd7864428c4fd0fc2fe4307922572",
+  "status": "ready",
+  "instruments": [
+    {
+      "status": "ok",
+      "law_id": "416M60000400074",
+      "law_title": "独立行政法人中小企業基盤整備機構の産業基盤整備業務を除く業務に係る業務運営、財務及び会計並びに人事管理に関する省令",
+      "law_num": "平成十六年経済産業省令第七十四号",
+      "revision_id": "416M60000400074_20261120_508M60000400082",
+      "previous_revision_id": "416M60000400074_20261101_508M60000400077",
+      "amendment_law_id": "508M60000400082",
+      "amendment_law_num": "令和八年経済産業省令第八十二号",
+      "amendment_law_title": "独立行政法人中小企業基盤整備機構の産業基盤整備業務を除く業務に係る業務運営、財務及び会計並びに人事管理に関する省令の一部を改正する省令",
+      "promulgation_date": "2026-11-19",
+      "effective_stages": [
+        {
+          "revision_id": "416M60000400074_20261120_508M60000400082",
+          "effective_date": "2026-11-20",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "CurrentEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/416M60000400074",
+        "sha256": "682b398822d9d725b73fbb24ca325f702585bd68b7315e5806d50e978115be60",
+        "fetched_at": "2026-12-10T15:28:37Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/416M60000400074_20261120_508M60000400082?response_format=json&law_full_text_format=json",
+        "sha256": "e24e34a4c7f629c686dbd997a8fb47c1b21bffa22151e93f586782b84a3de3c4",
+        "fetched_at": "2026-12-10T15:28:38Z"
+      },
+      "supplementary_provisions": "附 則この省令は、経済社会情勢の変化を踏まえた企業の事業活動の持続的な発展を図るための産業競争力強化法等の一部を改正する法律附則第一条第二号に掲げる規定の施行の日（令和八年十一月二十日）から施行する。",
+      "effective_sentences": [
+        "附 則この省令は、経済社会情勢の変化を踏まえた企業の事業活動の持続的な発展を図るための産業競争力強化法等の一部を改正する法律附則第一条第二号に掲げる規定の施行の日（令和八年十一月二十日）から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/416M60000400074_20261101_508M60000400077?response_format=json&law_full_text_format=json",
+        "sha256": "70a4ad67ba0c7791102e98d9b11b8647b91a82a305611857b898253a6e0e9db5",
+        "fetched_at": "2026-12-10T15:28:38Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "本則/第1_2条",
+            "label": "第1条の2",
+            "old": "（業務方法書の記載事項） 第一条の二 機構の行う業務に係る通則法第二十八条第二項の主務省令で定める業務方法書に記載すべき事項は、次のとおりとする。一 機構法第十五条第一項第一号に規定する協力及び助言に関する事項\n二 機構法第十五条第一項第二号に規定する養成及び研修に関する事項\n三 機構法第十五条第一項第三号に規定する資金の貸付けに関する事項\n四 機構法第十五条第一項第四号に規定する同項第三号イからニまでに掲げる業務\n五 機構法第十五条第一項第五号に規定する資金の出資に関する事項\n六 機構法第十五条第一項第六号に規定する助成に関する事項\n七 機構法第十五条第一項第八号に規定する中心市街地の活性化に関する法律（平成十年法律第九十二号）第三十九条第一項、第四十四条及び第五十二条第二項に規定する業務に関する事項\n八 機構法第十五条第一項第九号に規定する中小企業等経営強化法（平成十一年法律第十八号）第三十条、第三十八条、第四十条、第四十六条及び第六十四条に規定する業務に関する事項\n九 削除\n十 削除\n十一 機構法第十五条第一項第十一号に規定する商店街の活性化のための地域住民の需要に応じた事業活動の促進に関する法律（平成二十一年法律第八十号）第十条に規定する業務に関する事項\n十二 機構法第十五条第一項第十二号に規定する東日本大震災に対処するための特別の財政援助及び助成に関する法律（平成二十三年法律第四十号）第百三十条第一項に規定する業務に関する事項\n十三 機構法第十五条第一項第十三号に規定する総合特別区域法（平成二十三年法律第八十一号）第三十条及び第五十八条に規定する業務に関する事項\n十四 機構法第十五条第一項第十四号に規定する産業競争力強化法（平成二十五年法律第九十八号）第六十五条の六、第七十八条、第百三十一条第一項及び第百四十条に規定する業務に関する事項\n十五 機構法第十五条第一項第十六号に規定する小規模企業共済事業に関する事項\n十六 機構法第十五条第一項第十七号に規定する中小企業倒産防止共済事業に関する事項\n十七 機構法第十五条第一項第十八号に規定する中小企業支援法（昭和三十八年法律第百四十七号）第十八条に規定する業務に関する事項\n十八 機構法第十五条第一項第十九号に規定する官公需についての中小企業者の受注の確保に関する法律（昭和四十一年法律第九十七号）第九条に規定する業務に関する事項\n十九 機構法第十五条第一項第二十号に規定する受託中小企業振興法（昭和四十五年法律第百四十五号）第二十二条及び第二十六条に規定する業務に関する事項\n二十 機構法第十五条第一項第二十一号に規定する商工会及び商工会議所による小規模事業者の支援に関する法律（平成五年法律第五十一号。）第十条に規定する業務に関する事項\n二十一 機構法第十五条第一項第二十二号に規定する地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律（平成十九年法律第四十号。附則第五条において「地域経済牽引事業促進法」という。）第三十条及び第三十五条に規定する業務に関する事項\n二十二 機構法第十五条第一項第二十三号に規定する中小企業における経営の承継の円滑化に関する法律（平成二十年法律第三十三号）第十六条第二項から第五項までに規定する業務に関する事項\n二十三 機構法第十五条第一項第二十四号に規定する情報の収集、調査及び研究並びにその成果の普及に関する事項\n二十四 機構法第十五条第二項に規定する業務に関する事項\n二十五 業務委託の基準\n二十六 競争入札その他契約に関する基本的事項\n二十七 その他機構の業",
+            "new": "（業務方法書の記載事項） 第一条の二 機構の行う業務に係る通則法第二十八条第二項の主務省令で定める業務方法書に記載すべき事項は、次のとおりとする。一 機構法第十五条第一項第一号に規定する協力及び助言に関する事項\n二 機構法第十五条第一項第二号に規定する養成及び研修に関する事項\n三 機構法第十五条第一項第三号に規定する資金の貸付けに関する事項\n四 機構法第十五条第一項第四号に規定する同項第三号イからニまでに掲げる業務\n五 機構法第十五条第一項第五号に規定する資金の出資に関する事項\n六 機構法第十五条第一項第六号に規定する助成に関する事項\n七 機構法第十五条第一項第八号に規定する中心市街地の活性化に関する法律（平成十年法律第九十二号）第三十九条第一項、第四十四条及び第五十二条第二項に規定する業務に関する事項\n八 機構法第十五条第一項第九号に規定する中小企業等経営強化法（平成十一年法律第十八号）第三十条、第三十八条、第四十条、第四十六条及び第六十四条に規定する業務に関する事項\n九 削除\n十 削除\n十一 機構法第十五条第一項第十一号に規定する商店街の活性化のための地域住民の需要に応じた事業活動の促進に関する法律（平成二十一年法律第八十号）第十条に規定する業務に関する事項\n十二 機構法第十五条第一項第十二号に規定する東日本大震災に対処するための特別の財政援助及び助成に関する法律（平成二十三年法律第四十号）第百三十条第一項に規定する業務に関する事項\n十三 機構法第十五条第一項第十三号に規定する総合特別区域法（平成二十三年法律第八十一号）第三十条及び第五十八条に規定する業務に関する事項\n十四 機構法第十五条第一項第十四号に規定する産業競争力強化法（平成二十五年法律第九十八号）第六十五条の六、第七十八条、第百三十一条第一項、第百四十条、第百四十条の二十七及び第百四十条の三十四に規定する業務に関する事項\n十五 機構法第十五条第一項第十六号に規定する小規模企業共済事業に関する事項\n十六 機構法第十五条第一項第十七号に規定する中小企業倒産防止共済事業に関する事項\n十七 機構法第十五条第一項第十八号に規定する中小企業支援法（昭和三十八年法律第百四十七号）第十八条に規定する業務に関する事項\n十八 機構法第十五条第一項第十九号に規定する官公需についての中小企業者の受注の確保に関する法律（昭和四十一年法律第九十七号）第九条に規定する業務に関する事項\n十九 機構法第十五条第一項第二十号に規定する受託中小企業振興法（昭和四十五年法律第百四十五号）第二十二条及び第二十六条に規定する業務に関する事項\n二十 機構法第十五条第一項第二十一号に規定する商工会及び商工会議所による小規模事業者の支援に関する法律（平成五年法律第五十一号。）第十条に規定する業務に関する事項\n二十一 機構法第十五条第一項第二十二号に規定する地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律（平成十九年法律第四十号。附則第五条において「地域経済牽引事業促進法」という。）第十二条の五、第三十条及び第三十五条に規定する業務に関する事項\n二十二 機構法第十五条第一項第二十三号に規定する中小企業における経営の承継の円滑化に関する法律（平成二十年法律第三十三号）第十六条第二項から第五項までに規定する業務に関する事項\n二十三 機構法第十五条第一項第二十四号に規定する情報の収集、調査及び研究並びにその成果の普及に関する事項\n二十四 機構法第十五条第二項に規定する業務に関する事項\n二十五 業務委託の基準\n二十六 競争入",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "insert",
+                "before": "に規定する総合特別区域法（平成二十三年法律第八十一号）第三十条及び第五十八条に規定する業務に関する事項\n十四 機構法第十五条第一項第十四号に規定する産業競争力強化法（平成二十五年法律第九十八号）第六十五条の六、第七十八条、第百三十一条第一項",
+                "old": "",
+                "new": "、第百四十条、第百四十条の二十七",
+                "after": "及び第百四十条の三十四に規定する業務に関する事項\n十五 機構法第十五条第一項第十六号に規定する小規模企業共済事業に関する事項\n十六 機構法第十五条第一項第十七号に規定する中小企業倒産防止共済事業に関する事項\n十七 機構法第十五条第一項第十八",
+                "sentence": "十四 機構法第十五条第一項第十四号に規定する産業競争力強化法（平成二十五年法律第九十八号）第六十五条の六、第七十八条、第百三十一条第一項、第百四十条、第百四十条の二十七及び第百四十条の三十四に規定する業務に関する事項"
+              },
+              {
+                "op": "insert",
+                "before": "特別区域法（平成二十三年法律第八十一号）第三十条及び第五十八条に規定する業務に関する事項\n十四 機構法第十五条第一項第十四号に規定する産業競争力強化法（平成二十五年法律第九十八号）第六十五条の六、第七十八条、第百三十一条第一項及び第百四十条",
+                "old": "",
+                "new": "の三十四",
+                "after": "に規定する業務に関する事項\n十五 機構法第十五条第一項第十六号に規定する小規模企業共済事業に関する事項\n十六 機構法第十五条第一項第十七号に規定する中小企業倒産防止共済事業に関する事項\n十七 機構法第十五条第一項第十八号に規定する中小企業支",
+                "sentence": "十四 機構法第十五条第一項第十四号に規定する産業競争力強化法（平成二十五年法律第九十八号）第六十五条の六、第七十八条、第百三十一条第一項、第百四十条、第百四十条の二十七及び第百四十条の三十四に規定する業務に関する事項"
+              },
+              {
+                "op": "insert",
+                "before": "五十一号。）第十条に規定する業務に関する事項\n二十一 機構法第十五条第一項第二十二号に規定する地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律（平成十九年法律第四十号。附則第五条において「地域経済牽引事業促進法」という。）第",
+                "old": "",
+                "new": "十二条の五、第",
+                "after": "三十条及び第三十五条に規定する業務に関する事項\n二十二 機構法第十五条第一項第二十三号に規定する中小企業における経営の承継の円滑化に関する法律（平成二十年法律第三十三号）第十六条第二項から第五項までに規定する業務に関する事項\n二十三 機構法",
+                "sentence": "二十一 機構法第十五条第一項第二十二号に規定する地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律（平成十九年法律第四十号。附則第五条において「地域経済牽引事業促進法」という。）第十二条の五、第三十条及び第三十五条に規定する業務に関する事項"
+              }
+            ],
+            "full_length": {
+              "old": 1513,
+              "new": 1540
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [
+        {
+          "label": "第1条の2",
+          "kind": "further",
+          "sentence": "（業務方法書の記載事項） 第一条の二 機構の行う業務に係る通則法第二十八条第二項の主務省令で定める業務方法書に記載すべき事項は、次のとおりとする。"
+        }
+      ],
+      "modality_sentences": [],
+      "raw_id": "raw-93670851098ebe73"
+    }
+  ],
+  "drafts": [],
+  "fetch_errors": [],
+  "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+  "facts": {
+    "instrument_form": {
+      "status": "machine_confirmed",
+      "value": "in_force_instrument",
+      "stage": "in_force",
+      "evidence": [
+        "416M60000400074_20261120_508M60000400082"
+      ]
+    },
+    "promulgation_date": {
+      "status": "machine_confirmed",
+      "value": "2026-11-19",
+      "evidence": [
+        "416M60000400074_20261120_508M60000400082"
+      ]
+    },
+    "effective_date": {
+      "status": "machine_confirmed",
+      "value": "2026-11-20",
+      "delegated": [],
+      "evidence": [
+        "416M60000400074_20261120_508M60000400082"
+      ]
+    },
+    "partial_effective_date": {
+      "status": "machine_confirmed",
+      "value": null,
+      "note": "single commencement stage"
+    },
+    "amended_provisions": {
+      "status": "machine_confirmed",
+      "value": [
+        "第1条の2"
+      ],
+      "evidence": [
+        "416M60000400074_20261120_508M60000400082"
+      ]
+    },
+    "old_vs_new": {
+      "status": "requires_ai",
+      "note": "diff below is exact; describe its legal effect from the quoted texts"
+    },
+    "transitional_measures": {
+      "status": "machine_confirmed",
+      "value": [],
+      "note": "the amending instrument's supplementary provisions contain no transitional sentence"
+    },
+    "delegation": {
+      "status": "requires_ai",
+      "value": [
+        {
+          "label": "第1条の2",
+          "kind": "further",
+          "sentence": "（業務方法書の記載事項） 第一条の二 機構の行う業務に係る通則法第二十八条第二項の主務省令で定める業務方法書に記載すべき事項は、次のとおりとする。"
+        }
+      ],
+      "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+    },
+    "scope": {
+      "status": "requires_ai"
+    },
+    "obligation_type": {
+      "status": "requires_ai",
+      "hints": []
+    },
+    "policy_background": {
+      "status": "requires_ai"
+    },
+    "business_impact": {
+      "status": "requires_ai"
+    }
+  },
+  "case_file_template": {
+    "schema_version": 1,
+    "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+    "kind": "new",
+    "queue_id": "instrument:令和八年経済産業省令第八十二号",
+    "seed_item_id": "raw-93670851098ebe73",
+    "hold": null,
+    "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+    "sources": [
+      {
+        "id": "s1",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/416M60000400074",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-10T15:28:37Z",
+        "sha256": "682b398822d9d725b73fbb24ca325f702585bd68b7315e5806d50e978115be60",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-93670851098ebe73"
+      },
+      {
+        "id": "s2",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/416M60000400074_20261120_508M60000400082?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-10T15:28:38Z",
+        "sha256": "e24e34a4c7f629c686dbd997a8fb47c1b21bffa22151e93f586782b84a3de3c4",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-93670851098ebe73"
+      },
+      {
+        "id": "s3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/416M60000400074_20261101_508M60000400077?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-10T15:28:38Z",
+        "sha256": "70a4ad67ba0c7791102e98d9b11b8647b91a82a305611857b898253a6e0e9db5",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-93670851098ebe73"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "category": "instrument_form",
+        "status": "confirmed",
+        "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-93670851098ebe73#instrument_form",
+        "value": "in_force_instrument"
+      },
+      {
+        "id": "f2",
+        "category": "promulgation_date",
+        "status": "confirmed",
+        "statement": "Promulgated 2026-11-19 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-93670851098ebe73#promulgation_date"
+      },
+      {
+        "id": "f3",
+        "category": "effective_date",
+        "status": "confirmed",
+        "statement": "Effective 2026-11-20 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-93670851098ebe73#effective_date"
+      },
+      {
+        "id": "f4",
+        "category": "partial_effective_date",
+        "status": "not_applicable",
+        "statement": "Single commencement stage.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-93670851098ebe73#partial_effective_date"
+      },
+      {
+        "id": "f5",
+        "category": "amended_provisions",
+        "status": "confirmed",
+        "statement": "Provisions changed (e-Gov old/new text): 第1条の2",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-93670851098ebe73#amended_provisions"
+      },
+      {
+        "id": "f6",
+        "category": "old_vs_new",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f7",
+        "category": "scope",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f8",
+        "category": "obligation_type",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f9",
+        "category": "transitional_measures",
+        "status": "not_applicable",
+        "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-93670851098ebe73#transitional_measures"
+      },
+      {
+        "id": "f10",
+        "category": "delegation",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f11",
+        "category": "policy_background",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f12",
+        "category": "business_impact",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      }
+    ],
+    "unresolved": []
+  }
+}
