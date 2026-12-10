@@ -502,3 +502,32 @@ class EvidenceWorkflowTests(unittest.TestCase):
         self.assertIn("git add -A -- data/explainer_evidence", text)
         for forbidden in ("pulls.merge", "addLabels", "legal-content-verified", "data/explainers/", "ANTHROPIC", "OPENAI"):
             self.assertNotIn(forbidden, text)
+
+
+class EvidenceSelectionTests(unittest.TestCase):
+    def test_rotation_retains_priority_and_covers_full_window(self):
+        queue = {"entries": [{"kind": "new", "queue_id": str(i),
+                             "suggested_seed_item_id": f"raw-{i:016x}"} for i in range(50)]}
+        ledger = {"dossiers": {"held": {"seed_item_id": "raw-held", "stage": "RESEARCH_REQUIRED"}}}
+        seen = set()
+        for n in range(3):
+            result = ev.wanted_seeds(queue, ledger, 25, True, rotation_day=date(2026, 12, 10) + timedelta(days=n))
+            seeds = {s for s, _ in result}
+            self.assertEqual(len(result), 26)
+            self.assertIn("raw-held", seeds)
+            self.assertTrue({f"raw-{i:016x}" for i in range(10)} <= seeds)
+            seen.update(seeds)
+        self.assertEqual(len(seen), 51)
+        self.assertEqual(len(ev.wanted_seeds(queue, ledger, None, True)), 51)
+        self.assertEqual(len(ev.wanted_seeds(queue, ledger, 0, True)), 1)
+
+    def test_completed_and_overlapping_candidates_not_refetched(self):
+        queue = {"entries": [{"kind": "new", "suggested_seed_item_id": s}
+                             for s in ("raw-a", "raw-b", "raw-c", "raw-d")]}
+        idx = mock.Mock()
+        idx.closure.side_effect = lambda ids: ["raw-a", "raw-b"] if set(ids) & {"raw-a", "raw-b"} else ids
+        canonical = {"done": {"status": "published", "related_item_ids": ["raw-a"]},
+                     "withdrawn": {"status": "withdrawn", "related_item_ids": ["raw-c"]}}
+        ledger = {"dossiers": {"held": {"seed_item_id": "raw-d", "stage": "RESEARCH_REQUIRED"}}}
+        self.assertEqual([s for s, _ in ev.wanted_seeds(queue, ledger, 25, True, index=idx, canonical=canonical)],
+                         ["raw-d", "raw-c"])
