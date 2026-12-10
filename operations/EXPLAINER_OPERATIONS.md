@@ -17,7 +17,7 @@
 | `data/explainer_evidence/<seed>.json` | 証拠パック（自動生成）：e-Gov法令API v2から取得した改正前後の条文差分、改正法令の附則（施行期日・経過措置）、施行段階、委任・義務表現の文、意見募集案の確定版特定結果、案件ファイルのひな形 |
 | `scripts/explainer_evidence.py` / `.github/workflows/explainer-evidence.yml` | 証拠パックの生成（GitHubランナー上、日次更新完了後と10:20・20:20 JST） |
 | `scripts/explainer_meaning.py` | 3言語の法的概念（義務・禁止・努力義務・未施行等）の区画別レビュー一覧（ブロックしない） |
-| `.github/workflows/explainer-pipeline.yml` | スロット開始10分前、CI/Publish/LIVE完了時、実際の自動マージ後に台帳を更新し、状況Issueは内容変更時のみ書き換え、失敗した公開工程を回数制限つきで再実行 |
+| `.github/workflows/explainer-pipeline.yml` | スロット開始10分前、失敗等のCI/Publish/LIVE完了時、実際の自動マージ後に台帳を更新し、状況Issueは内容変更時のみ書き換え、失敗した公開工程を回数制限つきで再実行 |
 | `.github/workflows/pr-checks.yml` | PR ごとの事前検査・全テストと解説検証（読み取り専用・秘密情報なし） |
 | `operations/CHATGPT_EXPLAINER_TASK_PROMPT_JA.md` | ChatGPT 等の定期作業に登録するプロンプト |
 
@@ -351,3 +351,7 @@ fingerprint は、解説の `related_item_ids` から次の範囲（closure）�
 - **日次の生産目標と優先度。** 11/12/13/14/15時など昼の各定時実行は、一次資料が充足する新規案件を1件以上完了する作業枠とし、21時はCI・Pages・HTTP公開取りこぼし回収枠とする。新規5件/日は目標であり、根拠未確認の法的事実、未同期翻訳、CI失敗を理由に例外を作らない。作業が止まる案件は具体的事実をPRに残し、**同じ調査を再反復せず**別の一次資料が揃う候補に移る。
 - **（2026-11-13）上記の再開点・報告は工程台帳 `data/explainer_pipeline.json` と案件ファイルに置き換えた。** PR本文や `operations/resume_*.md` の自由記述を再開点にしない（「スロットの進め方」参照）。
 - **報告と再開点。** 新規dossierの `CI_PASSED / MERGED / PAGES_DEPLOYED / LIVE_VERIFIED` を区別し、いずれも日時・対象head SHA・workflow run IDを残す。Pages成功の古い実行IDだけを根拠に最新デプロイ済とせず、最終docs SHAに対応するものを確認する。0件の時は調査説明だけで終わらず、具体的なブランチコミットか、PR上の修復コミットと次工程を残す。
+
+### 2026-12-10: 成功CIによる重複台帳更新の抑制
+
+成功した `pr-checks.yml` の workflow_run に限り、台帳ジョブのランナー起動を省略する。独立した自動マージ側のCI成功イベント、最新head・ラベル・法務ゲート、実際の自動マージ後の明示台帳dispatch、Publish/LIVE完了、失敗CIイベント、既存6定時枠、手動dispatchは変更しない。成功CIのみで未マージのPRは次の定時枠で台帳に反映する（夜間は翌日まで遅れる場合がある）。書き手/Dotが今のCIを判断する際は実runを直接読むこと。イベントpathが不明の場合は従来通り更新する。JLRW_COALESCE_GREEN_CI_LEDGER=false で従来の即時更新に戻せる。新規cron・API予算・品質判定変更なし。

@@ -34,6 +34,15 @@ concurrency:
 
 jobs:
   ledger:
+    # Successful PR CI already reaches the independent safe-auto-merge worker.
+    # Actual merges dispatch the ledger; Publish/LIVE events also refresh it.
+    # Unmerged green PRs are reconciled at the existing next writing slot.
+    # Keep failed CI events, unknown event shapes, and all recovery triggers.
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.path != '.github/workflows/pr-checks.yml' ||
+      github.event.workflow_run.conclusion != 'success' ||
+      vars.JLRW_COALESCE_GREEN_CI_LEDGER == 'false'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
