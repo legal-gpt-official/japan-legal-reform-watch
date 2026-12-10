@@ -424,7 +424,9 @@ class SlotPlanTests(unittest.TestCase):
         }}
         queue = ex.load_json(ex.QUEUE_PATH)
         plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR, today=TODAY, top=0)
-        self.assertEqual([p["dossier_id"] for p in plan[:2]], ["b", "a"])
+        # A real daily queue can include a global repair; the relative order
+        # of the unrelated resumptions must still be preserved.
+        self.assertEqual([p["dossier_id"] for p in plan if p["tier"] == "resume"], ["b", "a"])
         news = [p for p in plan if p["tier"] == "new"]
         self.assertTrue(news)
         seeds = [p["seed_item_id"] for p in news]
