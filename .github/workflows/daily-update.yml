@@ -101,7 +101,7 @@ jobs:
         run: python -m unittest discover -s tests
 
       - name: Fetch raw updates
-        run: python scripts/fetch_updates.py
+        run: python scripts/fetch_updates.py --jftc-supplement data/jftc_supplement.json
 
       - name: Evaluate source health
         env:

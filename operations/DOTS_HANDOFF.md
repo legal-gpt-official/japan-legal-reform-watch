@@ -80,3 +80,10 @@
 - VERIFY は両modeで読取専用、日次run履歴の確認に限る（LIVE公開確認や法的品質保証とは異なる）。SHADOW RECOVER_DAILY は適格性の判定のみ、書込権限なし。
 - ACTIVE RECOVER_DAILY は両日次guard変数true、08:00以降、今日の日次runが一件もなく、前日以前のactive runもない場合に限定。日付別の永続タグ refs/tags/jlrw-dots-recovery/YYYY-MM-DD を原子的に確保し、main・履歴・Issue現物・時刻を再確認して既存workerへ一回だけdispatchする。worker側の独立claimを必須とする。受付成功はworker成功ではない。
 - claim取得後の不明・競合・head変化・dispatch応答不明は再送せず調査。自動タグ削除禁止。ACTIVEへの切替、PHP受付の追加、SHADOWの実環境試験は別途。今のV3ログインを壊さないよう、別実行の認証再確認より前に受付PHPの置換を要求しない。
+
+
+## 9. 公取委の補完取込（2026-12-10）
+
+既存の日次更新の fetch_updates.py に PR 審査済みの data/jftc_supplement.json を渡す。既存の source_name/source_type と URL 由来 ID、first_seen_at、重複排除を利用し、既存原本を上書きしない。通常取得後に補完するので通常取得を優先。外部URL・HTML・日付不整合・重複・件数超過を拒否する。補完ファイルは公開情報のみ、一次資料本文を実際に読んだ案件をPRで追加する（verified_onは閲覧日、human_reviewedではない）。100件までの小さなバッチを維持し、消化済み行の整理もPRで行う。補完で自動取得障害を正常扱いしない。source_fetch_report.json の supplemental_ingestion は別記録。公取委の通常取得・独立source gate・費用上限・公開品質ゲートは維持。新規cronなし。4件を収録したが日次worker成功と公開は別途確認する。
+
+補完ファイルが不正・読取不能の場合は補完バッチ全体を拒否し、通常収集は続行する。独立source gateで補完エラーを別途検出し、通常取得の健全性と混同しない。回帰試験の固定データは実バッチから分離し、将来の追記・整理が過去の固定日付試験を壊さないようにする。

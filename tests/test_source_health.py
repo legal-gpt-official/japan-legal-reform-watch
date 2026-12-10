@@ -512,3 +512,13 @@ class TestFetchReportingAndWorkflow(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestReviewedSupplementGate(unittest.TestCase):
+    def test_supplement_error_visible_even_when_sources_healthy(self):
+        report = make_report()
+        report["supplemental_ingestion"] = {"source_key": "jftc", "status": "error"}
+        self.assertTrue(any("supplement rejected" in problem
+                            for problem in sh.gate_failures(report, sh.initial_state())))
+        report["supplemental_ingestion"]["status"] = "success"
+        self.assertEqual(sh.gate_failures(report, sh.initial_state()), [])
