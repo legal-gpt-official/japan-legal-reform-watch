@@ -1249,16 +1249,6 @@
     }
   },
   "daily": {
-    "2026-11-28": {
-      "new": {
-        "drafted": 0,
-        "ci_passed": 0,
-        "merged": 0,
-        "pages_deployed": 0,
-        "live_verified": 0
-      },
-      "updates_merged": 0
-    },
     "2026-11-29": {
       "new": {
         "drafted": 1,
@@ -1388,6 +1378,16 @@
         "live_verified": 1
       },
       "updates_merged": 1
+    },
+    "2026-12-12": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
+      },
+      "updates_merged": 0
     }
   },
   "research_notes": {
@@ -1415,6 +1415,12 @@
     ]
   },
   "evidence_index": {
+    "raw-0107f199eff12c63": {
+      "status": "ready",
+      "source_fingerprint": "sha256:64cf9bc4c0513b7d37a1c5ad7fe53488",
+      "instruments": 1,
+      "draft_documents": false
+    },
     "raw-01e68fae9a6a2a17": {
       "status": "ready",
       "source_fingerprint": "sha256:16b7f925579445bbc939dc989d4f7b14",
@@ -1431,7 +1437,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:3f51bc7f7e99fdcda9bc2d2059ed7c02",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-05cc97a90eac2544": {
       "status": "ready",
@@ -1443,6 +1449,12 @@
       "status": "ready",
       "source_fingerprint": "sha256:8893e5f2d95e1b0673c48197ee1c6b20",
       "instruments": 3,
+      "draft_documents": false
+    },
+    "raw-07c96c286b96c9e2": {
+      "status": "partial",
+      "source_fingerprint": "sha256:6bed1a2fa47d048208869e945c452246",
+      "instruments": 43,
       "draft_documents": false
     },
     "raw-087e2870c3c93bf0": {
@@ -1461,7 +1473,7 @@
       "status": "ready",
       "source_fingerprint": "sha256:b10a860da8d3cb299e595643549a85ad",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-18386593053a458a": {
       "status": "ready",
@@ -1479,7 +1491,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:2ab42d9f10eb18bc6f2fdc9b5ce0f540",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-2c967ad9dce42ad4": {
       "status": "ready",
@@ -1503,7 +1515,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:9432d033ad4ba96ff0f504dc6a4788f5",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-4a1a034224662fee": {
       "status": "ready",
@@ -1515,6 +1527,12 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:f7707847d40ee0b8c0c8d7325d6cd87e",
       "instruments": 0,
+      "draft_documents": true
+    },
+    "raw-509bcb42519b3f58": {
+      "status": "ready",
+      "source_fingerprint": "sha256:d3ad3f90bf5c60d2856d38f8256e38db",
+      "instruments": 1,
       "draft_documents": false
     },
     "raw-55db966ad401aa9d": {
@@ -1529,11 +1547,17 @@
       "instruments": 2,
       "draft_documents": false
     },
+    "raw-62625277c5496f75": {
+      "status": "ready",
+      "source_fingerprint": "sha256:1ad362af82a016243d20e8cbca3fd218",
+      "instruments": 4,
+      "draft_documents": false
+    },
     "raw-682fbcf915ef0c60": {
       "status": "draft_only",
       "source_fingerprint": "sha256:4b97bc91fe5c43b37416077cb118ab6d",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-6d3eceb009ec556f": {
       "status": "ready",
@@ -1587,7 +1611,7 @@
       "status": "ready",
       "source_fingerprint": "sha256:dfbb377f039bc0fc7879866b99d2375f",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-aff984222acf65c3": {
       "status": "ready",
@@ -1599,7 +1623,7 @@
       "status": "ready",
       "source_fingerprint": "sha256:15adc261cc591f137c3830d862659707",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-b2af6417a4c9ab61": {
       "status": "draft_only",
@@ -1611,7 +1635,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:21d02bf1c6973889df33794872ddeeb0",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-c30223bca43e30a3": {
       "status": "draft_only",
@@ -1623,13 +1647,13 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:31b8ffc296c1508c81c6412676a68ba1",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-caf083e983e7ac19": {
       "status": "draft_only",
       "source_fingerprint": "sha256:3eed54ddb70bffa8c1f3fd982c1b6298",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-ccd7115cf37d212a": {
       "status": "ready",
@@ -1647,6 +1671,12 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:5e999982e7eb6a21a5508fc40f925f03",
       "instruments": 0,
+      "draft_documents": true
+    },
+    "raw-d582e50f0c8c4a49": {
+      "status": "ready",
+      "source_fingerprint": "sha256:05fa7258ae8d7bfd11bdb813b22f5900",
+      "instruments": 1,
       "draft_documents": false
     },
     "raw-e4c43bb30b365821": {
@@ -1659,11 +1689,17 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:ca43bf743120b2f79284e0efc4be3298",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-ef8e373fd6a24953": {
       "status": "ready",
       "source_fingerprint": "sha256:cb48923c41316aebed84982cb7796930",
+      "instruments": 1,
+      "draft_documents": false
+    },
+    "raw-f07acb3b9f2bd2d3": {
+      "status": "ready",
+      "source_fingerprint": "sha256:d634d01b1f496b25a50b39610d344e1a",
       "instruments": 1,
       "draft_documents": false
     },
@@ -1677,10 +1713,28 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:6aed3e0d487ced5c230d3bba4677bcd3",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     }
   },
   "live_report_index": {
+    "48719663716:1": {
+      "dossiers": [
+        "jogmec-2026-october-bill",
+        "local-government-childcare-system-forms-2026",
+        "long-chain-pfas-firefighting-foam-2026-draft",
+        "osh-sds-notification-items-2026"
+      ],
+      "dossier_versions": {
+        "jogmec-2026-october-bill": "c7d0d0c3341e72f6d49ba50cc6e10b0ff63ae1f30b31bef300045a3f12daab57",
+        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
+        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10",
+        "osh-sds-notification-items-2026": "f9a95f3635fdc5642357c7f3a79744f2fe4ef28036f9d7602ee2c5079ced7442"
+      },
+      "checked_started_at": "2026-12-11T05:18:37.150399+00:00",
+      "source_sha": "da9a1618d2f16f303ff1cc106665574c55bf43a4",
+      "publish_run_id": "48719146838",
+      "pages_run_id": "48719416730"
+    },
     "48716003181:1": {
       "dossiers": [
         "local-government-childcare-system-forms-2026",
@@ -2271,24 +2325,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "48719663716:1": {
-      "dossiers": [
-        "jogmec-2026-october-bill",
-        "local-government-childcare-system-forms-2026",
-        "long-chain-pfas-firefighting-foam-2026-draft",
-        "osh-sds-notification-items-2026"
-      ],
-      "dossier_versions": {
-        "jogmec-2026-october-bill": "c7d0d0c3341e72f6d49ba50cc6e10b0ff63ae1f30b31bef300045a3f12daab57",
-        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
-        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10",
-        "osh-sds-notification-items-2026": "f9a95f3635fdc5642357c7f3a79744f2fe4ef28036f9d7602ee2c5079ced7442"
-      },
-      "checked_started_at": "2026-12-11T05:18:37.150399+00:00",
-      "source_sha": "da9a1618d2f16f303ff1cc106665574c55bf43a4",
-      "publish_run_id": "48719146838",
-      "pages_run_id": "48719416730"
-    }
+    ]
   }
 }
