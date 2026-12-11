@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "total_items": 6367,
+  "total_items": 6407,
   "latest_period": "2026",
   "periods": [
     {
       "value": "2026",
       "label": "2026",
       "file": "./data/archive/2026.json",
-      "count": 5389
+      "count": 5427
     },
     {
       "value": "2025",
       "label": "2025",
       "file": "./data/archive/2025.json",
-      "count": 411
+      "count": 412
     },
     {
       "value": "2024",
@@ -97,12 +97,12 @@
       "value": "undated",
       "label": "Undated",
       "file": "./data/archive/undated.json",
-      "count": 232
+      "count": 233
     }
   ],
   "preview": {
     "period": "2026",
     "file": "./data/archive/preview.json",
-    "count": 123
+    "count": 107
   }
 }
