@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "seed_item_id": "raw-721bb92291e9ea21",
+  "queue_id": "instrument:令和八年政令第三百六十七号",
+  "title_ja": "水酸化カリウムに対して課する不当廉売関税に関する政令の一部を改正する政令",
+  "related_item_ids": [
+    "raw-721bb92291e9ea21"
+  ],
+  "source_fingerprint": "sha256:e1084dd67637e27a028a2d86ab41e4e0",
+  "status": "ready",
+  "instruments": [
+    {
+      "status": "ok",
+      "law_id": "428CO0000000196",
+      "law_title": "水酸化カリウムに対して課する不当廉売関税に関する政令",
+      "law_num": "平成二十八年政令第百九十六号",
+      "revision_id": "428CO0000000196_20261203_508CO0000000367",
+      "previous_revision_id": "428CO0000000196_20210814_503CO0000000231",
+      "amendment_law_id": "508CO0000000367",
+      "amendment_law_num": "令和八年政令第三百六十七号",
+      "amendment_law_title": "水酸化カリウムに対して課する不当廉売関税に関する政令の一部を改正する政令",
+      "promulgation_date": "2026-12-02",
+      "effective_stages": [
+        {
+          "revision_id": "428CO0000000196_20261203_508CO0000000367",
+          "effective_date": "2026-12-03",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "CurrentEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/428CO0000000196",
+        "sha256": "cf0e54b55494a111639ad95ee13046cf7644ba2d859a141c3d4dfec943349e45",
+        "fetched_at": "2026-12-11T11:04:57Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/428CO0000000196_20261203_508CO0000000367?response_format=json&law_full_text_format=json",
+        "sha256": "483c381b0f8c36114f54032a3d3058d4d4ed73708d32db4efcc1758ee15e5796",
+        "fetched_at": "2026-12-11T11:04:58Z"
+      },
+      "supplementary_provisions": "附 則この政令は、公布の日の翌日から施行する。",
+      "effective_sentences": [
+        "附 則この政令は、公布の日の翌日から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/428CO0000000196_20210814_503CO0000000231?response_format=json&law_full_text_format=json",
+        "sha256": "de354a75b55ced9cc29f550f674398ab6da5f3dbe6a02d73a2affeaeea25f45f",
+        "fetched_at": "2026-12-11T11:04:58Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "本則/第1条",
+            "label": "第1条",
+            "old": "（課税物件） 第一条 第一号に掲げる貨物であって、第二号に掲げる国を原産地とするもののうち、第三号に掲げる期間内に輸入されるもの（以下「特定貨物」という。）には、関税定率法（以下「法」という。）第八条第一項の規定により、不当廉売関税を課する。一 法の別表第二八一五・二〇号に掲げる水酸化カリウム（かせいカリ）（第三条第一項において単に「水酸化カリウム」という。）\n二 大韓民国又は中華人民共和国（香港地域及びマカオ地域を除く。次条において「中国」という。）\n三 平成二十八年八月九日から令和八年八月十二日までの期間\n２ 前項第一号に掲げる貨物であって、同項第二号に掲げる国を原産地とするもののうち、平成二十八年四月九日から同年八月八日までの期間内に輸入されるもの（以下「暫定不当廉売関税賦課貨物」という。）には、法第八条第二項第一号の規定により、不当廉売関税を課する。\n３ この政令における原産地については、関税法施行令（昭和二十九年政令第百五十号）第四条の二第四項に定めるところによる。",
+            "new": "（課税物件） 第一条 第一号に掲げる貨物であって、第二号に掲げる国を原産地とするもののうち、第三号に掲げる期間内に輸入されるもの（以下「特定貨物」という。）には、関税定率法（以下「法」という。）第八条第一項の規定により、不当廉売関税を課する。一 法の別表第二八一五・二〇号に掲げる水酸化カリウム（かせいカリ）（第三条第一項において単に「水酸化カリウム」という。）\n二 大韓民国又は中華人民共和国（香港地域及びマカオ地域を除く。次条において「中国」という。）\n三 平成二十八年八月九日から令和十三年十二月一日までの期間\n２ この政令における原産地については、関税法施行令（昭和二十九年政令第百五十号）第四条の二第四項に定めるところによる。",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "replace",
+                "before": "別表第二八一五・二〇号に掲げる水酸化カリウム（かせいカリ）（第三条第一項において単に「水酸化カリウム」という。）\n二 大韓民国又は中華人民共和国（香港地域及びマカオ地域を除く。次条において「中国」という。）\n三 平成二十八年八月九日から令和",
+                "old": "八",
+                "new": "十三",
+                "after": "年十二月一日までの期間\n２ この政令における原産地については、関税法施行令（昭和二十九年政令第百五十号）第四条の二第四項に定めるところによる。",
+                "sentence": "三 平成二十八年八月九日から令和十三年十二月一日までの期間"
+              },
+              {
+                "op": "delete",
+                "before": "第二八一五・二〇号に掲げる水酸化カリウム（かせいカリ）（第三条第一項において単に「水酸化カリウム」という。）\n二 大韓民国又は中華人民共和国（香港地域及びマカオ地域を除く。次条において「中国」という。）\n三 平成二十八年八月九日から令和八年",
+                "old": "八月",
+                "new": "",
+                "after": "十二月一日までの期間\n２ この政令における原産地については、関税法施行令（昭和二十九年政令第百五十号）第四条の二第四項に定めるところによる。",
+                "sentence": "三 平成二十八年八月九日から令和十三年十二月一日までの期間"
+              },
+              {
+                "op": "insert",
+                "before": "五・二〇号に掲げる水酸化カリウム（かせいカリ）（第三条第一項において単に「水酸化カリウム」という。）\n二 大韓民国又は中華人民共和国（香港地域及びマカオ地域を除く。次条において「中国」という。）\n三 平成二十八年八月九日から令和八年八月十二",
+                "old": "",
+                "new": "月一",
+                "after": "日までの期間\n２ この政令における原産地については、関税法施行令（昭和二十九年政令第百五十号）第四条の二第四項に定めるところによる。",
+                "sentence": "三 平成二十八年八月九日から令和十三年十二月一日までの期間"
+              },
+              {
+                "op": "delete",
+                "before": "る水酸化カリウム（かせいカリ）（第三条第一項において単に「水酸化カリウム」という。）\n二 大韓民国又は中華人民共和国（香港地域及びマカオ地域を除く。次条において「中国」という。）\n三 平成二十八年八月九日から令和八年八月十二日までの期間\n２",
+                "old": " 前項第一号に掲げる貨物であって、同項第二号に掲げる国を原産地とするもののうち、平成二十八年四月九日から同年八月八日までの期間内に輸入されるもの（以下「暫定不当廉売関税賦課貨物」という。）には、法第八条第二項第一号の規定により、不当廉売関税を課する。\n３",
+                "new": "",
+                "after": " この政令における原産地については、関税法施行令（昭和二十九年政令第百五十号）第四条の二第四項に定めるところによる。",
+                "sentence": "２ この政令における原産地については、関税法施行令（昭和二十九年政令第百五十号）第四条の二第四項に定めるところによる。"
+              }
+            ],
+            "full_length": {
+              "old": 444,
+              "new": 318
+            }
+          },
+          {
+            "path": "本則/第2条",
+            "label": "第2条",
+            "old": "（税率） 第二条 特定貨物又は暫定不当廉売関税賦課貨物に課する不当廉売関税の税率は、大韓民国を原産地とするものにあっては四十九・五パーセント、中国を原産地とするものにあっては七十三・七パーセントとする。",
+            "new": "（税率） 第二条 特定貨物に課する不当廉売関税の税率は、大韓民国を原産地とするものにあっては四十九・五パーセント、中国を原産地とするものにあっては七十三・七パーセントとする。",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "delete",
+                "before": "（税率） 第二条 特定",
+                "old": "貨物又は暫定不当廉売関税賦課",
+                "new": "",
+                "after": "貨物に課する不当廉売関税の税率は、大韓民国を原産地とするものにあっては四十九・五パーセント、中国を原産地とするものにあっては七十三・七パーセントとする。",
+                "sentence": "（税率） 第二条 特定貨物に課する不当廉売関税の税率は、大韓民国を原産地とするものにあっては四十九・五パーセント、中国を原産地とするものにあっては七十三・七パーセントとする。"
+              }
+            ],
+            "full_length": {
+              "old": 101,
+              "new": 87
+            }
+          },
+          {
+            "path": "本則/第3条",
+            "label": "第3条",
+            "old": "（提出書類） 第三条 税関長は、水酸化カリウム又は保税工場若しくは総合保税地域において行われた水酸化カリウムを原料の一部とする製造による製品である外国貨物を輸入しようとする者に対し、当該水酸化カリウムの原産地を証明した書類を提出させることができる。\n２ 関税法施行令第六十一条第二項及び第三項並びに関税暫定措置法施行令（昭和三十五年政令第六十九号）第二十八条の規定は、前項の書類について準用する。この場合において、関税法施行令第六十一条第二項中「同号の便益を受けようとする」とあるのは「その証明に係る」と、関税暫定措置法施行令第二十八条中「蔵入れ申請等がされる物品については、当該蔵入れ申請等。以下この章において同じ」とあるのは「当該証明に係る物品について蔵入れ申請等がされる場合（以下この条において「蔵入れ申請等の場合」という。）にあつては当該蔵入れ申請等とし、当該証明に係る物品が特例申告に係る貨物である場合（蔵入れ申請等の場合を除く。）にあつては当該特例申告とする」と読み替えるものとする。",
+            "new": "（提出書類） 第三条 税関長は、水酸化カリウム又は保税工場若しくは総合保税地域において行われた水酸化カリウムを原料の一部とする製造による製品である外国貨物を輸入しようとする者に対し、当該水酸化カリウムの原産地を証明した書類を提出させることができる。\n２ 関税法施行令第六十一条第二項及び第三項並びに関税暫定措置法施行令（昭和三十五年政令第六十九号）第二十八条の規定は、前項の書類について準用する。この場合において、関税法施行令第六十一条第二項中「同号の便益を受けようとする」とあるのは「その証明に係る」と、関税暫定措置法施行令第二十八条中「前条第一項」とあるのは「水酸化カリウムに対して課する不当廉売関税に関する政令第三条第一項」と、「蔵入れ申請等がされる物品については、当該蔵入れ申請等。以下この章において同じ」とあるのは「当該証明に係る物品について蔵入れ申請等がされる場合（以下この条において「蔵入れ申請等の場合」という。）にあつては当該蔵入れ申請等とし、当該証明に係る物品が特例申告に係る貨物である場合（蔵入れ申請等の場合を除く。）にあつては当該特例申告とする」と読み替えるものとする。",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "insert",
+                "before": "税暫定措置法施行令（昭和三十五年政令第六十九号）第二十八条の規定は、前項の書類について準用する。この場合において、関税法施行令第六十一条第二項中「同号の便益を受けようとする」とあるのは「その証明に係る」と、関税暫定措置法施行令第二十八条中「",
+                "old": "",
+                "new": "前条第一項」とあるのは「水酸化カリウムに対して課する不当廉売関税に関する政令第三条第一項」と、「",
+                "after": "蔵入れ申請等がされる物品については、当該蔵入れ申請等。以下この章において同じ」とあるのは「当該証明に係る物品について蔵入れ申請等がされる場合（以下この条において「蔵入れ申請等の場合」という。）にあつては当該蔵入れ申請等とし、当該証明に係る物",
+                "sentence": "この場合において、関税法施行令第六十一条第二項中「同号の便益を受けようとする」とあるのは「その証明に係る」と、関税暫定措置法施行令第二十八条中「前条第一項」とあるのは「水酸化カリウムに対して課する不当廉売関税に関する政令第三条第一項」と、「蔵入れ申請等がされる物品については、当該蔵入れ申請等。以下この章において同じ」とあるのは「当該証明に係る物品について蔵入れ申請等がされる場合（以下この条において「蔵入れ申請等の場合」という。）にあつては当該蔵入れ申請等とし、当該証明に係る物品が特例申告に係る貨物である場合（蔵入れ申請等の場合を除く。）にあつては当該特例申告とする」と読み替えるものとする。"
+              }
+            ],
+            "full_length": {
+              "old": 448,
+              "new": 496
+            }
+          },
+          {
+            "path": "本則/第4条",
+            "label": "第4条",
+            "old": "（関税法の適用） 第四条 特定貨物又は暫定不当廉売関税賦課貨物に課する不当廉売関税及び法の別表の税率（条約中に関税について特別の規定があり当該特別の規定の適用がある場合にあっては、当該特別の規定による税率とする。）による関税については、それぞれ別個の関税として関税法（昭和二十九年法律第六十一号）第二章の規定を適用する。",
+            "new": "（関税法の適用） 第四条 特定貨物に課する不当廉売関税及び法の別表の税率（条約中に関税について特別の規定があり当該特別の規定の適用がある場合にあっては、当該特別の規定による税率とする。）による関税については、それぞれ別個の関税として関税法（昭和二十九年法律第六十一号）第二章の規定を適用する。",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "delete",
+                "before": "（関税法の適用） 第四条 特定",
+                "old": "貨物又は暫定不当廉売関税賦課",
+                "new": "",
+                "after": "貨物に課する不当廉売関税及び法の別表の税率（条約中に関税について特別の規定があり当該特別の規定の適用がある場合にあっては、当該特別の規定による税率とする。）による関税については、それぞれ別個の関税として関税法（昭和二十九年法律第六十一号）第",
+                "sentence": "（関税法の適用） 第四条 特定貨物に課する不当廉売関税及び法の別表の税率（条約中に関税について特別の規定があり当該特別の規定の適用がある場合にあっては、当該特別の規定による税率とする。）による関税については、それぞれ別個の関税として関税法（昭和二十九年法律第六十一号）第二章の規定を適用する。"
+              }
+            ],
+            "full_length": {
+              "old": 160,
+              "new": 146
+            }
+          },
+          {
+            "path": "本則/第5条",
+            "label": "第5条",
+            "old": "（還付の計算期間等） 第五条 特定貨物又は暫定不当廉売関税賦課貨物に係る第一条の規定により課される不当廉売関税の法第八条第三十二項の規定による還付の請求は、毎年八月一日から翌年七月三十一日までの期間（以下この条において「計算期間」という。）ごとに、当該計算期間内に輸入された特定貨物又は暫定不当廉売関税賦課貨物に係る同項に規定する要還付額に相当する額について、しなければならない。",
+            "new": "（還付の計算期間等） 第五条 特定貨物に係る第一条の規定により課される不当廉売関税の法第八条第三十二項の規定による還付の請求は、毎年八月一日から翌年七月三十一日までの期間（以下この条において「計算期間」という。）ごとに、当該計算期間内に輸入された特定貨物に係る同項に規定する要還付額に相当する額について、しなければならない。",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "delete",
+                "before": "（還付の計算期間等） 第五条 特定",
+                "old": "貨物又は暫定不当廉売関税賦課",
+                "new": "",
+                "after": "貨物に係る第一条の規定により課される不当廉売関税の法第八条第三十二項の規定による還付の請求は、毎年八月一日から翌年七月三十一日までの期間（以下この条において「計算期間」という。）ごとに、当該計算期間内に輸入された特定貨物に係る同項に規定する",
+                "sentence": "（還付の計算期間等） 第五条 特定貨物に係る第一条の規定により課される不当廉売関税の法第八条第三十二項の規定による還付の請求は、毎年八月一日から翌年七月三十一日までの期間（以下この条において「計算期間」という。）ごとに、当該計算期間内に輸入された特定貨物に係る同項に規定する要還付額に相当する額について、しなければならない。"
+              },
+              {
+                "op": "delete",
+                "before": "暫定不当廉売関税賦課貨物に係る第一条の規定により課される不当廉売関税の法第八条第三十二項の規定による還付の請求は、毎年八月一日から翌年七月三十一日までの期間（以下この条において「計算期間」という。）ごとに、当該計算期間内に輸入された特定貨物",
+                "old": "又は暫定不当廉売関税賦課貨物",
+                "new": "",
+                "after": "に係る同項に規定する要還付額に相当する額について、しなければならない。",
+                "sentence": "（還付の計算期間等） 第五条 特定貨物に係る第一条の規定により課される不当廉売関税の法第八条第三十二項の規定による還付の請求は、毎年八月一日から翌年七月三十一日までの期間（以下この条において「計算期間」という。）ごとに、当該計算期間内に輸入された特定貨物に係る同項に規定する要還付額に相当する額について、しなければならない。"
+              }
+            ],
+            "full_length": {
+              "old": 190,
+              "new": 162
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 5,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [],
+      "modality_sentences": [
+        {
+          "label": "第1条",
+          "kind": "exception",
+          "sentence": "二 大韓民国又は中華人民共和国（香港地域及びマカオ地域を除く。次条において「中国」という。）"
+        },
+        {
+          "label": "第3条",
+          "kind": "permission",
+          "sentence": "（提出書類） 第三条 税関長は、水酸化カリウム又は保税工場若しくは総合保税地域において行われた水酸化カリウムを原料の一部とする製造による製品である外国貨物を輸入しようとする者に対し、当該水酸化カリウムの原産地を証明した書類を提出させることができる。"
+        },
+        {
+          "label": "第3条",
+          "kind": "obligation",
+          "sentence": "この場合において、関税法施行令第六十一条第二項中「同号の便益を受けようとする」とあるのは「その証明に係る」と、関税暫定措置法施行令第二十八条中「前条第一項」とあるのは「水酸化カリウムに対して課する不当廉売関税に関する政令第三条第一項」と、「蔵入れ申請等がされる物品については、当該蔵入れ申請等。以下この章において同じ」とあるのは「当該証明に係る物品について蔵入れ申請等がされる場合（以下この条において「蔵入れ申請等の場合」という。）にあつては当該蔵入れ申請等とし、当該証明に係る物品が特例申告に係る貨物である場合（蔵入れ申請等の場合を除く。）にあつては当該特例申告とする」と読み替えるものとする。"
+        },
+        {
+          "label": "第5条",
+          "kind": "obligation",
+          "sentence": "（還付の計算期間等） 第五条 特定貨物に係る第一条の規定により課される不当廉売関税の法第八条第三十二項の規定による還付の請求は、毎年八月一日から翌年七月三十一日までの期間（以下この条において「計算期間」という。）ごとに、当該計算期間内に輸入された特定貨物に係る同項に規定する要還付額に相当する額について、しなければならない。"
+        }
+      ],
+      "raw_id": "raw-721bb92291e9ea21"
+    }
+  ],
+  "drafts": [],
+  "fetch_errors": [],
+  "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+  "facts": {
+    "instrument_form": {
+      "status": "machine_confirmed",
+      "value": "in_force_instrument",
+      "stage": "in_force",
+      "evidence": [
+        "428CO0000000196_20261203_508CO0000000367"
+      ]
+    },
+    "promulgation_date": {
+      "status": "machine_confirmed",
+      "value": "2026-12-02",
+      "evidence": [
+        "428CO0000000196_20261203_508CO0000000367"
+      ]
+    },
+    "effective_date": {
+      "status": "machine_confirmed",
+      "value": "2026-12-03",
+      "delegated": [],
+      "evidence": [
+        "428CO0000000196_20261203_508CO0000000367"
+      ]
+    },
+    "partial_effective_date": {
+      "status": "machine_confirmed",
+      "value": null,
+      "note": "single commencement stage"
+    },
+    "amended_provisions": {
+      "status": "machine_confirmed",
+      "value": [
+        "第1条",
+        "第2条",
+        "第3条",
+        "第4条",
+        "第5条"
+      ],
+      "evidence": [
+        "428CO0000000196_20261203_508CO0000000367"
+      ]
+    },
+    "old_vs_new": {
+      "status": "requires_ai",
+      "note": "diff below is exact; describe its legal effect from the quoted texts"
+    },
+    "transitional_measures": {
+      "status": "machine_confirmed",
+      "value": [],
+      "note": "the amending instrument's supplementary provisions contain no transitional sentence"
+    },
+    "delegation": {
+      "status": "requires_ai",
+      "value": [],
+      "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+    },
+    "scope": {
+      "status": "requires_ai"
+    },
+    "obligation_type": {
+      "status": "requires_ai",
+      "hints": [
+        {
+          "label": "第1条",
+          "kind": "exception",
+          "sentence": "二 大韓民国又は中華人民共和国（香港地域及びマカオ地域を除く。次条において「中国」という。）"
+        },
+        {
+          "label": "第3条",
+          "kind": "permission",
+          "sentence": "（提出書類） 第三条 税関長は、水酸化カリウム又は保税工場若しくは総合保税地域において行われた水酸化カリウムを原料の一部とする製造による製品である外国貨物を輸入しようとする者に対し、当該水酸化カリウムの原産地を証明した書類を提出させることができる。"
+        },
+        {
+          "label": "第3条",
+          "kind": "obligation",
+          "sentence": "この場合において、関税法施行令第六十一条第二項中「同号の便益を受けようとする」とあるのは「その証明に係る」と、関税暫定措置法施行令第二十八条中「前条第一項」とあるのは「水酸化カリウムに対して課する不当廉売関税に関する政令第三条第一項」と、「蔵入れ申請等がされる物品については、当該蔵入れ申請等。以下この章において同じ」とあるのは「当該証明に係る物品について蔵入れ申請等がされる場合（以下この条において「蔵入れ申請等の場合」という。）にあつては当該蔵入れ申請等とし、当該証明に係る物品が特例申告に係る貨物である場合（蔵入れ申請等の場合を除く。）にあつては当該特例申告とする」と読み替えるものとする。"
+        },
+        {
+          "label": "第5条",
+          "kind": "obligation",
+          "sentence": "（還付の計算期間等） 第五条 特定貨物に係る第一条の規定により課される不当廉売関税の法第八条第三十二項の規定による還付の請求は、毎年八月一日から翌年七月三十一日までの期間（以下この条において「計算期間」という。）ごとに、当該計算期間内に輸入された特定貨物に係る同項に規定する要還付額に相当する額について、しなければならない。"
+        }
+      ]
+    },
+    "policy_background": {
+      "status": "requires_ai"
+    },
+    "business_impact": {
+      "status": "requires_ai"
+    }
+  },
+  "case_file_template": {
+    "schema_version": 1,
+    "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+    "kind": "new",
+    "queue_id": "instrument:令和八年政令第三百六十七号",
+    "seed_item_id": "raw-721bb92291e9ea21",
+    "hold": null,
+    "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+    "sources": [
+      {
+        "id": "s1",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/428CO0000000196",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-11T11:04:57Z",
+        "sha256": "cf0e54b55494a111639ad95ee13046cf7644ba2d859a141c3d4dfec943349e45",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-721bb92291e9ea21"
+      },
+      {
+        "id": "s2",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/428CO0000000196_20261203_508CO0000000367?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-11T11:04:58Z",
+        "sha256": "483c381b0f8c36114f54032a3d3058d4d4ed73708d32db4efcc1758ee15e5796",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-721bb92291e9ea21"
+      },
+      {
+        "id": "s3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/428CO0000000196_20210814_503CO0000000231?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-11T11:04:58Z",
+        "sha256": "de354a75b55ced9cc29f550f674398ab6da5f3dbe6a02d73a2affeaeea25f45f",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-721bb92291e9ea21"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "category": "instrument_form",
+        "status": "confirmed",
+        "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-721bb92291e9ea21#instrument_form",
+        "value": "in_force_instrument"
+      },
+      {
+        "id": "f2",
+        "category": "promulgation_date",
+        "status": "confirmed",
+        "statement": "Promulgated 2026-12-02 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-721bb92291e9ea21#promulgation_date"
+      },
+      {
+        "id": "f3",
+        "category": "effective_date",
+        "status": "confirmed",
+        "statement": "Effective 2026-12-03 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-721bb92291e9ea21#effective_date"
+      },
+      {
+        "id": "f4",
+        "category": "partial_effective_date",
+        "status": "not_applicable",
+        "statement": "Single commencement stage.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-721bb92291e9ea21#partial_effective_date"
+      },
+      {
+        "id": "f5",
+        "category": "amended_provisions",
+        "status": "confirmed",
+        "statement": "Provisions changed (e-Gov old/new text): 第1条, 第2条, 第3条, 第4条, 第5条",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-721bb92291e9ea21#amended_provisions"
+      },
+      {
+        "id": "f6",
+        "category": "old_vs_new",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f7",
+        "category": "scope",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f8",
+        "category": "obligation_type",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f9",
+        "category": "transitional_measures",
+        "status": "not_applicable",
+        "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-721bb92291e9ea21#transitional_measures"
+      },
+      {
+        "id": "f10",
+        "category": "delegation",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f11",
+        "category": "policy_background",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f12",
+        "category": "business_impact",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      }
+    ],
+    "unresolved": []
+  }
+}
