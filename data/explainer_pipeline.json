@@ -423,86 +423,6 @@
       "updated_at": "2026-12-01T17:32:42Z",
       "run_id": "46704113111"
     },
-    "health-insurance-ordinance-151-2026": {
-      "dossier_id": "health-insurance-ordinance-151-2026",
-      "kind": "new",
-      "queue_id": "draft:raw-7bf14a11616c78fd",
-      "seed_item_id": "raw-7bf14a11616c78fd",
-      "related_item_ids": [
-        "raw-7bf14a11616c78fd"
-      ],
-      "source_fingerprint": "sha256:1d0fe5b2351996314676b305afa5f501",
-      "pr": 166,
-      "branch": "explainer/raw-7bf14a11616c78fd",
-      "head_sha": "bfe44fdca57a71c4159450654d442a82072093c3",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-11-16T01:56:43Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 45922506788,
-        "head_sha": "bfe44fdca57a71c4159450654d442a82072093c3",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-11-27T01:26:58Z",
-        "duration_s": 81
-      },
-      "merged_at": "2026-11-27T02:40:31Z",
-      "publish": {
-        "run_id": 45929725728,
-        "completed_at": "2026-11-27T02:43:21Z"
-      },
-      "live": {
-        "run_id": 45929985753,
-        "completed_at": "2026-11-27T02:43:40Z",
-        "version": "a974af094b7e8f373b319762036a704a5547a57d0c9b382099a3ac668a1847b1"
-      },
-      "introduced": {
-        "pr": 166,
-        "drafted_at": "2026-11-16T01:56:43Z",
-        "ci_passed_at": "2026-11-27T01:26:58Z",
-        "merged_at": "2026-11-27T02:40:31Z",
-        "pages_at": "2026-11-27T02:43:21Z",
-        "live_at": "2026-11-27T02:43:40Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-11-16T01:56:43Z",
-        "RESEARCH_REQUIRED": "2026-11-16T01:56:43Z",
-        "SOURCES_VERIFIED": "2026-11-27T01:26:37Z",
-        "EN_READY": "2026-11-27T01:26:37Z",
-        "JA_ZH_READY": "2026-11-27T01:26:37Z",
-        "STAMPED_AND_SYNCED": "2026-11-27T01:26:37Z",
-        "CI_PASSED": "2026-11-27T01:26:58Z",
-        "MERGED": "2026-11-27T02:40:31Z",
-        "PAGES_DEPLOYED": "2026-11-27T02:43:21Z",
-        "LIVE_VERIFIED": "2026-11-27T02:43:40Z"
-      },
-      "sources": {
-        "fetched": 10,
-        "failed": 0,
-        "not_fetched": 7,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "Cabinet Order No. 347 of 2026 (promulgated 11 November 2026, effective 1 April 2027) also amends the National Health Insurance Enforcement Order; whether it touches Article 29-3 and how it interacts with this ordinance's 1 August 2027 revision was not verified.",
-        "Article titles for late-stage elderly medical care regulation Articles 62, 63, 64, 68, 69 and 71 were read as article numbers from the ordinance PDF (small print); headings were not re-verified verbatim.",
-        "The ordinance's own cited legal bases (including Health Insurance Act Article 51-3(1)) are stated in the consultation summary; the promulgated ordinance's preamble was read from the MHLW ordinance database PDF (browser read, not a fetched source).",
-        "The 2026-08-01 stage-1 amounts and annual caps are set by Cabinet Order No. 240, not by this ordinance; the ordinance's role for stage 1 is limited to supplementary Article 3."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-11-27T02:43:48Z",
-      "run_id": "45929958677"
-    },
     "high-cost-combined-benefit-application-2026": {
       "dossier_id": "high-cost-combined-benefit-application-2026",
       "kind": "new",
@@ -585,6 +505,53 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-11-29T08:53:19Z",
       "run_id": "46244651122"
+    },
+    "jogmec-2026-october-bill": {
+      "dossier_id": "jogmec-2026-october-bill",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-5a08ed933c98e331",
+      "related_item_ids": [
+        "raw-0ee39e447fef87db",
+        "raw-5a08ed933c98e331",
+        "raw-d3ccd54b53c6b9d3"
+      ],
+      "source_fingerprint": "sha256:44edc5ef635349c5611fff4a0e29c2fb",
+      "pr": 215,
+      "branch": "explainer/raw-f8257d01868de285",
+      "head_sha": "1edf2467c9e711466ba30bf82deea381e646403f",
+      "pr_state": "open",
+      "pr_draft": true,
+      "labels": [],
+      "pr_created_at": "2026-12-11T03:22:26Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 1,
+        "run_id": 48705301559,
+        "head_sha": "1edf2467c9e711466ba30bf82deea381e646403f",
+        "status": "completed",
+        "conclusion": "failure",
+        "tests_ok": false,
+        "failed_steps": [
+          "Dossier preflight (changed explainers)"
+        ],
+        "completed_at": "2026-12-11T03:22:57Z",
+        "duration_s": 28
+      },
+      "stage": "STAMPED_AND_SYNCED",
+      "last_success_stage": "STAMPED_AND_SYNCED",
+      "stage_history": {
+        "DRAFTED": "2026-12-11T03:22:26Z",
+        "RESEARCH_REQUIRED": "2026-12-11T03:22:26Z",
+        "SOURCES_VERIFIED": "2026-12-11T03:24:09Z",
+        "EN_READY": "2026-12-11T03:24:09Z",
+        "JA_ZH_READY": "2026-12-11T03:24:09Z",
+        "STAMPED_AND_SYNCED": "2026-12-11T03:24:09Z"
+      },
+      "blockers": [],
+      "next_action": "Fix the failed Pull request checks run 48705301559 (Dossier preflight (changed explainers)); run explainer_preflight.py check jogmec-2026-october-bill before pushing.",
+      "updated_at": "2026-12-11T03:24:09Z",
+      "run_id": "48705362709"
     },
     "local-government-childcare-system-forms-2026": {
       "dossier_id": "local-government-childcare-system-forms-2026",
@@ -856,6 +823,66 @@
       "next_action": "ON HOLD (BLOCKED): Promulgated operative text of MHLW Ordinance 121, amended provisions, precise eligibility and transitional measures have not been independently compared. Policy analysis is draft only; publication prohibited. Skip until its official records change; work on another candidate.",
       "updated_at": "2026-11-29T19:34:31Z",
       "run_id": "46301583491"
+    },
+    "osh-sds-notification-items-2026": {
+      "dossier_id": "osh-sds-notification-items-2026",
+      "kind": "new",
+      "queue_id": "instrument:令和八年厚生労働省令第百五十八号",
+      "seed_item_id": "raw-f8257d01868de285",
+      "related_item_ids": [
+        "raw-f8257d01868de285"
+      ],
+      "source_fingerprint": "sha256:f685b45c77df7983e74d018113a789be",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:d5f97c5bf9defe8482dfdaf8ef0c704d",
+        "pack": "data/explainer_evidence/raw-f8257d01868de285.json"
+      },
+      "pr": 215,
+      "branch": "explainer/raw-f8257d01868de285",
+      "head_sha": "1edf2467c9e711466ba30bf82deea381e646403f",
+      "pr_state": "open",
+      "pr_draft": true,
+      "labels": [],
+      "pr_created_at": "2026-12-11T03:22:26Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 1,
+        "run_id": 48705301559,
+        "head_sha": "1edf2467c9e711466ba30bf82deea381e646403f",
+        "status": "completed",
+        "conclusion": "failure",
+        "tests_ok": false,
+        "failed_steps": [
+          "Dossier preflight (changed explainers)"
+        ],
+        "completed_at": "2026-12-11T03:22:57Z",
+        "duration_s": 28
+      },
+      "stage": "SOURCES_VERIFIED",
+      "last_success_stage": "SOURCES_VERIFIED",
+      "stage_history": {
+        "DRAFTED": "2026-12-11T03:22:26Z",
+        "RESEARCH_REQUIRED": "2026-12-11T03:22:26Z",
+        "SOURCES_VERIFIED": "2026-12-11T03:24:09Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 2,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Public-comment results for the draft are unconfirmed: the e-Gov detail page returned the system-error page on 2026-12-11, so comment count and any draft changes are not stated.",
+        "Practical treatment of identifiers for mixtures and trade-secret alternative names beyond Article 34-2-4 item 3 exceptions awaits MHLW guidance."
+      ],
+      "blockers": [
+        "business_impact.paragraphs[0]: longer than 1200 characters"
+      ],
+      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check osh-sds-notification-items-2026. First: business_impact.paragraphs[0]: longer than 1200 characters",
+      "updated_at": "2026-12-11T03:24:09Z",
+      "run_id": "48705362709"
     },
     "septic-tank-manager-license-nationality-2026": {
       "dossier_id": "septic-tank-manager-license-nationality-2026",
@@ -1322,7 +1349,7 @@
     },
     "2026-12-11": {
       "new": {
-        "drafted": 0,
+        "drafted": 1,
         "ci_passed": 0,
         "merged": 0,
         "pages_deployed": 0,
