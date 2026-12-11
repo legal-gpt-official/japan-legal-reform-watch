@@ -520,13 +520,15 @@
       "pr": 215,
       "branch": "explainer/raw-f8257d01868de285",
       "head_sha": "66e608a887adb39a57dc88f8abeb400e9da86594",
-      "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-11T03:22:26Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
+        "failed_runs": 0,
         "run_id": 48705931716,
         "head_sha": "66e608a887adb39a57dc88f8abeb400e9da86594",
         "status": "completed",
@@ -536,8 +538,9 @@
         "completed_at": "2026-12-11T03:28:43Z",
         "duration_s": 69
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-11T05:14:17Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-11T03:22:26Z",
         "RESEARCH_REQUIRED": "2026-12-11T03:22:26Z",
@@ -545,12 +548,13 @@
         "EN_READY": "2026-12-11T03:24:09Z",
         "JA_ZH_READY": "2026-12-11T03:24:09Z",
         "STAMPED_AND_SYNCED": "2026-12-11T03:24:09Z",
-        "CI_PASSED": "2026-12-11T03:28:43Z"
+        "CI_PASSED": "2026-12-11T03:28:43Z",
+        "MERGED": "2026-12-11T05:14:17Z"
       },
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-12-11T04:47:43Z",
-      "run_id": "48715760261"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-11T05:15:12Z",
+      "run_id": "48719149604"
     },
     "local-government-childcare-system-forms-2026": {
       "dossier_id": "local-government-childcare-system-forms-2026",
@@ -840,13 +844,15 @@
       "pr": 215,
       "branch": "explainer/raw-f8257d01868de285",
       "head_sha": "66e608a887adb39a57dc88f8abeb400e9da86594",
-      "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-11T03:22:26Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
+        "failed_runs": 0,
         "run_id": 48705931716,
         "head_sha": "66e608a887adb39a57dc88f8abeb400e9da86594",
         "status": "completed",
@@ -856,8 +862,15 @@
         "completed_at": "2026-12-11T03:28:43Z",
         "duration_s": 69
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-11T05:14:17Z",
+      "introduced": {
+        "pr": 215,
+        "drafted_at": "2026-12-11T03:22:26Z",
+        "ci_passed_at": "2026-12-11T03:28:43Z",
+        "merged_at": "2026-12-11T05:14:17Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-11T03:22:26Z",
         "RESEARCH_REQUIRED": "2026-12-11T03:22:26Z",
@@ -865,7 +878,8 @@
         "EN_READY": "2026-12-11T04:47:43Z",
         "JA_ZH_READY": "2026-12-11T04:47:43Z",
         "STAMPED_AND_SYNCED": "2026-12-11T04:47:43Z",
-        "CI_PASSED": "2026-12-11T03:28:43Z"
+        "CI_PASSED": "2026-12-11T03:28:43Z",
+        "MERGED": "2026-12-11T05:14:17Z"
       },
       "sources": {
         "fetched": 3,
@@ -879,9 +893,9 @@
         "Practical treatment of identifiers for mixtures and trade-secret alternative names beyond Article 34-2-4 item 3 exceptions awaits MHLW guidance."
       ],
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-12-11T04:47:43Z",
-      "run_id": "48715760261"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-11T05:15:12Z",
+      "run_id": "48719149604"
     },
     "septic-tank-manager-license-nationality-2026": {
       "dossier_id": "septic-tank-manager-license-nationality-2026",
@@ -1350,11 +1364,11 @@
       "new": {
         "drafted": 1,
         "ci_passed": 1,
-        "merged": 0,
+        "merged": 1,
         "pages_deployed": 0,
         "live_verified": 0
       },
-      "updates_merged": 0
+      "updates_merged": 1
     }
   },
   "research_notes": {
@@ -1648,6 +1662,20 @@
     }
   },
   "live_report_index": {
+    "48716003181:1": {
+      "dossiers": [
+        "local-government-childcare-system-forms-2026",
+        "long-chain-pfas-firefighting-foam-2026-draft"
+      ],
+      "dossier_versions": {
+        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
+        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10"
+      },
+      "checked_started_at": "2026-12-11T04:48:59.008953+00:00",
+      "source_sha": "44cba76bbbf2708b0aa2a80ad0aecd93123a75c1",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
     "48715751234:1": {
       "dossiers": [
         "local-government-childcare-system-forms-2026",
@@ -2224,20 +2252,6 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ],
-    "48716003181:1": {
-      "dossiers": [
-        "local-government-childcare-system-forms-2026",
-        "long-chain-pfas-firefighting-foam-2026-draft"
-      ],
-      "dossier_versions": {
-        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
-        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10"
-      },
-      "checked_started_at": "2026-12-11T04:48:59.008953+00:00",
-      "source_sha": "44cba76bbbf2708b0aa2a80ad0aecd93123a75c1",
-      "publish_run_id": null,
-      "pages_run_id": null
-    }
+    ]
   }
 }
