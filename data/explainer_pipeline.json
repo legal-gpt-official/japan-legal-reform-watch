@@ -519,7 +519,7 @@
       "source_fingerprint": "sha256:44edc5ef635349c5611fff4a0e29c2fb",
       "pr": 215,
       "branch": "explainer/raw-f8257d01868de285",
-      "head_sha": "1edf2467c9e711466ba30bf82deea381e646403f",
+      "head_sha": "66e608a887adb39a57dc88f8abeb400e9da86594",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
@@ -527,31 +527,30 @@
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 1,
-        "run_id": 48705301559,
-        "head_sha": "1edf2467c9e711466ba30bf82deea381e646403f",
+        "run_id": 48705931716,
+        "head_sha": "66e608a887adb39a57dc88f8abeb400e9da86594",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-11T03:22:57Z",
-        "duration_s": 28
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-11T03:28:43Z",
+        "duration_s": 69
       },
-      "stage": "STAMPED_AND_SYNCED",
-      "last_success_stage": "STAMPED_AND_SYNCED",
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
       "stage_history": {
         "DRAFTED": "2026-12-11T03:22:26Z",
         "RESEARCH_REQUIRED": "2026-12-11T03:22:26Z",
         "SOURCES_VERIFIED": "2026-12-11T03:24:09Z",
         "EN_READY": "2026-12-11T03:24:09Z",
         "JA_ZH_READY": "2026-12-11T03:24:09Z",
-        "STAMPED_AND_SYNCED": "2026-12-11T03:24:09Z"
+        "STAMPED_AND_SYNCED": "2026-12-11T03:24:09Z",
+        "CI_PASSED": "2026-12-11T03:28:43Z"
       },
       "blockers": [],
-      "next_action": "Fix the failed Pull request checks run 48705301559 (Dossier preflight (changed explainers)); run explainer_preflight.py check jogmec-2026-october-bill before pushing.",
-      "updated_at": "2026-12-11T03:24:09Z",
-      "run_id": "48705362709"
+      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
+      "updated_at": "2026-12-11T04:47:43Z",
+      "run_id": "48715760261"
     },
     "local-government-childcare-system-forms-2026": {
       "dossier_id": "local-government-childcare-system-forms-2026",
@@ -840,7 +839,7 @@
       },
       "pr": 215,
       "branch": "explainer/raw-f8257d01868de285",
-      "head_sha": "1edf2467c9e711466ba30bf82deea381e646403f",
+      "head_sha": "66e608a887adb39a57dc88f8abeb400e9da86594",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
@@ -848,23 +847,25 @@
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 1,
-        "run_id": 48705301559,
-        "head_sha": "1edf2467c9e711466ba30bf82deea381e646403f",
+        "run_id": 48705931716,
+        "head_sha": "66e608a887adb39a57dc88f8abeb400e9da86594",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-11T03:22:57Z",
-        "duration_s": 28
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-11T03:28:43Z",
+        "duration_s": 69
       },
-      "stage": "SOURCES_VERIFIED",
-      "last_success_stage": "SOURCES_VERIFIED",
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
       "stage_history": {
         "DRAFTED": "2026-12-11T03:22:26Z",
         "RESEARCH_REQUIRED": "2026-12-11T03:22:26Z",
-        "SOURCES_VERIFIED": "2026-12-11T03:24:09Z"
+        "SOURCES_VERIFIED": "2026-12-11T03:24:09Z",
+        "EN_READY": "2026-12-11T04:47:43Z",
+        "JA_ZH_READY": "2026-12-11T04:47:43Z",
+        "STAMPED_AND_SYNCED": "2026-12-11T04:47:43Z",
+        "CI_PASSED": "2026-12-11T03:28:43Z"
       },
       "sources": {
         "fetched": 3,
@@ -877,12 +878,10 @@
         "Public-comment results for the draft are unconfirmed: the e-Gov detail page returned the system-error page on 2026-12-11, so comment count and any draft changes are not stated.",
         "Practical treatment of identifiers for mixtures and trade-secret alternative names beyond Article 34-2-4 item 3 exceptions awaits MHLW guidance."
       ],
-      "blockers": [
-        "business_impact.paragraphs[0]: longer than 1200 characters"
-      ],
-      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check osh-sds-notification-items-2026. First: business_impact.paragraphs[0]: longer than 1200 characters",
-      "updated_at": "2026-12-11T03:24:09Z",
-      "run_id": "48705362709"
+      "blockers": [],
+      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
+      "updated_at": "2026-12-11T04:47:43Z",
+      "run_id": "48715760261"
     },
     "septic-tank-manager-license-nationality-2026": {
       "dossier_id": "septic-tank-manager-license-nationality-2026",
@@ -1350,7 +1349,7 @@
     "2026-12-11": {
       "new": {
         "drafted": 1,
-        "ci_passed": 0,
+        "ci_passed": 1,
         "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
@@ -2211,6 +2210,20 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ]
+    ],
+    "48715751234:1": {
+      "dossiers": [
+        "local-government-childcare-system-forms-2026",
+        "long-chain-pfas-firefighting-foam-2026-draft"
+      ],
+      "dossier_versions": {
+        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
+        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10"
+      },
+      "checked_started_at": "2026-12-11T04:46:51.935412+00:00",
+      "source_sha": "ec571e52216e942244740363b3d62a20381360e3",
+      "publish_run_id": "48715324550",
+      "pages_run_id": "48715516868"
+    }
   }
 }
