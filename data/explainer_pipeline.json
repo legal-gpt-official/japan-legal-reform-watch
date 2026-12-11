@@ -539,8 +539,17 @@
         "duration_s": 69
       },
       "merged_at": "2026-12-11T05:14:17Z",
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "publish": {
+        "run_id": 48719146838,
+        "completed_at": "2026-12-11T05:18:23Z"
+      },
+      "live": {
+        "run_id": 48719663716,
+        "completed_at": "2026-12-11T05:18:41Z",
+        "version": "c7d0d0c3341e72f6d49ba50cc6e10b0ff63ae1f30b31bef300045a3f12daab57"
+      },
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-11T03:22:26Z",
         "RESEARCH_REQUIRED": "2026-12-11T03:22:26Z",
@@ -549,12 +558,14 @@
         "JA_ZH_READY": "2026-12-11T03:24:09Z",
         "STAMPED_AND_SYNCED": "2026-12-11T03:24:09Z",
         "CI_PASSED": "2026-12-11T03:28:43Z",
-        "MERGED": "2026-12-11T05:14:17Z"
+        "MERGED": "2026-12-11T05:14:17Z",
+        "PAGES_DEPLOYED": "2026-12-11T05:18:23Z",
+        "LIVE_VERIFIED": "2026-12-11T05:18:41Z"
       },
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-11T05:15:12Z",
-      "run_id": "48719149604"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-11T11:06:19Z",
+      "run_id": "48769702877"
     },
     "local-government-childcare-system-forms-2026": {
       "dossier_id": "local-government-childcare-system-forms-2026",
@@ -836,11 +847,6 @@
         "raw-f8257d01868de285"
       ],
       "source_fingerprint": "sha256:f685b45c77df7983e74d018113a789be",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:d5f97c5bf9defe8482dfdaf8ef0c704d",
-        "pack": "data/explainer_evidence/raw-f8257d01868de285.json"
-      },
       "pr": 215,
       "branch": "explainer/raw-f8257d01868de285",
       "head_sha": "66e608a887adb39a57dc88f8abeb400e9da86594",
@@ -863,14 +869,25 @@
         "duration_s": 69
       },
       "merged_at": "2026-12-11T05:14:17Z",
+      "publish": {
+        "run_id": 48719146838,
+        "completed_at": "2026-12-11T05:18:23Z"
+      },
+      "live": {
+        "run_id": 48719663716,
+        "completed_at": "2026-12-11T05:18:41Z",
+        "version": "f9a95f3635fdc5642357c7f3a79744f2fe4ef28036f9d7602ee2c5079ced7442"
+      },
       "introduced": {
         "pr": 215,
         "drafted_at": "2026-12-11T03:22:26Z",
         "ci_passed_at": "2026-12-11T03:28:43Z",
-        "merged_at": "2026-12-11T05:14:17Z"
+        "merged_at": "2026-12-11T05:14:17Z",
+        "pages_at": "2026-12-11T05:18:23Z",
+        "live_at": "2026-12-11T05:18:41Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-11T03:22:26Z",
         "RESEARCH_REQUIRED": "2026-12-11T03:22:26Z",
@@ -879,7 +896,9 @@
         "JA_ZH_READY": "2026-12-11T04:47:43Z",
         "STAMPED_AND_SYNCED": "2026-12-11T04:47:43Z",
         "CI_PASSED": "2026-12-11T03:28:43Z",
-        "MERGED": "2026-12-11T05:14:17Z"
+        "MERGED": "2026-12-11T05:14:17Z",
+        "PAGES_DEPLOYED": "2026-12-11T05:18:23Z",
+        "LIVE_VERIFIED": "2026-12-11T05:18:41Z"
       },
       "sources": {
         "fetched": 3,
@@ -893,9 +912,9 @@
         "Practical treatment of identifiers for mixtures and trade-secret alternative names beyond Article 34-2-4 item 3 exceptions awaits MHLW guidance."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-11T05:15:12Z",
-      "run_id": "48719149604"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-11T11:06:19Z",
+      "run_id": "48769702877"
     },
     "septic-tank-manager-license-nationality-2026": {
       "dossier_id": "septic-tank-manager-license-nationality-2026",
@@ -1365,8 +1384,8 @@
         "drafted": 1,
         "ci_passed": 1,
         "merged": 1,
-        "pages_deployed": 0,
-        "live_verified": 0
+        "pages_deployed": 1,
+        "live_verified": 1
       },
       "updates_merged": 1
     }
@@ -1412,7 +1431,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:3f51bc7f7e99fdcda9bc2d2059ed7c02",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-05cc97a90eac2544": {
       "status": "ready",
@@ -1442,13 +1461,13 @@
       "status": "ready",
       "source_fingerprint": "sha256:b10a860da8d3cb299e595643549a85ad",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-18386593053a458a": {
       "status": "ready",
       "source_fingerprint": "sha256:751721bb15fbc6d648b00dd063c899f9",
       "instruments": 2,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-270c6a4d45f8378f": {
       "status": "ready",
@@ -1460,7 +1479,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:2ab42d9f10eb18bc6f2fdc9b5ce0f540",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-2c967ad9dce42ad4": {
       "status": "ready",
@@ -1472,7 +1491,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:6dbf1f89df9d21629e6b6d25efc9d7c6",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-478aed8d187d97e4": {
       "status": "ready",
@@ -1484,7 +1503,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:9432d033ad4ba96ff0f504dc6a4788f5",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-4a1a034224662fee": {
       "status": "ready",
@@ -1496,31 +1515,43 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:f7707847d40ee0b8c0c8d7325d6cd87e",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-55db966ad401aa9d": {
       "status": "draft_only",
       "source_fingerprint": "sha256:f470eb2865ea3ce13673d75fdae63579",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-6097f52c39a317ea": {
       "status": "ready",
-      "source_fingerprint": "sha256:876584561d04d8d39bc7fca7096be1f8",
-      "instruments": 1,
+      "source_fingerprint": "sha256:a2aa2169ac827a9f6f464538da54e2f1",
+      "instruments": 2,
       "draft_documents": false
     },
     "raw-682fbcf915ef0c60": {
       "status": "draft_only",
       "source_fingerprint": "sha256:4b97bc91fe5c43b37416077cb118ab6d",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
+    },
+    "raw-6d3eceb009ec556f": {
+      "status": "ready",
+      "source_fingerprint": "sha256:a1ec218cb541bec9d129695414e871db",
+      "instruments": 1,
+      "draft_documents": false
+    },
+    "raw-721bb92291e9ea21": {
+      "status": "ready",
+      "source_fingerprint": "sha256:e1084dd67637e27a028a2d86ab41e4e0",
+      "instruments": 1,
+      "draft_documents": false
     },
     "raw-829e6e5e3e709150": {
       "status": "draft_only",
       "source_fingerprint": "sha256:cebe6091f3536e68fb1d3a18d2d2c5c4",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-93670851098ebe73": {
       "status": "ready",
@@ -1544,7 +1575,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:8c4c994ad00195d827052257f164c191",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-9f83cf57517175c1": {
       "status": "ready",
@@ -1556,19 +1587,19 @@
       "status": "ready",
       "source_fingerprint": "sha256:dfbb377f039bc0fc7879866b99d2375f",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-aff984222acf65c3": {
       "status": "ready",
       "source_fingerprint": "sha256:0b09998bd63c4d0c4f8cb88e0a8ea909",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-b116141db6cb37a4": {
       "status": "ready",
       "source_fingerprint": "sha256:15adc261cc591f137c3830d862659707",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-b2af6417a4c9ab61": {
       "status": "draft_only",
@@ -1580,31 +1611,25 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:21d02bf1c6973889df33794872ddeeb0",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-c30223bca43e30a3": {
       "status": "draft_only",
       "source_fingerprint": "sha256:697bff06d44e9e37f27185952fccc546",
       "instruments": 0,
-      "draft_documents": true
-    },
-    "raw-c774005f8ac03a1d": {
-      "status": "partial",
-      "source_fingerprint": "sha256:cc5880e3e5462ffa4103875e0c6b66d1",
-      "instruments": 2,
       "draft_documents": false
     },
     "raw-c8d78951b3642645": {
       "status": "draft_only",
       "source_fingerprint": "sha256:31b8ffc296c1508c81c6412676a68ba1",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-caf083e983e7ac19": {
       "status": "draft_only",
       "source_fingerprint": "sha256:3eed54ddb70bffa8c1f3fd982c1b6298",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-ccd7115cf37d212a": {
       "status": "ready",
@@ -1616,49 +1641,43 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:8e5ed59eaca80d6b22259cd9bd85c770",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-d27cba12376a209e": {
       "status": "draft_only",
       "source_fingerprint": "sha256:5e999982e7eb6a21a5508fc40f925f03",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-e4c43bb30b365821": {
       "status": "draft_only",
       "source_fingerprint": "sha256:5f50ddc5fdd35521763bcefc097babfa",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-e9c26a34823f35f9": {
       "status": "draft_only",
       "source_fingerprint": "sha256:ca43bf743120b2f79284e0efc4be3298",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-ef8e373fd6a24953": {
       "status": "ready",
       "source_fingerprint": "sha256:cb48923c41316aebed84982cb7796930",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-f150fec31e34aa29": {
       "status": "draft_only",
       "source_fingerprint": "sha256:3e7100dee0ba4ca265f7cd8359fac872",
       "instruments": 0,
-      "draft_documents": true
-    },
-    "raw-f8257d01868de285": {
-      "status": "ready",
-      "source_fingerprint": "sha256:f685b45c77df7983e74d018113a789be",
-      "instruments": 1,
       "draft_documents": false
     },
     "raw-ff15fcfddb634b01": {
       "status": "draft_only",
       "source_fingerprint": "sha256:6aed3e0d487ced5c230d3bba4677bcd3",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     }
   },
   "live_report_index": {
@@ -2252,6 +2271,24 @@
     },
     "45926630626:1": [
       "trade-insurance-special-underwriting-2026"
-    ]
+    ],
+    "48719663716:1": {
+      "dossiers": [
+        "jogmec-2026-october-bill",
+        "local-government-childcare-system-forms-2026",
+        "long-chain-pfas-firefighting-foam-2026-draft",
+        "osh-sds-notification-items-2026"
+      ],
+      "dossier_versions": {
+        "jogmec-2026-october-bill": "c7d0d0c3341e72f6d49ba50cc6e10b0ff63ae1f30b31bef300045a3f12daab57",
+        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
+        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10",
+        "osh-sds-notification-items-2026": "f9a95f3635fdc5642357c7f3a79744f2fe4ef28036f9d7602ee2c5079ced7442"
+      },
+      "checked_started_at": "2026-12-11T05:18:37.150399+00:00",
+      "source_sha": "da9a1618d2f16f303ff1cc106665574c55bf43a4",
+      "publish_run_id": "48719146838",
+      "pages_run_id": "48719416730"
+    }
   }
 }
