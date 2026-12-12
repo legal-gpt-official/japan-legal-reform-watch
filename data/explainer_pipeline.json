@@ -1421,12 +1421,6 @@
       "instruments": 1,
       "draft_documents": false
     },
-    "raw-01e68fae9a6a2a17": {
-      "status": "ready",
-      "source_fingerprint": "sha256:16b7f925579445bbc939dc989d4f7b14",
-      "instruments": 6,
-      "draft_documents": false
-    },
     "raw-0224df2e21f98918": {
       "status": "ready",
       "source_fingerprint": "sha256:026859aaed4ef3af2e8adb81d4e5d319",
@@ -1437,12 +1431,6 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:3f51bc7f7e99fdcda9bc2d2059ed7c02",
       "instruments": 0,
-      "draft_documents": true
-    },
-    "raw-05cc97a90eac2544": {
-      "status": "ready",
-      "source_fingerprint": "sha256:3e5e839e7623b5472ec11b42a4bec983",
-      "instruments": 1,
       "draft_documents": false
     },
     "raw-0688c3250939ab49": {
@@ -1457,28 +1445,28 @@
       "instruments": 43,
       "draft_documents": false
     },
-    "raw-087e2870c3c93bf0": {
+    "raw-135fae3c75aebfac": {
       "status": "ready",
-      "source_fingerprint": "sha256:d858817facbaf6340790fa2baaaf45f6",
-      "instruments": 1,
-      "draft_documents": false
-    },
-    "raw-13e8ec9c622f3a8a": {
-      "status": "ready",
-      "source_fingerprint": "sha256:e475be5f0dea97682e5e315feee36a21",
-      "instruments": 4,
+      "source_fingerprint": "sha256:9a539108a3762c5db55aa417be1cfee1",
+      "instruments": 8,
       "draft_documents": false
     },
     "raw-15b5c5a72bfae0a1": {
       "status": "ready",
       "source_fingerprint": "sha256:b10a860da8d3cb299e595643549a85ad",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-18386593053a458a": {
       "status": "ready",
       "source_fingerprint": "sha256:751721bb15fbc6d648b00dd063c899f9",
       "instruments": 2,
+      "draft_documents": false
+    },
+    "raw-1f6bbbc3b3da60eb": {
+      "status": "ready",
+      "source_fingerprint": "sha256:2ec43e2d212bc146964ef3c81baa57f7",
+      "instruments": 4,
       "draft_documents": false
     },
     "raw-270c6a4d45f8378f": {
@@ -1491,7 +1479,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:2ab42d9f10eb18bc6f2fdc9b5ce0f540",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-2c967ad9dce42ad4": {
       "status": "ready",
@@ -1515,19 +1503,13 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:9432d033ad4ba96ff0f504dc6a4788f5",
       "instruments": 0,
-      "draft_documents": true
-    },
-    "raw-4a1a034224662fee": {
-      "status": "ready",
-      "source_fingerprint": "sha256:b594018a9ff5f23eb4f8837a969cb8cf",
-      "instruments": 4,
       "draft_documents": false
     },
     "raw-4ce23364bd81184a": {
       "status": "draft_only",
       "source_fingerprint": "sha256:f7707847d40ee0b8c0c8d7325d6cd87e",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-509bcb42519b3f58": {
       "status": "ready",
@@ -1541,12 +1523,6 @@
       "instruments": 0,
       "draft_documents": false
     },
-    "raw-6097f52c39a317ea": {
-      "status": "ready",
-      "source_fingerprint": "sha256:a2aa2169ac827a9f6f464538da54e2f1",
-      "instruments": 2,
-      "draft_documents": false
-    },
     "raw-62625277c5496f75": {
       "status": "ready",
       "source_fingerprint": "sha256:1ad362af82a016243d20e8cbca3fd218",
@@ -1557,7 +1533,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:4b97bc91fe5c43b37416077cb118ab6d",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-6d3eceb009ec556f": {
       "status": "ready",
@@ -1583,12 +1559,6 @@
       "instruments": 1,
       "draft_documents": false
     },
-    "raw-943ab0688b1fff9e": {
-      "status": "ready",
-      "source_fingerprint": "sha256:5e2f9eb030a262720b43278915f76545",
-      "instruments": 2,
-      "draft_documents": false
-    },
     "raw-972590644c56ca31": {
       "status": "ready",
       "source_fingerprint": "sha256:a178bacb10932c492f7273516688e810",
@@ -1611,7 +1581,13 @@
       "status": "ready",
       "source_fingerprint": "sha256:dfbb377f039bc0fc7879866b99d2375f",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
+    },
+    "raw-adfa4f126ee9710e": {
+      "status": "partial",
+      "source_fingerprint": "sha256:15f9ba15b39d15fa358cd9bd5d3564c3",
+      "instruments": 1,
+      "draft_documents": false
     },
     "raw-aff984222acf65c3": {
       "status": "ready",
@@ -1623,7 +1599,7 @@
       "status": "ready",
       "source_fingerprint": "sha256:15adc261cc591f137c3830d862659707",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-b2af6417a4c9ab61": {
       "status": "draft_only",
@@ -1635,7 +1611,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:21d02bf1c6973889df33794872ddeeb0",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-c30223bca43e30a3": {
       "status": "draft_only",
@@ -1647,13 +1623,13 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:31b8ffc296c1508c81c6412676a68ba1",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-caf083e983e7ac19": {
       "status": "draft_only",
       "source_fingerprint": "sha256:3eed54ddb70bffa8c1f3fd982c1b6298",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-ccd7115cf37d212a": {
       "status": "ready",
@@ -1671,7 +1647,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:5e999982e7eb6a21a5508fc40f925f03",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-d582e50f0c8c4a49": {
       "status": "ready",
@@ -1689,7 +1665,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:ca43bf743120b2f79284e0efc4be3298",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-ef8e373fd6a24953": {
       "status": "ready",
@@ -1713,10 +1689,28 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:6aed3e0d487ced5c230d3bba4677bcd3",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     }
   },
   "live_report_index": {
+    "48931573594:1": {
+      "dossiers": [
+        "jogmec-2026-october-bill",
+        "local-government-childcare-system-forms-2026",
+        "long-chain-pfas-firefighting-foam-2026-draft",
+        "osh-sds-notification-items-2026"
+      ],
+      "dossier_versions": {
+        "jogmec-2026-october-bill": "c7d0d0c3341e72f6d49ba50cc6e10b0ff63ae1f30b31bef300045a3f12daab57",
+        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
+        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10",
+        "osh-sds-notification-items-2026": "f9a95f3635fdc5642357c7f3a79744f2fe4ef28036f9d7602ee2c5079ced7442"
+      },
+      "checked_started_at": "2026-12-12T04:35:58.243340+00:00",
+      "source_sha": "0c05b8d6a11d00561106acaa766b2159c518337d",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
     "48931308488:1": {
       "dossiers": [
         "jogmec-2026-october-bill",
@@ -2230,24 +2224,6 @@
       "source_sha": "2402648761a7bee4c665450ee0705633b8cc8a24",
       "publish_run_id": "46179450193",
       "pages_run_id": "46179578747"
-    },
-    "48931573594:1": {
-      "dossiers": [
-        "jogmec-2026-october-bill",
-        "local-government-childcare-system-forms-2026",
-        "long-chain-pfas-firefighting-foam-2026-draft",
-        "osh-sds-notification-items-2026"
-      ],
-      "dossier_versions": {
-        "jogmec-2026-october-bill": "c7d0d0c3341e72f6d49ba50cc6e10b0ff63ae1f30b31bef300045a3f12daab57",
-        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
-        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10",
-        "osh-sds-notification-items-2026": "f9a95f3635fdc5642357c7f3a79744f2fe4ef28036f9d7602ee2c5079ced7442"
-      },
-      "checked_started_at": "2026-12-12T04:35:58.243340+00:00",
-      "source_sha": "0c05b8d6a11d00561106acaa766b2159c518337d",
-      "publish_run_id": null,
-      "pages_run_id": null
     }
   }
 }
