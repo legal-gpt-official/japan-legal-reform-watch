@@ -1,0 +1,765 @@
+{
+  "schema_version": 1,
+  "seed_item_id": "raw-1f6bbbc3b3da60eb",
+  "queue_id": "instrument:令和八年政令第百九十一号",
+  "title_ja": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律の施行に伴う関係政令の整備に関する政令",
+  "related_item_ids": [
+    "raw-1f6bbbc3b3da60eb",
+    "raw-7ae8351de29d31bc",
+    "raw-b42dd7c4787c8bf3",
+    "raw-ebb7c8942dd52ece"
+  ],
+  "source_fingerprint": "sha256:2ec43e2d212bc146964ef3c81baa57f7",
+  "status": "ready",
+  "instruments": [
+    {
+      "status": "ok",
+      "law_id": "426CO0000000013",
+      "law_title": "産業競争力強化法施行令",
+      "law_num": "平成二十六年政令第十三号",
+      "revision_id": "426CO0000000013_20261211_508CO0000000191",
+      "previous_revision_id": "426CO0000000013_20261120_508CO0000000353",
+      "amendment_law_id": "508CO0000000191",
+      "amendment_law_num": "令和八年政令第百九十一号",
+      "amendment_law_title": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律の施行に伴う関係政令の整備に関する政令",
+      "promulgation_date": "2026-06-03",
+      "effective_stages": [
+        {
+          "revision_id": "426CO0000000013_20261211_508CO0000000191",
+          "effective_date": "2026-12-11",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "CurrentEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/426CO0000000013",
+        "sha256": "691f332006bee17990f5627adc1fb2473eb62ddeb83f34524ae728a7485619db",
+        "fetched_at": "2026-12-12T11:22:45Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/426CO0000000013_20261211_508CO0000000191?response_format=json&law_full_text_format=json",
+        "sha256": "12f7a124b7fa538032409ccbadc3e518ce039dfab7e85b34ab2da34a96d99dc7",
+        "fetched_at": "2026-12-12T11:22:45Z"
+      },
+      "supplementary_provisions": "附 則この政令は、円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）の施行の日（令和八年十二月十一日）から施行する。",
+      "effective_sentences": [
+        "附 則この政令は、円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）の施行の日（令和八年十二月十一日）から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/426CO0000000013_20261120_508CO0000000353?response_format=json&law_full_text_format=json",
+        "sha256": "3537cb7681e18e148c314f5234ff219add32bb9db400ef05cf342f4f7b412d71",
+        "fetched_at": "2026-12-12T11:22:45Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "本則/第1条",
+            "label": "第1条",
+            "old": "（事業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）とする。",
+            "new": "（事業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、次のとおりとする。一 金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）\n二 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "insert",
+                "before": "（事業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、",
+                "old": "",
+                "new": "次のとおりとする。一 ",
+                "after": "金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）\n二 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）",
+                "sentence": "（事業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、次のとおりとする。一 金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）"
+              },
+              {
+                "op": "replace",
+                "before": "（事業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）",
+                "old": "と",
+                "new": "\n二 円滑な事業再生を図るための事業者の金融機関等に対",
+                "after": "する債務の調整の手続等に関する法律（令和七年法律第六十七号）",
+                "sentence": "一 金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）\n二 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）"
+              },
+              {
+                "op": "replace",
+                "before": "業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）とする",
+                "old": "。",
+                "new": "債務の調整の手続等に関する法律（令和七年法律第六十七号）",
+                "after": "",
+                "sentence": "二 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）"
+              }
+            ],
+            "full_length": {
+              "old": 123,
+              "new": 187
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [
+        {
+          "label": "第1条",
+          "kind": "further",
+          "sentence": "（事業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、次のとおりとする。"
+        }
+      ],
+      "modality_sentences": [],
+      "raw_id": "raw-1f6bbbc3b3da60eb"
+    },
+    {
+      "status": "ok",
+      "law_id": "426CO0000000013",
+      "law_title": "産業競争力強化法施行令",
+      "law_num": "平成二十六年政令第十三号",
+      "revision_id": "426CO0000000013_20261211_508CO0000000191",
+      "previous_revision_id": "426CO0000000013_20261120_508CO0000000353",
+      "amendment_law_id": "508CO0000000191",
+      "amendment_law_num": "令和八年政令第百九十一号",
+      "amendment_law_title": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律の施行に伴う関係政令の整備に関する政令",
+      "promulgation_date": "2026-06-03",
+      "effective_stages": [
+        {
+          "revision_id": "426CO0000000013_20261211_508CO0000000191",
+          "effective_date": "2026-12-11",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "CurrentEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/426CO0000000013",
+        "sha256": "691f332006bee17990f5627adc1fb2473eb62ddeb83f34524ae728a7485619db",
+        "fetched_at": "2026-12-12T11:22:45Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/426CO0000000013_20261211_508CO0000000191?response_format=json&law_full_text_format=json",
+        "sha256": "12f7a124b7fa538032409ccbadc3e518ce039dfab7e85b34ab2da34a96d99dc7",
+        "fetched_at": "2026-12-12T11:22:45Z"
+      },
+      "supplementary_provisions": "附 則この政令は、円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）の施行の日（令和八年十二月十一日）から施行する。",
+      "effective_sentences": [
+        "附 則この政令は、円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）の施行の日（令和八年十二月十一日）から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/426CO0000000013_20261120_508CO0000000353?response_format=json&law_full_text_format=json",
+        "sha256": "3537cb7681e18e148c314f5234ff219add32bb9db400ef05cf342f4f7b412d71",
+        "fetched_at": "2026-12-12T11:22:45Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "本則/第1条",
+            "label": "第1条",
+            "old": "（事業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）とする。",
+            "new": "（事業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、次のとおりとする。一 金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）\n二 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "insert",
+                "before": "（事業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、",
+                "old": "",
+                "new": "次のとおりとする。一 ",
+                "after": "金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）\n二 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）",
+                "sentence": "（事業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、次のとおりとする。一 金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）"
+              },
+              {
+                "op": "replace",
+                "before": "（事業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）",
+                "old": "と",
+                "new": "\n二 円滑な事業再生を図るための事業者の金融機関等に対",
+                "after": "する債務の調整の手続等に関する法律（令和七年法律第六十七号）",
+                "sentence": "一 金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）\n二 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）"
+              },
+              {
+                "op": "replace",
+                "before": "業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）とする",
+                "old": "。",
+                "new": "債務の調整の手続等に関する法律（令和七年法律第六十七号）",
+                "after": "",
+                "sentence": "二 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）"
+              }
+            ],
+            "full_length": {
+              "old": 123,
+              "new": 187
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [
+        {
+          "label": "第1条",
+          "kind": "further",
+          "sentence": "（事業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、次のとおりとする。"
+        }
+      ],
+      "modality_sentences": [],
+      "raw_id": "raw-7ae8351de29d31bc"
+    },
+    {
+      "status": "ok",
+      "law_id": "417CO0000000146",
+      "law_title": "公益通報者保護法別表第八号の法律を定める政令",
+      "law_num": "平成十七年政令第百四十六号",
+      "revision_id": "417CO0000000146_20261211_508CO0000000191",
+      "previous_revision_id": "417CO0000000146_20261001_508CO0000000184",
+      "amendment_law_id": "508CO0000000191",
+      "amendment_law_num": "令和八年政令第百九十一号",
+      "amendment_law_title": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律の施行に伴う関係政令の整備に関する政令",
+      "promulgation_date": "2026-06-03",
+      "effective_stages": [
+        {
+          "revision_id": "417CO0000000146_20261211_508CO0000000191",
+          "effective_date": "2026-12-11",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "CurrentEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/417CO0000000146",
+        "sha256": "4b9f95c64e85f8a5026d138d4a65435821de985410d0d0fb2c7f164cb14f0be7",
+        "fetched_at": "2026-12-12T11:22:46Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/417CO0000000146_20261211_508CO0000000191?response_format=json&law_full_text_format=json",
+        "sha256": "7b526feb9f9394bff1c6a3a2a0b2ff40389bee447978531605dccb76daa22a65",
+        "fetched_at": "2026-12-12T11:22:46Z"
+      },
+      "supplementary_provisions": "附 則この政令は、円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）の施行の日（令和八年十二月十一日）から施行する。",
+      "effective_sentences": [
+        "附 則この政令は、円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）の施行の日（令和八年十二月十一日）から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/417CO0000000146_20261001_508CO0000000184?response_format=json&law_full_text_format=json",
+        "sha256": "f59ca1d79712d5de273b9107abde0eed21e06807b01a34e548accaeae6369e99",
+        "fetched_at": "2026-12-12T11:22:46Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "本則/項1",
+            "label": "項1",
+            "old": "公益通報者保護法別表第八号の政令で定める法律は、次のとおりとする。一 爆発物取締罰則（明治十七年太政官布告第三十二号）\n二 削除\n三 二十歳未満ノ者ノ喫煙ノ禁止ニ関スル法律（明治三十三年法律第三十三号）\n四 鉄道営業法（明治三十三年法律第六十五号）\n五 担保付社債信託法（明治三十八年法律第五十二号）\n六 軌道法（大正十年法律第七十六号）\n七 二十歳未満ノ者ノ飲酒ノ禁止ニ関スル法律（大正十一年法律第二十号）\n八 健康保険法（大正十一年法律第七十号）\n九 暴力行為等処罰に関する法律（大正十五年法律第六十号）\n十 無尽業法（昭和六年法律第四十二号）\n十一 船舶安全法（昭和八年法律第十一号）\n十二 森林保険法（昭和十二年法律第二十五号）\n十三 船員保険法（昭和十四年法律第七十三号）\n十四 金融機関の信託業務の兼営等に関する法律（昭和十八年法律第四十三号）\n十五 労働関係調整法（昭和二十一年法律第二十五号）\n十六 物価統制令（昭和二十一年勅令第百十八号）\n十七 学校教育法（昭和二十二年法律第二十六号）\n十八 労働基準法（昭和二十二年法律第四十九号）\n十九 労働者災害補償保険法（昭和二十二年法律第五十号）\n二十 私的独占の禁止及び公正取引の確保に関する法律（昭和二十二年法律第五十四号）\n二十一 船員法（昭和二十二年法律第百号）\n二十二 災害救助法（昭和二十二年法律第百十八号）\n二十三 農業協同組合法（昭和二十二年法律第百三十二号）\n二十四 職業安定法（昭和二十二年法律第百四十一号）\n二十五 児童福祉法（昭和二十二年法律第百六十四号）\n二十六 郵便法（昭和二十二年法律第百六十五号）\n二十七 農業保険法（昭和二十二年法律第百八十五号）\n二十八 あん摩マツサージ指圧師、はり師、きゆう師等に関する法律（昭和二十二年法律第二百十七号）\n二十九 理容師法（昭和二十二年法律第二百三十四号）\n三十 栄養士法（昭和二十二年法律第二百四十五号）\n三十一 墓地、埋葬等に関する法律（昭和二十三年法律第四十八号）\n三十二 農薬取締法（昭和二十三年法律第八十二号）\n三十三 公認会計士法（昭和二十三年法律第百三号）\n三十四 風俗営業等の規制及び業務の適正化等に関する法律（昭和二十三年法律第百二十二号）\n三十五 大麻草の栽培の規制に関する法律（昭和二十三年法律第百二十四号）\n三十六 温泉法（昭和二十三年法律第百二十五号）\n三十七 船員職業安定法（昭和二十三年法律第百三十号）\n三十八 興行場法（昭和二十三年法律第百三十七号）\n三十九 旅館業法（昭和二十三年法律第百三十八号）\n四十 公衆浴場法（昭和二十三年法律第百三十九号）\n四十一 化製場等に関する法律（昭和二十三年法律第百四十号）\n四十二 母体保護法（昭和二十三年法律第百五十六号）\n四十三 港則法（昭和二十三年法律第百七十四号）\n四十四 消防法（昭和二十三年法律第百八十六号）\n四十五 消費生活協同組合法（昭和二十三年法律第二百号）\n四十六 医師法（昭和二十三年法律第二百一号）\n四十七 歯科医師法（昭和二十三年法律第二百二号）\n四十八 保健師助産師看護師法（昭和二十三年法律第二百三号）\n四十九 歯科衛生士法（昭和二十三年法律第二百四号）\n五十 医療法（昭和二十三年法律第二百五号）\n五十一 水産業協同組合法（昭和二十三年法律第二百四十二号）\n五十二 鉱山保安法（昭和二十四年法律第七十号）\n五十二の二 郵便切手類販売所等に関する法律（昭和二十四年法律第九十一号）\n五十三 航路標識法（昭和二十四年法律第九十九号）\n五十四 建設業法（昭和二十四年法律",
+            "new": "公益通報者保護法別表第八号の政令で定める法律は、次のとおりとする。一 爆発物取締罰則（明治十七年太政官布告第三十二号）\n二 削除\n三 二十歳未満ノ者ノ喫煙ノ禁止ニ関スル法律（明治三十三年法律第三十三号）\n四 鉄道営業法（明治三十三年法律第六十五号）\n五 担保付社債信託法（明治三十八年法律第五十二号）\n六 軌道法（大正十年法律第七十六号）\n七 二十歳未満ノ者ノ飲酒ノ禁止ニ関スル法律（大正十一年法律第二十号）\n八 健康保険法（大正十一年法律第七十号）\n九 暴力行為等処罰に関する法律（大正十五年法律第六十号）\n十 無尽業法（昭和六年法律第四十二号）\n十一 船舶安全法（昭和八年法律第十一号）\n十二 森林保険法（昭和十二年法律第二十五号）\n十三 船員保険法（昭和十四年法律第七十三号）\n十四 金融機関の信託業務の兼営等に関する法律（昭和十八年法律第四十三号）\n十五 労働関係調整法（昭和二十一年法律第二十五号）\n十六 物価統制令（昭和二十一年勅令第百十八号）\n十七 学校教育法（昭和二十二年法律第二十六号）\n十八 労働基準法（昭和二十二年法律第四十九号）\n十九 労働者災害補償保険法（昭和二十二年法律第五十号）\n二十 私的独占の禁止及び公正取引の確保に関する法律（昭和二十二年法律第五十四号）\n二十一 船員法（昭和二十二年法律第百号）\n二十二 災害救助法（昭和二十二年法律第百十八号）\n二十三 農業協同組合法（昭和二十二年法律第百三十二号）\n二十四 職業安定法（昭和二十二年法律第百四十一号）\n二十五 児童福祉法（昭和二十二年法律第百六十四号）\n二十六 郵便法（昭和二十二年法律第百六十五号）\n二十七 農業保険法（昭和二十二年法律第百八十五号）\n二十八 あん摩マツサージ指圧師、はり師、きゆう師等に関する法律（昭和二十二年法律第二百十七号）\n二十九 理容師法（昭和二十二年法律第二百三十四号）\n三十 栄養士法（昭和二十二年法律第二百四十五号）\n三十一 墓地、埋葬等に関する法律（昭和二十三年法律第四十八号）\n三十二 農薬取締法（昭和二十三年法律第八十二号）\n三十三 公認会計士法（昭和二十三年法律第百三号）\n三十四 風俗営業等の規制及び業務の適正化等に関する法律（昭和二十三年法律第百二十二号）\n三十五 大麻草の栽培の規制に関する法律（昭和二十三年法律第百二十四号）\n三十六 温泉法（昭和二十三年法律第百二十五号）\n三十七 船員職業安定法（昭和二十三年法律第百三十号）\n三十八 興行場法（昭和二十三年法律第百三十七号）\n三十九 旅館業法（昭和二十三年法律第百三十八号）\n四十 公衆浴場法（昭和二十三年法律第百三十九号）\n四十一 化製場等に関する法律（昭和二十三年法律第百四十号）\n四十二 母体保護法（昭和二十三年法律第百五十六号）\n四十三 港則法（昭和二十三年法律第百七十四号）\n四十四 消防法（昭和二十三年法律第百八十六号）\n四十五 消費生活協同組合法（昭和二十三年法律第二百号）\n四十六 医師法（昭和二十三年法律第二百一号）\n四十七 歯科医師法（昭和二十三年法律第二百二号）\n四十八 保健師助産師看護師法（昭和二十三年法律第二百三号）\n四十九 歯科衛生士法（昭和二十三年法律第二百四号）\n五十 医療法（昭和二十三年法律第二百五号）\n五十一 水産業協同組合法（昭和二十三年法律第二百四十二号）\n五十二 鉱山保安法（昭和二十四年法律第七十号）\n五十二の二 郵便切手類販売所等に関する法律（昭和二十四年法律第九十一号）\n五十三 航路標識法（昭和二十四年法律第九十九号）\n五十四 建設業法（昭和二十四年法律",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "insert",
+                "before": "五十二号）\n四百七十五 スマートフォンにおいて利用される特定ソフトウェアに係る競争の促進に関する法律（令和六年法律第五十八号）\n四百七十六 重要電子計算機に対する不正な行為による被害の防止に関する法律（令和七年法律第四十二号）\n四百七十七 ",
+                "old": "",
+                "new": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）\n四百七十八 ",
+                "after": "盗難特定金属製物品の処分の防止等に関する法律（令和七年法律第七十五号）",
+                "sentence": "四百七十七 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）\n四百七十八 盗難特定金属製物品の処分の防止等に関する法律（令和七年法律第七十五号）"
+              }
+            ],
+            "full_length": {
+              "old": 17985,
+              "new": 18046
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [
+        {
+          "label": "項1",
+          "kind": "further",
+          "sentence": "公益通報者保護法別表第八号の政令で定める法律は、次のとおりとする。"
+        }
+      ],
+      "modality_sentences": [],
+      "raw_id": "raw-b42dd7c4787c8bf3"
+    },
+    {
+      "status": "ok",
+      "law_id": "430CO0000000051",
+      "law_title": "刑事訴訟法第三百五十条の二第二項第三号の罪を定める政令",
+      "law_num": "平成三十年政令第五十一号",
+      "revision_id": "430CO0000000051_20261211_508CO0000000191",
+      "previous_revision_id": "430CO0000000051_20240201_506CO0000000022",
+      "amendment_law_id": "508CO0000000191",
+      "amendment_law_num": "令和八年政令第百九十一号",
+      "amendment_law_title": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律の施行に伴う関係政令の整備に関する政令",
+      "promulgation_date": "2026-06-03",
+      "effective_stages": [
+        {
+          "revision_id": "430CO0000000051_20261211_508CO0000000191",
+          "effective_date": "2026-12-11",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "CurrentEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/430CO0000000051",
+        "sha256": "7203ec74076f6fb052e9934088ba605eaebd1c68fbf3599015ab21dbb8062405",
+        "fetched_at": "2026-12-12T11:22:47Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/430CO0000000051_20261211_508CO0000000191?response_format=json&law_full_text_format=json",
+        "sha256": "540d885f9751d162fef3cb241659705b2257eac4d7829d1390782b41fb07b445",
+        "fetched_at": "2026-12-12T11:22:48Z"
+      },
+      "supplementary_provisions": "附 則この政令は、円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）の施行の日（令和八年十二月十一日）から施行する。",
+      "effective_sentences": [
+        "附 則この政令は、円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）の施行の日（令和八年十二月十一日）から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/430CO0000000051_20240201_506CO0000000022?response_format=json&law_full_text_format=json",
+        "sha256": "9a97d72149adc81ea8d71f07cad7ccdf13d34bad54c38fc5fe38bc80c06d409b",
+        "fetched_at": "2026-12-12T11:22:48Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "本則/項1",
+            "label": "項1",
+            "old": "刑事訴訟法第三百五十条の二第二項第三号の財政経済関係犯罪として政令で定める罪は、第一号から第五十一号までに掲げる法律の罪又は第五十二号に掲げる罪とする。一 租税に関する法律\n二 金融機関の信託業務の兼営等に関する法律（昭和十八年法律第四十三号）\n三 私的独占の禁止及び公正取引の確保に関する法律（昭和二十二年法律第五十四号）\n四 農業協同組合法（昭和二十二年法律第百三十二号）\n五 金融商品取引法（昭和二十三年法律第二十五号）\n六 消費生活協同組合法（昭和二十三年法律第二百号）\n七 水産業協同組合法（昭和二十三年法律第二百四十二号）\n八 中小企業等協同組合法（昭和二十四年法律第百八十一号）\n九 協同組合による金融事業に関する法律（昭和二十四年法律第百八十三号）\n十 外国為替及び外国貿易法（昭和二十四年法律第二百二十八号）\n十一 商品先物取引法（昭和二十五年法律第二百三十九号）\n十二 投資信託及び投資法人に関する法律（昭和二十六年法律第百九十八号）\n十三 信用金庫法（昭和二十六年法律第二百三十八号）\n十四 長期信用銀行法（昭和二十七年法律第百八十七号）\n十五 労働金庫法（昭和二十八年法律第二百二十七号）\n十六 出資の受入れ、預り金及び金利等の取締りに関する法律（昭和二十九年法律第百九十五号）\n十七 補助金等に係る予算の執行の適正化に関する法律（昭和三十年法律第百七十九号）\n十八 預金等に係る不当契約の取締に関する法律（昭和三十二年法律第百三十六号）\n十九 特許法（昭和三十四年法律第百二十一号）\n二十 実用新案法（昭和三十四年法律第百二十三号）\n二十一 意匠法（昭和三十四年法律第百二十五号）\n二十二 商標法（昭和三十四年法律第百二十七号）\n二十三 金融機関の合併及び転換に関する法律（昭和四十三年法律第八十六号）\n二十四 著作権法（昭和四十五年法律第四十八号）\n二十五 特定商取引に関する法律（昭和五十一年法律第五十七号）\n二十六 銀行法（昭和五十六年法律第五十九号）\n二十七 貸金業法（昭和五十八年法律第三十二号）\n二十八 半導体集積回路の回路配置に関する法律（昭和六十年法律第四十三号）\n二十九 預託等取引に関する法律（昭和六十一年法律第六十二号）\n三十 不正競争防止法（平成五年法律第四十七号）\n三十一 不動産特定共同事業法（平成六年法律第七十七号）\n三十二 保険業法（平成七年法律第百五号）\n三十三 金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）\n三十四 種苗法（平成十年法律第八十三号）\n三十五 資産の流動化に関する法律（平成十年法律第百五号）\n三十六 債権管理回収業に関する特別措置法（平成十年法律第百二十六号）\n三十七 民事再生法（平成十一年法律第二百二十五号）\n三十八 金融サービスの提供及び利用環境の整備等に関する法律（平成十二年法律第百一号）\n三十九 外国倒産処理手続の承認援助に関する法律（平成十二年法律第百二十九号）\n四十 公職にある者等のあっせん行為による利得等の処罰に関する法律（平成十二年法律第百三十号）\n四十一 農林中央金庫法（平成十三年法律第九十三号）\n四十二 入札談合等関与行為の排除及び防止並びに職員による入札等の公正を害すべき行為の処罰に関する法律（平成十四年法律第百一号）\n四十三 会社更生法（平成十四年法律第百五十四号）\n四十四 破産法（平成十六年法律第七十五号）\n四十五 信託業法（平成十六年法律第百五十四号）\n四十六 会社法（平成十七年法律第八十六号）\n四十七 犯罪による収益の移転防止に関する法律（平成十九年法律第",
+            "new": "刑事訴訟法第三百五十条の二第二項第三号の財政経済関係犯罪として政令で定める罪は、第一号から第五十二号までに掲げる法律の罪又は第五十三号に掲げる罪とする。一 租税に関する法律\n二 金融機関の信託業務の兼営等に関する法律（昭和十八年法律第四十三号）\n三 私的独占の禁止及び公正取引の確保に関する法律（昭和二十二年法律第五十四号）\n四 農業協同組合法（昭和二十二年法律第百三十二号）\n五 金融商品取引法（昭和二十三年法律第二十五号）\n六 消費生活協同組合法（昭和二十三年法律第二百号）\n七 水産業協同組合法（昭和二十三年法律第二百四十二号）\n八 中小企業等協同組合法（昭和二十四年法律第百八十一号）\n九 協同組合による金融事業に関する法律（昭和二十四年法律第百八十三号）\n十 外国為替及び外国貿易法（昭和二十四年法律第二百二十八号）\n十一 商品先物取引法（昭和二十五年法律第二百三十九号）\n十二 投資信託及び投資法人に関する法律（昭和二十六年法律第百九十八号）\n十三 信用金庫法（昭和二十六年法律第二百三十八号）\n十四 長期信用銀行法（昭和二十七年法律第百八十七号）\n十五 労働金庫法（昭和二十八年法律第二百二十七号）\n十六 出資の受入れ、預り金及び金利等の取締りに関する法律（昭和二十九年法律第百九十五号）\n十七 補助金等に係る予算の執行の適正化に関する法律（昭和三十年法律第百七十九号）\n十八 預金等に係る不当契約の取締に関する法律（昭和三十二年法律第百三十六号）\n十九 特許法（昭和三十四年法律第百二十一号）\n二十 実用新案法（昭和三十四年法律第百二十三号）\n二十一 意匠法（昭和三十四年法律第百二十五号）\n二十二 商標法（昭和三十四年法律第百二十七号）\n二十三 金融機関の合併及び転換に関する法律（昭和四十三年法律第八十六号）\n二十四 著作権法（昭和四十五年法律第四十八号）\n二十五 特定商取引に関する法律（昭和五十一年法律第五十七号）\n二十六 銀行法（昭和五十六年法律第五十九号）\n二十七 貸金業法（昭和五十八年法律第三十二号）\n二十八 半導体集積回路の回路配置に関する法律（昭和六十年法律第四十三号）\n二十九 預託等取引に関する法律（昭和六十一年法律第六十二号）\n三十 不正競争防止法（平成五年法律第四十七号）\n三十一 不動産特定共同事業法（平成六年法律第七十七号）\n三十二 保険業法（平成七年法律第百五号）\n三十三 金融機関等の更生手続の特例等に関する法律（平成八年法律第九十五号）\n三十四 種苗法（平成十年法律第八十三号）\n三十五 資産の流動化に関する法律（平成十年法律第百五号）\n三十六 債権管理回収業に関する特別措置法（平成十年法律第百二十六号）\n三十七 民事再生法（平成十一年法律第二百二十五号）\n三十八 金融サービスの提供及び利用環境の整備等に関する法律（平成十二年法律第百一号）\n三十九 外国倒産処理手続の承認援助に関する法律（平成十二年法律第百二十九号）\n四十 公職にある者等のあっせん行為による利得等の処罰に関する法律（平成十二年法律第百三十号）\n四十一 農林中央金庫法（平成十三年法律第九十三号）\n四十二 入札談合等関与行為の排除及び防止並びに職員による入札等の公正を害すべき行為の処罰に関する法律（平成十四年法律第百一号）\n四十三 会社更生法（平成十四年法律第百五十四号）\n四十四 破産法（平成十六年法律第七十五号）\n四十五 信託業法（平成十六年法律第百五十四号）\n四十六 会社法（平成十七年法律第八十六号）\n四十七 犯罪による収益の移転防止に関する法律（平成十九年法律第",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "replace",
+                "before": "刑事訴訟法第三百五十条の二第二項第三号の財政経済関係犯罪として政令で定める罪は、第一号から第五十",
+                "old": "一",
+                "new": "二",
+                "after": "号までに掲げる法律の罪又は第五十三号に掲げる罪とする。一 租税に関する法律\n二 金融機関の信託業務の兼営等に関する法律（昭和十八年法律第四十三号）\n三 私的独占の禁止及び公正取引の確保に関する法律（昭和二十二年法律第五十四号）\n四 農業協同",
+                "sentence": "刑事訴訟法第三百五十条の二第二項第三号の財政経済関係犯罪として政令で定める罪は、第一号から第五十二号までに掲げる法律の罪又は第五十三号に掲げる罪とする。"
+              },
+              {
+                "op": "replace",
+                "before": "刑事訴訟法第三百五十条の二第二項第三号の財政経済関係犯罪として政令で定める罪は、第一号から第五十一号までに掲げる法律の罪又は第五十",
+                "old": "二",
+                "new": "三",
+                "after": "号に掲げる罪とする。一 租税に関する法律\n二 金融機関の信託業務の兼営等に関する法律（昭和十八年法律第四十三号）\n三 私的独占の禁止及び公正取引の確保に関する法律（昭和二十二年法律第五十四号）\n四 農業協同組合法（昭和二十二年法律第百三十二",
+                "sentence": "刑事訴訟法第三百五十条の二第二項第三号の財政経済関係犯罪として政令で定める罪は、第一号から第五十二号までに掲げる法律の罪又は第五十三号に掲げる罪とする。"
+              },
+              {
+                "op": "insert",
+                "before": "決済に関する法律（平成二十一年法律第五十九号）\n五十 家畜遺伝資源に係る不正競争の防止に関する法律（令和二年法律第二十二号）\n五十一 中小事業主が行う事業に従事する者等の労働災害等に係る共済事業に関する法律（令和三年法律第八十号）\n五十二 ",
+                "old": "",
+                "new": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）\n五十三 ",
+                "after": "前各号に掲げる法律の罪のほか、次に掲げる罪（刑法（明治四十年法律第四十五号）の罪を除く。）イ 賄賂を収受し、又はその要求若しくは約束をした罪\nロ 賄賂を収受させ、若しくは供与させ、又はその供与の要求若しくは約束をした罪\nハ 不正の請託を受け",
+                "sentence": "五十二 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）\n五十三 前各号に掲げる法律の罪のほか、次に掲げる罪（刑法（明治四十年法律第四十五号）の罪を除く。）イ 賄賂を収受し、又はその要求若しくは約束をした罪"
+              }
+            ],
+            "full_length": {
+              "old": 1892,
+              "new": 1951
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [
+        {
+          "label": "項1",
+          "kind": "further",
+          "sentence": "刑事訴訟法第三百五十条の二第二項第三号の財政経済関係犯罪として政令で定める罪は、第一号から第五十二号までに掲げる法律の罪又は第五十三号に掲げる罪とする。"
+        }
+      ],
+      "modality_sentences": [
+        {
+          "label": "項1",
+          "kind": "exception",
+          "sentence": "五十三 前各号に掲げる法律の罪のほか、次に掲げる罪（刑法（明治四十年法律第四十五号）の罪を除く。）イ 賄賂を収受し、又はその要求若しくは約束をした罪"
+        }
+      ],
+      "raw_id": "raw-ebb7c8942dd52ece"
+    }
+  ],
+  "drafts": [],
+  "fetch_errors": [],
+  "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+  "facts": {
+    "instrument_form": {
+      "status": "machine_confirmed",
+      "value": "in_force_instrument",
+      "stage": "in_force",
+      "evidence": [
+        "426CO0000000013_20261211_508CO0000000191"
+      ]
+    },
+    "promulgation_date": {
+      "status": "machine_confirmed",
+      "value": "2026-06-03",
+      "evidence": [
+        "426CO0000000013_20261211_508CO0000000191",
+        "426CO0000000013_20261211_508CO0000000191",
+        "417CO0000000146_20261211_508CO0000000191",
+        "430CO0000000051_20261211_508CO0000000191"
+      ]
+    },
+    "effective_date": {
+      "status": "machine_confirmed",
+      "value": "2026-12-11",
+      "delegated": [],
+      "evidence": [
+        "417CO0000000146_20261211_508CO0000000191",
+        "426CO0000000013_20261211_508CO0000000191",
+        "430CO0000000051_20261211_508CO0000000191"
+      ]
+    },
+    "partial_effective_date": {
+      "status": "machine_confirmed",
+      "value": null,
+      "note": "single commencement stage"
+    },
+    "amended_provisions": {
+      "status": "machine_confirmed",
+      "value": [
+        "第1条",
+        "項1"
+      ],
+      "evidence": [
+        "426CO0000000013_20261211_508CO0000000191",
+        "426CO0000000013_20261211_508CO0000000191",
+        "417CO0000000146_20261211_508CO0000000191",
+        "430CO0000000051_20261211_508CO0000000191"
+      ]
+    },
+    "old_vs_new": {
+      "status": "requires_ai",
+      "note": "diff below is exact; describe its legal effect from the quoted texts"
+    },
+    "transitional_measures": {
+      "status": "machine_confirmed",
+      "value": [],
+      "note": "the amending instrument's supplementary provisions contain no transitional sentence"
+    },
+    "delegation": {
+      "status": "requires_ai",
+      "value": [
+        {
+          "label": "第1条",
+          "kind": "further",
+          "sentence": "（事業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、次のとおりとする。"
+        },
+        {
+          "label": "第1条",
+          "kind": "further",
+          "sentence": "（事業再生から除外する手続） 第一条 産業競争力強化法（第六条第十四号、第十条第十四号及び第十九条第十三号を除き、以下「法」という。）第二条第二十一項の政令で定める法律は、次のとおりとする。"
+        },
+        {
+          "label": "項1",
+          "kind": "further",
+          "sentence": "公益通報者保護法別表第八号の政令で定める法律は、次のとおりとする。"
+        },
+        {
+          "label": "項1",
+          "kind": "further",
+          "sentence": "刑事訴訟法第三百五十条の二第二項第三号の財政経済関係犯罪として政令で定める罪は、第一号から第五十二号までに掲げる法律の罪又は第五十三号に掲げる罪とする。"
+        }
+      ],
+      "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+    },
+    "scope": {
+      "status": "requires_ai"
+    },
+    "obligation_type": {
+      "status": "requires_ai",
+      "hints": [
+        {
+          "label": "項1",
+          "kind": "exception",
+          "sentence": "五十三 前各号に掲げる法律の罪のほか、次に掲げる罪（刑法（明治四十年法律第四十五号）の罪を除く。）イ 賄賂を収受し、又はその要求若しくは約束をした罪"
+        }
+      ]
+    },
+    "policy_background": {
+      "status": "requires_ai"
+    },
+    "business_impact": {
+      "status": "requires_ai"
+    }
+  },
+  "case_file_template": {
+    "schema_version": 1,
+    "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+    "kind": "new",
+    "queue_id": "instrument:令和八年政令第百九十一号",
+    "seed_item_id": "raw-1f6bbbc3b3da60eb",
+    "hold": null,
+    "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+    "sources": [
+      {
+        "id": "s1",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/426CO0000000013",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-12T11:22:45Z",
+        "sha256": "691f332006bee17990f5627adc1fb2473eb62ddeb83f34524ae728a7485619db",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-1f6bbbc3b3da60eb"
+      },
+      {
+        "id": "s2",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/426CO0000000013_20261211_508CO0000000191?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-12T11:22:45Z",
+        "sha256": "12f7a124b7fa538032409ccbadc3e518ce039dfab7e85b34ab2da34a96d99dc7",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-1f6bbbc3b3da60eb"
+      },
+      {
+        "id": "s3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/426CO0000000013_20261120_508CO0000000353?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-12T11:22:45Z",
+        "sha256": "3537cb7681e18e148c314f5234ff219add32bb9db400ef05cf342f4f7b412d71",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-1f6bbbc3b3da60eb"
+      },
+      {
+        "id": "s4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/417CO0000000146",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-12T11:22:46Z",
+        "sha256": "4b9f95c64e85f8a5026d138d4a65435821de985410d0d0fb2c7f164cb14f0be7",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-1f6bbbc3b3da60eb"
+      },
+      {
+        "id": "s5",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/417CO0000000146_20261211_508CO0000000191?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-12T11:22:46Z",
+        "sha256": "7b526feb9f9394bff1c6a3a2a0b2ff40389bee447978531605dccb76daa22a65",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-1f6bbbc3b3da60eb"
+      },
+      {
+        "id": "s6",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/417CO0000000146_20261001_508CO0000000184?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-12T11:22:46Z",
+        "sha256": "f59ca1d79712d5de273b9107abde0eed21e06807b01a34e548accaeae6369e99",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-1f6bbbc3b3da60eb"
+      },
+      {
+        "id": "s7",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/430CO0000000051",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-12T11:22:47Z",
+        "sha256": "7203ec74076f6fb052e9934088ba605eaebd1c68fbf3599015ab21dbb8062405",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-1f6bbbc3b3da60eb"
+      },
+      {
+        "id": "s8",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/430CO0000000051_20261211_508CO0000000191?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-12T11:22:48Z",
+        "sha256": "540d885f9751d162fef3cb241659705b2257eac4d7829d1390782b41fb07b445",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-1f6bbbc3b3da60eb"
+      },
+      {
+        "id": "s9",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/430CO0000000051_20240201_506CO0000000022?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-12T11:22:48Z",
+        "sha256": "9a97d72149adc81ea8d71f07cad7ccdf13d34bad54c38fc5fe38bc80c06d409b",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-1f6bbbc3b3da60eb"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "category": "instrument_form",
+        "status": "confirmed",
+        "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-1f6bbbc3b3da60eb#instrument_form",
+        "value": "in_force_instrument"
+      },
+      {
+        "id": "f2",
+        "category": "promulgation_date",
+        "status": "confirmed",
+        "statement": "Promulgated 2026-06-03 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8",
+          "s9"
+        ],
+        "evidence_ref": "raw-1f6bbbc3b3da60eb#promulgation_date"
+      },
+      {
+        "id": "f3",
+        "category": "effective_date",
+        "status": "confirmed",
+        "statement": "Effective 2026-12-11 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8",
+          "s9"
+        ],
+        "evidence_ref": "raw-1f6bbbc3b3da60eb#effective_date"
+      },
+      {
+        "id": "f4",
+        "category": "partial_effective_date",
+        "status": "not_applicable",
+        "statement": "Single commencement stage.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-1f6bbbc3b3da60eb#partial_effective_date"
+      },
+      {
+        "id": "f5",
+        "category": "amended_provisions",
+        "status": "confirmed",
+        "statement": "Provisions changed (e-Gov old/new text): 第1条, 項1",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8",
+          "s9"
+        ],
+        "evidence_ref": "raw-1f6bbbc3b3da60eb#amended_provisions"
+      },
+      {
+        "id": "f6",
+        "category": "old_vs_new",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f7",
+        "category": "scope",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f8",
+        "category": "obligation_type",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f9",
+        "category": "transitional_measures",
+        "status": "not_applicable",
+        "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-1f6bbbc3b3da60eb#transitional_measures"
+      },
+      {
+        "id": "f10",
+        "category": "delegation",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f11",
+        "category": "policy_background",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f12",
+        "category": "business_impact",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      }
+    ],
+    "unresolved": []
+  }
+}
