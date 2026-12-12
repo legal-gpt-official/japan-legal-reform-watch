@@ -5,18 +5,33 @@
   "kind": "new",
   "priority": 5,
   "first_queued_on": "2026-12-10",
-  "seed_item_id": "raw-6097f52c39a317ea",
+  "seed_item_id": "raw-311e490b308fa22c",
   "related_item_ids": [
+    "raw-311e490b308fa22c",
     "raw-6097f52c39a317ea",
+    "raw-6a3662f743178f58",
     "raw-6fddc8b532f4f425"
   ],
-  "record_count": 2,
-  "source_fingerprint": "sha256:a2aa2169ac827a9f6f464538da54e2f1",
+  "record_count": 4,
+  "source_fingerprint": "sha256:4ad41146bcfc3e6b9a7abae5a827b0e3",
   "e_gov_law_api": [
+    "https://laws.e-gov.go.jp/api/2/law_revisions/000000000000000",
     "https://laws.e-gov.go.jp/api/2/law_revisions/411AC0000000099",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/411AC0000000136",
     "https://laws.e-gov.go.jp/api/2/law_revisions/507AC0000000067"
   ],
   "records": [
+    {
+      "id": "raw-311e490b308fa22c",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律",
+      "published_at": "2025-06-13",
+      "first_seen_at": "2026-12-12",
+      "stage_hint": "In Force",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=411AC0000000136_20261211_507AC0000000067",
+      "raw_summary": "更新一覧日: 20261211; 対象法令: 組織的な犯罪の処罰及び犯罪収益の規制等に関する法律; 法令番号: 平成十一年法律第百三十六号; 改正法令: 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律; 改正法令番号: 令和七年法律第六十七号; 公布日: 2025-06-13; 施行日: 2026-12-11",
+      "raw_summary_truncated": false
+    },
     {
       "id": "raw-6097f52c39a317ea",
       "source_name": "e-Gov Law Search (法令更新一覧)",
@@ -26,6 +41,17 @@
       "stage_hint": "Scheduled to Take Effect",
       "source_url": "https://elaws.e-gov.go.jp/document?lawid=411AC0000000099_20261211_507AC0000000067",
       "raw_summary": "更新一覧日: 20261209; 対象法令: 経済産業省設置法; 法令番号: 平成十一年法律第九十九号; 改正法令: 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律; 改正法令番号: 令和七年法律第六十七号; 公布日: 2025-06-13; 施行日: 2026-12-11",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-6a3662f743178f58",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律",
+      "published_at": "2025-06-13",
+      "first_seen_at": "2026-12-12",
+      "stage_hint": "In Force",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=507AC0000000067_20261211_000000000000000",
+      "raw_summary": "更新一覧日: 20261211; 対象法令: 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律; 法令番号: 令和七年法律第六十七号; 公布日: 2025-06-13; 施行日: 2026-12-11",
       "raw_summary_truncated": false
     },
     {

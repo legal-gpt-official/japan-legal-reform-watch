@@ -5,4 +5,21 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:JLRW public comment deadlines — Transport / Infrastructure
 X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:jlrw-raw-9275aa94cfae1aa4-comment-deadline@legal-gpt-official.github.io
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Public comment closes: Draft Ministerial Ordinance on Inspection of
+  Vehicles Retrofitted for Level 4 Automated Driving
+DESCRIPTION:Closes 2027-01-11 23:59 JST.\nOriginal title: 道路運送車
+ 両法施行規則の一部を改正する省令案に関する意見募
+ 集について\ne-Gov Public Comment\nOfficial source: https://public-com
+ ment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260942&Mode=0
+ \nMonitoring aid only\; not legal advice or an official translation. Origi
+ nal Japanese official sources remain authoritative.
+TRANSP:TRANSPARENT
+URL:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAI
+ L&id=155260942&Mode=0
+END:VEVENT
 END:VCALENDAR

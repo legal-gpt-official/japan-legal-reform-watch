@@ -889,6 +889,37 @@
       "first_queued_on": "2026-11-12"
     },
     {
+      "queue_id": "explainer:health-insurance-ordinance-151-2026",
+      "kind": "update",
+      "explainer_id": "health-insurance-ordinance-151-2026",
+      "explainer_status": "published",
+      "priority": 20,
+      "reasons": [
+        "scheduled_recheck"
+      ],
+      "errors": [],
+      "review": {
+        "facts": "ai_checked",
+        "procedure": "ai_checked",
+        "outlook": "ai_checked",
+        "assessment": "ai_checked"
+      },
+      "verified_at": "2026-11-27",
+      "watch_pages": [
+        "https://laws.e-gov.go.jp/law/215M10000008036",
+        "https://laws.e-gov.go.jp/law/333M50000100053",
+        "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html",
+        "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260169&Mode=1"
+      ],
+      "record_count": 1,
+      "item_ids": [
+        "raw-7bf14a11616c78fd"
+      ],
+      "new_related_item_ids": [],
+      "current_fingerprint": "sha256:1d0fe5b2351996314676b305afa5f501",
+      "first_queued_on": "2026-12-12"
+    },
+    {
       "queue_id": "explainer:high-cost-medical-care-patient-protection-2026-bill",
       "kind": "update",
       "explainer_id": "high-cost-medical-care-patient-protection-2026-bill",
@@ -1373,7 +1404,7 @@
         "Finance / AML"
       ],
       "title_ja": "介護保険法施行令等の一部を改正する政令案に関する御意見の募集について",
-      "stage": "Public Comment Open",
+      "stage": "Public Comment Closed",
       "newest_record_first_seen": "2026-11-14",
       "suggested_seed_item_id": "raw-d27cba12376a209e",
       "first_queued_on": "2026-11-14"
@@ -1794,6 +1825,28 @@
       "first_queued_on": "2026-12-10"
     },
     {
+      "queue_id": "instrument:令和七年内閣府令第百一号",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 5,
+      "reasons": [
+        "instrument_promulgated"
+      ],
+      "record_count": 2,
+      "item_ids": [
+        "raw-440ca9fb86c3fae9",
+        "raw-45062c0c174816f3"
+      ],
+      "areas": [
+        "Finance / AML"
+      ],
+      "title_ja": "銀行法施行規則等の一部を改正する内閣府令",
+      "stage": "In Force",
+      "newest_record_first_seen": "2026-12-12",
+      "suggested_seed_item_id": "raw-440ca9fb86c3fae9",
+      "first_queued_on": "2026-12-12"
+    },
+    {
       "queue_id": "instrument:令和七年法律第六十七号",
       "kind": "new",
       "explainer_id": null,
@@ -1802,19 +1855,142 @@
         "statute_promulgated",
         "older_instrument_taking_effect"
       ],
-      "record_count": 2,
+      "record_count": 4,
       "item_ids": [
+        "raw-311e490b308fa22c",
         "raw-6097f52c39a317ea",
+        "raw-6a3662f743178f58",
         "raw-6fddc8b532f4f425"
       ],
       "areas": [
         "Finance / AML"
       ],
       "title_ja": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律",
-      "stage": "Scheduled to Take Effect",
-      "newest_record_first_seen": "2026-12-11",
-      "suggested_seed_item_id": "raw-6097f52c39a317ea",
+      "stage": "In Force",
+      "newest_record_first_seen": "2026-12-12",
+      "suggested_seed_item_id": "raw-311e490b308fa22c",
       "first_queued_on": "2026-12-10"
+    },
+    {
+      "queue_id": "instrument:令和八年内閣府・厚生労働省令第十一号",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 5,
+      "reasons": [
+        "instrument_promulgated"
+      ],
+      "record_count": 2,
+      "item_ids": [
+        "raw-32c2b5c35c14c47c",
+        "raw-aa8d1361418e92f7"
+      ],
+      "areas": [
+        "Labor / Employment"
+      ],
+      "title_ja": "労働金庫法施行規則の一部を改正する命令",
+      "stage": "Scheduled to Take Effect",
+      "newest_record_first_seen": "2026-12-12",
+      "suggested_seed_item_id": "raw-32c2b5c35c14c47c",
+      "first_queued_on": "2026-12-12"
+    },
+    {
+      "queue_id": "instrument:令和八年内閣府令第五十五号",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 5,
+      "reasons": [
+        "instrument_promulgated"
+      ],
+      "record_count": 6,
+      "item_ids": [
+        "raw-26c22564e9530751",
+        "raw-3392f53a17234486",
+        "raw-3d57bbdd6843ac19",
+        "raw-a0b8f1c9b732cbd5",
+        "raw-af90570761c21f05",
+        "raw-b3256cf0a594e8a4"
+      ],
+      "areas": [
+        "Finance / AML"
+      ],
+      "title_ja": "銀行法施行規則等の一部を改正する内閣府令",
+      "stage": "In Force",
+      "newest_record_first_seen": "2026-12-12",
+      "suggested_seed_item_id": "raw-26c22564e9530751",
+      "first_queued_on": "2026-12-12"
+    },
+    {
+      "queue_id": "instrument:令和八年内閣府令第六十号",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 5,
+      "reasons": [
+        "instrument_promulgated"
+      ],
+      "record_count": 8,
+      "item_ids": [
+        "raw-135fae3c75aebfac",
+        "raw-4747b7d1ddcdf22e",
+        "raw-48c81b3621bbbf56",
+        "raw-57bb9deed98b536c",
+        "raw-6b6cc1aa043a896a",
+        "raw-81684b247dcdb7f8",
+        "raw-dbc09269caab1d53",
+        "raw-f5dd2c492ff11b47"
+      ],
+      "areas": [
+        "Finance / AML"
+      ],
+      "title_ja": "銀行法施行規則等の一部を改正する内閣府令",
+      "stage": "Scheduled to Take Effect",
+      "newest_record_first_seen": "2026-12-12",
+      "suggested_seed_item_id": "raw-135fae3c75aebfac",
+      "first_queued_on": "2026-12-12"
+    },
+    {
+      "queue_id": "instrument:令和八年政令第百九十一号",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 5,
+      "reasons": [
+        "instrument_promulgated"
+      ],
+      "record_count": 4,
+      "item_ids": [
+        "raw-1f6bbbc3b3da60eb",
+        "raw-7ae8351de29d31bc",
+        "raw-b42dd7c4787c8bf3",
+        "raw-ebb7c8942dd52ece"
+      ],
+      "areas": [
+        "Finance / AML"
+      ],
+      "title_ja": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律の施行に伴う関係政令の整備に関する政令",
+      "stage": "Scheduled to Take Effect",
+      "newest_record_first_seen": "2026-12-12",
+      "suggested_seed_item_id": "raw-1f6bbbc3b3da60eb",
+      "first_queued_on": "2026-12-12"
+    },
+    {
+      "queue_id": "instrument:令和八年経済産業省令第五十八号",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 5,
+      "reasons": [
+        "instrument_promulgated"
+      ],
+      "record_count": 1,
+      "item_ids": [
+        "raw-adfa4f126ee9710e"
+      ],
+      "areas": [
+        "Finance / AML"
+      ],
+      "title_ja": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律施行規則",
+      "stage": "In Force",
+      "newest_record_first_seen": "2026-12-12",
+      "suggested_seed_item_id": "raw-adfa4f126ee9710e",
+      "first_queued_on": "2026-12-12"
     },
     {
       "queue_id": "instrument:令和八年政令第三百六十七号",
@@ -2148,145 +2324,6 @@
       "stage": "In Force",
       "newest_record_first_seen": "2026-12-03",
       "suggested_seed_item_id": "raw-972590644c56ca31",
-      "first_queued_on": "2026-12-10"
-    },
-    {
-      "queue_id": "instrument:令和八年総務省令第六十七号",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 5,
-      "reasons": [
-        "instrument_promulgated"
-      ],
-      "record_count": 1,
-      "item_ids": [
-        "raw-087e2870c3c93bf0"
-      ],
-      "areas": [
-        "Data / Privacy / AI"
-      ],
-      "title_ja": "電気通信事業報告規則の一部を改正する省令",
-      "stage": "In Force",
-      "newest_record_first_seen": "2026-12-03",
-      "suggested_seed_item_id": "raw-087e2870c3c93bf0",
-      "first_queued_on": "2026-12-10"
-    },
-    {
-      "queue_id": "instrument:令和八年総務省令第六十八号",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 5,
-      "reasons": [
-        "instrument_promulgated"
-      ],
-      "record_count": 1,
-      "item_ids": [
-        "raw-05cc97a90eac2544"
-      ],
-      "areas": [
-        "Finance / AML"
-      ],
-      "title_ja": "地方公共団体金融機構の財務及び会計に関する省令の一部を改正する省令",
-      "stage": "In Force",
-      "newest_record_first_seen": "2026-12-03",
-      "suggested_seed_item_id": "raw-05cc97a90eac2544",
-      "first_queued_on": "2026-12-10"
-    },
-    {
-      "queue_id": "instrument:令和五年法律第八十号",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 5,
-      "reasons": [
-        "statute_promulgated",
-        "older_instrument_taking_effect"
-      ],
-      "record_count": 2,
-      "item_ids": [
-        "raw-943ab0688b1fff9e",
-        "raw-b31f92554c2e2b70"
-      ],
-      "areas": [
-        "Energy / Environment"
-      ],
-      "title_ja": "情報通信技術の進展等の環境変化に対応するための社債、株式等の振替に関する法律等の一部を改正する法律",
-      "stage": "In Force",
-      "newest_record_first_seen": "2026-12-01",
-      "suggested_seed_item_id": "raw-943ab0688b1fff9e",
-      "first_queued_on": "2026-12-10"
-    },
-    {
-      "queue_id": "instrument:令和八年内閣府令第八十一号",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 5,
-      "reasons": [
-        "instrument_promulgated"
-      ],
-      "record_count": 4,
-      "item_ids": [
-        "raw-4a1a034224662fee",
-        "raw-99e2ee06463b89b5",
-        "raw-bb8e6aa2bab1f975",
-        "raw-fe9308c8a2e2f326"
-      ],
-      "areas": [
-        "Antitrust / Fair Trade"
-      ],
-      "title_ja": "公認会計士法の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
-      "stage": "In Force",
-      "newest_record_first_seen": "2026-12-01",
-      "suggested_seed_item_id": "raw-4a1a034224662fee",
-      "first_queued_on": "2026-12-10"
-    },
-    {
-      "queue_id": "instrument:令和八年内閣府令第八十号",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 5,
-      "reasons": [
-        "instrument_promulgated"
-      ],
-      "record_count": 4,
-      "item_ids": [
-        "raw-13e8ec9c622f3a8a",
-        "raw-4730a508efd9151c",
-        "raw-d21fa189c65306ea",
-        "raw-ec6834401a286985"
-      ],
-      "areas": [
-        "Antitrust / Fair Trade"
-      ],
-      "title_ja": "金融商品取引法第六章の二の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
-      "stage": "In Force",
-      "newest_record_first_seen": "2026-12-01",
-      "suggested_seed_item_id": "raw-13e8ec9c622f3a8a",
-      "first_queued_on": "2026-12-10"
-    },
-    {
-      "queue_id": "instrument:令和八年政令第三百四十七号",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 5,
-      "reasons": [
-        "instrument_promulgated"
-      ],
-      "record_count": 6,
-      "item_ids": [
-        "raw-01e68fae9a6a2a17",
-        "raw-04eb542241d5f52a",
-        "raw-0a8a8cacd4cf67b2",
-        "raw-b931f84ecde2d755",
-        "raw-bb9967b778b07874",
-        "raw-e71341eb3f916f8c"
-      ],
-      "areas": [
-        "Finance / AML"
-      ],
-      "title_ja": "健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
-      "stage": "Scheduled to Take Effect",
-      "newest_record_first_seen": "2026-11-26",
-      "suggested_seed_item_id": "raw-01e68fae9a6a2a17",
       "first_queued_on": "2026-12-10"
     }
   ]
