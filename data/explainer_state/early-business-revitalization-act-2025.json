@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "dossier_id": "early-business-revitalization-act-2025",
+  "kind": "new",
+  "queue_id": "instrument:令和七年法律第六十七号",
+  "seed_item_id": "raw-6097f52c39a317ea",
+  "hold": null,
+  "next_action": "Published explainer; recheck after early cases and designated-body practice emerge, and on government review under Supplementary Article 2.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/411AC0000000099",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-11T11:04:57Z",
+      "sha256": "d138623bb30fc36fdca466e1743863c6ffcf165b3e60451b9862870b5d8d1164",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-6097f52c39a317ea"
+    },
+    {
+      "id": "s2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000099_20261211_507AC0000000067?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-10T15:28:34Z",
+      "sha256": "fcb28876e50ea812f68d232bcb1b75a1b24b8d47833fa8960ccd94288d5ada0e",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-6097f52c39a317ea"
+    },
+    {
+      "id": "s3",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000099_20261209_508AC0000000092?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-10T15:28:35Z",
+      "sha256": "2c5e9c92052811fb02661a1857a00fdc3c80cfe0d4bbe530f5d29b44c3fe15e1",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-6097f52c39a317ea"
+    },
+    {
+      "id": "s4",
+      "url": "https://laws.e-gov.go.jp/law/507AC0000000067",
+      "kind": "egov_law",
+      "status": "not_fetched",
+      "attempts": 0,
+      "excerpt": "Full text of Act No. 67 of 2025 read 2026-12-12: Articles 1-3 purpose, definitions and confirmation; Articles 6-8 standstill request and court suspension; Articles 11-15 proposal, plan and investigation; Articles 19-20 voting rights and three-quarters rule; Articles 26-29 court approval and effect; Chapters 4-5 special confirmations and penalties; supplementary provisions."
+    },
+    {
+      "id": "s5",
+      "url": "https://www.meti.go.jp/press/2026/12/20261211003.html",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "attempts": 0,
+      "excerpt": "METI 2026-12-11: Act enacted 2025-06-06 in 217th Diet, commenced 2026-12-11; Japanese Association of Turnaround Professionals designated under Article 46(1) on application under Article 47; applications possible from that day."
+    },
+    {
+      "id": "s6",
+      "url": "https://www.meti.go.jp/press/2026/06/20260630003/20260630003.html",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "attempts": 0,
+      "excerpt": "METI 2026-06-30: enforcement ordinance and asset-valuation notice promulgated, Q&A published; ordinance covers scope of financial institutions and loan claims, confirmation/investigation, standstill scope, union notice, designated body, special cases."
+    },
+    {
+      "id": "s7",
+      "url": "https://www.meti.go.JP/shingikai/sankoshin/shin_kijiku/business_restructuring/pdf/004_gijiyoshi.pdf",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "attempts": 0,
+      "excerpt": "Industrial Structure Council subcommittee fourth meeting summary 2024-11-25: third-procedure positioning between consensual workouts and court insolvency, separation from business-revitalization ADR."
+    },
+    {
+      "id": "s8",
+      "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&id=595126088&Mode=1",
+      "kind": "egov_public_comment",
+      "status": "not_fetched",
+      "attempts": 0,
+      "excerpt": "Public comment on draft enforcement ordinance: five submissions, draft revised, results and promulgation 2026-06-30."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "category": "instrument_form",
+      "status": "confirmed",
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-6097f52c39a317ea#instrument_form",
+      "value": "in_force_instrument"
+    },
+    {
+      "id": "f2",
+      "category": "promulgation_date",
+      "status": "confirmed",
+      "statement": "Promulgated 2025-06-13 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-6097f52c39a317ea#promulgation_date"
+    },
+    {
+      "id": "f3",
+      "category": "effective_date",
+      "status": "confirmed",
+      "statement": "Effective 2026-12-11 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-6097f52c39a317ea#effective_date"
+    },
+    {
+      "id": "f4",
+      "category": "partial_effective_date",
+      "status": "not_applicable",
+      "statement": "Single commencement stage.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-6097f52c39a317ea#partial_effective_date"
+    },
+    {
+      "id": "f5",
+      "category": "amended_provisions",
+      "status": "confirmed",
+      "statement": "Evidence pack records consequential changes to METI Establishment Act Articles 4, 10, 12, 17 and 23 by Act No. 67 of 2025. The explainer's operative provisions are those of Act No. 67 itself (Articles 1-92 and supplementary provisions), read in full text.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-6097f52c39a317ea#amended_provisions"
+    },
+    {
+      "id": "f6",
+      "category": "old_vs_new",
+      "status": "confirmed",
+      "statement": "New procedure: previously financial-debt adjustment in out-of-court workouts depended on creditor agreement and court insolvency required its own grounds and scope; Act No. 67 allows covered financial claims to be changed by at least three-quarters of voting rights plus court approval (Articles 20, 26-28), with unanimous consent effective without approval (Article 29). Trade and wage claims are not changed.",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s7"
+      ]
+    },
+    {
+      "id": "f7",
+      "category": "scope",
+      "status": "confirmed",
+      "statement": "Business at risk of economic distress that may find it difficult to pay debts falling due without hindering continuation, with no pending bankruptcy/rehabilitation/reorganization/special liquidation/recognised foreign insolvency case (Article 3). Covered claims are loan/credit claims of financial institutions and prescribed persons held at confirmation from pre-confirmation causes, plus post-confirmation interest/damages (Article 2). Secured portion recoverable through security enforcement is excluded from rights change and voting (Articles 11, 19).",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "id": "f8",
+      "category": "obligation_type",
+      "status": "confirmed",
+      "statement": "Voluntary application procedure; duties arise within it: designated body must request standstill (Article 6(1)), confirmed business generally must not repay covered debt during the period (Article 6(2)), covered creditors must endeavour to cooperate (Article 6(3)), plan submission within six months (Article 14), court approval application unless unanimous (Article 26). Penalties in Chapter 5.",
+      "source_ids": [
+        "s4"
+      ],
+      "value": [
+        "obligation",
+        "endeavour"
+      ]
+    },
+    {
+      "id": "f9",
+      "category": "transitional_measures",
+      "status": "confirmed",
+      "statement": "Supplementary provisions: commencement by Cabinet Order within eighteen months with some provisions on different dates (Art. 1), government review (Art. 2), transitional adjustments for electronic court procedure and address secrecy until related legislation takes effect (Arts. 4-5), other transitional measures by Cabinet Order (Art. 10). Evidence pack found no transitional sentence in the consequential METI Establishment Act amendment.",
+      "source_ids": [
+        "s4"
+      ],
+      "evidence_ref": "raw-6097f52c39a317ea#transitional_measures"
+    },
+    {
+      "id": "f10",
+      "category": "delegation",
+      "status": "confirmed",
+      "statement": "Act delegates scope of financial institutions/loan claims, confirmation and investigation matters, standstill scope, valuation standards, plan standards and designated-body operation to METI ordinance/notice (e.g. Articles 2, 3, 6, 14, 15, 45, 63); enforcement ordinance and asset-valuation notice promulgated 2026-06-30. Court-procedure matters delegated to Supreme Court rules (Article 45).",
+      "source_ids": [
+        "s4",
+        "s6"
+      ]
+    },
+    {
+      "id": "f11",
+      "category": "policy_background",
+      "status": "confirmed",
+      "statement": "Article 1 purpose and 2024 council deliberation: avoid value destruction and dispersal of technology/personnel through early revitalization; third procedure between consensual workouts and court insolvency.",
+      "source_ids": [
+        "s4",
+        "s7"
+      ]
+    },
+    {
+      "id": "f12",
+      "category": "business_impact",
+      "status": "confirmed",
+      "statement": "Borrowers gain a majority-based financial-debt adjustment route; dissenting covered creditors can be bound after court approval; guarantor/third-party security rights unaffected (Article 28(3)).",
+      "source_ids": [
+        "s4",
+        "s7"
+      ]
+    }
+  ],
+  "unresolved": [
+    "Ordinance number of the enforcement ordinance promulgated 2026-06-30 not confirmed in sources read; not stated.",
+    "Practical uptake, designated-body practice and court approval practice after commencement are not yet observable."
+  ]
+}
