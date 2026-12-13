@@ -423,89 +423,6 @@
       "updated_at": "2026-12-01T17:32:42Z",
       "run_id": "46704113111"
     },
-    "high-cost-combined-benefit-application-2026": {
-      "dossier_id": "high-cost-combined-benefit-application-2026",
-      "kind": "new",
-      "queue_id": "instrument:令和八年厚生労働省令第百五十三号",
-      "seed_item_id": "raw-2d71845be9e54563",
-      "related_item_ids": [
-        "raw-2d71845be9e54563",
-        "raw-2ff3290d52a0f2da",
-        "raw-5275f09c0f6eaf11",
-        "raw-f7fe8cea0ae39996"
-      ],
-      "source_fingerprint": "sha256:498b45b695a937c82da2270e2d383f15",
-      "pr": 179,
-      "branch": "explainer/raw-2d71845be9e54563",
-      "head_sha": "633ad9217937074b73b28339ca7a2f8d775a30c5",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-11-29T00:34:10Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 46207013548,
-        "head_sha": "633ad9217937074b73b28339ca7a2f8d775a30c5",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-11-29T00:35:30Z",
-        "duration_s": 76
-      },
-      "merged_at": "2026-11-29T03:46:58Z",
-      "publish": {
-        "run_id": 46221902755,
-        "completed_at": "2026-11-29T03:49:22Z"
-      },
-      "live": {
-        "run_id": 46222067886,
-        "completed_at": "2026-11-29T03:49:40Z",
-        "version": "35942117f176bcd5fc5ef13d281b5cd202f1b318e76e3dd1de9055b9f46a6aa0"
-      },
-      "introduced": {
-        "pr": 179,
-        "drafted_at": "2026-11-29T00:34:10Z",
-        "ci_passed_at": "2026-11-29T00:35:30Z",
-        "merged_at": "2026-11-29T03:46:58Z",
-        "pages_at": "2026-11-29T03:49:22Z",
-        "live_at": "2026-11-29T03:49:40Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-11-29T00:34:10Z",
-        "RESEARCH_REQUIRED": "2026-11-29T00:34:10Z",
-        "SOURCES_VERIFIED": "2026-11-29T01:59:42Z",
-        "EN_READY": "2026-11-29T01:59:42Z",
-        "JA_ZH_READY": "2026-11-29T01:59:42Z",
-        "STAMPED_AND_SYNCED": "2026-11-29T01:59:42Z",
-        "CI_PASSED": "2026-11-29T00:35:30Z",
-        "MERGED": "2026-11-29T03:46:58Z",
-        "PAGES_DEPLOYED": "2026-11-29T03:49:22Z",
-        "LIVE_VERIFIED": "2026-11-29T03:49:40Z"
-      },
-      "sources": {
-        "fetched": 9,
-        "failed": 0,
-        "not_fetched": 6,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "The evidence pack's diff flagged LTCI Reg. Art. 140-72-9 as changed, but the browser comparison of the e-Gov pre- and post-amendment texts showed it identical; treated as unchanged (the pack truncates article texts at 1500 characters, which can produce false diff flags).",
-        "The long-term-care side implementation notice (MHLW Long-Term Care Insurance Planning Division, 13 February 2026, on simplifying LTCI high-cost combined service benefit applications) was located only as a table-of-contents entry in the March 2026 national LTCI meeting materials; its body was not read, so its content is not cited.",
-        "The consultation outline cites the 2022 Cabinet policy on local-government proposals; the MHLW notice of 31 October 2025 cites the 2024 policy. Both are recorded as stated; whether the 2024 policy restates or supersedes the 2022 wording was not verified.",
-        "Whether any municipality or wide-area union has adopted alternative rules since 12 November 2026, and when the first omitted-application payments will occur, was not verified."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-11-29T08:53:19Z",
-      "run_id": "46244651122"
-    },
     "jogmec-2026-october-bill": {
       "dossier_id": "jogmec-2026-october-bill",
       "kind": "update",
@@ -1693,6 +1610,20 @@
     }
   },
   "live_report_index": {
+    "49061115086:1": {
+      "dossiers": [
+        "jogmec-2026-october-bill",
+        "osh-sds-notification-items-2026"
+      ],
+      "dossier_versions": {
+        "jogmec-2026-october-bill": "c7d0d0c3341e72f6d49ba50cc6e10b0ff63ae1f30b31bef300045a3f12daab57",
+        "osh-sds-notification-items-2026": "f9a95f3635fdc5642357c7f3a79744f2fe4ef28036f9d7602ee2c5079ced7442"
+      },
+      "checked_started_at": "2026-12-13T03:21:52.496415+00:00",
+      "source_sha": "85084f37501cfad70fe3b25a6dd048b1ce2a03ca",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
     "49060997902:1": {
       "dossiers": [
         "jogmec-2026-october-bill",
@@ -2214,20 +2145,6 @@
       "source_sha": "98b643f5c15315fedc49fd21c59e9d567ac6ec30",
       "publish_run_id": "46221902755",
       "pages_run_id": "46222009957"
-    },
-    "49061115086:1": {
-      "dossiers": [
-        "jogmec-2026-october-bill",
-        "osh-sds-notification-items-2026"
-      ],
-      "dossier_versions": {
-        "jogmec-2026-october-bill": "c7d0d0c3341e72f6d49ba50cc6e10b0ff63ae1f30b31bef300045a3f12daab57",
-        "osh-sds-notification-items-2026": "f9a95f3635fdc5642357c7f3a79744f2fe4ef28036f9d7602ee2c5079ced7442"
-      },
-      "checked_started_at": "2026-12-13T03:21:52.496415+00:00",
-      "source_sha": "85084f37501cfad70fe3b25a6dd048b1ce2a03ca",
-      "publish_run_id": null,
-      "pages_run_id": null
     }
   }
 }
