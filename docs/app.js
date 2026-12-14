@@ -136,6 +136,51 @@
 
   // -------- State --------
   let allUpdates = [];
+  const UNVERIFIED = "Public Comment Deadline Unverified";
+  let deadlineTimer;
+
+  // Only the published structured field is evidence. Never infer dates from prose.
+  function closesAt(value) {
+    if (typeof value !== "string") return NaN;
+    const m = /^(\d{4}-\d\d-\d\d)(?:T([01]\d|2[0-3]):[0-5]\d(?::[0-5]\d(?:\.\d+)?)?(Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)?)?$/.exec(value);
+    if (!m) return NaN;
+    const day = Date.parse(m[1]);
+    if (!Number.isFinite(day) || new Date(day).toISOString().slice(0, 10) !== m[1]) return NaN;
+    // Midnight JST on the following date is 15:00 UTC on the stated date.
+    if (!m[2]) return day + 15 * 3600000;
+    return Date.parse(m[3] ? value : value + "+09:00");
+  }
+
+  function consultationView(data, now) {
+    let next = Infinity;
+    const rows = data.map((item) => {
+      if (item.stage !== "Public Comment Open") return item;
+      const end = closesAt(item.comment_deadline);
+      if (!Number.isFinite(end)) return { ...item, stage: UNVERIFIED };
+      if (end <= now) return { ...item, stage: "Public Comment Closed" };
+      next = Math.min(next, end);
+      return item;
+    });
+    return { rows, next };
+  }
+
+  function installConsultations(data) {
+    clearTimeout(deadlineTimer);
+    const now = Date.now();
+    const { rows, next } = consultationView(data, now);
+    allUpdates = rows;
+    if (Number.isFinite(next)) {
+      deadlineTimer = setTimeout(() => {
+        installConsultations(data);
+        populateFilterOptions();
+        relabelFilterOptions();
+        if (!previewActive) renderDataStatus();
+        render();
+      }, Math.min(next - now, 2147483647));
+    }
+  }
+
+
   // True while the newest-items preview is shown and the full period is still
   // loading: counts, export and saved searches wait for the full dataset.
   let previewActive = false;
@@ -471,7 +516,7 @@
     try {
       const data = await datasetForPeriod(period);
       // Preserve the published order within each shard. Stage 2 owns relevance ranking.
-      allUpdates = data;
+      installConsultations(data);
       filters.period = period;
       populateFilterOptions();
     } finally {
@@ -529,7 +574,7 @@
       return false;
     }
     previewActive = true;
-    allUpdates = data;
+    installConsultations(data);
     populateFilterOptions();
     restoreFiltersFromUrl();
     applyLanguageDom();
@@ -571,6 +616,7 @@
   }
 
   function showError() {
+    clearTimeout(deadlineTimer);
     if (filterPeriod) filterPeriod.disabled = false;
     cardsEl.innerHTML = "";
     emptyEl.hidden = true;
@@ -609,6 +655,10 @@
     });
     const areas = unique(allUpdates, "area");
     const stages = unique(allUpdates, "stage");
+    // An empty saved stage filter must never silently expand to all records.
+    for (const stage of ["Public Comment Open", UNVERIFIED, "Public Comment Closed"]) {
+      if (!stages.includes(stage)) stages.push(stage);
+    }
     const sources = uniqueByCount(allUpdates, "source_name");
     const impacts = unique(allUpdates, "impact_level");
 
@@ -2201,6 +2251,7 @@
         I18N.t("ds_open_pc"),
         String(allUpdates.filter((u) => u.stage === "Public Comment Open").length),
       ],
+      [I18N.stageLabel(UNVERIFIED), String(allUpdates.filter((u) => u.stage === UNVERIFIED).length)],
       [I18N.t("ds_newly_detected"), String(allUpdates.filter((u) => isNewlyDetected(u)).length)],
       [I18N.t("ds_latest_checked"), maxLastChecked(allUpdates) || I18N.t("ds_unknown")],
     ];

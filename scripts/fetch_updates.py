@@ -1485,6 +1485,22 @@ _NTA_REIWA_DATE_RE = re.compile(
 )
 
 
+NTA_HOME = "https://www.nta.go.jp/"
+
+
+def nta_home_updates(timeout: int) -> list[dict]:
+    """Recent official announcements only. The homepage cannot prove full coverage."""
+    content = _http_get_once(NTA_HOME, min(timeout, 15), accept_html=True)
+    try:
+        text = content.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        text = content.decode("cp932", errors="replace")
+    entries = _parse_nta_updates_html(text, NTA_HOME, history_days=30, today=current_jst_date())
+    return [entry for entry in entries
+            if urllib.parse.urlsplit(entry["link"]).netloc == "www.nta.go.jp"
+            and entry["link"].startswith(NTA_HOME)][:40]
+
+
 def _parse_nta_updates_html(
     text: str,
     base_url: str,
@@ -1996,11 +2012,29 @@ def run(timeout: int, dry_run: bool, first_seen_date: str | None = None,
         name, url = source["name"], source["url"]
         source_started = time.monotonic()
         try:
-            entries, effective_url = fetch_source_entries(source, timeout)
+            partial_error = None
+            try:
+                entries, effective_url = fetch_source_entries(source, timeout)
+            except Exception as primary:
+                if source.get("key") != "nta" or _http_status_from_exception(primary) != 403:
+                    raise
+                # One separate, public listing. Do not retry a denied request or
+                # turn a partial result into recovery of the main listing.
+                try:
+                    entries = nta_home_updates(timeout)
+                except Exception as secondary:
+                    logger.warning("NTA home unavailable: %s", sanitize_error_message(secondary))
+                    raise primary from secondary
+                if not entries:
+                    raise
+                effective_url = NTA_HOME
+                partial_error = "HTTP 403 on NTA news list; partial homepage coverage only"
+                failed_sources.append({"name": name, "url": url, "reason": partial_error})
+                logger.warning("%s", partial_error)
             max_items = max(1, min(int(source.get("max_items", MAX_ITEMS_PER_SOURCE)), 500))
             entries = entries[:max_items]
             fetched_items += len(entries)
-            logger.info("OK   %s — %d entries from %s", name, len(entries), effective_url)
+            logger.info("%s %s — %d entries from %s", "PARTIAL" if partial_error else "OK", name, len(entries), effective_url)
             if not entries:
                 logger.warning("No entries parsed from %s (%s).", name, effective_url)
 
@@ -2026,8 +2060,10 @@ def run(timeout: int, dry_run: bool, first_seen_date: str | None = None,
             source_reports.append(
                 source_report_row(
                     source,
-                    "success",
+                    "error" if partial_error else "success",
                     duration_ms,
+                    error_type="PartialCoverage" if partial_error else None,
+                    error_message=partial_error,
                     fetched_count=len(source_items_by_id),
                     new_count=source_new_count,
                     latest_published_at=latest_published_date(list(source_items_by_id.values())),

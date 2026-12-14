@@ -904,6 +904,7 @@
   var STAGE_LABELS = {
     ja: {
       "Public Comment Open": "意見募集中",
+      "Public Comment Deadline Unverified": "意見募集（締切未確認）",
       "Public Comment Closed": "意見募集終了",
       "Public Comment Results Published": "意見募集結果公示",
       "Draft Guideline": "ガイドライン案",
@@ -918,6 +919,7 @@
     },
     "zh-Hans": {
       "Public Comment Open": "公开征求意见中",
+      "Public Comment Deadline Unverified": "公开征求意见（截止时间待核实）",
       "Public Comment Closed": "公开征求意见已截止",
       "Public Comment Results Published": "征求意见结果已公布",
       "Draft Guideline": "指南草案",

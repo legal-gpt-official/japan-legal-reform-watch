@@ -17,6 +17,7 @@ from typing import Any, Mapping, Sequence
 from xml.sax.saxutils import escape
 
 from alert_common import (
+    public_stage,
     ALL_AREAS, CHANNELS_BY_VALUE, DISCLAIMER_TEXT, JST, Channel, clean_text,
     comment_deadline_display, item_in_channel, open_comment_deadline,
     safe_http_url, source_display_name, strict_iso_date, summary_is_ai,
@@ -82,7 +83,7 @@ class Row:
             title=clean_text(item.get("title_en")) or "Untitled record",
             original_title=clean_text(item.get("title_ja")),
             area=clean_text(item.get("area")) or "Unclassified",
-            stage=clean_text(item.get("stage")) or "Not specified",
+            stage=public_stage(item) or "Not specified",
             impact=impact(item),
             detected=strict_iso_date(item.get("first_seen_at")),
             published=strict_iso_date(item.get("published_at")),
