@@ -123,6 +123,11 @@
         "raw-6fddc8b532f4f425"
       ],
       "source_fingerprint": "sha256:4ad41146bcfc3e6b9a7abae5a827b0e3",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:08f9dc5ef1c44a9d60f9c8ce73f7e881",
+        "pack": "data/explainer_evidence/raw-6097f52c39a317ea.json"
+      },
       "pr": 216,
       "branch": "explainer/raw-6097f52c39a317ea",
       "head_sha": "d82314df1882c97d5e0d830ad9d4df14268cce20",
@@ -142,7 +147,7 @@
         "completed_at": "2026-12-14T00:17:58Z",
         "duration_s": 94
       },
-      "stage": "JA_ZH_READY",
+      "stage": "SOURCES_VERIFIED",
       "last_success_stage": "JA_ZH_READY",
       "stage_history": {
         "DRAFTED": "2026-12-14T00:10:37Z",
@@ -163,11 +168,11 @@
         "Practical uptake, designated-body practice and court approval practice after commencement are not yet observable."
       ],
       "blockers": [
-        "English stamp is behind the official records (explainers.py stamp)"
+        "evidence: f3: effective_date statement omits the e-Gov date(s) 2025-06-13"
       ],
-      "next_action": "Stamp English (explainers.py stamp early-business-revitalization-act-2025 --verified-on <date>), check each language against it, then explainer_preflight.py sync-stamps early-business-revitalization-act-2025 --lang ja --lang zh-Hans. First: English stamp is behind the official records (explainers.py stamp)",
-      "updated_at": "2026-12-14T02:42:47Z",
-      "run_id": "49200150900"
+      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check early-business-revitalization-act-2025. First: evidence: f3: effective_date statement omits the e-Gov date(s) 2025-06-13",
+      "updated_at": "2026-12-14T09:40:18Z",
+      "run_id": "49256469605"
     },
     "electricity-business-act-2026-amendment": {
       "dossier_id": "electricity-business-act-2026-amendment",
@@ -404,10 +409,11 @@
       "queue_id": "bill:raw-68b09080402081b7",
       "seed_item_id": "raw-68b09080402081b7",
       "related_item_ids": [
+        "raw-0422aec4d2639769",
         "raw-68b09080402081b7",
         "raw-b0ae3fe675f5911a"
       ],
-      "source_fingerprint": "sha256:70d9415972a944d9841c3c3c98a2292b",
+      "source_fingerprint": "sha256:b4b0db358a6fa37b9a787b7b04442e4c",
       "pr": 182,
       "branch": "explainer/raw-68b09080402081b7",
       "head_sha": "98bcc2fe837f54976e55c5d1a0b47a54b008b2c9",
@@ -1160,67 +1166,6 @@
       },
       "updated_at": "2026-12-06T19:42:39Z",
       "run_id": "47693018396"
-    },
-    "working-tax-social-insurance-relief-2026-bill": {
-      "dossier_id": "working-tax-social-insurance-relief-2026-bill",
-      "kind": "update",
-      "queue_id": null,
-      "seed_item_id": "raw-66ad06863627386b",
-      "related_item_ids": [
-        "raw-108fca84c6fa8aa6",
-        "raw-66ad06863627386b",
-        "raw-7d12032b91bd7e97"
-      ],
-      "source_fingerprint": "sha256:4e8635c6515f2b852d34513c7b06b7f7",
-      "pr": 181,
-      "branch": "explainer/working-tax-social-insurance-relief-2026-bill-fingerprint-sync",
-      "head_sha": "69311047dabfa3d6f024cd7aa36b2d7344258500",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-01T03:24:26Z",
-      "automerge_eligible_files": false,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 46572382937,
-        "head_sha": "69311047dabfa3d6f024cd7aa36b2d7344258500",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-01T04:00:03Z",
-        "duration_s": 92
-      },
-      "merged_at": "2026-12-01T04:27:57Z",
-      "publish": {
-        "run_id": 46575927262,
-        "completed_at": "2026-12-01T04:30:29Z"
-      },
-      "live": {
-        "run_id": 46576214550,
-        "completed_at": "2026-12-01T04:30:43Z",
-        "version": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-11-30T03:38:10Z",
-        "RESEARCH_REQUIRED": "2026-11-30T03:38:10Z",
-        "SOURCES_VERIFIED": "2026-12-01T03:26:48Z",
-        "EN_READY": "2026-12-01T03:26:48Z",
-        "JA_ZH_READY": "2026-12-01T03:26:48Z",
-        "STAMPED_AND_SYNCED": "2026-12-01T03:26:48Z",
-        "CI_PASSED": "2026-11-30T03:39:40Z",
-        "MERGED": "2026-11-30T04:17:03Z",
-        "PAGES_DEPLOYED": "2026-11-30T04:19:33Z",
-        "LIVE_VERIFIED": "2026-11-30T04:19:51Z"
-      },
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-01T04:31:23Z",
-      "run_id": "46576231772"
     }
   },
   "daily": {
@@ -1232,7 +1177,7 @@
         "pages_deployed": 1,
         "live_verified": 1
       },
-      "updates_merged": 1
+      "updates_merged": 0
     },
     "2026-12-02": {
       "new": {
@@ -1444,6 +1389,12 @@
       "instruments": 4,
       "draft_documents": false
     },
+    "raw-26c22564e9530751": {
+      "status": "ready",
+      "source_fingerprint": "sha256:5c7d6a65cd3210d5c40f6c2918dacc44",
+      "instruments": 6,
+      "draft_documents": false
+    },
     "raw-270c6a4d45f8378f": {
       "status": "ready",
       "source_fingerprint": "sha256:eef4eed0a0bc5a2a3e5830055fa8ca68",
@@ -1462,10 +1413,22 @@
       "instruments": 2,
       "draft_documents": false
     },
+    "raw-32c2b5c35c14c47c": {
+      "status": "ready",
+      "source_fingerprint": "sha256:3075a7ecc7444c16d718539914f470cb",
+      "instruments": 2,
+      "draft_documents": false
+    },
     "raw-37f8e60f31a1169b": {
       "status": "draft_only",
       "source_fingerprint": "sha256:6dbf1f89df9d21629e6b6d25efc9d7c6",
       "instruments": 0,
+      "draft_documents": false
+    },
+    "raw-440ca9fb86c3fae9": {
+      "status": "ready",
+      "source_fingerprint": "sha256:24d1164a9262b8f1c2308cc24963aee8",
+      "instruments": 2,
       "draft_documents": false
     },
     "raw-478aed8d187d97e4": {
@@ -1498,6 +1461,12 @@
       "instruments": 0,
       "draft_documents": false
     },
+    "raw-6097f52c39a317ea": {
+      "status": "ready",
+      "source_fingerprint": "sha256:4ad41146bcfc3e6b9a7abae5a827b0e3",
+      "instruments": 4,
+      "draft_documents": false
+    },
     "raw-62625277c5496f75": {
       "status": "ready",
       "source_fingerprint": "sha256:1ad362af82a016243d20e8cbca3fd218",
@@ -1522,6 +1491,12 @@
       "instruments": 1,
       "draft_documents": false
     },
+    "raw-744fb8da7460aefd": {
+      "status": "draft_only",
+      "source_fingerprint": "sha256:561c06c47df828d6bb44ca65dbe496c3",
+      "instruments": 0,
+      "draft_documents": false
+    },
     "raw-829e6e5e3e709150": {
       "status": "draft_only",
       "source_fingerprint": "sha256:cebe6091f3536e68fb1d3a18d2d2c5c4",
@@ -1531,12 +1506,6 @@
     "raw-93670851098ebe73": {
       "status": "ready",
       "source_fingerprint": "sha256:8cdfd7864428c4fd0fc2fe4307922572",
-      "instruments": 1,
-      "draft_documents": false
-    },
-    "raw-972590644c56ca31": {
-      "status": "ready",
-      "source_fingerprint": "sha256:a178bacb10932c492f7273516688e810",
       "instruments": 1,
       "draft_documents": false
     },
@@ -1668,6 +1637,14 @@
     }
   },
   "live_report_index": {
+    "49206540997:1": {
+      "dossiers": [],
+      "dossier_versions": {},
+      "checked_started_at": "2026-12-14T03:37:11.841137+00:00",
+      "source_sha": "85fbfd7d84a2b23a82f5e5000254a5b0ad03e13a",
+      "publish_run_id": "49206127211",
+      "pages_run_id": "49206314903"
+    },
     "49200215525:1": {
       "dossiers": [],
       "dossier_versions": {},
@@ -2181,14 +2158,6 @@
       "source_sha": "794584e8c0f7ef7570389eba3567b48fe6f1f680",
       "publish_run_id": "46352265791",
       "pages_run_id": "46352432286"
-    },
-    "49206540997:1": {
-      "dossiers": [],
-      "dossier_versions": {},
-      "checked_started_at": "2026-12-14T03:37:11.841137+00:00",
-      "source_sha": "85fbfd7d84a2b23a82f5e5000254a5b0ad03e13a",
-      "publish_run_id": "49206127211",
-      "pages_run_id": "49206314903"
     }
   }
 }
