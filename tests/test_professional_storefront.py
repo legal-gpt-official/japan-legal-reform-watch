@@ -94,4 +94,4 @@ class TestProfessionalStorefront(unittest.TestCase):
             self.assertIn(f'href="{offer}" data-i18n="{key}"',html)
         self.assertIn('id="professional-banner" class="professional-banner" hidden',html)
         self.assertIn('id="professional-plan-details" hidden',html)
-        self.assertIn("i18n.js?v=professional-20261208",html)
+        self.assertIn("i18n.js?v=deadline-20261214",html)
