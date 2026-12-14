@@ -58,6 +58,7 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from alert_common import (  # noqa: E402
+    public_stage,
     CHANNELS,
     JST,
     SITE_URL,
@@ -441,7 +442,7 @@ def render_static_item(
         clean_text(item.get("published_at")),
         source_display_name(item.get("source_name")),
         clean_text(item.get("area")) if show_area else "",
-        clean_text(item.get("stage")),
+        public_stage(item),
     ]
     meta_html = " · ".join(escape(part) for part in meta if part)
     lines = ['        <li class="static-latest-item">']
@@ -1271,7 +1272,7 @@ def render_item_page(
     alternates.update({k: item_page_path(item) + el.URL_SLUGS[k] + "/" for k in available_locales})
     source = source_display_name(item.get("source_name"))
     area = clean_text(item.get("area"))
-    stage = clean_text(item.get("stage"))
+    stage = public_stage(item)
     ai = summary_is_ai(item)
     # ``build`` decides with ``select_indexable``; a direct call without a decision
     # is indexable only with a published explainer.

@@ -9,6 +9,8 @@ import html
 from typing import Any, Mapping
 from urllib.parse import urlencode
 
+from page_l10n import stage_label
+from alert_common import public_stage
 from alert_common import channel_label, clean_text, comment_deadline_display, safe_http_url, strict_iso_date, summary_is_ai, dashboard_channel_url
 
 LANGUAGES = ("en", "ja", "zh-Hans")
@@ -123,7 +125,7 @@ def render_localized(digest, today, manage_url: str, lang: str,
         original = clean_text(item.get("title_ja"))
         if original and original != title:
             line(c["original"] + ": " + original)
-        line(c["stage"] + ": " + (clean_text(item.get("stage")) or "—"))
+        line(c["stage"] + ": " + (stage_label(public_stage(item), lang) or "—"))
         published = strict_iso_date(item.get("published_at"))
         if published:
             line(c["published"] + ": " + published.isoformat())

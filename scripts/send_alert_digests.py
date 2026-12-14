@@ -53,6 +53,7 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from alert_common import (  # noqa: E402
+    public_stage,
     ALL_AREAS,
     CHANNELS,
     CHANNELS_BY_VALUE,
@@ -506,7 +507,7 @@ def render_text(digest: Digest, today: date, manage_url: str) -> str:
         meta = " | ".join(
             part
             for part in (
-                clean_text(item.get("stage")),
+                public_stage(item),
                 source_display_name(item.get("source_name")),
                 f"Published {clean_text(item.get('published_at'))}" if strict_iso_date(item.get("published_at")) else "",
             )
@@ -637,7 +638,7 @@ def render_html(digest: Digest, today: date, manage_url: str) -> str:
         meta = " &middot; ".join(
             _E(part)
             for part in (
-                clean_text(item.get("stage")),
+                public_stage(item),
                 source_display_name(item.get("source_name")),
                 f"Published {clean_text(item.get('published_at'))}" if strict_iso_date(item.get("published_at")) else "",
             )

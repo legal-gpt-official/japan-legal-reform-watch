@@ -32,6 +32,7 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from alert_common import (  # noqa: E402
+    public_stage,
     CHANNELS,
     FEEDS_URL,
     JST,
@@ -91,7 +92,7 @@ def _item_description(item: Mapping[str, Any]) -> str:
     meta = " | ".join(
         value
         for value in (
-            clean_text(item.get("stage")),
+            public_stage(item),
             source_display_name(item.get("source_name")),
             ("Published " + clean_text(item.get("published_at"))) if strict_iso_date(item.get("published_at")) else "",
             ("First detected " + clean_text(item.get("first_seen_at"))) if strict_iso_date(item.get("first_seen_at")) else "",
@@ -134,7 +135,7 @@ def render_rss(items: Sequence[Mapping[str, Any]], channel: Channel) -> str:
             lines.append(f"<link>{xml_escape(link)}</link>")
         lines.append(f'<guid isPermaLink="false">{xml_escape("jlrw-" + item_id)}</guid>')
         lines.append(f"<pubDate>{_rfc822(_feed_date(item))}</pubDate>")
-        for category in (clean_text(item.get("area")), clean_text(item.get("stage"))):
+        for category in (clean_text(item.get("area")), public_stage(item)):
             if category:
                 lines.append(f"<category>{xml_escape(category)}</category>")
         lines.append(f"<description>{xml_escape(_item_description(item))}</description>")
