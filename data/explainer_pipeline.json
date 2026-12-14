@@ -125,7 +125,7 @@
       "source_fingerprint": "sha256:4ad41146bcfc3e6b9a7abae5a827b0e3",
       "pr": 216,
       "branch": "explainer/raw-6097f52c39a317ea",
-      "head_sha": "d70af71616179059ded92b0761e20ce784e55c33",
+      "head_sha": "d82314df1882c97d5e0d830ad9d4df14268cce20",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
@@ -133,27 +133,28 @@
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 1,
-        "run_id": 49183251034,
-        "head_sha": "d70af71616179059ded92b0761e20ce784e55c33",
+        "run_id": 49183895813,
+        "head_sha": "d82314df1882c97d5e0d830ad9d4df14268cce20",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-14T00:11:16Z",
-        "duration_s": 36
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-14T00:17:58Z",
+        "duration_s": 94
       },
-      "stage": "RESEARCH_REQUIRED",
-      "last_success_stage": "RESEARCH_REQUIRED",
+      "stage": "JA_ZH_READY",
+      "last_success_stage": "JA_ZH_READY",
       "stage_history": {
         "DRAFTED": "2026-12-14T00:10:37Z",
-        "RESEARCH_REQUIRED": "2026-12-14T00:10:37Z"
+        "RESEARCH_REQUIRED": "2026-12-14T00:10:37Z",
+        "SOURCES_VERIFIED": "2026-12-14T02:42:47Z",
+        "EN_READY": "2026-12-14T02:42:47Z",
+        "JA_ZH_READY": "2026-12-14T02:42:47Z"
       },
       "sources": {
-        "fetched": 3,
+        "fetched": 7,
         "failed": 0,
-        "not_fetched": 5,
+        "not_fetched": 1,
         "failed_by_error": {}
       },
       "unconfirmed": [],
@@ -162,15 +163,11 @@
         "Practical uptake, designated-body practice and court approval practice after commencement are not yet observable."
       ],
       "blockers": [
-        "case file: facts[5]: a confirmed fact must cite a source with status 'fetched' (s4)",
-        "case file: facts[5]: a confirmed fact must cite a source with status 'fetched' (s5)",
-        "case file: facts[5]: a confirmed fact must cite a source with status 'fetched' (s7)",
-        "case file: facts[6]: a confirmed fact must cite a source with status 'fetched' (s4)",
-        "case file: facts[7]: a confirmed fact must cite a source with status 'fetched' (s4)"
+        "English stamp is behind the official records (explainers.py stamp)"
       ],
-      "next_action": "Confirm the critical legal facts from official sources (python scripts/explainer_sources.py fetch early-business-revitalization-act-2025). First: case file: facts[5]: a confirmed fact must cite a source with status 'fetched' (s4) Writer note: Published explainer; recheck after early cases and designated-body practice emerge, and on government review under Supplementary Article 2.",
-      "updated_at": "2026-12-14T00:12:17Z",
-      "run_id": "49183322460"
+      "next_action": "Stamp English (explainers.py stamp early-business-revitalization-act-2025 --verified-on <date>), check each language against it, then explainer_preflight.py sync-stamps early-business-revitalization-act-2025 --lang ja --lang zh-Hans. First: English stamp is behind the official records (explainers.py stamp)",
+      "updated_at": "2026-12-14T02:42:47Z",
+      "run_id": "49200150900"
     },
     "electricity-business-act-2026-amendment": {
       "dossier_id": "electricity-business-act-2026-amendment",
@@ -2168,6 +2165,22 @@
       "source_sha": "794584e8c0f7ef7570389eba3567b48fe6f1f680",
       "publish_run_id": "46352265791",
       "pages_run_id": "46352432286"
+    },
+    "49200215525:1": {
+      "dossiers": [],
+      "dossier_versions": {},
+      "checked_started_at": "2026-12-14T02:42:30.704058+00:00",
+      "source_sha": "7173464fa7210b9ffbacbc0207078ce6daf1e2d3",
+      "publish_run_id": "49199787230",
+      "pages_run_id": "49200000699"
+    },
+    "49200112868:1": {
+      "dossiers": [],
+      "dossier_versions": {},
+      "checked_started_at": "2026-12-14T02:41:32.273388+00:00",
+      "source_sha": "7173464fa7210b9ffbacbc0207078ce6daf1e2d3",
+      "publish_run_id": null,
+      "pages_run_id": null
     }
   }
 }
