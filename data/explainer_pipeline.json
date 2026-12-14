@@ -111,6 +111,67 @@
       "updated_at": "2026-12-03T01:54:45Z",
       "run_id": "47015301473"
     },
+    "early-business-revitalization-act-2025": {
+      "dossier_id": "early-business-revitalization-act-2025",
+      "kind": "new",
+      "queue_id": "instrument:令和七年法律第六十七号",
+      "seed_item_id": "raw-6097f52c39a317ea",
+      "related_item_ids": [
+        "raw-311e490b308fa22c",
+        "raw-6097f52c39a317ea",
+        "raw-6a3662f743178f58",
+        "raw-6fddc8b532f4f425"
+      ],
+      "source_fingerprint": "sha256:4ad41146bcfc3e6b9a7abae5a827b0e3",
+      "pr": 216,
+      "branch": "explainer/raw-6097f52c39a317ea",
+      "head_sha": "d70af71616179059ded92b0761e20ce784e55c33",
+      "pr_state": "open",
+      "pr_draft": true,
+      "labels": [],
+      "pr_created_at": "2026-12-14T00:10:37Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 1,
+        "run_id": 49183251034,
+        "head_sha": "d70af71616179059ded92b0761e20ce784e55c33",
+        "status": "completed",
+        "conclusion": "failure",
+        "tests_ok": false,
+        "failed_steps": [
+          "Dossier preflight (changed explainers)"
+        ],
+        "completed_at": "2026-12-14T00:11:16Z",
+        "duration_s": 36
+      },
+      "stage": "RESEARCH_REQUIRED",
+      "last_success_stage": "RESEARCH_REQUIRED",
+      "stage_history": {
+        "DRAFTED": "2026-12-14T00:10:37Z",
+        "RESEARCH_REQUIRED": "2026-12-14T00:10:37Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 5,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Ordinance number of the enforcement ordinance promulgated 2026-06-30 not confirmed in sources read; not stated.",
+        "Practical uptake, designated-body practice and court approval practice after commencement are not yet observable."
+      ],
+      "blockers": [
+        "case file: facts[5]: a confirmed fact must cite a source with status 'fetched' (s4)",
+        "case file: facts[5]: a confirmed fact must cite a source with status 'fetched' (s5)",
+        "case file: facts[5]: a confirmed fact must cite a source with status 'fetched' (s7)",
+        "case file: facts[6]: a confirmed fact must cite a source with status 'fetched' (s4)",
+        "case file: facts[7]: a confirmed fact must cite a source with status 'fetched' (s4)"
+      ],
+      "next_action": "Confirm the critical legal facts from official sources (python scripts/explainer_sources.py fetch early-business-revitalization-act-2025). First: case file: facts[5]: a confirmed fact must cite a source with status 'fetched' (s4) Writer note: Published explainer; recheck after early cases and designated-body practice emerge, and on government review under Supplementary Article 2.",
+      "updated_at": "2026-12-14T00:12:17Z",
+      "run_id": "49183322460"
+    },
     "electricity-business-act-2026-amendment": {
       "dossier_id": "electricity-business-act-2026-amendment",
       "kind": "new",
@@ -1298,7 +1359,7 @@
     },
     "2026-12-14": {
       "new": {
-        "drafted": 0,
+        "drafted": 1,
         "ci_passed": 0,
         "merged": 0,
         "pages_deployed": 0,
@@ -2107,44 +2168,6 @@
       "source_sha": "794584e8c0f7ef7570389eba3567b48fe6f1f680",
       "publish_run_id": "46352265791",
       "pages_run_id": "46352432286"
-    },
-    "46301710457:1": {
-      "dossiers": [
-        "high-cost-combined-benefit-application-2026"
-      ],
-      "dossier_versions": {
-        "high-cost-combined-benefit-application-2026": "35942117f176bcd5fc5ef13d281b5cd202f1b318e76e3dd1de9055b9f46a6aa0"
-      },
-      "checked_started_at": "2026-11-29T19:35:21.353287+00:00",
-      "source_sha": "3d8d41383ce50ed72b73a52ff868b5d6ae2ee779",
-      "publish_run_id": null,
-      "pages_run_id": null
-    },
-    "46301682886:1": {
-      "dossiers": [
-        "high-cost-combined-benefit-application-2026"
-      ],
-      "dossier_versions": {
-        "high-cost-combined-benefit-application-2026": "35942117f176bcd5fc5ef13d281b5cd202f1b318e76e3dd1de9055b9f46a6aa0"
-      },
-      "checked_started_at": "2026-11-29T19:35:01.779732+00:00",
-      "source_sha": "d2d8e28c0433ad8a2b0a0f5805f2187cf641222e",
-      "publish_run_id": "46301456898",
-      "pages_run_id": "46301609940"
-    },
-    "46222067886:1": {
-      "dossiers": [
-        "health-insurance-ordinance-151-2026",
-        "high-cost-combined-benefit-application-2026"
-      ],
-      "dossier_versions": {
-        "health-insurance-ordinance-151-2026": "a974af094b7e8f373b319762036a704a5547a57d0c9b382099a3ac668a1847b1",
-        "high-cost-combined-benefit-application-2026": "35942117f176bcd5fc5ef13d281b5cd202f1b318e76e3dd1de9055b9f46a6aa0"
-      },
-      "checked_started_at": "2026-11-29T03:49:34.662931+00:00",
-      "source_sha": "98b643f5c15315fedc49fd21c59e9d567ac6ec30",
-      "publish_run_id": "46221902755",
-      "pages_run_id": "46222009957"
     }
   }
 }
