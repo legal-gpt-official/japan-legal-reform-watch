@@ -131,13 +131,15 @@
       "pr": 216,
       "branch": "explainer/raw-6097f52c39a317ea",
       "head_sha": "d82314df1882c97d5e0d830ad9d4df14268cce20",
-      "pr_state": "open",
+      "pr_state": "merged",
       "pr_draft": false,
-      "labels": [],
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-14T00:10:37Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
+        "failed_runs": 0,
         "run_id": 49183895813,
         "head_sha": "d82314df1882c97d5e0d830ad9d4df14268cce20",
         "status": "completed",
@@ -147,14 +149,23 @@
         "completed_at": "2026-12-14T00:17:58Z",
         "duration_s": 94
       },
-      "stage": "SOURCES_VERIFIED",
-      "last_success_stage": "JA_ZH_READY",
+      "merged_at": "2026-12-15T04:59:32Z",
+      "introduced": {
+        "pr": 216,
+        "drafted_at": "2026-12-14T00:10:37Z",
+        "ci_passed_at": "2026-12-14T00:17:58Z",
+        "merged_at": "2026-12-15T04:59:32Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-14T00:10:37Z",
         "RESEARCH_REQUIRED": "2026-12-14T00:10:37Z",
         "SOURCES_VERIFIED": "2026-12-14T02:42:47Z",
         "EN_READY": "2026-12-14T02:42:47Z",
-        "JA_ZH_READY": "2026-12-14T02:42:47Z"
+        "JA_ZH_READY": "2026-12-14T02:42:47Z",
+        "CI_PASSED": "2026-12-14T00:17:58Z",
+        "MERGED": "2026-12-15T04:59:32Z"
       },
       "sources": {
         "fetched": 7,
@@ -167,12 +178,13 @@
         "Ordinance number of the enforcement ordinance promulgated 2026-06-30 not confirmed in sources read; not stated.",
         "Practical uptake, designated-body practice and court approval practice after commencement are not yet observable."
       ],
-      "blockers": [
-        "evidence: f3: effective_date statement omits the e-Gov date(s) 2025-06-13"
-      ],
-      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check early-business-revitalization-act-2025. First: evidence: f3: effective_date statement omits the e-Gov date(s) 2025-06-13",
-      "updated_at": "2026-12-14T09:40:18Z",
-      "run_id": "49256469605"
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "dispatches": {
+        "publish": 1
+      },
+      "updated_at": "2026-12-15T08:57:53Z",
+      "run_id": "49502439154"
     },
     "electricity-business-act-2026-amendment": {
       "dossier_id": "electricity-business-act-2026-amendment",
@@ -1166,62 +1178,6 @@
       },
       "updated_at": "2026-12-06T19:42:39Z",
       "run_id": "47693018396"
-    },
-    "working-tax-social-insurance-relief-2026-bill": {
-      "dossier_id": "working-tax-social-insurance-relief-2026-bill",
-      "kind": "update",
-      "queue_id": null,
-      "seed_item_id": "raw-66ad06863627386b",
-      "related_item_ids": [
-        "raw-108fca84c6fa8aa6",
-        "raw-66ad06863627386b",
-        "raw-7d12032b91bd7e97"
-      ],
-      "source_fingerprint": "sha256:4e8635c6515f2b852d34513c7b06b7f7",
-      "pr": 181,
-      "branch": "explainer/working-tax-social-insurance-relief-2026-bill-fingerprint-sync",
-      "head_sha": "69311047dabfa3d6f024cd7aa36b2d7344258500",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-01T03:24:26Z",
-      "automerge_eligible_files": false,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 46572382937,
-        "head_sha": "69311047dabfa3d6f024cd7aa36b2d7344258500",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-01T04:00:03Z",
-        "duration_s": 92
-      },
-      "merged_at": "2026-12-01T04:27:57Z",
-      "publish": {
-        "run_id": 46575927262,
-        "completed_at": "2026-12-01T04:30:29Z"
-      },
-      "live": {
-        "run_id": 46576214550,
-        "completed_at": "2026-12-01T04:30:43Z",
-        "version": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-01T03:24:26Z",
-        "CI_PASSED": "2026-12-01T04:00:03Z",
-        "MERGED": "2026-12-01T04:27:57Z",
-        "PAGES_DEPLOYED": "2026-12-01T04:30:29Z",
-        "LIVE_VERIFIED": "2026-12-01T04:30:43Z"
-      },
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-14T15:50:29Z",
-      "run_id": "49326707197"
     }
   },
   "daily": {
@@ -1348,7 +1304,7 @@
     "2026-12-14": {
       "new": {
         "drafted": 1,
-        "ci_passed": 0,
+        "ci_passed": 1,
         "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
@@ -1359,7 +1315,7 @@
       "new": {
         "drafted": 0,
         "ci_passed": 0,
-        "merged": 0,
+        "merged": 1,
         "pages_deployed": 0,
         "live_verified": 0
       },
@@ -2200,20 +2156,6 @@
       "source_sha": "fca6c2ff693f591daf9ff7f2d52476bc870405e5",
       "publish_run_id": "46544315704",
       "pages_run_id": "46544483736"
-    },
-    "46352522503:1": {
-      "dossiers": [
-        "high-cost-combined-benefit-application-2026",
-        "working-tax-social-insurance-relief-2026-bill"
-      ],
-      "dossier_versions": {
-        "high-cost-combined-benefit-application-2026": "35942117f176bcd5fc5ef13d281b5cd202f1b318e76e3dd1de9055b9f46a6aa0",
-        "working-tax-social-insurance-relief-2026-bill": "5b7b88541bcbae9d8cd15553580cff788c2caef0adf2fdd284e55b5f9bc3700e"
-      },
-      "checked_started_at": "2026-11-30T04:19:46.728330+00:00",
-      "source_sha": "794584e8c0f7ef7570389eba3567b48fe6f1f680",
-      "publish_run_id": "46352265791",
-      "pages_run_id": "46352432286"
     }
   }
 }
