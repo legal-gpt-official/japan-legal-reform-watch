@@ -123,11 +123,6 @@
         "raw-6fddc8b532f4f425"
       ],
       "source_fingerprint": "sha256:4ad41146bcfc3e6b9a7abae5a827b0e3",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:08f9dc5ef1c44a9d60f9c8ce73f7e881",
-        "pack": "data/explainer_evidence/raw-6097f52c39a317ea.json"
-      },
       "pr": 216,
       "branch": "explainer/raw-6097f52c39a317ea",
       "head_sha": "d82314df1882c97d5e0d830ad9d4df14268cce20",
@@ -181,7 +176,7 @@
       "blockers": [],
       "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
       "dispatches": {
-        "publish": 1
+        "publish": 2
       },
       "updated_at": "2026-12-15T08:57:53Z",
       "run_id": "49502439154"
@@ -414,90 +409,6 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-05T04:03:54Z",
       "run_id": "47476537477"
-    },
-    "fusion-energy-promotion-2026-bill": {
-      "dossier_id": "fusion-energy-promotion-2026-bill",
-      "kind": "new",
-      "queue_id": "bill:raw-68b09080402081b7",
-      "seed_item_id": "raw-68b09080402081b7",
-      "related_item_ids": [
-        "raw-0422aec4d2639769",
-        "raw-68b09080402081b7",
-        "raw-b0ae3fe675f5911a"
-      ],
-      "source_fingerprint": "sha256:b4b0db358a6fa37b9a787b7b04442e4c",
-      "pr": 182,
-      "branch": "explainer/raw-68b09080402081b7",
-      "head_sha": "98bcc2fe837f54976e55c5d1a0b47a54b008b2c9",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-01T04:44:06Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 46577870135,
-        "head_sha": "98bcc2fe837f54976e55c5d1a0b47a54b008b2c9",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-01T04:45:33Z",
-        "duration_s": 84
-      },
-      "merged_at": "2026-12-01T04:53:10Z",
-      "publish": {
-        "run_id": 46620571812,
-        "completed_at": "2026-12-01T09:52:16Z"
-      },
-      "live": {
-        "run_id": 46620832978,
-        "completed_at": "2026-12-01T09:52:40Z",
-        "version": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c"
-      },
-      "introduced": {
-        "pr": 182,
-        "drafted_at": "2026-12-01T04:44:06Z",
-        "ci_passed_at": "2026-12-01T04:45:33Z",
-        "merged_at": "2026-12-01T04:53:10Z",
-        "pages_at": "2026-12-01T09:52:16Z",
-        "live_at": "2026-12-01T09:52:40Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-01T04:44:06Z",
-        "RESEARCH_REQUIRED": "2026-12-01T04:44:06Z",
-        "SOURCES_VERIFIED": "2026-12-01T04:46:18Z",
-        "EN_READY": "2026-12-01T04:46:18Z",
-        "JA_ZH_READY": "2026-12-01T04:46:18Z",
-        "STAMPED_AND_SYNCED": "2026-12-01T04:46:18Z",
-        "CI_PASSED": "2026-12-01T04:45:33Z",
-        "MERGED": "2026-12-01T04:53:10Z",
-        "PAGES_DEPLOYED": "2026-12-01T09:52:16Z",
-        "LIVE_VERIFIED": "2026-12-01T09:52:40Z"
-      },
-      "sources": {
-        "fetched": 5,
-        "failed": 0,
-        "not_fetched": 0,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "The keika page records only the Senate's receipt of the bill (2026-11-26); committee assignment and deliberation dates are blank. Re-check before publication; the session ends 2026-12-12.",
-        "No plenary debate was held in the House (committee review was omitted), so the JCP's reason for opposing is not stated in any primary source read; the dossier will not attribute a reason.",
-        "Whether the 2025 strategy text itself calls for legislation was not verified from the full strategy PDF (only its overview was read); the dossier will not claim it."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "dispatches": {
-        "publish": 1
-      },
-      "updated_at": "2026-12-01T17:32:42Z",
-      "run_id": "46704113111"
     },
     "jogmec-2026-october-bill": {
       "dossier_id": "jogmec-2026-october-bill",
@@ -1181,16 +1092,6 @@
     }
   },
   "daily": {
-    "2026-12-02": {
-      "new": {
-        "drafted": 1,
-        "ci_passed": 1,
-        "merged": 1,
-        "pages_deployed": 1,
-        "live_verified": 1
-      },
-      "updates_merged": 0
-    },
     "2026-12-03": {
       "new": {
         "drafted": 1,
@@ -1320,6 +1221,16 @@
         "live_verified": 0
       },
       "updates_merged": 0
+    },
+    "2026-12-16": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
+      },
+      "updates_merged": 0
     }
   },
   "research_notes": {
@@ -1393,7 +1304,7 @@
       "status": "ready",
       "source_fingerprint": "sha256:751721bb15fbc6d648b00dd063c899f9",
       "instruments": 2,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-1f6bbbc3b3da60eb": {
       "status": "ready",
@@ -1471,13 +1382,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:f470eb2865ea3ce13673d75fdae63579",
       "instruments": 0,
-      "draft_documents": false
-    },
-    "raw-6097f52c39a317ea": {
-      "status": "ready",
-      "source_fingerprint": "sha256:4ad41146bcfc3e6b9a7abae5a827b0e3",
-      "instruments": 4,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-62625277c5496f75": {
       "status": "ready",
@@ -1513,7 +1418,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:cebe6091f3536e68fb1d3a18d2d2c5c4",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-93670851098ebe73": {
       "status": "ready",
@@ -1627,7 +1532,7 @@
       "status": "ready",
       "source_fingerprint": "sha256:cb48923c41316aebed84982cb7796930",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-f07acb3b9f2bd2d3": {
       "status": "ready",
@@ -1639,7 +1544,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:3e7100dee0ba4ca265f7cd8359fac872",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-ff15fcfddb634b01": {
       "status": "draft_only",
@@ -1649,6 +1554,14 @@
     }
   },
   "live_report_index": {
+    "49502615497:1": {
+      "dossiers": [],
+      "dossier_versions": {},
+      "checked_started_at": "2026-12-15T08:58:07.249599+00:00",
+      "source_sha": "10423700e873e3c7978572ef88d7a4c4b2cda9cc",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
     "49206540997:1": {
       "dossiers": [],
       "dossier_versions": {},
@@ -2156,14 +2069,6 @@
       "source_sha": "fca6c2ff693f591daf9ff7f2d52476bc870405e5",
       "publish_run_id": "46544315704",
       "pages_run_id": "46544483736"
-    },
-    "49502615497:1": {
-      "dossiers": [],
-      "dossier_versions": {},
-      "checked_started_at": "2026-12-15T08:58:07.249599+00:00",
-      "source_sha": "10423700e873e3c7978572ef88d7a4c4b2cda9cc",
-      "publish_run_id": null,
-      "pages_run_id": null
     }
   }
 }
