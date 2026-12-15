@@ -145,14 +145,19 @@
         "duration_s": 94
       },
       "merged_at": "2026-12-15T04:59:32Z",
+      "publish": {
+        "run_id": 49577342385,
+        "completed_at": "2026-12-15T15:36:56Z"
+      },
       "introduced": {
         "pr": 216,
         "drafted_at": "2026-12-14T00:10:37Z",
         "ci_passed_at": "2026-12-14T00:17:58Z",
-        "merged_at": "2026-12-15T04:59:32Z"
+        "merged_at": "2026-12-15T04:59:32Z",
+        "pages_at": "2026-12-15T15:36:56Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "PAGES_DEPLOYED",
+      "last_success_stage": "PAGES_DEPLOYED",
       "stage_history": {
         "DRAFTED": "2026-12-14T00:10:37Z",
         "RESEARCH_REQUIRED": "2026-12-14T00:10:37Z",
@@ -160,7 +165,8 @@
         "EN_READY": "2026-12-14T02:42:47Z",
         "JA_ZH_READY": "2026-12-14T02:42:47Z",
         "CI_PASSED": "2026-12-14T00:17:58Z",
-        "MERGED": "2026-12-15T04:59:32Z"
+        "MERGED": "2026-12-15T04:59:32Z",
+        "PAGES_DEPLOYED": "2026-12-15T15:36:56Z"
       },
       "sources": {
         "fetched": 7,
@@ -174,12 +180,13 @@
         "Practical uptake, designated-body practice and court approval practice after commencement are not yet observable."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "next_action": "LIVE verification pending: the pipeline re-dispatches it if it has not succeeded within 15 minutes.",
       "dispatches": {
-        "publish": 2
+        "publish": 2,
+        "live": 1
       },
-      "updated_at": "2026-12-15T08:57:53Z",
-      "run_id": "49502439154"
+      "updated_at": "2026-12-15T20:27:46Z",
+      "run_id": "49639482941"
     },
     "electricity-business-act-2026-amendment": {
       "dossier_id": "electricity-business-act-2026-amendment",
@@ -1217,7 +1224,7 @@
         "drafted": 0,
         "ci_passed": 0,
         "merged": 1,
-        "pages_deployed": 0,
+        "pages_deployed": 1,
         "live_verified": 0
       },
       "updates_merged": 0
@@ -2069,6 +2076,14 @@
       "source_sha": "fca6c2ff693f591daf9ff7f2d52476bc870405e5",
       "publish_run_id": "46544315704",
       "pages_run_id": "46544483736"
+    },
+    "49578196304:1": {
+      "dossiers": [],
+      "dossier_versions": {},
+      "checked_started_at": "2026-12-15T15:37:12.771883+00:00",
+      "source_sha": "373a3678e009fb219d5b244b0f3c33f91f12b942",
+      "publish_run_id": "49577342385",
+      "pages_run_id": "49577723584"
     }
   }
 }
