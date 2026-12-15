@@ -149,15 +149,21 @@
         "run_id": 49577342385,
         "completed_at": "2026-12-15T15:36:56Z"
       },
+      "live": {
+        "run_id": 49639719378,
+        "completed_at": "2026-12-15T20:28:08Z",
+        "version": "40c03d45a997de3d51f2f09bed0a9932d452be789378b2daf98307b930a38765"
+      },
       "introduced": {
         "pr": 216,
         "drafted_at": "2026-12-14T00:10:37Z",
         "ci_passed_at": "2026-12-14T00:17:58Z",
         "merged_at": "2026-12-15T04:59:32Z",
-        "pages_at": "2026-12-15T15:36:56Z"
+        "pages_at": "2026-12-15T15:36:56Z",
+        "live_at": "2026-12-15T20:28:08Z"
       },
-      "stage": "PAGES_DEPLOYED",
-      "last_success_stage": "PAGES_DEPLOYED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-14T00:10:37Z",
         "RESEARCH_REQUIRED": "2026-12-14T00:10:37Z",
@@ -166,7 +172,8 @@
         "JA_ZH_READY": "2026-12-14T02:42:47Z",
         "CI_PASSED": "2026-12-14T00:17:58Z",
         "MERGED": "2026-12-15T04:59:32Z",
-        "PAGES_DEPLOYED": "2026-12-15T15:36:56Z"
+        "PAGES_DEPLOYED": "2026-12-15T15:36:56Z",
+        "LIVE_VERIFIED": "2026-12-15T20:28:08Z"
       },
       "sources": {
         "fetched": 7,
@@ -180,13 +187,13 @@
         "Practical uptake, designated-body practice and court approval practice after commencement are not yet observable."
       ],
       "blockers": [],
-      "next_action": "LIVE verification pending: the pipeline re-dispatches it if it has not succeeded within 15 minutes.",
+      "next_action": "Done (LIVE_VERIFIED).",
       "dispatches": {
         "publish": 2,
         "live": 1
       },
-      "updated_at": "2026-12-15T20:27:46Z",
-      "run_id": "49639482941"
+      "updated_at": "2026-12-15T20:55:46Z",
+      "run_id": "49645107550"
     },
     "electricity-business-act-2026-amendment": {
       "dossier_id": "electricity-business-act-2026-amendment",
@@ -1225,7 +1232,7 @@
         "ci_passed": 0,
         "merged": 1,
         "pages_deployed": 1,
-        "live_verified": 0
+        "live_verified": 1
       },
       "updates_merged": 0
     },
@@ -1561,6 +1568,14 @@
     }
   },
   "live_report_index": {
+    "49578196304:1": {
+      "dossiers": [],
+      "dossier_versions": {},
+      "checked_started_at": "2026-12-15T15:37:12.771883+00:00",
+      "source_sha": "373a3678e009fb219d5b244b0f3c33f91f12b942",
+      "publish_run_id": "49577342385",
+      "pages_run_id": "49577723584"
+    },
     "49502615497:1": {
       "dossiers": [],
       "dossier_versions": {},
@@ -2077,13 +2092,17 @@
       "publish_run_id": "46544315704",
       "pages_run_id": "46544483736"
     },
-    "49578196304:1": {
-      "dossiers": [],
-      "dossier_versions": {},
-      "checked_started_at": "2026-12-15T15:37:12.771883+00:00",
-      "source_sha": "373a3678e009fb219d5b244b0f3c33f91f12b942",
-      "publish_run_id": "49577342385",
-      "pages_run_id": "49577723584"
+    "49639719378:1": {
+      "dossiers": [
+        "early-business-revitalization-act-2025"
+      ],
+      "dossier_versions": {
+        "early-business-revitalization-act-2025": "40c03d45a997de3d51f2f09bed0a9932d452be789378b2daf98307b930a38765"
+      },
+      "checked_started_at": "2026-12-15T20:28:03.908247+00:00",
+      "source_sha": "dace10973880a44ea73bf16fb22b0426cb88c341",
+      "publish_run_id": null,
+      "pages_run_id": null
     }
   }
 }
