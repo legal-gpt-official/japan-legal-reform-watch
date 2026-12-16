@@ -814,11 +814,41 @@ def capacity_lines(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]],
     wip = Counter(e.get("stage") for e in (ledger.get("dossiers") or {}).values()
                   if e.get("stage") in WORK_ORDER and not (e.get("hold") or {}).get("active"))
     return ["", "### Capacity", "",
-            f"- New dossiers LIVE-verified in the last 7 days: {live7} ({live7 / 7:.1f}/day; target {DAILY_TARGET}/day).",
+            f"- New dossiers LIVE-verified in the previous 7 complete JST days: {live7} ({live7 / 7:.1f}/day; target {DAILY_TARGET}/day).",
             "- Unclaimed new candidates by evidence: " + (", ".join(f"{k} {v}" for k, v in sorted(by.items())) or "none")
             + " (ready = promulgated text, diff, dates and supplementary provisions already in "
               "data/explainer_evidence; no network needed to write).",
             "- Work in progress: " + (", ".join(f"{k} {v}" for k, v in sorted(wip.items())) or "none") + "."]
+
+
+def production_lines(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]], now: datetime) -> list[str]:
+    """Plan work, never grant review/merge authority or count pending work as LIVE."""
+    today = now.astimezone(JST).date().isoformat()
+    counts = ((ledger.get("daily") or {}).get(today) or {}).get("new") or {}
+    live, merged = counts.get("live_verified", 0), counts.get("merged", 0)
+    pending = max(0, merged - live)
+    open_new = [entry for entry in (ledger.get("dossiers") or {}).values()
+                if entry.get("kind") == "new" and entry.get("pr_state") == "open"
+                and entry.get("stage") in WORK_ORDER and not (entry.get("hold") or {}).get("active")]
+    room = max(0, DAILY_TARGET - max(merged, live) - len(open_new))
+    ready = list(dict.fromkeys(step["seed_item_id"] for step in plan
+                              if step.get("tier") == "new" and step.get("evidence_status") == "ready"
+                              and step.get("seed_item_id")))
+    primary, reserve = ready[:room], ready[room:room + DAILY_TARGET] if room or open_new else []
+    lines = ["", "### Today's production plan (JST)", "",
+             f"- LIVE gap {max(0, DAILY_TARGET - live)}. Merged awaiting verification {pending}. "
+             f"Open new PR dossiers {len(open_new)}. New starts needed {room}.",
+             "- Resolve repairs and resume active work first. Recheck main and open claims before each start."]
+    if primary:
+        lines.append("- New work in order (2 + 2 + 1, stop at target): " + ", ".join(primary))
+    if reserve:
+        lines.append("- Replacements only if blocked: " + ", ".join(reserve))
+    if len(primary) < room:
+        lines.append(f"- Ready candidates missing from this view: {room - len(primary)}. "
+                     "Check the full queue and evidence before drafting.")
+    if not room:
+        lines.append("- No additional starts now. Finish outstanding review and LIVE checks.")
+    return lines
 
 
 def report_markdown(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]], actions: Sequence[Mapping[str, Any]],
@@ -868,6 +898,7 @@ def report_markdown(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]]
                  if dwell and to_live and ci_d else "**Durations:** not enough data in the window yet.")
     if ci_fail:
         lines.append("**CI failures by step (14 days):** " + ", ".join(f"{k} {v}" for k, v in ci_fail.most_common()))
+    lines += production_lines(ledger, plan, now)
     lines += capacity_lines(ledger, plan, now)
     lines += ["", "### Unfinished dossiers", "", "| dossier | stage | last success | PR | CI fails | next action |", "|---|---|---|---|---|---|"]
     for e in sorted(dossiers.values(), key=lambda e: (-RANK.get(e.get("stage"), 0), e["dossier_id"])):
@@ -878,7 +909,7 @@ def report_markdown(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]]
                      f"{e.get('last_success_stage')} | {pr} | {(e.get('ci') or {}).get('failed_runs', 0)} | "
                      f"{str(e.get('next_action')).replace('|', '/')[:220]} |")
     lines += ["", "### Next slot plan", ""]
-    for n, step in enumerate(plan, start=1):
+    for n, step in enumerate(plan[:10], start=1):
         target = step.get("dossier_id") or step.get("queue_id")
         lines.append(f"{n}. [{step['tier']}] {target} — {step['action'][:300]}")
     if actions:
@@ -888,11 +919,14 @@ def report_markdown(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]]
         reasons = []
         if held:
             reasons.append(f"{len(held)} on hold ({', '.join(sorted(e['dossier_id'] for e in held))[:200]})")
-        stuck = [e for e in dossiers.values() if e.get("stage") in ("RESEARCH_REQUIRED", "SOURCES_VERIFIED")]
+        stuck = [e for e in dossiers.values() if e.get("stage") in ("RESEARCH_REQUIRED", "SOURCES_VERIFIED")
+                 and not (e.get("hold") or {}).get("active")]
         if stuck:
             reasons.append(f"{len(stuck)} still in research/English drafting")
-        if not any(p["tier"] == "new" for p in plan):
-            reasons.append("no unclaimed new queue candidates")
+        if merged > live:
+            reasons.append(f"{merged - live} merged pending LIVE")
+        if merged < DAILY_TARGET and not any(p["tier"] == "new" for p in plan):
+            reasons.append("no unclaimed new candidates in this view")
         lines += ["", "**Why the target is not met yet:** " + ("; ".join(reasons) or "not enough dossiers started today") + "."]
     return "\n".join(lines) + "\n"
 
@@ -952,7 +986,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                                     run_id=os.environ.get("GITHUB_RUN_ID"), live_report=live_report,
                                     packs=load_packs())
         changed = ex.write_if_changed(args.ledger, dump(ledger))
-        plan = slot_plan(ledger, queue, index=index, research_dir=es.RESEARCH_DIR, today=now.astimezone(JST).date())
+        plan = slot_plan(ledger, queue, index=index, research_dir=es.RESEARCH_DIR, today=now.astimezone(JST).date(), top=0)
         text = report_markdown(ledger, plan, actions, snapshot.get("ci_runs") or [], now)
         if args.actions_out:
             args.actions_out.write_text(json.dumps(actions, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -975,6 +1009,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         if args.json:
             print(json.dumps(plan, ensure_ascii=False, indent=2))
         else:
+            print("\n".join(production_lines(previous, plan, now)))
             for n_, step in enumerate(plan, start=1):
                 print(f"{n_}. [{step['tier']}] {step.get('dossier_id') or step.get('queue_id')}: {step['action']}")
         return 0
