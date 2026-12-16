@@ -424,6 +424,63 @@
       "updated_at": "2026-12-05T04:03:54Z",
       "run_id": "47476537477"
     },
+    "fusion-energy-promotion-2026-bill": {
+      "dossier_id": "fusion-energy-promotion-2026-bill",
+      "kind": "update",
+      "queue_id": "bill:raw-68b09080402081b7",
+      "seed_item_id": "raw-68b09080402081b7",
+      "related_item_ids": [
+        "raw-0422aec4d2639769",
+        "raw-68b09080402081b7",
+        "raw-b0ae3fe675f5911a"
+      ],
+      "source_fingerprint": "sha256:b4b0db358a6fa37b9a787b7b04442e4c",
+      "pr": 218,
+      "branch": "update/fusion-energy-promotion-2026-bill",
+      "head_sha": "40026b1ec924fee57075bdc948aa244c3a0e8dfe",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-16T01:59:45Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 49697554207,
+        "head_sha": "40026b1ec924fee57075bdc948aa244c3a0e8dfe",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-16T02:00:58Z",
+        "duration_s": 70
+      },
+      "merged_at": "2026-12-16T02:21:40Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-16T01:59:45Z",
+        "CI_PASSED": "2026-12-16T02:00:58Z",
+        "MERGED": "2026-12-16T02:21:40Z"
+      },
+      "sources": {
+        "fetched": 5,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Promulgation date and Act number blank in House record as of 2026-12-16; recheck before treating as in force.",
+        "No Councillors supplementary-resolution text or vote breakdown confirmed from a primary source; none stated.",
+        "Basic Plan timing and content not established."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-16T02:22:37Z",
+      "run_id": "49700825966"
+    },
     "jogmec-2026-october-bill": {
       "dossier_id": "jogmec-2026-october-bill",
       "kind": "update",
@@ -1244,7 +1301,7 @@
         "pages_deployed": 0,
         "live_verified": 0
       },
-      "updates_merged": 0
+      "updates_merged": 1
     }
   },
   "research_notes": {
@@ -1568,6 +1625,18 @@
     }
   },
   "live_report_index": {
+    "49639719378:1": {
+      "dossiers": [
+        "early-business-revitalization-act-2025"
+      ],
+      "dossier_versions": {
+        "early-business-revitalization-act-2025": "40c03d45a997de3d51f2f09bed0a9932d452be789378b2daf98307b930a38765"
+      },
+      "checked_started_at": "2026-12-15T20:28:03.908247+00:00",
+      "source_sha": "dace10973880a44ea73bf16fb22b0426cb88c341",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
     "49578196304:1": {
       "dossiers": [],
       "dossier_versions": {},
@@ -2041,68 +2110,6 @@
       "source_sha": "4e1cb588a037988c42ccfaca69f9c3e8db117771",
       "publish_run_id": "46850584737",
       "pages_run_id": "46850838389"
-    },
-    "46620832978:1": {
-      "dossiers": [
-        "fusion-energy-promotion-2026-bill",
-        "working-tax-social-insurance-relief-2026-bill"
-      ],
-      "dossier_versions": {
-        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
-        "working-tax-social-insurance-relief-2026-bill": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
-      },
-      "checked_started_at": "2026-12-01T09:52:36.418188+00:00",
-      "source_sha": "4b5d65679458dd5f54f0a7ddf9d26aaa248a5c71",
-      "publish_run_id": "46620571812",
-      "pages_run_id": "46620034938"
-    },
-    "46576214550:1": {
-      "dossiers": [
-        "working-tax-social-insurance-relief-2026-bill"
-      ],
-      "dossier_versions": {
-        "working-tax-social-insurance-relief-2026-bill": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
-      },
-      "checked_started_at": "2026-12-01T04:30:38.386630+00:00",
-      "source_sha": "d26d027eede4233edec80b4ac8ba136e7589cfe7",
-      "publish_run_id": "46575927262",
-      "pages_run_id": "46576111493"
-    },
-    "46545021419:1": {
-      "dossiers": [
-        "working-tax-social-insurance-relief-2026-bill"
-      ],
-      "dossier_versions": {
-        "working-tax-social-insurance-relief-2026-bill": "5b7b88541bcbae9d8cd15553580cff788c2caef0adf2fdd284e55b5f9bc3700e"
-      },
-      "checked_started_at": "2026-12-01T00:25:13.322593+00:00",
-      "source_sha": "8b3637ab26d78876aef4e3e309a65c878dcefa77",
-      "publish_run_id": null,
-      "pages_run_id": null
-    },
-    "46544605737:1": {
-      "dossiers": [
-        "working-tax-social-insurance-relief-2026-bill"
-      ],
-      "dossier_versions": {
-        "working-tax-social-insurance-relief-2026-bill": "5b7b88541bcbae9d8cd15553580cff788c2caef0adf2fdd284e55b5f9bc3700e"
-      },
-      "checked_started_at": "2026-12-01T00:22:17.944774+00:00",
-      "source_sha": "fca6c2ff693f591daf9ff7f2d52476bc870405e5",
-      "publish_run_id": "46544315704",
-      "pages_run_id": "46544483736"
-    },
-    "49639719378:1": {
-      "dossiers": [
-        "early-business-revitalization-act-2025"
-      ],
-      "dossier_versions": {
-        "early-business-revitalization-act-2025": "40c03d45a997de3d51f2f09bed0a9932d452be789378b2daf98307b930a38765"
-      },
-      "checked_started_at": "2026-12-15T20:28:03.908247+00:00",
-      "source_sha": "dace10973880a44ea73bf16fb22b0426cb88c341",
-      "publish_run_id": null,
-      "pages_run_id": null
     }
   }
 }
