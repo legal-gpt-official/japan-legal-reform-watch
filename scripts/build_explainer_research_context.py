@@ -14,7 +14,7 @@ import re
 from pathlib import Path
 from typing import Any, Mapping
 
-from explainers import OfficialIndex, QUEUE_PATH, RAW_PATH, REPO_ROOT, _law_ids, dump, write_if_changed
+from explainers import OfficialIndex, QUEUE_PATH, RAW_PATH, REPO_ROOT, load_explainers, _law_ids, dump, write_if_changed
 
 OUTPUT_DIR = REPO_ROOT / "data" / "explainer_research"
 RAW_ID_PATTERN = re.compile(r"^raw-[0-9a-f]{16}$")
@@ -25,7 +25,8 @@ RECORD_KEYS = (
 )
 
 
-def packets(index: OfficialIndex, queue: Mapping[str, Any]) -> dict[str, dict]:
+def packets(index: OfficialIndex, queue: Mapping[str, Any], *,
+            dossiers: Mapping[str, dict] | None = None) -> dict[str, dict]:
     """Return deterministic source-only packets keyed by the seed raw ID."""
     out: dict[str, dict] = {}
     for entry in queue.get("entries", []):
@@ -35,8 +36,19 @@ def packets(index: OfficialIndex, queue: Mapping[str, Any]) -> dict[str, dict]:
         seed = entry.get("suggested_seed_item_id") or (ids[0] if ids else None)
         if not isinstance(seed, str) or not RAW_ID_PATTERN.fullmatch(seed):
             raise ValueError(f"Invalid or missing queue seed in {entry.get('queue_id')!r}")
-        closure = index.closure([seed])
-        if not closure:
+        anchors = [seed]
+        if entry.get("kind") == "update":
+            # build_queue uses every canonical related ID. item_ids is only a
+            # truncated preview and one dossier can span unrelated timelines.
+            if dossiers is None:
+                dossiers = load_explainers()
+            dossier_id = entry.get("explainer_id")
+            anchors = (dossiers.get(dossier_id) or {}).get("related_item_ids") or []
+            if (not isinstance(anchors, list) or not anchors or not entry.get("current_fingerprint")
+                    or any(not isinstance(i, str) or i not in index.raw_by_id for i in anchors)):
+                raise ValueError(f"Incomplete canonical update context for {seed}")
+        closure = index.closure(anchors)
+        if seed not in closure:
             raise ValueError(f"Queue seed {seed} is missing from raw official records")
         expected_count = entry.get("record_count")
         if expected_count != len(closure):
@@ -44,7 +56,7 @@ def packets(index: OfficialIndex, queue: Mapping[str, Any]) -> dict[str, dict]:
                 f"Queue/official-record closure mismatch for {seed}: "
                 f"queue={expected_count}, actual={len(closure)}"
             )
-        fingerprint = index.fingerprint([seed])
+        fingerprint = index.fingerprint(anchors)
         if entry.get("current_fingerprint") and entry["current_fingerprint"] != fingerprint:
             raise ValueError(f"Queue/source fingerprint mismatch for {seed}")
         records = []
@@ -109,12 +121,13 @@ def main() -> int:
     if not isinstance(raw, list) or not isinstance(queue, dict):
         raise ValueError("Unexpected raw-items or queue structure")
     index = OfficialIndex.build(raw)
+    dossiers = load_explainers()
     items: dict[str, dict] = {}
     invalid = 0
     # An inconsistent source for one candidate must not suppress all others.
     for entry in queue.get("entries", []):
         try:
-            packet = packets(index, {"entries": [entry]})
+            packet = packets(index, {"entries": [entry]}, dossiers=dossiers)
             if any(seed in items for seed in packet):
                 raise ValueError("Two queued dossiers share the same seed")
             items.update(packet)
