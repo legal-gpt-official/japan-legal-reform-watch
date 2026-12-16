@@ -683,3 +683,37 @@ new AsyncFunction('github', 'context', 'core', 'require', SOURCE)(github, contex
                               now=datetime.now(timezone.utc))
         self.assertEqual(led["dossiers"]["x"]["stage"], "RESEARCH_REQUIRED")
         self.assertEqual(led["research_notes"], {"raw-056b16304cad2bfc": [147]})
+
+
+class ProductionPlanTests(unittest.TestCase):
+    def test_ready_only_and_distinct_reserve(self):
+        plan = [{"tier": "new", "seed_item_id": seed, "evidence_status": status}
+                for seed, status in [("skip", "stale"), ("skip2", "partial"), ("a", "ready"),
+                                     ("a", "ready"), ("b", "ready"), ("c", "ready"), ("d", "ready")]]
+        now = datetime(2026, 12, 15, 16, tzinfo=timezone.utc)
+        led = {"daily": {"2026-12-16": {"new": {"merged": 2, "live_verified": 1}}},
+               "dossiers": {"draft": {"kind": "new", "stage": "EN_READY", "pr_state": "open"},
+                            "hold": {"kind": "new", "stage": "EN_READY", "pr_state": "open",
+                                     "hold": {"active": True}},
+                            "update": {"kind": "update", "stage": "EN_READY", "pr_state": "open"}}}
+        text = "\n".join(ep.production_lines(led, plan, now))
+        self.assertIn("LIVE gap 4. Merged awaiting verification 1. Open new PR dossiers 1. New starts needed 2", text)
+        self.assertIn("stop at target): a, b", text)
+        self.assertIn("blocked: c, d", text)
+        self.assertNotIn("skip", text)
+
+    def test_pending_is_not_a_reason_to_start_five_more(self):
+        led = {"daily": {"2026-12-16": {"new": {"merged": 5, "live_verified": 0}}}}
+        text = "\n".join(ep.production_lines(led, [{"tier": "new", "seed_item_id": "skip",
+                                                  "evidence_status": "ready"}],
+                                              datetime(2026, 12, 16, tzinfo=timezone.utc)))
+        self.assertIn("No additional starts", text)
+        self.assertNotIn("skip", text)
+
+    def test_hold_is_not_also_drafting(self):
+        scn = Scenario()
+        led, _ = run(scn, None, scn.t0)
+        led["dossiers"][NEW_ID].update(stage="RESEARCH_REQUIRED", hold={"active": True})
+        text = ep.report_markdown(led, [], [], [], scn.t0)
+        self.assertIn("on hold", text)
+        self.assertNotIn("still in research", text)
