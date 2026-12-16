@@ -1094,16 +1094,6 @@
     }
   },
   "daily": {
-    "2026-12-03": {
-      "new": {
-        "drafted": 1,
-        "ci_passed": 1,
-        "merged": 1,
-        "pages_deployed": 1,
-        "live_verified": 1
-      },
-      "updates_merged": 2
-    },
     "2026-12-04": {
       "new": {
         "drafted": 0,
@@ -1233,6 +1223,16 @@
         "live_verified": 0
       },
       "updates_merged": 1
+    },
+    "2026-12-17": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
+      },
+      "updates_merged": 0
     }
   },
   "research_notes": {
@@ -2083,6 +2083,18 @@
       "source_sha": "4e1cb588a037988c42ccfaca69f9c3e8db117771",
       "publish_run_id": "46850584737",
       "pages_run_id": "46850838389"
+    },
+    "49896880669:1": {
+      "dossiers": [
+        "fusion-energy-promotion-2026-bill"
+      ],
+      "dossier_versions": {
+        "fusion-energy-promotion-2026-bill": "1f8c978b537c57a05b9af3808b0a621311553f1fd7ac2e7b1d8a040bacaaa93f"
+      },
+      "checked_started_at": "2026-12-16T20:26:46.906370+00:00",
+      "source_sha": "c76394312c0a8bde9aac3281b1249f5cddb178f4",
+      "publish_run_id": null,
+      "pages_run_id": null
     }
   }
 }
