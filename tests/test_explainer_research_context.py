@@ -68,6 +68,24 @@ class ResearchPacketTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "fingerprint mismatch"):
             research.packets(FakeIndex(), self.queue)
 
+    def test_update_uses_all_canonical_anchors_and_checks_fingerprint(self):
+        index = FakeIndex()
+        ids = sorted(index.raw_by_id)
+        index.closure = lambda anchors: sorted(anchors)
+        index.fingerprint = lambda anchors: ",".join(sorted(anchors))
+        entry = self.queue["entries"][0]
+        entry.update(kind="update", explainer_id="multi", current_fingerprint=",".join(ids))
+        dossiers = {"multi": {"related_item_ids": ids}}
+        self.assertEqual(research.packets(index, self.queue, dossiers=dossiers)[ids[0]]["related_item_ids"], ids)
+        with self.assertRaisesRegex(ValueError, "Incomplete canonical"):
+            research.packets(index, self.queue, dossiers={})
+        entry["current_fingerprint"] = "wrong"
+        with self.assertRaisesRegex(ValueError, "fingerprint mismatch"):
+            research.packets(index, self.queue, dossiers=dossiers)
+        entry["item_ids"] = ["raw-0000000000000003"]
+        with self.assertRaisesRegex(ValueError, "missing"):
+            research.packets(index, self.queue, dossiers=dossiers)
+
     def test_idempotent_write_and_remove_stale(self):
         result = research.packets(FakeIndex(), self.queue)
         with tempfile.TemporaryDirectory() as temp:
