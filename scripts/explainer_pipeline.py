@@ -669,7 +669,8 @@ WORK_ORDER = ("CI_PASSED", "CI_RUNNING", "STAMPED_AND_SYNCED", "JA_ZH_READY", "E
 
 
 def new_candidate_action(seed: str, queue_id: Any, evidence: Mapping[str, Any]) -> str:
-    claim = (f"Claim by pushing branch explainer/{seed} with the case file and opening a draft PR at once. ")
+    claim = ("Check main, branches and open PR files for overlap before work and submission. "
+             "Follow EXPLAINER_OPERATIONS.md for batch submission or coordinated claims. ")
     status = evidence.get("status")
     if status in ("ready", "partial"):
         return claim + (f"Copy case_file_template from data/explainer_evidence/{seed}.json into "

@@ -7,7 +7,11 @@
 
 - 着手前に Issue #151 の Today's production plan、最新main、進行中のPR・ブランチを照合する。ローカルでは `python scripts/explainer_pipeline.py next --top 0` で全候補を確認する。計画は候補提示であり、着手宣言・法務確認・公開許可を兼ねない。担当は現行の執筆者に限り、Dotsの移管条件は維持する。
 - 公開済みの重大な誤りと全体の検証を妨げる問題を先に修正する。進行中の案件を再開し、当日マージ済みの新規件数と着手中の新規案件を差し引いた残数だけ新規着手する。マージ済みの公開待ちは検証を追跡し、LIVE確認までは実績に算入しない。更新、保留、言語別のページは新規に数えない。
-- 新規は最初の制作枠で2件、次の枠で2件、次に残り1件を目安とする。実行枠が少ない日は同じ実行内で次の組に進む。各案件は従来の案件ファイル・専用ブランチ・Draft PRで個別管理する。1件目のCIや公開の待ち時間に、次の未着手候補の一次資料確認・執筆を進める。待機中の処理を再起動しない。
+- Museの単独執筆時は、朝の1回で候補15〜20件（不足時は取得できた範囲）を比較し、当日の残数を上限に2件＋2件＋1件の順で進める。これは作業の区切りであり、追加起動や組ごとのpushは不要。担当タスクの明示的な件数制限が残る間はその範囲で進め、差異を報告する。
+- 着手時と提出直前にmain・台帳・すべてのオープンPRの変更ファイル・作業ブランチを照合する。ブランチ名だけで判断せず、関連IDと同一制度の範囲で重複を除く。並行執筆の可能性があるときは担当が確定した範囲に限り、競合する候補を除外する。
+- 単独執筆では案件ファイルだけを先にpushしない。各案件で一次資料、英語正本、日中全文、独立した自己審査、実際の英語blob SHAによる同期、preflight・validateを完了する。特に要点・本文・案件ファイルで対象者、施行時点、努力義務の有無が一致するか照合する。
+- 提出できる分を最新main基準の作業ブランチ（先頭の採用案件の `explainer/<seed_item_id>`）にまとめ、英語→日中の順にローカルで準備し、原則1回のpush・1本のDraft PRで提出する。全対象IDと審査結果をPR本文に列挙する。未完・保留分は混ぜず、再開条件とともに保全する。重大な既存記事の訂正は新規の完成を待たせない。
+- 全対象の実質審査・翻訳確認後に限りDraft解除とラベル付与。最新headの必須CI成功後に既存の自動マージを使い、Publish・Pages・3言語LIVEを案件ごとに確認する。承認待ちは原稿を保全し、独立して進められる作業を続ける。
 - readyは資料の準備状況を示す。案と確定版の同一性、改正前後、施行日・経過措置、対象者、義務の性質、社会的背景を原典で確認し、3言語の意味照合と所定の審査を行う。資料不足なら不足する事実と再開条件を記録し、重複確認後に予備から1件を補う。資料の更新がない保留案件を毎回調べ直さない。
 - 終了時は新規LIVE、マージ後の検証待ち、進行中、保留を分け、未達なら次の案件IDと未完了の作業を引き継ぐ。自動公開の条件や審査基準、利用料金の設定は変更しない。
 
@@ -105,11 +109,11 @@ python scripts/explainer_preflight.py sync-stamps <dossier-id> --lang ja --lang 
 - 状況はIssue「Explainer pipeline status (auto-updated)」とActionsのStep Summaryに出る：当日の新規dossier件数（原稿作成＝PR作成、CI_PASSED、MERGED、PAGES_DEPLOYED、LIVE_VERIFIED。既存dossierの更新・運用PR・HTMLページ数は数えない。新規の日付は英語正本を最初に追加したPRの日付で数え、その後の更新PRで変わらない。PAGES_DEPLOYED・LIVE_VERIFIEDはそのPRのマージ日に数えるので、後日の検証で当日の件数が増えない）、直近7日、工程別滞留、CI失敗の工程別件数、PR滞留時間・CI所要時間・マージ→LIVE時間、目標未達の理由、次スロットの計画。
 - マージ後20分たってもPublishが成功していなければPublishを、Pages後15分たってもLIVE検証が成功していなければLIVE検証を（対象dossierを明示して。既定の「直近2日」では古いdossierを検証できないため）、dossierごとに最大3回まで自動で再実行する（実行中なら待つ）。上限に達したら計画に「investigate」として出る。
 
-**各スロット（11/12/13/14/15時。21時は回収と更新）の手順。**
+**執筆開始時の手順（実行時刻は担当タスクの設定に従う）。**
 
 1. 最新mainの `data/explainer_pipeline.json`（またはIssue）を読む。Python可なら `python scripts/explainer_pipeline.py next`。
 2. 計画の上から処理する。`resume`（未完了の最も進んだdossier。前回の成功工程からやり直さずに続ける）→ `investigate` → `repair`（公開中の解説の検証エラー）→ `new`（未着手・未保留の新規候補）→ `update`。`ON HOLD` の案件には手を付けない。
-3. 新規候補は、**ブランチ `explainer/<seed_item_id>` を作って案件ファイルだけを先にpushし、Draft PRを開いて着手を宣言する**（`python scripts/explainer_state.py init <dossier-id> --seed <seed> --queue-id <queue_id>` が研究パケットの公式URLを入れて作る）。同名ブランチが既にあれば他の実行が着手済みなので、そのブランチを再開する。台帳は開いているPRの関連記録を着手済みとして新規候補から外す。調査の引継ぎはIssueではなく案件ファイルに書く。既存のIssue（例：#137、#147、#148）が候補のraw IDに触れている場合、計画はそのIssue番号を `prior_research_issues` として示すので、確認済みの資料を案件ファイルへ移し、同じ調査を繰り返さない。
+3. 単独執筆では上記の一括提出手順に従う。複数の執筆者が分担し、着手宣言が許可される場合のみ、案件別の `explainer/<seed_item_id>` とDraft PRで担当を明示する。（`python scripts/explainer_state.py init <dossier-id> --seed <seed> --queue-id <queue_id>` が研究パケットの公式URLを入れて作る）。同名ブランチが既にあれば他の実行が着手済みなので、自分の担当に限り再開する。台帳は開いているPRの関連記録を着手済みとして新規候補から外す。調査の引継ぎはIssueではなく案件ファイルに書く。既存のIssue（例：#137、#147、#148）が候補のraw IDに触れている場合、計画はそのIssue番号を `prior_research_issues` として示すので、確認済みの資料を案件ファイルへ移し、同じ調査を繰り返さない。
 4. まず `data/explainer_evidence/<seed>.json`（証拠パック）を読む。e-Govにある法令の本文・差分・日付は取得済みである。それ以外の一次資料（所管省庁の資料等）は `python scripts/explainer_sources.py fetch <dossier-id>`（URL追加は `--url <URL> --kind <種別>`）で取得する。公式ドメインのみ、リダイレクトも再検査、サイズ上限あり。一時的な失敗（タイムアウト、429、5xx）は合計3回まで再試行し、恒久的な失敗（403・WAF、404、JavaScript必須、画像PDF）は1回記録して以後自動では再試行しない（`--force` で明示的に再試行）。7日以内に取得した資料は再利用し、再取得で内容ハッシュが変われば `changed_since_previous` を立て、その資料を根拠にした事実の再確認を求める。**取得できない資料の内容を推測で補わない。** 公開前に、確認した資料の取得日が `verified_at` より14日以上古ければ事前検査が警告する（施行状況・改正の有無を再確認する）。
 5. 事実を案件ファイルに記録する（引用 `quote` は600字以内）。重要区分が確認できない場合は `python scripts/explainer_state.py hold <dossier-id> --state BLOCKED --reason "<具体的な不足>" [--until date --retry-after YYYY-MM-DD]` で保留し、**別の候補へ移る**。保留は公式記録のfingerprintが変わる（新しい官報・e-Gov記録・国会の状況など）か指定日が来ると自動で解除され、それまで計画に出ない。PRを閉じても台帳が保留を覚えている。
 6. 英語正本 → `python scripts/explainers.py stamp` → 日本語・中国語の全文 → 各言語を英語と照合 → `python scripts/explainer_preflight.py sync-stamps <id> --lang ja --lang zh-Hans`（同期キーを自動で書く。照合済みの言語だけを指定する。内容検査に通らない言語は拒否される）→ `python scripts/explainer_preflight.py check <id>`（エラーは項目と該当文つきで表示）→ push。Pythonが使えない環境では、PRチェックの最初の手順「Dossier preflight」の出力（Step Summary）を見て直す。
@@ -353,10 +357,10 @@ fingerprint は、解説の `related_item_ids` から次の範囲（closure）�
 ### 公開量の停滞を防ぐ運用（2026-11-09追記）
 
 - **なぜ5件に達しなかったか。** 日次GitHub Actionsは既存データを収集・翻訳・公開用に組み立てるが、詳細な法改正解説を執筆しない。定期ChatGPTタスクが同じマージ済みPRのサイトHTTP確認を繰り返し、新しい案件に着手しなかった。GitHub Pages自体はPR #115/#116に対応するPublish/Pagesが成功していた。タスク実行環境のDNS失敗をGitHub Pages失敗や原稿未公開と同一視してはならない。
-- **各執筆実行の最優先順序。** (1) 未マージPRの最新head CI・マージ (2) 失敗した必須検証の修復 (3) その日の公開済みユニークdossier数を確認 (4) 5件に満たない場合は未着手の**別の新規dossier**を最低1件、一次資料確認→EN/JA/zh-Hans→SHA同期→PR/CI→マージ→Publishまで実行 (5) その後、サイト到達性検査を照会。マージ済みのPRを未完了PRとして何度も引き継がない。
+- **各執筆実行の最優先順序。** (1) 未マージPRの最新head CI・マージ (2) 失敗した必須検証の修復 (3) その日の公開済みユニークdossier数を確認 (4) 上記計画の残枠がある場合のみ未着手の新規dossierを残枠内で、一次資料確認→EN/JA/zh-Hans→SHA同期→PR/CI→マージ→Publishまで実行 (5) その後、サイト到達性検査を照会。マージ済みのPRを未完了PRとして何度も引き継がない。
 - **重複排除。** `data/explainer_queue.json` の`bill:raw-...`など同一`item_ids`/closureに属する行は同一dossierとして1件だけ計上。main、未マージPR、別ブランチ、`data/explainers/`と照合してから起稿する。旧案件の再確認は更新件数へ分け、新規件数を水増ししない。
 - **公開事実の独立した2つの確認。** `PAGES_DEPLOYED`は必須CI・マージ・Publish成功・最終docsコミットに対するPages deploy成功・EN/JA/zh-Hans HTMLの存在と本文を意味する。`LIVE_VERIFIED`はさらにHTTP 200と新しい3言語の解説タイトルの一致が必要。ChatGPTのDNSが遮断される場合、ネットワークがあるGitHub-hosted runnerの `.github/workflows/verify-live-explainers.yml`（`scripts/verify_live_explainers.py`）で確認し、失敗URLを記録する。ChatGPT側のDNSエラーのみを理由に次の記事の執筆を止めない。この検査は読取専用であり、公開ゲートを緩和しない。
-- **日次の生産目標と優先度。** 11/12/13/14/15時など昼の各定時実行は、一次資料が充足する新規案件を1件以上完了する作業枠とし、21時はCI・Pages・HTTP公開取りこぼし回収枠とする。新規5件/日は目標であり、根拠未確認の法的事実、未同期翻訳、CI失敗を理由に例外を作らない。作業が止まる案件は具体的事実をPRに残し、**同じ調査を再反復せず**別の一次資料が揃う候補に移る。
+- **日次の生産目標と優先度。** 当日の残数と実行時間に合わせて進め、公開待ちは既存の自動処理に引き渡す。新規5件/日は目標であり、根拠未確認の法的事実、未同期翻訳、CI失敗を理由に例外を作らない。作業が止まる案件は具体的事実を案件ファイルと既存PRがあればそのPRに残し、**同じ調査を再反復せず**別の一次資料が揃う候補に移る。
 - **（2026-11-13）上記の再開点・報告は工程台帳 `data/explainer_pipeline.json` と案件ファイルに置き換えた。** PR本文や `operations/resume_*.md` の自由記述を再開点にしない（「スロットの進め方」参照）。
 - **報告と再開点。** 新規dossierの `CI_PASSED / MERGED / PAGES_DEPLOYED / LIVE_VERIFIED` を区別し、いずれも日時・対象head SHA・workflow run IDを残す。Pages成功の古い実行IDだけを根拠に最新デプロイ済とせず、最終docs SHAに対応するものを確認する。0件の時は調査説明だけで終わらず、具体的なブランチコミットか、PR上の修復コミットと次工程を残す。
 
