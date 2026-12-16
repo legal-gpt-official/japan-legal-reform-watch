@@ -5,7 +5,7 @@
   "queue_id": "bill:raw-68b09080402081b7",
   "seed_item_id": "raw-68b09080402081b7",
   "hold": null,
-  "next_action": "Draft the English explainer (data/explainers/fusion-energy-promotion-2026-bill.json), then ja/zh-Hans locales; re-check the Senate's progress before publication (session ends 2026-12-12).",
+  "next_action": "Recheck promulgation (date and Act number) and Basic Plan adoption; update stage from enacted to in_force on promulgation.",
   "sources": [
     {
       "id": "s1",
@@ -13,12 +13,12 @@
       "kind": "diet",
       "status": "fetched",
       "fetched_at": "2026-12-01T03:32:42Z",
-      "sha256": "2f105dce0afb1f3bd875a49e052ee45f6341f34158d97f098db9cab5317b969f",
       "error_class": null,
       "attempts": 2,
       "http_status": 200,
       "excerpt": "衆法 第222回国会 4 フュージョンエネルギーの研究開発及び利用の推進に関する法律案。提出者：経済産業委員長（岩田和親君）。衆議院議案受理：令和8年11月25日。衆議院付託：審査省略。衆議院審議終了：令和8年11月26日／可決。賛成：自由民主党・無所属の会、中道、日本維新の会、国民民主党・無所属クラブ、参政党、チームみらい、志士の会。反対：日本共産党。参議院予備審査受理：令和8年11月26日。参議院議案受理：令和8年11月26日。参議院付託・審査・審議終了・公布年月日／法律番号：（空欄）。",
-      "note": "Fetched directly with curl (10,980 bytes); scripts/explainer_sources.py fetch failed on this page with parse_error (unsupported content type) — the extractor, not the fetch, failed."
+      "note": "Original fetch 2026-12-01 (sha256 above). Re-read 2026-12-16 via browser: Councillors referral 2026-12-09, committee approval 2026-12-10, plenary passage/enactment 2026-12-11, promulgation date/Act number blank.",
+      "sha256": "2f105dce0afb1f3bd875a49e052ee45f6341f34158d97f098db9cab5317b969f"
     },
     {
       "id": "s2",
@@ -74,18 +74,18 @@
       "id": "f1",
       "category": "instrument_form",
       "status": "confirmed",
-      "statement": "Committee-drafted bill (House Bill No. 4, 222nd Diet session), submitted by the House Committee on Economy, Trade and Industry chair on 25 Nov 2026; passed the House of Representatives on 26 Nov 2026 and sent to the House of Councillors.",
+      "statement": "Committee-drafted bill (House Bill No. 4, 222nd Diet session), submitted 25 Nov 2026, passed the House of Representatives 26 Nov 2026, approved by the House of Councillors Committee on Economy and Industry 10 Dec 2026 and passed by the Councillors plenary 11 Dec 2026; enacted.",
       "source_ids": [
         "s1",
         "s2"
       ],
-      "value": "bill"
+      "value": "enacted_act"
     },
     {
       "id": "f2",
       "category": "promulgation_date",
-      "status": "not_applicable",
-      "statement": "No promulgation: the bill has not been enacted; the keika record's promulgation-date and law-number fields are blank as of 2026-12-01.",
+      "status": "confirmed",
+      "statement": "Enacted 11 Dec 2026; as of 16 Dec 2026 the House progress record leaves promulgation date and Act number blank, so not yet promulgated.",
       "source_ids": [
         "s1"
       ]
@@ -94,7 +94,7 @@
       "id": "f3",
       "category": "effective_date",
       "status": "confirmed",
-      "statement": "In force on the day of promulgation (Supplementary Provisions Art. 1); promulgation has not occurred, so no effective date is yet fixed.",
+      "statement": "In force on the day of promulgation (Supplementary Provisions); promulgation has not yet been recorded as of 16 Dec 2026, so no effective date is yet fixed.",
       "source_ids": [
         "s2"
       ]
@@ -181,7 +181,7 @@
       "id": "f12",
       "category": "business_impact",
       "status": "inference",
-      "statement": "No direct obligation falls on companies while the bill is pending; the act's practical effect will come through the Basic Plan and future safety and support measures. Fusion developers, equipment and materials suppliers, and energy companies gain regulatory clarity (Art. 14(2)) and a statutory planning framework, but the concrete safety regime and support schemes are not yet fixed.",
+      "statement": "No direct obligation falls on companies; the Act is enacted but not yet promulgated/in force as of 16 Dec 2026, and its practical effect will come through the Basic Plan and future safety and support measures.",
       "source_ids": [
         "s2",
         "s3"
@@ -189,9 +189,9 @@
     }
   ],
   "unresolved": [
-    "The keika page records only the Senate's receipt of the bill (2026-11-26); committee assignment and deliberation dates are blank. Re-check before publication; the session ends 2026-12-12.",
-    "No plenary debate was held in the House (committee review was omitted), so the JCP's reason for opposing is not stated in any primary source read; the dossier will not attribute a reason.",
-    "Whether the 2025 strategy text itself calls for legislation was not verified from the full strategy PDF (only its overview was read); the dossier will not claim it."
+    "Promulgation date and Act number blank in House record as of 2026-12-16; recheck before treating as in force.",
+    "No Councillors supplementary-resolution text or vote breakdown confirmed from a primary source; none stated.",
+    "Basic Plan timing and content not established."
   ],
   "created_on": "2026-12-01"
 }
