@@ -632,86 +632,6 @@
       "updated_at": "2026-12-10T08:02:15Z",
       "run_id": "48500703962"
     },
-    "local-government-tax-system-standardization-2026": {
-      "dossier_id": "local-government-tax-system-standardization-2026",
-      "kind": "new",
-      "queue_id": "instrument:令和八年総務省令第百八号",
-      "seed_item_id": "raw-650e4f27d85387d7",
-      "related_item_ids": [
-        "raw-650e4f27d85387d7",
-        "raw-b71fb7e92c54bb72"
-      ],
-      "source_fingerprint": "sha256:4c3057e69e430983649bdefc2d14ed1b",
-      "pr": 186,
-      "branch": "explainer/raw-650e4f27d85387d7",
-      "head_sha": "7abb9b32ccd77ad97581e6acfc774b9e9c580de9",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-02T03:20:15Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 46801816818,
-        "head_sha": "7abb9b32ccd77ad97581e6acfc774b9e9c580de9",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-02T03:21:53Z",
-        "duration_s": 94
-      },
-      "merged_at": "2026-12-02T03:52:05Z",
-      "publish": {
-        "run_id": 46850584737,
-        "completed_at": "2026-12-02T09:27:07Z"
-      },
-      "live": {
-        "run_id": 46851105928,
-        "completed_at": "2026-12-02T09:27:25Z",
-        "version": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b"
-      },
-      "introduced": {
-        "pr": 186,
-        "drafted_at": "2026-12-02T03:20:15Z",
-        "ci_passed_at": "2026-12-02T03:21:53Z",
-        "merged_at": "2026-12-02T03:52:05Z",
-        "pages_at": "2026-12-02T09:27:07Z",
-        "live_at": "2026-12-02T09:27:25Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-02T03:20:15Z",
-        "RESEARCH_REQUIRED": "2026-12-02T03:20:15Z",
-        "SOURCES_VERIFIED": "2026-12-02T03:22:51Z",
-        "EN_READY": "2026-12-02T03:22:51Z",
-        "JA_ZH_READY": "2026-12-02T03:22:51Z",
-        "STAMPED_AND_SYNCED": "2026-12-02T03:22:51Z",
-        "CI_PASSED": "2026-12-02T03:21:53Z",
-        "MERGED": "2026-12-02T03:52:05Z",
-        "PAGES_DEPLOYED": "2026-12-02T09:27:07Z",
-        "LIVE_VERIFIED": "2026-12-02T09:27:25Z"
-      },
-      "sources": {
-        "fetched": 7,
-        "failed": 0,
-        "not_fetched": 0,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "The companion MIC notice issued with the amendment (functional-requirement details, implementation categories and compliance dates) is identified in the public-comment results document only by subject matter; its notice number was not confirmed from an official source.",
-        "The date on which the public-comment results were published was not stated in the results document as read; only the comment period (17 July-20 August 2026) is confirmed.",
-        "The full text of the companion notice was not read (notices are not in the e-Gov Law API); the functional addition for light motor vehicle tax is described from MIC's public-comment results document, not from the notice text itself."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-02T17:08:17Z",
-      "run_id": "46931637787"
-    },
     "long-chain-pfas-firefighting-foam-2026-draft": {
       "dossier_id": "long-chain-pfas-firefighting-foam-2026-draft",
       "kind": "update",
@@ -1340,12 +1260,6 @@
     ]
   },
   "evidence_index": {
-    "raw-0107f199eff12c63": {
-      "status": "ready",
-      "source_fingerprint": "sha256:64cf9bc4c0513b7d37a1c5ad7fe53488",
-      "instruments": 1,
-      "draft_documents": false
-    },
     "raw-0224df2e21f98918": {
       "status": "ready",
       "source_fingerprint": "sha256:026859aaed4ef3af2e8adb81d4e5d319",
@@ -1358,12 +1272,6 @@
       "instruments": 0,
       "draft_documents": true
     },
-    "raw-0688c3250939ab49": {
-      "status": "ready",
-      "source_fingerprint": "sha256:8893e5f2d95e1b0673c48197ee1c6b20",
-      "instruments": 3,
-      "draft_documents": false
-    },
     "raw-07c96c286b96c9e2": {
       "status": "partial",
       "source_fingerprint": "sha256:6bed1a2fa47d048208869e945c452246",
@@ -1374,6 +1282,12 @@
       "status": "ready",
       "source_fingerprint": "sha256:9a539108a3762c5db55aa417be1cfee1",
       "instruments": 8,
+      "draft_documents": false
+    },
+    "raw-153640afff5486aa": {
+      "status": "ready",
+      "source_fingerprint": "sha256:ec14af5c4bda584f6021eb71da8e1cfa",
+      "instruments": 2,
       "draft_documents": false
     },
     "raw-15b5c5a72bfae0a1": {
@@ -1418,6 +1332,12 @@
       "instruments": 2,
       "draft_documents": true
     },
+    "raw-309e8f8ac19dfcce": {
+      "status": "ready",
+      "source_fingerprint": "sha256:a6162a8c03eef88784cd53c290db7ee9",
+      "instruments": 3,
+      "draft_documents": true
+    },
     "raw-32c2b5c35c14c47c": {
       "status": "ready",
       "source_fingerprint": "sha256:3075a7ecc7444c16d718539914f470cb",
@@ -1436,17 +1356,17 @@
       "instruments": 2,
       "draft_documents": false
     },
-    "raw-478aed8d187d97e4": {
-      "status": "ready",
-      "source_fingerprint": "sha256:dcd5ac47c4d3f640308230b414c3e21e",
-      "instruments": 1,
-      "draft_documents": false
-    },
     "raw-48d7dfe44637ea30": {
       "status": "draft_only",
       "source_fingerprint": "sha256:9432d033ad4ba96ff0f504dc6a4788f5",
       "instruments": 0,
       "draft_documents": true
+    },
+    "raw-4bee291026b246c0": {
+      "status": "ready",
+      "source_fingerprint": "sha256:c2c69edb9325d88ec8a3ba498c92779f",
+      "instruments": 2,
+      "draft_documents": false
     },
     "raw-4ce23364bd81184a": {
       "status": "draft_only",
@@ -1496,11 +1416,23 @@
       "instruments": 0,
       "draft_documents": true
     },
+    "raw-8050a32989c89dcd": {
+      "status": "draft_only",
+      "source_fingerprint": "sha256:8f458fd066791597ce44aa7f33c79516",
+      "instruments": 0,
+      "draft_documents": true
+    },
     "raw-829e6e5e3e709150": {
       "status": "draft_only",
       "source_fingerprint": "sha256:cebe6091f3536e68fb1d3a18d2d2c5c4",
       "instruments": 0,
       "draft_documents": true
+    },
+    "raw-8b1cf1f24dcb14dc": {
+      "status": "ready",
+      "source_fingerprint": "sha256:3a0cdf5e6d439f96d6caff0981b921ec",
+      "instruments": 2,
+      "draft_documents": false
     },
     "raw-93670851098ebe73": {
       "status": "ready",
@@ -1513,12 +1445,6 @@
       "source_fingerprint": "sha256:8c4c994ad00195d827052257f164c191",
       "instruments": 0,
       "draft_documents": true
-    },
-    "raw-9f83cf57517175c1": {
-      "status": "ready",
-      "source_fingerprint": "sha256:12a085cbb238864fa9ac135699ecf01a",
-      "instruments": 1,
-      "draft_documents": false
     },
     "raw-a774a90138a1dcf2": {
       "status": "ready",
@@ -1574,12 +1500,6 @@
       "instruments": 0,
       "draft_documents": true
     },
-    "raw-ccd7115cf37d212a": {
-      "status": "ready",
-      "source_fingerprint": "sha256:426c17555b0d769fe15e49768cc6470f",
-      "instruments": 2,
-      "draft_documents": false
-    },
     "raw-cfdcf910c315e827": {
       "status": "draft_only",
       "source_fingerprint": "sha256:8e5ed59eaca80d6b22259cd9bd85c770",
@@ -1599,10 +1519,16 @@
       "draft_documents": false
     },
     "raw-e4c43bb30b365821": {
-      "status": "partial",
+      "status": "ready",
       "source_fingerprint": "sha256:5f50ddc5fdd35521763bcefc097babfa",
-      "instruments": 1,
+      "instruments": 2,
       "draft_documents": true
+    },
+    "raw-e7cd070dee08db69": {
+      "status": "ready",
+      "source_fingerprint": "sha256:a3064e0155b5e1f15b8248c51108384e",
+      "instruments": 1,
+      "draft_documents": false
     },
     "raw-e9c26a34823f35f9": {
       "status": "draft_only",
@@ -1636,6 +1562,18 @@
     }
   },
   "live_report_index": {
+    "49724991234:1": {
+      "dossiers": [
+        "fusion-energy-promotion-2026-bill"
+      ],
+      "dossier_versions": {
+        "fusion-energy-promotion-2026-bill": "1f8c978b537c57a05b9af3808b0a621311553f1fd7ac2e7b1d8a040bacaaa93f"
+      },
+      "checked_started_at": "2026-12-16T05:16:17.362822+00:00",
+      "source_sha": "8d6f5b0d16e9e5841852a48aafbc8dbe04b8933f",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
     "49724816507:1": {
       "dossiers": [
         "fusion-energy-promotion-2026-bill"
@@ -2145,18 +2083,6 @@
       "source_sha": "4e1cb588a037988c42ccfaca69f9c3e8db117771",
       "publish_run_id": "46850584737",
       "pages_run_id": "46850838389"
-    },
-    "49724991234:1": {
-      "dossiers": [
-        "fusion-energy-promotion-2026-bill"
-      ],
-      "dossier_versions": {
-        "fusion-energy-promotion-2026-bill": "1f8c978b537c57a05b9af3808b0a621311553f1fd7ac2e7b1d8a040bacaaa93f"
-      },
-      "checked_started_at": "2026-12-16T05:16:17.362822+00:00",
-      "source_sha": "8d6f5b0d16e9e5841852a48aafbc8dbe04b8933f",
-      "publish_run_id": null,
-      "pages_run_id": null
     }
   }
 }
