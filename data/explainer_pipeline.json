@@ -424,6 +424,51 @@
       "updated_at": "2026-12-05T04:03:54Z",
       "run_id": "47476537477"
     },
+    "food-consumption-tax-temporary-cut-2026-bill": {
+      "dossier_id": "food-consumption-tax-temporary-cut-2026-bill",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-bde3c2d447cd0b2f",
+      "related_item_ids": [
+        "raw-a59d763788868877",
+        "raw-bde3c2d447cd0b2f",
+        "raw-e99b922033c552b4"
+      ],
+      "source_fingerprint": "sha256:f53a9beaa2526ec9cc2340f2316cb878",
+      "pr": 222,
+      "branch": "update/fusion-food-repairs-2026-12-17",
+      "head_sha": "59b064342a00aa612a39ec66cb28d3a1095d4a75",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-17T00:28:56Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 49941701902,
+        "head_sha": "59b064342a00aa612a39ec66cb28d3a1095d4a75",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-17T00:30:28Z",
+        "duration_s": 89
+      },
+      "merged_at": "2026-12-17T00:45:32Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-17T00:28:56Z",
+        "CI_PASSED": "2026-12-17T00:30:28Z",
+        "MERGED": "2026-12-17T00:45:32Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-17T00:46:35Z",
+      "run_id": "49944346935"
+    },
     "fusion-energy-promotion-2026-bill": {
       "dossier_id": "fusion-energy-promotion-2026-bill",
       "kind": "update",
@@ -435,38 +480,29 @@
         "raw-b0ae3fe675f5911a"
       ],
       "source_fingerprint": "sha256:b4b0db358a6fa37b9a787b7b04442e4c",
-      "pr": 218,
-      "branch": "update/fusion-energy-promotion-2026-bill",
-      "head_sha": "40026b1ec924fee57075bdc948aa244c3a0e8dfe",
+      "pr": 222,
+      "branch": "update/fusion-food-repairs-2026-12-17",
+      "head_sha": "59b064342a00aa612a39ec66cb28d3a1095d4a75",
       "pr_state": "merged",
       "pr_draft": false,
       "labels": [
         "legal-content-verified"
       ],
-      "pr_created_at": "2026-12-16T01:59:45Z",
+      "pr_created_at": "2026-12-17T00:28:56Z",
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 0,
-        "run_id": 49697554207,
-        "head_sha": "40026b1ec924fee57075bdc948aa244c3a0e8dfe",
+        "run_id": 49941701902,
+        "head_sha": "59b064342a00aa612a39ec66cb28d3a1095d4a75",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-12-16T02:00:58Z",
-        "duration_s": 70
+        "completed_at": "2026-12-17T00:30:28Z",
+        "duration_s": 89
       },
-      "merged_at": "2026-12-16T02:21:40Z",
-      "publish": {
-        "run_id": 49700823214,
-        "completed_at": "2026-12-16T02:24:45Z"
-      },
-      "live": {
-        "run_id": 49701270286,
-        "completed_at": "2026-12-16T02:25:12Z",
-        "version": "1f8c978b537c57a05b9af3808b0a621311553f1fd7ac2e7b1d8a040bacaaa93f"
-      },
-      "stage": "LIVE_VERIFIED",
+      "merged_at": "2026-12-17T00:45:32Z",
+      "stage": "MERGED",
       "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-16T01:59:45Z",
@@ -483,14 +519,14 @@
       },
       "unconfirmed": [],
       "unresolved": [
-        "Promulgation date and Act number blank in House record as of 2026-12-16; recheck before treating as in force.",
+        "Promulgation date and Act number blank in House record as of 2026-12-17; recheck before treating as in force.",
         "No Councillors supplementary-resolution text or vote breakdown confirmed from a primary source; none stated.",
         "Basic Plan timing and content not established."
       ],
       "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-16T02:51:08Z",
-      "run_id": "49704906197"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-17T00:46:35Z",
+      "run_id": "49944346935"
     },
     "jogmec-2026-october-bill": {
       "dossier_id": "jogmec-2026-october-bill",
@@ -1222,7 +1258,7 @@
         "pages_deployed": 0,
         "live_verified": 0
       },
-      "updates_merged": 1
+      "updates_merged": 0
     },
     "2026-12-17": {
       "new": {
@@ -1232,7 +1268,7 @@
         "pages_deployed": 0,
         "live_verified": 0
       },
-      "updates_merged": 0
+      "updates_merged": 2
     }
   },
   "research_notes": {
@@ -1562,6 +1598,18 @@
     }
   },
   "live_report_index": {
+    "49897208556:1": {
+      "dossiers": [
+        "fusion-energy-promotion-2026-bill"
+      ],
+      "dossier_versions": {
+        "fusion-energy-promotion-2026-bill": "1f8c978b537c57a05b9af3808b0a621311553f1fd7ac2e7b1d8a040bacaaa93f"
+      },
+      "checked_started_at": "2026-12-16T20:28:29.221986+00:00",
+      "source_sha": "c76394312c0a8bde9aac3281b1249f5cddb178f4",
+      "publish_run_id": "49896531291",
+      "pages_run_id": "49896809252"
+    },
     "49896880669:1": {
       "dossiers": [
         "fusion-energy-promotion-2026-bill"
@@ -2063,50 +2111,6 @@
       "source_sha": "af2f58761d948868051826c158de19dd51e90316",
       "publish_run_id": "47013609956",
       "pages_run_id": "47013824290"
-    },
-    "46851836087:1": {
-      "dossiers": [
-        "fusion-energy-promotion-2026-bill",
-        "local-government-tax-system-standardization-2026",
-        "working-tax-social-insurance-relief-2026-bill"
-      ],
-      "dossier_versions": {
-        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
-        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b",
-        "working-tax-social-insurance-relief-2026-bill": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
-      },
-      "checked_started_at": "2026-12-02T09:31:37.218405+00:00",
-      "source_sha": "4e1cb588a037988c42ccfaca69f9c3e8db117771",
-      "publish_run_id": null,
-      "pages_run_id": null
-    },
-    "46851105928:1": {
-      "dossiers": [
-        "fusion-energy-promotion-2026-bill",
-        "local-government-tax-system-standardization-2026",
-        "working-tax-social-insurance-relief-2026-bill"
-      ],
-      "dossier_versions": {
-        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
-        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b",
-        "working-tax-social-insurance-relief-2026-bill": "81f8bc03611fde8337e22062720a12c6fa434afc1d7be28d04d48301235a8ea2"
-      },
-      "checked_started_at": "2026-12-02T09:27:21.312390+00:00",
-      "source_sha": "4e1cb588a037988c42ccfaca69f9c3e8db117771",
-      "publish_run_id": "46850584737",
-      "pages_run_id": "46850838389"
-    },
-    "49897208556:1": {
-      "dossiers": [
-        "fusion-energy-promotion-2026-bill"
-      ],
-      "dossier_versions": {
-        "fusion-energy-promotion-2026-bill": "1f8c978b537c57a05b9af3808b0a621311553f1fd7ac2e7b1d8a040bacaaa93f"
-      },
-      "checked_started_at": "2026-12-16T20:28:29.221986+00:00",
-      "source_sha": "c76394312c0a8bde9aac3281b1249f5cddb178f4",
-      "publish_run_id": "49896531291",
-      "pages_run_id": "49896809252"
     }
   }
 }
