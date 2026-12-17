@@ -1255,86 +1255,6 @@
       "updated_at": "2026-12-03T13:52:06Z",
       "run_id": "47120064295"
     },
-    "sme-mutual-aid-cash-payment-abolition-2026": {
-      "dossier_id": "sme-mutual-aid-cash-payment-abolition-2026",
-      "kind": "new",
-      "queue_id": "draft:raw-2f0cae05538055e0",
-      "seed_item_id": "raw-2f0cae05538055e0",
-      "related_item_ids": [
-        "raw-2f0cae05538055e0"
-      ],
-      "source_fingerprint": "sha256:3a9506bf1365d42c65ac293499a8e246",
-      "pr": 193,
-      "branch": "fix/sme-explainer-editorial-spaces-20261203",
-      "head_sha": "43427462ae8eb44e8c793cdd476ffb8b93eda72b",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [],
-      "pr_created_at": "2026-12-03T05:54:08Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 47045979212,
-        "head_sha": "43427462ae8eb44e8c793cdd476ffb8b93eda72b",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-03T05:56:00Z",
-        "duration_s": 108
-      },
-      "merged_at": "2026-12-03T06:12:35Z",
-      "publish": {
-        "run_id": 47048295149,
-        "completed_at": "2026-12-03T06:15:15Z"
-      },
-      "live": {
-        "run_id": 47048619746,
-        "completed_at": "2026-12-03T06:15:43Z",
-        "version": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
-      },
-      "introduced": {
-        "pr": 189,
-        "drafted_at": "2026-12-03T01:40:58Z",
-        "ci_passed_at": "2026-12-03T01:53:45Z",
-        "merged_at": "2026-12-03T05:31:40Z",
-        "pages_at": "2026-12-03T05:33:43Z",
-        "live_at": "2026-12-03T05:54:34Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-03T01:40:58Z",
-        "RESEARCH_REQUIRED": "2026-12-03T01:40:58Z",
-        "SOURCES_VERIFIED": "2026-12-03T01:42:01Z",
-        "EN_READY": "2026-12-03T01:54:45Z",
-        "JA_ZH_READY": "2026-12-03T01:54:45Z",
-        "STAMPED_AND_SYNCED": "2026-12-03T01:54:45Z",
-        "CI_PASSED": "2026-12-03T01:53:45Z",
-        "MERGED": "2026-12-03T05:31:40Z",
-        "PAGES_DEPLOYED": "2026-12-03T05:33:43Z",
-        "LIVE_VERIFIED": "2026-12-03T06:15:43Z"
-      },
-      "sources": {
-        "fetched": 11,
-        "failed": 0,
-        "not_fetched": 0,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "The e-Gov results-view page for case 640230000 states 0 submissions and 'will not establish the order', contradicting the linked official results PDF (8 submissions; 'amendment as drafted', dated 13 Oct 2026) and the promulgation record (METI Ordinance No. 81, 17 Nov 2026). Treated as a metadata inconsistency on the results-view page; the explainer relies on the PDF and the e-Gov promulgation record.",
-        "The earlier amendment ordinance named inside Ordinance No. 81's title was not independently identified from an official source; the explainer describes No. 81's operative effects (Art. 19 rewrite; deletion of the 2011 transitional provision) without asserting that identity.",
-        "'Unavoidable circumstances' for the bank-transfer exception are not enumerated in the ordinance. SMEA says enumeration is difficult and envisages urgent cases where transfer is difficult; approval criteria and method are to be published by SMRJ."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "dispatches": {
-        "live": 1
-      },
-      "updated_at": "2026-12-03T06:16:15Z",
-      "run_id": "47048632139"
-    },
     "tax-special-measures-research-designation-notice-2026": {
       "dossier_id": "tax-special-measures-research-designation-notice-2026",
       "kind": "new",
@@ -1938,6 +1858,30 @@
     }
   },
   "live_report_index": {
+    "49947506121:1": {
+      "dossiers": [
+        "electricity-business-act-2026-cabinet-order-363",
+        "enkyu-diet-pension-certificate-abolition-2026",
+        "food-consumption-tax-temporary-cut-2026-bill",
+        "fusion-energy-promotion-2026-bill",
+        "industrial-safety-health-sds-notification-2030-amendment",
+        "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
+        "plant-variety-priority-examination-cabinet-order-2026"
+      ],
+      "dossier_versions": {
+        "electricity-business-act-2026-cabinet-order-363": "c200e157ac0eac0e825036dc5a831977c0a058dfe7141b164f08d771900b1862",
+        "enkyu-diet-pension-certificate-abolition-2026": "59984eef999c0fceacfb1c3dfbf4358f6d03527333d4a667e9e8a9a630604a91",
+        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
+        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62",
+        "industrial-safety-health-sds-notification-2030-amendment": "78a8b6aa33063e6495bf619498320a057a83da59abc4f1fd5d6151f7f2d6e93a",
+        "national-public-servants-mutual-aid-short-time-wage-requirement-2026": "d40c44bfc4341fdcd255731e5fe033e6db73f890572337b69ead876177c27658",
+        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2"
+      },
+      "checked_started_at": "2026-12-17T01:06:18.863683+00:00",
+      "source_sha": "714347c1bd49177ac3c6e1bf9baf57dbf65588a8",
+      "publish_run_id": "49946910433",
+      "pages_run_id": "49947185121"
+    },
     "49944976317:1": {
       "dossiers": [
         "food-consumption-tax-temporary-cut-2026-bill",
@@ -2465,30 +2409,6 @@
       "source_sha": "af2f58761d948868051826c158de19dd51e90316",
       "publish_run_id": "47013609956",
       "pages_run_id": "47013824290"
-    },
-    "49947506121:1": {
-      "dossiers": [
-        "electricity-business-act-2026-cabinet-order-363",
-        "enkyu-diet-pension-certificate-abolition-2026",
-        "food-consumption-tax-temporary-cut-2026-bill",
-        "fusion-energy-promotion-2026-bill",
-        "industrial-safety-health-sds-notification-2030-amendment",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
-        "plant-variety-priority-examination-cabinet-order-2026"
-      ],
-      "dossier_versions": {
-        "electricity-business-act-2026-cabinet-order-363": "c200e157ac0eac0e825036dc5a831977c0a058dfe7141b164f08d771900b1862",
-        "enkyu-diet-pension-certificate-abolition-2026": "59984eef999c0fceacfb1c3dfbf4358f6d03527333d4a667e9e8a9a630604a91",
-        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
-        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62",
-        "industrial-safety-health-sds-notification-2030-amendment": "78a8b6aa33063e6495bf619498320a057a83da59abc4f1fd5d6151f7f2d6e93a",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026": "d40c44bfc4341fdcd255731e5fe033e6db73f890572337b69ead876177c27658",
-        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2"
-      },
-      "checked_started_at": "2026-12-17T01:06:18.863683+00:00",
-      "source_sha": "714347c1bd49177ac3c6e1bf9baf57dbf65588a8",
-      "publish_run_id": "49946910433",
-      "pages_run_id": "49947185121"
     }
   }
 }
