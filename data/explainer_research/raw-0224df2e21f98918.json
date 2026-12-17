@@ -8,12 +8,14 @@
   "seed_item_id": "raw-0224df2e21f98918",
   "related_item_ids": [
     "raw-0224df2e21f98918",
+    "raw-09536ae9dd6fe922",
     "raw-1846a3b0f0f1ffbd",
     "raw-e85d98d0fa5ee54e"
   ],
-  "record_count": 3,
-  "source_fingerprint": "sha256:629567329de908090882e08694137fbd",
+  "record_count": 4,
+  "source_fingerprint": "sha256:bd83b828738507ece81c4edd85993d77",
   "e_gov_law_api": [
+    "https://laws.e-gov.go.jp/api/2/law_revisions/407M50000400077",
     "https://laws.e-gov.go.jp/api/2/law_revisions/424M60000400046",
     "https://laws.e-gov.go.jp/api/2/law_revisions/426M60000400036",
     "https://laws.e-gov.go.jp/api/2/law_revisions/427M60000400012",
@@ -29,6 +31,17 @@
       "stage_hint": "In Force",
       "source_url": "https://elaws.e-gov.go.jp/document?lawid=424M60000400046_20261202_508M60000400086",
       "raw_summary": "更新一覧日: 20261209; 対象法令: 再生可能エネルギー電気の利用の促進に関する特別措置法施行規則; 法令番号: 平成二十四年経済産業省令第四十六号; 改正法令: 電気事業法施行規則等の一部を改正する省令; 改正法令番号: 令和八年経済産業省令第八十六号; 公布日: 2026-12-01; 施行日: 2026-12-02",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-09536ae9dd6fe922",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "電気事業法施行規則等の一部を改正する省令",
+      "published_at": "2026-12-01",
+      "first_seen_at": "2026-12-17",
+      "stage_hint": "In Force",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=407M50000400077_20261202_508M60000400086",
+      "raw_summary": "更新一覧日: 20261216; 対象法令: 電気事業法施行規則; 法令番号: 平成七年通商産業省令第七十七号; 改正法令: 電気事業法施行規則等の一部を改正する省令; 改正法令番号: 令和八年経済産業省令第八十六号; 公布日: 2026-12-01; 施行日: 2026-12-02",
       "raw_summary_truncated": false
     },
     {

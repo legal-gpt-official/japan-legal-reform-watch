@@ -3,12 +3,13 @@
   "notice": "Repository-derived context ONLY, not independently verified. Reopen and read original government/Diet/e-Gov sources, including later results and enforcement instruments. A truncated raw_summary is never evidence that its omitted portion is unimportant.",
   "queue_id": "explainer:workers-compensation-2026-amendment",
   "kind": "update",
-  "priority": 20,
+  "priority": 60,
   "first_queued_on": "2026-11-04",
   "seed_item_id": "raw-07f41efe81f3455b",
   "related_item_ids": [
     "raw-07f41efe81f3455b",
     "raw-2f302498355a1e52",
+    "raw-4eff56f4cfbd07ff",
     "raw-6afc00e342273723",
     "raw-a262bb67775456f6",
     "raw-b44ed92364237b60",
@@ -16,8 +17,8 @@
     "raw-fba6e9af5b81c6fb",
     "raw-fcf7a0bc5ba7a17c"
   ],
-  "record_count": 8,
-  "source_fingerprint": "sha256:6ae1b867ae8e6201ed24fffb8e7fb361",
+  "record_count": 9,
+  "source_fingerprint": "sha256:dfd5a24148c8469465c4302fe123a0c3",
   "e_gov_law_api": [
     "https://laws.e-gov.go.jp/api/2/law_revisions/314AC0000000073",
     "https://laws.e-gov.go.jp/api/2/law_revisions/418AC0000000004",
@@ -45,6 +46,17 @@
       "stage_hint": null,
       "source_url": "https://www.mhlw.go.jp/stf/newpage_76056.html",
       "raw_summary": "",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-4eff56f4cfbd07ff",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "労働者災害補償保険法等の一部を改正する法律",
+      "published_at": "2026-07-17",
+      "first_seen_at": "2026-12-17",
+      "stage_hint": "Scheduled to Take Effect",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=419AC0000000023_20310401_508AC0000000060",
+      "raw_summary": "更新一覧日: 20261216; 対象法令: 特別会計に関する法律; 法令番号: 平成十九年法律第二十三号; 改正法令: 労働者災害補償保険法等の一部を改正する法律; 改正法令番号: 令和八年法律第六十号; 公布日: 2026-07-17; 施行日: 2031-04-01",
       "raw_summary_truncated": false
     },
     {
