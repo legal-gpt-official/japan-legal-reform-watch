@@ -280,6 +280,75 @@
       "updated_at": "2026-12-05T09:03:34Z",
       "run_id": "47502163486"
     },
+    "electricity-business-act-2026-cabinet-order-363": {
+      "dossier_id": "electricity-business-act-2026-cabinet-order-363",
+      "kind": "new",
+      "queue_id": "instrument:令和八年政令第三百六十三号",
+      "seed_item_id": "raw-309e8f8ac19dfcce",
+      "related_item_ids": [
+        "raw-309e8f8ac19dfcce",
+        "raw-73e1a5438eaacc45",
+        "raw-a129d1e5df9e5a82",
+        "raw-f81d62453e251f0c"
+      ],
+      "source_fingerprint": "sha256:a6162a8c03eef88784cd53c290db7ee9",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:bf6ebb32625a2efb6aac8ee9e6162483",
+        "pack": "data/explainer_evidence/raw-309e8f8ac19dfcce.json"
+      },
+      "pr": 223,
+      "branch": "explainer/raw-309e8f8ac19dfcce",
+      "head_sha": "072674f73f27cb45c09435bfa65b549fc9196862",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-17T00:47:36Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 49944669810,
+        "head_sha": "072674f73f27cb45c09435bfa65b549fc9196862",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-17T00:48:53Z",
+        "duration_s": 74
+      },
+      "merged_at": "2026-12-17T01:02:06Z",
+      "introduced": {
+        "pr": 223,
+        "drafted_at": "2026-12-17T00:47:36Z",
+        "ci_passed_at": "2026-12-17T00:48:53Z",
+        "merged_at": "2026-12-17T01:02:06Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-17T00:47:36Z",
+        "CI_PASSED": "2026-12-17T00:48:53Z",
+        "MERGED": "2026-12-17T01:02:06Z"
+      },
+      "sources": {
+        "fetched": 9,
+        "failed": 0,
+        "not_fetched": 3,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Commencement date for parent Act later-stage provisions (within one year of 2026-07-24) not fixed in sources read 2026-12-17.",
+        "OCCTO lending standards under Arts.28-50-2 to 28-50-4 and actual lending/subsidy/congestion amounts not confirmed; not stated in article.",
+        "Public-comment annex on changes from draft (別紙) not read in full; article states only that ceiling was kept as proposed per agency response."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-17T01:02:56Z",
+      "run_id": "49946913094"
+    },
     "employment-insurance-rules-147-2026": {
       "dossier_id": "employment-insurance-rules-147-2026",
       "kind": "new",
@@ -424,6 +493,74 @@
       "updated_at": "2026-12-05T04:03:54Z",
       "run_id": "47476537477"
     },
+    "enkyu-diet-pension-certificate-abolition-2026": {
+      "dossier_id": "enkyu-diet-pension-certificate-abolition-2026",
+      "kind": "new",
+      "queue_id": "instrument:令和八年政令第二百八十二号",
+      "seed_item_id": "raw-270c6a4d45f8378f",
+      "related_item_ids": [
+        "raw-270c6a4d45f8378f",
+        "raw-4b776d6639292c2c"
+      ],
+      "source_fingerprint": "sha256:eef4eed0a0bc5a2a3e5830055fa8ca68",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:9f714ef5f886804c5e67bef4ac4dd756",
+        "pack": "data/explainer_evidence/raw-270c6a4d45f8378f.json"
+      },
+      "pr": 223,
+      "branch": "explainer/raw-309e8f8ac19dfcce",
+      "head_sha": "072674f73f27cb45c09435bfa65b549fc9196862",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-17T00:47:36Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 49944669810,
+        "head_sha": "072674f73f27cb45c09435bfa65b549fc9196862",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-17T00:48:53Z",
+        "duration_s": 74
+      },
+      "merged_at": "2026-12-17T01:02:06Z",
+      "introduced": {
+        "pr": 223,
+        "drafted_at": "2026-12-17T00:47:36Z",
+        "ci_passed_at": "2026-12-17T00:48:53Z",
+        "merged_at": "2026-12-17T01:02:06Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-17T00:47:36Z",
+        "CI_PASSED": "2026-12-17T00:48:53Z",
+        "MERGED": "2026-12-17T01:02:06Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 3,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Evidence pack contains no e-Gov diff for the former Diet pension order; its changes are stated at MIC-outline level only (Arts. 2, 2-2, 4, 5, 7, 8, 28, 31, 33, 34). Verify full text before publication if article-level detail is added.",
+        "Enkyu Payment Rules Arts. 3-2 and 10-3 deleted in full; MIC outline frames this as certificate-attachment deletion. No source read explains any replacement procedure for the Art. 3-2 extension request; article does not speculate.",
+        "Beneficiary/claim volumes not in sources read; burden-reduction scale unquantified.",
+        "english_file_sha in locales is a placeholder (all zeros); parent must stamp after finalising English text."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-17T01:02:56Z",
+      "run_id": "49946913094"
+    },
     "food-consumption-tax-temporary-cut-2026-bill": {
       "dossier_id": "food-consumption-tax-temporary-cut-2026-bill",
       "kind": "update",
@@ -457,17 +594,28 @@
         "duration_s": 89
       },
       "merged_at": "2026-12-17T00:45:32Z",
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "publish": {
+        "run_id": 49944344025,
+        "completed_at": "2026-12-17T00:49:40Z"
+      },
+      "live": {
+        "run_id": 49944976317,
+        "completed_at": "2026-12-17T00:50:03Z",
+        "version": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae"
+      },
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-17T00:28:56Z",
         "CI_PASSED": "2026-12-17T00:30:28Z",
-        "MERGED": "2026-12-17T00:45:32Z"
+        "MERGED": "2026-12-17T00:45:32Z",
+        "PAGES_DEPLOYED": "2026-12-17T00:49:40Z",
+        "LIVE_VERIFIED": "2026-12-17T00:50:03Z"
       },
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-17T00:46:35Z",
-      "run_id": "49944346935"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-17T01:02:56Z",
+      "run_id": "49946913094"
     },
     "fusion-energy-promotion-2026-bill": {
       "dossier_id": "fusion-energy-promotion-2026-bill",
@@ -502,7 +650,16 @@
         "duration_s": 89
       },
       "merged_at": "2026-12-17T00:45:32Z",
-      "stage": "MERGED",
+      "publish": {
+        "run_id": 49944344025,
+        "completed_at": "2026-12-17T00:49:40Z"
+      },
+      "live": {
+        "run_id": 49944976317,
+        "completed_at": "2026-12-17T00:50:03Z",
+        "version": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62"
+      },
+      "stage": "LIVE_VERIFIED",
       "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-16T01:59:45Z",
@@ -524,9 +681,73 @@
         "Basic Plan timing and content not established."
       ],
       "blockers": [],
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-17T01:02:56Z",
+      "run_id": "49946913094"
+    },
+    "industrial-safety-health-sds-notification-2030-amendment": {
+      "dossier_id": "industrial-safety-health-sds-notification-2030-amendment",
+      "kind": "new",
+      "queue_id": "draft:raw-aff984222acf65c3",
+      "seed_item_id": "raw-aff984222acf65c3",
+      "related_item_ids": [
+        "raw-aff984222acf65c3"
+      ],
+      "source_fingerprint": "sha256:0b09998bd63c4d0c4f8cb88e0a8ea909",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:b3765343720bf3b96fe01c509d49d698",
+        "pack": "data/explainer_evidence/raw-aff984222acf65c3.json"
+      },
+      "pr": 223,
+      "branch": "explainer/raw-309e8f8ac19dfcce",
+      "head_sha": "072674f73f27cb45c09435bfa65b549fc9196862",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-17T00:47:36Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 49944669810,
+        "head_sha": "072674f73f27cb45c09435bfa65b549fc9196862",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-17T00:48:53Z",
+        "duration_s": 74
+      },
+      "merged_at": "2026-12-17T01:02:06Z",
+      "introduced": {
+        "pr": 223,
+        "drafted_at": "2026-12-17T00:47:36Z",
+        "ci_passed_at": "2026-12-17T00:48:53Z",
+        "merged_at": "2026-12-17T01:02:06Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-17T00:47:36Z",
+        "CI_PASSED": "2026-12-17T00:48:53Z",
+        "MERGED": "2026-12-17T01:02:06Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 1,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "MHLW circular/Q&A/model SDS content and timing unconfirmed; acceptable identifying-number criteria await guidance (ordinance does not name CAS)."
+      ],
+      "blockers": [],
       "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-17T00:46:35Z",
-      "run_id": "49944346935"
+      "updated_at": "2026-12-17T01:02:56Z",
+      "run_id": "49946913094"
     },
     "jogmec-2026-october-bill": {
       "dossier_id": "jogmec-2026-october-bill",
@@ -780,6 +1001,74 @@
       "updated_at": "2026-11-29T19:34:31Z",
       "run_id": "46301583491"
     },
+    "national-public-servants-mutual-aid-short-time-wage-requirement-2026": {
+      "dossier_id": "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
+      "kind": "new",
+      "queue_id": "instrument:令和八年政令第三百十号",
+      "seed_item_id": "raw-2c967ad9dce42ad4",
+      "related_item_ids": [
+        "raw-2c967ad9dce42ad4",
+        "raw-36006c670f405183",
+        "raw-c57c1263218b1927"
+      ],
+      "source_fingerprint": "sha256:72bdc3f4ee03e06c97942812f3ded93c",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:56295c5427642afff005b6766e31dbe9",
+        "pack": "data/explainer_evidence/raw-2c967ad9dce42ad4.json"
+      },
+      "pr": 223,
+      "branch": "explainer/raw-309e8f8ac19dfcce",
+      "head_sha": "072674f73f27cb45c09435bfa65b549fc9196862",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-17T00:47:36Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 49944669810,
+        "head_sha": "072674f73f27cb45c09435bfa65b549fc9196862",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-17T00:48:53Z",
+        "duration_s": 74
+      },
+      "merged_at": "2026-12-17T01:02:06Z",
+      "introduced": {
+        "pr": 223,
+        "drafted_at": "2026-12-17T00:47:36Z",
+        "ci_passed_at": "2026-12-17T00:48:53Z",
+        "merged_at": "2026-12-17T01:02:06Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-17T00:47:36Z",
+        "CI_PASSED": "2026-12-17T00:48:53Z",
+        "MERGED": "2026-12-17T01:02:06Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 2,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Number of staff newly becoming members on 2026-10-01 not established from primary sources.",
+        "End date of Suppl. Art.3-2 opt-in ('for the time being') not stated.",
+        "Public-comment detail page returned system error on 2026-12-17; relied on evidence-pack excerpt of result PDF."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-17T01:02:56Z",
+      "run_id": "49946913094"
+    },
     "osh-sds-notification-items-2026": {
       "dossier_id": "osh-sds-notification-items-2026",
       "kind": "new",
@@ -857,6 +1146,72 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-11T11:06:19Z",
       "run_id": "48769702877"
+    },
+    "plant-variety-priority-examination-cabinet-order-2026": {
+      "dossier_id": "plant-variety-priority-examination-cabinet-order-2026",
+      "kind": "new",
+      "queue_id": "draft:raw-e4c43bb30b365821",
+      "seed_item_id": "raw-e4c43bb30b365821",
+      "related_item_ids": [
+        "raw-e4c43bb30b365821"
+      ],
+      "source_fingerprint": "sha256:5f50ddc5fdd35521763bcefc097babfa",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:47c9f0a75bf9e0e265aba45c4401c577",
+        "pack": "data/explainer_evidence/raw-e4c43bb30b365821.json"
+      },
+      "pr": 223,
+      "branch": "explainer/raw-309e8f8ac19dfcce",
+      "head_sha": "072674f73f27cb45c09435bfa65b549fc9196862",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-17T00:47:36Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 49944669810,
+        "head_sha": "072674f73f27cb45c09435bfa65b549fc9196862",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-17T00:48:53Z",
+        "duration_s": 74
+      },
+      "merged_at": "2026-12-17T01:02:06Z",
+      "introduced": {
+        "pr": 223,
+        "drafted_at": "2026-12-17T00:47:36Z",
+        "ci_passed_at": "2026-12-17T00:48:53Z",
+        "merged_at": "2026-12-17T01:02:06Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-17T00:47:36Z",
+        "CI_PASSED": "2026-12-17T00:48:53Z",
+        "MERGED": "2026-12-17T01:02:06Z"
+      },
+      "sources": {
+        "fetched": 6,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Companion ministerial ordinance (Seed Act Enforcement Regulation / Variety Registration Regulation) final text and number not confirmed; explainer scope expressly limited to Cabinet Order No. 361 of 2026.",
+        "MAFF Q&A, e-Gov public-comment result (550004409) and Seed Act text read 2026-12-17 for the explainer (official_sources s7-s9) but not yet recorded as case-file sources with fetched SHA-256; parent to add via official fetch before PR.",
+        "No deadline for deciding a prioritised application is specified in the Act or Order; actual acceleration depends on examination practice (unconfirmed)."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-17T01:02:56Z",
+      "run_id": "49946913094"
     },
     "septic-tank-manager-license-nationality-2026": {
       "dossier_id": "septic-tank-manager-license-nationality-2026",
@@ -1262,9 +1617,9 @@
     },
     "2026-12-17": {
       "new": {
-        "drafted": 0,
-        "ci_passed": 0,
-        "merged": 0,
+        "drafted": 5,
+        "ci_passed": 5,
+        "merged": 5,
         "pages_deployed": 0,
         "live_verified": 0
       },
@@ -2111,6 +2466,20 @@
       "source_sha": "af2f58761d948868051826c158de19dd51e90316",
       "publish_run_id": "47013609956",
       "pages_run_id": "47013824290"
+    },
+    "49944976317:1": {
+      "dossiers": [
+        "food-consumption-tax-temporary-cut-2026-bill",
+        "fusion-energy-promotion-2026-bill"
+      ],
+      "dossier_versions": {
+        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
+        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62"
+      },
+      "checked_started_at": "2026-12-17T00:49:59.516456+00:00",
+      "source_sha": "8682aaf7b1c09cfac9ecc7cff0e1df25ef0e6241",
+      "publish_run_id": "49944344025",
+      "pages_run_id": "49944662707"
     }
   }
 }
