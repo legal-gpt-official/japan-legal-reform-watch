@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "dossier_id": "enkyu-diet-pension-certificate-abolition-2026",
+  "kind": "new",
+  "queue_id": "instrument:令和八年政令第二百八十二号",
+  "seed_item_id": "raw-270c6a4d45f8378f",
+  "hold": null,
+  "next_action": "Parent to stamp (english_file_sha), validate and submit; recheck only if MIC announces further online procedures.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/212IO0000000369",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-15T13:47:30Z",
+      "sha256": "a7a0c505be58d0a027994f657f5fefe85bc58ca1e0ce3ccfd54d7e6819dc7ee9",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-270c6a4d45f8378f"
+    },
+    {
+      "id": "s2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/212IO0000000369_20261001_508CO0000000282?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-15T13:47:30Z",
+      "sha256": "1dab2d2aae9bbaed7ae71459881ac09f4d9f2f2c3e1a804a20eb026f587ec50e",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-270c6a4d45f8378f"
+    },
+    {
+      "id": "s3",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/212IO0000000369_20250601_507CO0000000193?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-15T13:47:30Z",
+      "sha256": "aa0ac11c92394cb3bd0beb34e3e249f3cad6417b387a94b3b12ba85dcafc861b",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-270c6a4d45f8378f"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.soumu.go.jp/main_content/001092213.pdf",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "error_class": null,
+      "attempts": 0,
+      "excerpt": "総務省政策統括官（恩給担当）: 令和8年4月から個人番号を利用した情報連携を開始し、同年10月から恩給関係請求手続3件をオンラインでも行えるようにする。恩給証書（紙媒体）の添付がオンライン完結を妨げるため添付を求めないこととし、合わせて恩給又は国会議員互助年金に係る証書等の添付又は返還を求めている全ての手続について返納を求めない。改正対象は恩給給与規則（大正12年勅令第369号）と旧国会議員互助年金法施行令（昭和33年政令第143号、平成18年政令第73号附則第二項によりなお効力）。",
+      "note": "Read by the writer on 2026-12-17; not fetched through the official source-fetch tool, so no content hash is recorded."
+    },
+    {
+      "id": "s5",
+      "url": "https://www.soumu.go.jp/main_content/001092214.pdf",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "error_class": null,
+      "attempts": 0,
+      "excerpt": "政令要綱: 第1 恩給給与規則—証書添付規定削除（第二条、第二条ノ七〜九、第二条ノ十一〜十三、第三条ノ二、第三条ノ三、第七条、第八条、第十条、第十条ノ三、第十条ノ六、第七、第九、第十、第十一条ノ二〜四、第十五条、第三十六条）、返還規定削除（第三十五条）、氏名変更届は証書添付不要で裁定庁が新証書交付（第三十八条）。第2 旧国会議員互助年金法施行令—互助年金証書等添付削除（第二条、第二条の二、第四条、第五条、第七条、第八条、第三十四条）、氏名変更は添付不要で新証書交付（第二十八条）、一定の場合に受給権調査申立書不要（第三十一条）、返還規定削除（第三十三条）。第3 施行令和八年十月一日、経過措置附則第二項。",
+      "note": "Read by the writer on 2026-12-17; not fetched through the official source-fetch tool, so no content hash is recorded."
+    },
+    {
+      "id": "s6",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210736&Mode=0",
+      "kind": "egov_public_comment",
+      "status": "not_fetched",
+      "error_class": null,
+      "attempts": 0,
+      "excerpt": "案件番号145210736。根拠法令条項: 恩給法（大正12年法律第48号）第18条ノ2、旧国会議員互助年金法（昭和33年法律第70号）第29条。意見募集2026-07-24〜08-27、提出意見24件、結果公示・公布2026-09-16、案の修正無（旧施行令第三十一条第二項、第三十五条、附則第二項の形式修正のみ）。総務省回答: デジタル完結の妨げとなる証書の返納を求める規定等を整備するもので、支払い自体に必要な手続を変更するものではなく、不正受給が生じるとは考えていない。",
+      "note": "Read by the writer on 2026-12-17; not fetched through the official source-fetch tool, so no content hash is recorded."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "category": "instrument_form",
+      "status": "confirmed",
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-270c6a4d45f8378f#instrument_form",
+      "value": "in_force_instrument"
+    },
+    {
+      "id": "f2",
+      "category": "promulgation_date",
+      "status": "confirmed",
+      "statement": "Promulgated 2026-09-16 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-270c6a4d45f8378f#promulgation_date"
+    },
+    {
+      "id": "f3",
+      "category": "effective_date",
+      "status": "confirmed",
+      "statement": "Effective 2026-10-01 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-270c6a4d45f8378f#effective_date"
+    },
+    {
+      "id": "f4",
+      "category": "partial_effective_date",
+      "status": "not_applicable",
+      "statement": "Single commencement stage.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-270c6a4d45f8378f#partial_effective_date"
+    },
+    {
+      "id": "f5",
+      "category": "amended_provisions",
+      "status": "confirmed",
+      "statement": "Provisions changed (e-Gov old/new text): 第10条, 第10条の10, 第10条の3, 第10条の6, 第10条の7, 第10条の9, 第11条の2, 第11条の3, 第11条の4, 第15条, 第19条の4, 第20条, 第26条の2, 第29条の2, 第2条, 第2条の10, 第2条の11, 第2条の12, 第2条の13, 第2条の7, 第2条の8, 第2条の9, 第34条の3, 第35条, 第36条, 第37条, 第38条, 第3条の2, 第3条の3, 第7条, 第8条",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-270c6a4d45f8378f#amended_provisions"
+    },
+    {
+      "id": "f6",
+      "category": "old_vs_new",
+      "status": "confirmed",
+      "statement": "Old vs new (Enkyu Payment Rules, e-Gov diff): certificate-attachment/return references deleted across Arts. 2, 2-7 to 2-13, 3-3, 7, 8, 10, 10-6, 10-7, 10-9, 10-10, 11-2 to 11-4, 15, 36; Arts. 3-2, 10-3, 20, 35 deleted in full; Arts. 19-4 (copy substitution) and 26-2 (adjudication notice in lieu of certificate) removed; Art. 2(3) now applies Art. 1 and Art. 2(1)-(2) mutatis mutandis to revision claims; Arts. 2-8, 2-10, 2-11 substitute claimant written statements for certificates/notices; Art. 34-3(2) waives the entitlement-investigation statement where all required documents are replaced by adjudicating-authority approval; Art. 37 deletes the duty to return a rediscovered old certificate; Art. 38 name-change notification no longer attaches the certificate and the authority newly issues one. Former Diet pension order (MIC outline only): attachment deletions Arts. 2, 2-2, 4, 5, 7, 8, 34; name change Art. 28; investigation-statement waiver Art. 31; return deletion Art. 33.",
+      "source_ids": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "id": "f7",
+      "category": "scope",
+      "status": "confirmed",
+      "statement": "Scope: individual claimants/beneficiaries of Enkyu (incl. survivor benefits) and transitional former Diet members' mutual-aid pension, plus the adjudicating authority (裁定庁). MIC: '恩給又は国会議員互助年金に係る証書等（紙媒体の書類）の添付又は返還を求めている全ての手続について、その返納を求めない'. No company/employer is an addressee.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "id": "f8",
+      "category": "obligation_type",
+      "status": "confirmed",
+      "statement": "Obligation type: removal of procedural duties (attach/return paper certificates) on individual claimants; remaining attachment duties (family register, history, medical/official certificates) and substitute written statements persist as amended. No new duty, prohibition or penalty on companies; no benefit/eligibility change in amended text.",
+      "source_ids": [
+        "s2"
+      ],
+      "value": [
+        "none"
+      ]
+    },
+    {
+      "id": "f9",
+      "category": "transitional_measures",
+      "status": "confirmed",
+      "statement": "Transitional measure (Supplementary Provisions para. 2, quoted): 'この政令による改正後の恩給給与規則及び…廃止前の国会議員互助年金法施行令の規定は、この政令の施行の日以後に行われる請求、届出又は申請について適用し、同日前に行われた請求、届出又は申請については、なお従前の例による。' Effective 2026-10-01 (para. 1).",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "id": "f10",
+      "category": "delegation",
+      "status": "confirmed",
+      "statement": "Delegation/legal basis: Cabinet Order under Enkyu Act Art. 18-2 and former Diet Members' Mutual-Aid Pension Act Art. 29 (public-comment notice). The Order itself delegates no further rule-making in the amended provisions read; delegation_sentences in evidence pack: none.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "id": "f11",
+      "category": "policy_background",
+      "status": "inference",
+      "statement": "Policy background (MIC): My Number information linkage from April 2026; three Enkyu claim procedures to go online October 2026 under the digital-society priority plan (Cabinet decision 13 June 2025); paper-certificate attachment obstructed online completion and burdened claimants, so attachment/return abolished across all Enkyu/former Diet pension procedures. Consultation 24 July-27 Aug 2026, 24 submissions, no substantive revision.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "id": "f12",
+      "category": "business_impact",
+      "status": "inference",
+      "statement": "Business impact: no direct obligation on companies or employers. Practical effect is reduced paperwork for individual beneficiaries/advisers for filings on/after 2026-10-01; amounts/eligibility unchanged. Broader digitisation pattern is analysis only.",
+      "source_ids": [
+        "s4",
+        "s5"
+      ]
+    }
+  ],
+  "unresolved": [
+    "Evidence pack contains no e-Gov diff for the former Diet pension order; its changes are stated at MIC-outline level only (Arts. 2, 2-2, 4, 5, 7, 8, 28, 31, 33, 34). Verify full text before publication if article-level detail is added.",
+    "Enkyu Payment Rules Arts. 3-2 and 10-3 deleted in full; MIC outline frames this as certificate-attachment deletion. No source read explains any replacement procedure for the Art. 3-2 extension request; article does not speculate.",
+    "Beneficiary/claim volumes not in sources read; burden-reduction scale unquantified.",
+    "english_file_sha in locales is a placeholder (all zeros); parent must stamp after finalising English text."
+  ],
+  "created_on": "2026-12-17"
+}
