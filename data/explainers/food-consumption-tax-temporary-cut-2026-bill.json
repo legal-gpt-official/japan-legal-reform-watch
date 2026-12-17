@@ -3,17 +3,18 @@
   "dossier_id": "food-consumption-tax-temporary-cut-2026-bill",
   "status": "published",
   "review_state": "ai_checked",
-  "title_en": "Why Japan proposes a temporary food consumption-tax cut before income-linked relief",
+  "title_en": "Japan enacts temporary food consumption-tax cut and worker support: 1% combined rate from April 2027",
   "quick_take": {
-    "what_changed": "On 6 November 2026 the House of Representatives passed Cabinet Bill No. 1, proposing a temporary 1% consumption-tax rate on eligible food and transitional worker support. It has not been enacted.",
-    "who_is_affected": "If enacted, food retailers, restaurants, distributors, invoicing and point-of-sale providers, workers and tax administrators would need to assess different consequences.",
-    "what_to_do_now": "Do not change tax rates or invoices yet. Identify eligible food transactions and system dependencies, while tracking the bill's parliamentary status and implementing rules."
+    "what_changed": "Cabinet Bill No. 1 was enacted on 14 December 2026, when the House of Councillors plenary passed it after special-committee rejection on 11 December 2026. It sets the eligible-food consumption-tax rate at 0.78% (1% combined) from 1 April 2027 to 31 March 2029 and creates worker support. Promulgation is not yet recorded as of 17 December 2026.",
+    "who_is_affected": "Food retailers, restaurants, distributors, invoicing and point-of-sale providers, workers who may qualify for the support payment, municipalities that will administer it, and tax administrators.",
+    "what_to_do_now": "Do not change tax rates or invoices yet: the reduced rate applies only to eligible food supplied on or after 1 April 2027. Use the lead time to classify eligible transactions, plan POS, invoicing and price-display changes, and track promulgation and the Cabinet Orders that will set support-payment thresholds and amounts."
   },
   "instrument_type": "statute",
-  "current_stage": "diet_deliberation",
+  "current_stage": "enacted",
   "related_item_ids": [
     "raw-bde3c2d447cd0b2f",
-    "raw-e99b922033c552b4"
+    "raw-e99b922033c552b4",
+    "raw-a59d763788868877"
   ],
   "instruments": [
     {
@@ -39,7 +40,7 @@
   "background": {
     "paragraphs": [
       "Japan's consumption tax applies to purchases rather than income, so rising food prices can strain household budgets even where income-tax deductions provide little relief. The government identifies the net burden on low- and middle-income working households and work disincentives as reasons for an income-linked support system.",
-      "The Cabinet's approach uses a temporary food consumption-tax reduction as a bridge while a more targeted income-linked payment system is developed. Its stated policy envisages a 1% rate for qualifying food for two years from 1 April 2027, alongside transitional support, before a longer-term income-linked benefit from fiscal 2029. These dates and rates are proposals, not current law.",
+      "The enacted Act uses a temporary food consumption-tax reduction as a bridge while a more targeted income-linked payment system is developed. For eligible food (food currently subject to the reduced rate) supplied domestically, and food withdrawn from bonded areas, between 1 April 2027 and 31 March 2029, Article 2 sets the national consumption-tax rate at 0.78%, which is 1% combined with local consumption tax. The worker support payment is designed to operate alongside the cut and then continue after the rate returns to its previous level, with transitional amount rules for fiscal 2027 to 2029.",
       "The two tools distribute relief differently. A lower food tax changes transaction pricing and invoicing for businesses and benefits consumers regardless of their exact income, whereas targeted payments require income information and administration. The choice therefore creates both an implementation burden for retail systems and questions about targeting and fiscal cost."
     ],
     "source_ids": [
@@ -52,7 +53,8 @@
     "paragraphs": [
       "The Cabinet Secretariat reports that the Social Security National Council's interim findings of 29 July 2026 informed an August policy decision on income-linked benefits. On 15 September the Cabinet approved an outline for a temporary food tax reduction and worker support.",
       "On 9 October 2026 the Cabinet approved and submitted Cabinet Bill No. 1 to the 222nd Diet. The House referred it to the Financial Affairs Committee on 20 October; the government explained its purpose in plenary on the same day.",
-      "On 6 November 2026 the House of Representatives, following consideration by its Financial Affairs Committee, rejected a separate members' working-income relief bill and passed the Cabinet's food-tax and transitional-support bill. House passage alone does not enact the Cabinet bill; further parliamentary action remains necessary."
+      "On 6 November 2026 the House of Representatives, following consideration by its Financial Affairs Committee, rejected a separate members' working-income relief bill and passed the Cabinet's food-tax and transitional-support bill. The bill then went to the House of Councillors, which referred it to a special committee on 11 November 2026.",
+      "The Councillors special committee rejected the bill on 11 December 2026, but the Councillors plenary passed it on 14 December 2026, so the Act was enacted. As of 17 December 2026 the House progress record leaves the promulgation date and Act number blank. Under the Supplementary Provisions the Act in principle takes effect on 1 April 2027, with some provisions excepted."
     ],
     "source_ids": [
       "s1",
@@ -75,24 +77,38 @@
         "source_ids": [
           "s5"
         ]
+      },
+      {
+        "text": "The House of Councillors special committee rejected the bill on 11 December 2026 and the Councillors plenary passed it on 14 December 2026; the Act was enacted. As of 17 December 2026 the promulgation date and Act number are blank in the House record.",
+        "source_ids": [
+          "s2"
+        ]
+      },
+      {
+        "text": "The reduced rate applies to eligible food supplied from 1 April 2027 to 31 March 2029 at 0.78% national consumption tax (1% combined with local consumption tax); the Act in principle takes effect on 1 April 2027.",
+        "source_ids": [
+          "s6",
+          "s7"
+        ]
       }
     ],
     "expected": [
-      "The Cabinet bill now proceeds to deliberation in the House of Councillors. It will require further parliamentary action before enactment, followed by promulgation and any necessary implementing arrangements before a temporary tax rate can take legal effect."
+      "Promulgation is expected to follow enactment. Cabinet Orders will set the worker support payment's income thresholds and amounts, and tax-administration guidance will be needed before systems change on 1 April 2027."
     ],
     "uncertainties": [
-      "Whether the House of Councillors will approve, amend or reject the Cabinet bill, and whether the proposed rate, duration, transitional support and later income-linked benefit will ultimately be enacted, remains uncertain. Any final business-system implementation requirements also remain unsettled."
+      "The promulgation date and Act number are not yet recorded in the primary source read as of 17 December 2026.",
+      "The support payment's eligibility thresholds and amounts are delegated to Cabinet Orders and are not yet fixed in the materials read; which provisions are excepted from the 1 April 2027 commencement also needs checking against the promulgated text."
     ]
   },
   "business_impact": {
     "paragraphs": [
-      "Food retailers, wholesalers and software providers would need to classify eligible transactions, adjust tax calculations and invoices, test price displays and coordinate with suppliers if a new rate takes effect. Those costs arise only if and when a valid legal change is enacted and effective.",
-      "Employers and households should not confuse the proposed food tax rate with the separate worker-support payment. Its income tests and administration would depend on enacted provisions and implementing details, not the mere announcement of the policy."
+      "Food retailers, wholesalers and software providers now have a fixed window to prepare: eligible food transactions must be classified, tax calculations and invoices adjusted for the 0.78% national rate (1% combined) from 1 April 2027, and price displays tested, including the Act's transitional total-price display exceptions around the start and end of the reduced-rate period. The Act also contains special rules for simplified taxation, interim returns and businesses newly electing taxable status, so the compliance work is broader than a rate change alone.",
+      "Employers and households should not confuse the food tax rate with the separate worker support payment. Eligibility depends on earned income, total income, tax and social-insurance burden and, in principle, a spouse's income, with thresholds and amounts set by Cabinet Order; municipalities will certify and pay recipients. Those details are not yet fixed, so no employee-facing promise should be made from the Act alone."
     ],
     "checklist": [
-      "Inventory tax codes for food, dining and mixed supplies without changing live tax rates before enactment and commencement.",
-      "Assess invoicing, POS, ERP, pricing and supplier contract dependencies for a possible temporary food-rate change.",
-      "Track Cabinet Bill No. 1 and later tax-agency implementation notices; distinguish enacted rules from Cabinet policy objectives."
+      "Inventory tax codes for food, dining and mixed supplies; do not change live tax rates before 1 April 2027.",
+      "Plan invoicing, POS, ERP, pricing and supplier-contract changes for the 1 April 2027 to 31 March 2029 window, including the return to the previous rate afterwards.",
+      "Track promulgation, the Cabinet Orders on support-payment thresholds and amounts, and tax-agency implementation notices."
     ],
     "source_ids": [
       "s1",
@@ -122,9 +138,17 @@
     {
       "kind": "passed_house_of_representatives",
       "date": "2026-11-06",
-      "label": "House passed Cabinet Bill No. 1, but the bill is not enacted",
+      "label": "House passed Cabinet Bill No. 1",
       "source_ids": [
         "s5"
+      ]
+    },
+    {
+      "kind": "enacted",
+      "date": "2026-12-14",
+      "label": "House of Councillors plenary passed the bill after special-committee rejection on 11 December 2026; Act enacted",
+      "source_ids": [
+        "s2"
       ]
     }
   ],
@@ -135,7 +159,7 @@
       "publisher": "Cabinet Secretariat",
       "title": "Food consumption tax reduction and income-linked tax credit policy; bill materials",
       "url": "https://www.cas.go.jp/jp/seisaku/shouhizei_zeigakukoujo/index.html",
-      "accessed_at": "2026-10-31"
+      "accessed_at": "2026-12-17"
     },
     {
       "id": "s2",
@@ -143,7 +167,7 @@
       "publisher": "House of Representatives",
       "title": "222nd Diet Cabinet Bill No. 1 legislative progress",
       "url": "https://www.shugiin.go.jp/Internet/itdb_gian.nsf/html/gian/keika/1DE342E.htm",
-      "accessed_at": "2026-10-31"
+      "accessed_at": "2026-12-17"
     },
     {
       "id": "s3",
@@ -151,7 +175,7 @@
       "publisher": "Ministry of Finance",
       "title": "Temporary reduction of food consumption tax for fiscal 2027 and 2028",
       "url": "https://www.mof.go.jp/tax_policy/20260915shouhizei.html",
-      "accessed_at": "2026-10-31"
+      "accessed_at": "2026-12-17"
     },
     {
       "id": "s4",
@@ -168,10 +192,26 @@
       "title": "222nd Diet plenary proceedings: House approval of Cabinet food-tax bill and rejection of members' bill on 6 November",
       "url": "https://www.shugiin.go.jp/internet/itdb_honkaigi.nsf/html/honkai/keika20261106.htm",
       "accessed_at": "2026-11-09"
+    },
+    {
+      "id": "s6",
+      "kind": "primary",
+      "publisher": "Cabinet Secretariat",
+      "title": "Outline of the food consumption-tax reduction and worker support bill (articles, rates, periods, supplementary provisions)",
+      "url": "https://www.cas.go.jp/jp/seisaku/shouhizei_zeigakukoujo/pdf/sankou16.pdf",
+      "accessed_at": "2026-12-17"
+    },
+    {
+      "id": "s7",
+      "kind": "primary",
+      "publisher": "Cabinet Secretariat and Ministry of Finance",
+      "title": "Overview of the food consumption-tax reduction and worker support bill (0.78% national rate, 1% combined; from 1 April 2027)",
+      "url": "https://www.cas.go.jp/jp/seisaku/shouhizei_zeigakukoujo/pdf/sankou15.pdf",
+      "accessed_at": "2026-12-17"
     }
   ],
-  "verified_at": "2026-11-09",
-  "source_fingerprint": "sha256:b87709d126cde2fbe4c2bff325afe213",
+  "verified_at": "2026-12-17",
+  "source_fingerprint": "sha256:f53a9beaa2526ec9cc2340f2316cb878",
   "author": "chatgpt",
-  "review_notes": "Verified Cabinet Secretariat policy and official House plenary proceedings on 9 November 2026. The House approved Cabinet Bill No. 1 on 6 November, but it has not been enacted or promulgated; Senate consideration and legal commencement remain pending. Latest raw records match the native queue fingerprint. No tax rate or payroll changes are operative solely from House passage."
+  "review_notes": "Updated and self-reviewed 2026-12-17: House progress record re-read in full (Councillors referral 2026-11-11, special committee rejection 2026-12-11, plenary passage/enactment 2026-12-14, promulgation date and Act number blank). Stage corrected from diet_deliberation to enacted. Rate, period and commencement checked against the Cabinet Secretariat bill outline and overview: 0.78% national consumption tax (1% combined with local consumption tax) for eligible food from 1 April 2027 to 31 March 2029; Act in principle in force 1 April 2027 with some provisions excepted; support-payment thresholds and amounts delegated to Cabinet Orders and not yet fixed. Related raw-a59d763788868877 added; source_fingerprint set to the queue closure value. AI self-review (ai_checked), not human review."
 }
