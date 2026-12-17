@@ -1390,16 +1390,6 @@
     }
   },
   "daily": {
-    "2026-12-04": {
-      "new": {
-        "drafted": 0,
-        "ci_passed": 0,
-        "merged": 0,
-        "pages_deployed": 0,
-        "live_verified": 0
-      },
-      "updates_merged": 0
-    },
     "2026-12-05": {
       "new": {
         "drafted": 1,
@@ -1529,6 +1519,16 @@
         "live_verified": 5
       },
       "updates_merged": 2
+    },
+    "2026-12-18": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
+      },
+      "updates_merged": 0
     }
   },
   "research_notes": {
@@ -1702,8 +1702,8 @@
     },
     "raw-6d3eceb009ec556f": {
       "status": "ready",
-      "source_fingerprint": "sha256:a1ec218cb541bec9d129695414e871db",
-      "instruments": 1,
+      "source_fingerprint": "sha256:63e3d9c81c24b6666f106ad2aa2ad2c0",
+      "instruments": 2,
       "draft_documents": false
     },
     "raw-721bb92291e9ea21": {
