@@ -536,7 +536,8 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("allowed = new Set(['publish-explainer-pages.yml', 'verify-live-explainers.yml'])", text)
         for forbidden in ("pulls.merge", "addLabels", "legal-content-verified"):
             self.assertNotIn(forbidden, text)
-        self.assertIn('"50 1,2,3,4,5,11 * * *"', text)
+        self.assertEqual([line.strip() for line in text.splitlines() if line.strip().startswith("- cron:")],
+                         ["- cron: \"40 23 * * *\"","- cron: \"55 0 * * *\"","- cron: \"35 1,3,5 * * *\"","- cron: \"20 12 * * *\""])
         # A LIVE re-run names its dossiers: the verifier's default 2-day window never covers older ones.
         self.assertIn("{dossiers: a.dossiers.filter(", text)
         self.assertNotIn("{dossiers: ''}", text)

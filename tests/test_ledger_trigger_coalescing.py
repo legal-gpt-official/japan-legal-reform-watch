@@ -14,7 +14,7 @@ class LedgerTriggerTests(unittest.TestCase):
         self.assertIn("vars.JLRW_COALESCE_GREEN_CI_LEDGER == 'false'", gate)
         for trigger in ('"Pull request checks"', '"Publish reform explainer pages"',
                         '"Verify live reform explainers"', '  workflow_dispatch:',
-                        '50 1,2,3,4,5,11 * * *'):
+                        '40 23 * * *', '55 0 * * *', '35 1,3,5 * * *', '20 12 * * *'):
             self.assertIn(trigger, w)
 
     def test_real_merge_and_recovery_paths_retained(self):
