@@ -61,6 +61,7 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from alert_common import JST, safe_http_url, strict_iso_date, write_text_atomic  # noqa: E402
+from public_comment_deadlines import explainer_deadline_dates  # noqa: E402
 import law_timeline as lt  # noqa: E402
 
 REPO_ROOT = SCRIPTS_DIR.parent
@@ -397,9 +398,7 @@ class OfficialIndex:
             raw = self.raw_by_id[item_id]
             if not str(raw.get("source_name", "")).startswith(lt.EGOV_PUBLIC_COMMENT_PREFIX):
                 continue
-            for event in lt._comment_events(raw):
-                if event.rank == 1 and event.when:
-                    out.add(event.when)
+            out.update(explainer_deadline_dates(raw))
         return out
 
 
