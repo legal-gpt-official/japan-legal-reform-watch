@@ -840,6 +840,14 @@ def production_lines(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]
              f"- LIVE gap {max(0, DAILY_TARGET - live)}. Merged awaiting verification {pending}. "
              f"Open new PR dossiers {len(open_new)}. New starts needed {room}.",
              "- Resolve repairs and resume active work first. Recheck main and open claims before each start."]
+    # Count distinct, unclaimed, ready seeds only. This is a stock signal,
+    # never a request to bypass holds or launch a paid job.
+    floor = 3 * DAILY_TARGET
+    after_plan = len(ready) - len(primary)
+    lines.append(f"- Ready after planned starts: {after_plan} ({after_plan // DAILY_TARGET} full target days).")
+    if after_plan < floor:
+        lines.append(f"- Refill gap: {floor - after_plan} to restore a three-day reserve. "
+                     "Review missing or stale evidence at the next regular refresh; do not count drafts.")
     if primary:
         lines.append("- New work in order (2 + 2 + 1, stop at target): " + ", ".join(primary))
     if reserve:
