@@ -72,8 +72,8 @@
       },
       "pr": 224,
       "branch": "explainer/raw-ef8e373fd6a24953",
-      "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
-      "pr_state": "open",
+      "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
+      "pr_state": "merged",
       "pr_draft": false,
       "labels": [
         "legal-content-verified"
@@ -81,24 +81,31 @@
       "pr_created_at": "2026-12-18T00:33:07Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 50193356397,
-        "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+        "failed_runs": 0,
+        "run_id": 50226750401,
+        "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-18T04:02:48Z",
-        "duration_s": 34
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-18T04:45:01Z",
+        "duration_s": 111
       },
-      "stage": "SOURCES_VERIFIED",
-      "last_success_stage": "SOURCES_VERIFIED",
+      "merged_at": "2026-12-18T04:45:14Z",
+      "introduced": {
+        "pr": 224,
+        "drafted_at": "2026-12-18T00:33:07Z",
+        "ci_passed_at": "2026-12-18T04:45:01Z",
+        "merged_at": "2026-12-18T04:45:14Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-18T00:33:07Z",
         "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
-        "SOURCES_VERIFIED": "2026-12-18T04:03:40Z"
+        "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
+        "CI_PASSED": "2026-12-18T04:45:01Z",
+        "MERGED": "2026-12-18T04:45:14Z"
       },
       "sources": {
         "fetched": 4,
@@ -113,12 +120,10 @@
         "Practical scope of narrowed Art.21-2 radioactive cross-reference not confirmed; article states text change only. Annex VI cost-ceiling amount not in Ordinance and not stated.",
         "Public-comment result PDF read via evidence-pack excerpt for valid count and Art.8-2 amendment; full annex not read, so other comment responses are stated only within excerpt scope."
       ],
-      "blockers": [
-        "comment deadline 2026-07-18 differs from the e-Gov public comment record (2026-07-19)"
-      ],
-      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check antarctic-environmental-protection-rules-2026-ordinance-24. First: comment deadline 2026-07-18 differs from the e-Gov public comment record (2026-07-19)",
-      "updated_at": "2026-12-18T04:03:40Z",
-      "run_id": "50221671106"
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-18T04:46:08Z",
+      "run_id": "50227014328"
     },
     "early-business-revitalization-act-2025": {
       "dossier_id": "early-business-revitalization-act-2025",
@@ -526,8 +531,8 @@
       },
       "pr": 224,
       "branch": "explainer/raw-ef8e373fd6a24953",
-      "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
-      "pr_state": "open",
+      "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
+      "pr_state": "merged",
       "pr_draft": false,
       "labels": [
         "legal-content-verified"
@@ -535,27 +540,34 @@
       "pr_created_at": "2026-12-18T00:33:07Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 50193356397,
-        "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+        "failed_runs": 0,
+        "run_id": 50226750401,
+        "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-18T04:02:48Z",
-        "duration_s": 34
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-18T04:45:01Z",
+        "duration_s": 111
       },
-      "stage": "STAMPED_AND_SYNCED",
-      "last_success_stage": "STAMPED_AND_SYNCED",
+      "merged_at": "2026-12-18T04:45:14Z",
+      "introduced": {
+        "pr": 224,
+        "drafted_at": "2026-12-18T00:33:07Z",
+        "ci_passed_at": "2026-12-18T04:45:01Z",
+        "merged_at": "2026-12-18T04:45:14Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-18T00:33:07Z",
         "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
         "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
         "EN_READY": "2026-12-18T04:03:40Z",
         "JA_ZH_READY": "2026-12-18T04:03:40Z",
-        "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z"
+        "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z",
+        "CI_PASSED": "2026-12-18T04:45:01Z",
+        "MERGED": "2026-12-18T04:45:14Z"
       },
       "sources": {
         "fetched": 3,
@@ -570,9 +582,9 @@
         "Actual Article 99-8 payment amounts not confirmed and not stated; not determined by this ordinance."
       ],
       "blockers": [],
-      "next_action": "Fix the failed Pull request checks run 50193356397 (Dossier preflight (changed explainers)); run explainer_preflight.py check energy-measures-special-account-rules-2026-ordinance-3 before pushing.",
-      "updated_at": "2026-12-18T04:03:40Z",
-      "run_id": "50221671106"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-18T04:46:08Z",
+      "run_id": "50227014328"
     },
     "enkyu-diet-pension-certificate-abolition-2026": {
       "dossier_id": "enkyu-diet-pension-certificate-abolition-2026",
@@ -791,8 +803,8 @@
       },
       "pr": 224,
       "branch": "explainer/raw-ef8e373fd6a24953",
-      "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
-      "pr_state": "open",
+      "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
+      "pr_state": "merged",
       "pr_draft": false,
       "labels": [
         "legal-content-verified"
@@ -800,27 +812,34 @@
       "pr_created_at": "2026-12-18T00:33:07Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 50193356397,
-        "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+        "failed_runs": 0,
+        "run_id": 50226750401,
+        "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-18T04:02:48Z",
-        "duration_s": 34
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-18T04:45:01Z",
+        "duration_s": 111
       },
-      "stage": "STAMPED_AND_SYNCED",
-      "last_success_stage": "STAMPED_AND_SYNCED",
+      "merged_at": "2026-12-18T04:45:14Z",
+      "introduced": {
+        "pr": 224,
+        "drafted_at": "2026-12-18T00:33:07Z",
+        "ci_passed_at": "2026-12-18T04:45:01Z",
+        "merged_at": "2026-12-18T04:45:14Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-18T00:33:07Z",
         "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
         "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
         "EN_READY": "2026-12-18T04:03:40Z",
         "JA_ZH_READY": "2026-12-18T04:03:40Z",
-        "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z"
+        "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z",
+        "CI_PASSED": "2026-12-18T04:45:01Z",
+        "MERGED": "2026-12-18T04:45:14Z"
       },
       "sources": {
         "fetched": 6,
@@ -835,9 +854,9 @@
         "Appendix producer lists verified via council consultation document (s9, not_fetched) against Art.2 structure; full appendix text not in evidence diff (unchanged from provisional order)."
       ],
       "blockers": [],
-      "next_action": "Fix the failed Pull request checks run 50193356397 (Dossier preflight (changed explainers)); run explainer_preflight.py check hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365 before pushing.",
-      "updated_at": "2026-12-18T04:03:40Z",
-      "run_id": "50221671106"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-18T04:46:08Z",
+      "run_id": "50227014328"
     },
     "industrial-safety-health-sds-notification-2030-amendment": {
       "dossier_id": "industrial-safety-health-sds-notification-2030-amendment",
@@ -928,8 +947,8 @@
       "source_fingerprint": "sha256:75e0ec15b065597c20737911e8859167",
       "pr": 224,
       "branch": "explainer/raw-ef8e373fd6a24953",
-      "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
-      "pr_state": "open",
+      "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
+      "pr_state": "merged",
       "pr_draft": false,
       "labels": [
         "legal-content-verified"
@@ -937,19 +956,18 @@
       "pr_created_at": "2026-12-18T00:33:07Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 50193356397,
-        "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+        "failed_runs": 0,
+        "run_id": 50226750401,
+        "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-18T04:02:48Z",
-        "duration_s": 34
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-18T04:45:01Z",
+        "duration_s": 111
       },
-      "stage": "JA_ZH_READY",
+      "merged_at": "2026-12-18T04:45:14Z",
+      "stage": "MERGED",
       "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-11T03:22:26Z",
@@ -963,12 +981,10 @@
         "PAGES_DEPLOYED": "2026-12-11T05:18:23Z",
         "LIVE_VERIFIED": "2026-12-11T05:18:41Z"
       },
-      "blockers": [
-        "English stamp is behind the official records (explainers.py stamp)"
-      ],
-      "next_action": "Stamp English (explainers.py stamp jogmec-2026-october-bill --verified-on <date>), check each language against it, then explainer_preflight.py sync-stamps jogmec-2026-october-bill --lang ja --lang zh-Hans. First: English stamp is behind the official records (explainers.py stamp)",
-      "updated_at": "2026-12-18T04:03:40Z",
-      "run_id": "50221671106"
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-18T04:46:08Z",
+      "run_id": "50227014328"
     },
     "local-government-childcare-system-forms-2026": {
       "dossier_id": "local-government-childcare-system-forms-2026",
@@ -1332,8 +1348,8 @@
       },
       "pr": 224,
       "branch": "explainer/raw-ef8e373fd6a24953",
-      "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
-      "pr_state": "open",
+      "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
+      "pr_state": "merged",
       "pr_draft": false,
       "labels": [
         "legal-content-verified"
@@ -1341,27 +1357,34 @@
       "pr_created_at": "2026-12-18T00:33:07Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 50193356397,
-        "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+        "failed_runs": 0,
+        "run_id": 50226750401,
+        "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-18T04:02:48Z",
-        "duration_s": 34
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-18T04:45:01Z",
+        "duration_s": 111
       },
-      "stage": "STAMPED_AND_SYNCED",
-      "last_success_stage": "STAMPED_AND_SYNCED",
+      "merged_at": "2026-12-18T04:45:14Z",
+      "introduced": {
+        "pr": 224,
+        "drafted_at": "2026-12-18T00:33:07Z",
+        "ci_passed_at": "2026-12-18T04:45:01Z",
+        "merged_at": "2026-12-18T04:45:14Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-18T00:33:07Z",
         "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
         "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
         "EN_READY": "2026-12-18T04:03:40Z",
         "JA_ZH_READY": "2026-12-18T04:03:40Z",
-        "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z"
+        "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z",
+        "CI_PASSED": "2026-12-18T04:45:01Z",
+        "MERGED": "2026-12-18T04:45:14Z"
       },
       "sources": {
         "fetched": 6,
@@ -1376,9 +1399,9 @@
         "Public-comment history of this Ordinance not confirmed; article makes no claim about it."
       ],
       "blockers": [],
-      "next_action": "Fix the failed Pull request checks run 50193356397 (Dossier preflight (changed explainers)); run explainer_preflight.py check pension-reform-2026-mhlw-ordinance-138 before pushing.",
-      "updated_at": "2026-12-18T04:03:40Z",
-      "run_id": "50221671106"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-18T04:46:08Z",
+      "run_id": "50227014328"
     },
     "plant-variety-priority-examination-cabinet-order-2026": {
       "dossier_id": "plant-variety-priority-examination-cabinet-order-2026",
@@ -1660,8 +1683,8 @@
       },
       "pr": 224,
       "branch": "explainer/raw-ef8e373fd6a24953",
-      "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
-      "pr_state": "open",
+      "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
+      "pr_state": "merged",
       "pr_draft": false,
       "labels": [
         "legal-content-verified"
@@ -1669,24 +1692,31 @@
       "pr_created_at": "2026-12-18T00:33:07Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 50193356397,
-        "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+        "failed_runs": 0,
+        "run_id": 50226750401,
+        "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-18T04:02:48Z",
-        "duration_s": 34
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-18T04:45:01Z",
+        "duration_s": 111
       },
-      "stage": "SOURCES_VERIFIED",
-      "last_success_stage": "SOURCES_VERIFIED",
+      "merged_at": "2026-12-18T04:45:14Z",
+      "introduced": {
+        "pr": 224,
+        "drafted_at": "2026-12-18T00:33:07Z",
+        "ci_passed_at": "2026-12-18T04:45:01Z",
+        "merged_at": "2026-12-18T04:45:14Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-18T00:33:07Z",
         "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
-        "SOURCES_VERIFIED": "2026-12-18T04:03:40Z"
+        "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
+        "CI_PASSED": "2026-12-18T04:45:01Z",
+        "MERGED": "2026-12-18T04:45:14Z"
       },
       "sources": {
         "fetched": 3,
@@ -1700,12 +1730,10 @@
         "Whether model agreement/application forms were published in an enforcement notice not confirmed; public-comment responses indicated they were envisaged.",
         "EN official_sources s1-s4 numbering differs from state sources s1-s6 (state s1-s3 evidence pack, s4 public comment, s5 ministry release, s6 ministry outline)."
       ],
-      "blockers": [
-        "comment deadline 2026-08-08 differs from the e-Gov public comment record (2026-08-02)"
-      ],
-      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check waste-management-act-2026-ministerial-ordinance-25. First: comment deadline 2026-08-08 differs from the e-Gov public comment record (2026-08-02)",
-      "updated_at": "2026-12-18T04:03:40Z",
-      "run_id": "50221671106"
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-18T04:46:08Z",
+      "run_id": "50227014328"
     }
   },
   "daily": {
@@ -1842,12 +1870,12 @@
     "2026-12-18": {
       "new": {
         "drafted": 5,
-        "ci_passed": 0,
-        "merged": 0,
+        "ci_passed": 5,
+        "merged": 5,
         "pages_deployed": 0,
         "live_verified": 0
       },
-      "updates_merged": 0
+      "updates_merged": 1
     }
   },
   "research_notes": {
