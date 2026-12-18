@@ -11,7 +11,7 @@ import re
 import unicodedata
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
 from zoneinfo import ZoneInfo
 
 JST = ZoneInfo("Asia/Tokyo")
@@ -193,6 +193,41 @@ def extract_egov_comment_deadline(raw_summary: object, source_type: object) -> s
         return parsed.date().isoformat()
     return None
 
+
+
+# Reviewed e-Gov result records, keyed by case and superseded JST timestamp.
+# Never overwrite a newer or different feed value. Keep raw evidence intact.
+# https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=195260038
+_REVIEWED_RESULTS = {
+    ("195260038", "2026-08-02T13:00:00+09:00"): "2026-08-08T13:00:00+09:00",
+}
+
+
+def record_deadline(raw):
+    value = normalize_comment_deadline(raw.get("comment_deadline")) or extract_egov_comment_deadline(
+        raw.get("raw_summary"), raw.get("source_type")
+    )
+    if not value or len(value) == 10 or raw.get("source_type") != EGOV_PUBLIC_COMMENT_SOURCE_TYPE:
+        return value
+    instant = datetime.fromisoformat(value).astimezone(JST).isoformat()
+    url = urlparse(str(raw.get("source_url") or ""))
+    if url.hostname == "public-comment.e-gov.go.jp":
+        ids = parse_qs(url.query).get("id", [])
+        if len(ids) == 1:
+            return _REVIEWED_RESULTS.get((ids[0], instant), instant)
+    return instant
+
+
+def explainer_deadline_dates(raw):
+    """Date-only prose can name the last submission day for an exact JST midnight."""
+    value = record_deadline(raw)
+    if not value:
+        return set()
+    day = date.fromisoformat(value[:10])
+    days = {day}
+    if value.endswith("T00:00:00+09:00") and day > date.min:
+        days.add(day - timedelta(days=1))
+    return days
 
 def has_egov_deadline_label(raw_summary: object, source_type: object) -> bool:
     """Whether a raw record claims to contain the fixed e-Gov deadline field."""

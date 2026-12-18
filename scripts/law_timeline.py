@@ -46,7 +46,7 @@ from datetime import date, datetime, timedelta
 from typing import Any, Iterable, Mapping, Sequence
 
 from alert_common import comment_deadline_display
-from public_comment_deadlines import extract_egov_comment_deadline, normalize_comment_deadline
+from public_comment_deadlines import record_deadline
 
 EGOV_LAW_PREFIX = "e-Gov Law"
 EGOV_PUBLIC_COMMENT_PREFIX = "e-Gov Public"
@@ -414,9 +414,7 @@ def _comment_events(comment: Mapping[str, Any]) -> list[Event]:
             source_url=comment.get("source_url") or "",
         )
     ]
-    deadline = normalize_comment_deadline(comment.get("comment_deadline")) or extract_egov_comment_deadline(
-        comment.get("raw_summary"), comment.get("source_type")
-    )
+    deadline = record_deadline(comment)
     if deadline:
         shown = comment_deadline_display(deadline)
         shown_ja = shown.replace(" (end of day, JST)", "・日本時間当日中")
