@@ -25,3 +25,17 @@ class LedgerTriggerTests(unittest.TestCase):
         ledger = (ROOT / ".github/workflows/explainer-pipeline.yml").read_text()
         self.assertIn("Re-run a failed publication step (bounded per dossier)", ledger)
         self.assertIn("Recover exact LIVE reports", ledger)
+
+    def test_ledger_imports_without_site_packages(self):
+        import subprocess
+        import sys
+        subprocess.run([sys.executable, "-S", "-c",
+                        "import sys; sys.path.insert(0, 'scripts'); "
+                        "import explainer_pipeline, explainer_evidence, verify_live_explainers; "
+                        "from scripts.live_report_evidence import validated_names, validated_v3"],
+                       cwd=ROOT, check=True)
+        ledger = (ROOT / ".github/workflows/explainer-pipeline.yml").read_text()
+        self.assertNotIn("pip install", ledger)
+        self.assertIn("rows.slice(i, i + 2)", ledger)
+        evidence = (ROOT / ".github/workflows/explainer-evidence.yml").read_text()
+        self.assertIn("-c requirements.txt requests beautifulsoup4 pypdf", evidence)

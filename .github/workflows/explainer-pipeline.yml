@@ -66,10 +66,8 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: "3.11"
-          cache: "pip"
 
-      - name: Install dependencies
-        run: python -m pip install -r requirements.txt
+      # Reconciliation only reads local JSON and uses the Python standard library.
 
       # PR file contents are read as JSON data only and checked by the same
       # offline validators CI uses; no pull-request code is ever executed here.
@@ -84,7 +82,15 @@ jobs:
             const sinceDay = since.toISOString().slice(0, 10);
             const DIRS = ['data/explainers/', 'data/explainer_locales/', 'data/explainer_state/'];
             const isDossierFile = name => DIRS.some(d => name.startsWith(d)) && name.endsWith('.json');
-            const pulls = [];
+            // At most two independent reads, in source order. Pagination and
+            // per-PR file contents remain serial. Never parallelize writes.
+            async function pairedReads(rows, read) {
+              const result = [];
+              for (let i = 0; i < rows.length; i += 2) {
+                result.push(...await Promise.all(rows.slice(i, i + 2).map(read)));
+              }
+              return result;
+            }
             const list = await github.paginate(github.rest.pulls.list,
               {owner, repo, state: 'all', sort: 'updated', direction: 'desc', per_page: 100},
               (response, done) => {
@@ -92,11 +98,10 @@ jobs:
                 if (fresh.length < response.data.length) done();
                 return fresh;
               });
-            for (const pr of list) {
-              if (pr.base.ref !== 'main') continue;
+            const pulls = (await pairedReads(list.filter(p => p.base.ref === 'main'), async pr => {
               const files = await github.paginate(github.rest.pulls.listFiles,
                 {owner, repo, pull_number: pr.number, per_page: 100});
-              if (!files.some(f => isDossierFile(f.filename))) continue;
+              if (!files.some(f => isDossierFile(f.filename))) return null;
               const sameRepo = pr.head.repo?.full_name === `${owner}/${repo}`;
               const contents = {};
               if (pr.state === 'open' && sameRepo) {
@@ -112,15 +117,15 @@ jobs:
                   }
                 }
               }
-              pulls.push({
+              return {
                 number: pr.number, state: pr.state, draft: pr.draft, title: pr.title,
                 created_at: pr.created_at, merged_at: pr.merged_at, closed_at: pr.closed_at,
                 head_ref: pr.head.ref, head_sha: pr.head.sha, same_repo: sameRepo,
                 labels: pr.labels.map(l => l.name),
                 files: files.map(f => ({filename: f.filename, status: f.status})),
                 contents,
-              });
-            }
+              };
+            })).filter(Boolean);
             const tracked = new Set(pulls.map(p => p.number));
             const heads = new Set(pulls.map(p => p.head_sha));
             async function runs(workflow_id) {
@@ -134,8 +139,7 @@ jobs:
               run_started_at: r.run_started_at,
               pull_requests: (r.pull_requests || []).map(p => p.number),
             });
-            const ci = [];
-            for (const r of await runs('pr-checks.yml')) {
+            const ci = await pairedReads(await runs('pr-checks.yml'), async r => {
               const s = slim(r);
               const relevant = s.pull_requests.some(n => tracked.has(n)) || heads.has(s.head_sha);
               if (relevant && r.status === 'completed') {
@@ -146,8 +150,8 @@ jobs:
                 for (const j of jobs) for (const st of (j.steps || []))
                   if (st.conclusion === 'failure') s.failed_steps.push(st.name);
               }
-              ci.push(s);
-            }
+              return s;
+            });
             // Research handoffs still kept in issues (before case files): raw ids they name.
             const issues = [];
             for (const i of await github.paginate(github.rest.issues.listForRepo, {owner, repo, state: 'open', per_page: 100})) {
@@ -158,8 +162,7 @@ jobs:
             // The new publisher may be queued BEFORE a later merge. Use the
             // actual successful checkout step's start, not dispatch time, to
             // establish that it could include the merge. Missing facts fail closed.
-            const publish = [];
-            for (const r of await runs('publish-explainer-pages.yml')) {
+            const publish = await pairedReads(await runs('publish-explainer-pages.yml'), async r => {
               const s = slim(r);
               if (r.status === 'completed' && r.conclusion === 'success' &&
                   String(r.display_title || '').startsWith('Publish evidence v2')) {
@@ -174,8 +177,8 @@ jobs:
                   core.warning('Could not read publisher checkout evidence for ' + r.id);
                 }
               }
-              publish.push(s);
-            }
+              return s;
+            });
             const snapshot = {
               collected_at: new Date().toISOString(),
               issues,
