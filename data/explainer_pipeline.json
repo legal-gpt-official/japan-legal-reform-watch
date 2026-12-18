@@ -56,6 +56,70 @@
       "updated_at": "2026-12-04T13:45:14Z",
       "run_id": "47346680302"
     },
+    "antarctic-environmental-protection-rules-2026-ordinance-24": {
+      "dossier_id": "antarctic-environmental-protection-rules-2026-ordinance-24",
+      "kind": "new",
+      "queue_id": "draft:raw-18386593053a458a",
+      "seed_item_id": "raw-18386593053a458a",
+      "related_item_ids": [
+        "raw-18386593053a458a"
+      ],
+      "source_fingerprint": "sha256:751721bb15fbc6d648b00dd063c899f9",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:b0847615aa3f5708928cb465fd9d940f",
+        "pack": "data/explainer_evidence/raw-18386593053a458a.json"
+      },
+      "pr": 224,
+      "branch": "explainer/raw-ef8e373fd6a24953",
+      "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+      "pr_state": "open",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-18T00:33:07Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 1,
+        "run_id": 50193356397,
+        "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+        "status": "completed",
+        "conclusion": "failure",
+        "tests_ok": false,
+        "failed_steps": [
+          "Dossier preflight (changed explainers)"
+        ],
+        "completed_at": "2026-12-18T04:02:48Z",
+        "duration_s": 34
+      },
+      "stage": "SOURCES_VERIFIED",
+      "last_success_stage": "SOURCES_VERIFIED",
+      "stage_history": {
+        "DRAFTED": "2026-12-18T00:33:07Z",
+        "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
+        "SOURCES_VERIFIED": "2026-12-18T04:03:40Z"
+      },
+      "sources": {
+        "fetched": 4,
+        "failed": 0,
+        "not_fetched": 7,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Annex VI entry into force for Japan and commencement date of Ordinance Article 2 provisions undetermined as of 2026-12-18; current approval count among other relevant parties not confirmed in sources read.",
+        "MOE guideline/manual content and detailed Form 1-3 fields beyond prescribed status not confirmed from texts read.",
+        "Practical scope of narrowed Art.21-2 radioactive cross-reference not confirmed; article states text change only. Annex VI cost-ceiling amount not in Ordinance and not stated.",
+        "Public-comment result PDF read via evidence-pack excerpt for valid count and Art.8-2 amendment; full annex not read, so other comment responses are stated only within excerpt scope."
+      ],
+      "blockers": [
+        "comment deadline 2026-07-18 differs from the e-Gov public comment record (2026-07-19)"
+      ],
+      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check antarctic-environmental-protection-rules-2026-ordinance-24. First: comment deadline 2026-07-18 differs from the e-Gov public comment record (2026-07-19)",
+      "updated_at": "2026-12-18T04:03:40Z",
+      "run_id": "50221671106"
+    },
     "early-business-revitalization-act-2025": {
       "dossier_id": "early-business-revitalization-act-2025",
       "kind": "new",
@@ -446,6 +510,70 @@
       "updated_at": "2026-12-05T04:03:54Z",
       "run_id": "47476537477"
     },
+    "energy-measures-special-account-rules-2026-ordinance-3": {
+      "dossier_id": "energy-measures-special-account-rules-2026-ordinance-3",
+      "kind": "new",
+      "queue_id": "instrument:令和八年内閣府・財務省・文部科学省・経済産業省・環境省令第三号",
+      "seed_item_id": "raw-e7cd070dee08db69",
+      "related_item_ids": [
+        "raw-e7cd070dee08db69"
+      ],
+      "source_fingerprint": "sha256:a3064e0155b5e1f15b8248c51108384e",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:d2be9024c3171bc3ab71c032547e1200",
+        "pack": "data/explainer_evidence/raw-e7cd070dee08db69.json"
+      },
+      "pr": 224,
+      "branch": "explainer/raw-ef8e373fd6a24953",
+      "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+      "pr_state": "open",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-18T00:33:07Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 1,
+        "run_id": 50193356397,
+        "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+        "status": "completed",
+        "conclusion": "failure",
+        "tests_ok": false,
+        "failed_steps": [
+          "Dossier preflight (changed explainers)"
+        ],
+        "completed_at": "2026-12-18T04:02:48Z",
+        "duration_s": 34
+      },
+      "stage": "STAMPED_AND_SYNCED",
+      "last_success_stage": "STAMPED_AND_SYNCED",
+      "stage_history": {
+        "DRAFTED": "2026-12-18T00:33:07Z",
+        "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
+        "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
+        "EN_READY": "2026-12-18T04:03:40Z",
+        "JA_ZH_READY": "2026-12-18T04:03:40Z",
+        "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 2,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Commencement date for parent Act later-stage provisions (within one year of 2026-07-24, incl. renaming to short-term wholesale power exchange) not fixed in sources read 2026-12-18; account name still uses current name.",
+        "Whether public comment was held for this ordinance not confirmed in sources read; article makes no statement.",
+        "Actual Article 99-8 payment amounts not confirmed and not stated; not determined by this ordinance."
+      ],
+      "blockers": [],
+      "next_action": "Fix the failed Pull request checks run 50193356397 (Dossier preflight (changed explainers)); run explainer_preflight.py check energy-measures-special-account-rules-2026-ordinance-3 before pushing.",
+      "updated_at": "2026-12-18T04:03:40Z",
+      "run_id": "50221671106"
+    },
     "enkyu-diet-pension-certificate-abolition-2026": {
       "dossier_id": "enkyu-diet-pension-certificate-abolition-2026",
       "kind": "new",
@@ -646,6 +774,71 @@
       "updated_at": "2026-12-17T01:02:56Z",
       "run_id": "49946913094"
     },
+    "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365": {
+      "dossier_id": "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365",
+      "kind": "new",
+      "queue_id": "instrument:令和八年政令第三百六十五号",
+      "seed_item_id": "raw-6d3eceb009ec556f",
+      "related_item_ids": [
+        "raw-6d3eceb009ec556f",
+        "raw-cb4b46cdc57865cd"
+      ],
+      "source_fingerprint": "sha256:63e3d9c81c24b6666f106ad2aa2ad2c0",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:fc0f94d4e8d5d49eae907697ba49b794",
+        "pack": "data/explainer_evidence/raw-6d3eceb009ec556f.json"
+      },
+      "pr": 224,
+      "branch": "explainer/raw-ef8e373fd6a24953",
+      "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+      "pr_state": "open",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-18T00:33:07Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 1,
+        "run_id": 50193356397,
+        "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+        "status": "completed",
+        "conclusion": "failure",
+        "tests_ok": false,
+        "failed_steps": [
+          "Dossier preflight (changed explainers)"
+        ],
+        "completed_at": "2026-12-18T04:02:48Z",
+        "duration_s": 34
+      },
+      "stage": "STAMPED_AND_SYNCED",
+      "last_success_stage": "STAMPED_AND_SYNCED",
+      "stage_history": {
+        "DRAFTED": "2026-12-18T00:33:07Z",
+        "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
+        "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
+        "EN_READY": "2026-12-18T04:03:40Z",
+        "JA_ZH_READY": "2026-12-18T04:03:40Z",
+        "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z"
+      },
+      "sources": {
+        "fetched": 6,
+        "failed": 0,
+        "not_fetched": 4,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Dumping margins, import volumes and injury indicators not stated in sources read 2026-12-18; not stated in article.",
+        "Whether measure is reviewed/extended/expires at 2031-12-02 not determined in sources read.",
+        "Appendix producer lists verified via council consultation document (s9, not_fetched) against Art.2 structure; full appendix text not in evidence diff (unchanged from provisional order)."
+      ],
+      "blockers": [],
+      "next_action": "Fix the failed Pull request checks run 50193356397 (Dossier preflight (changed explainers)); run explainer_preflight.py check hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365 before pushing.",
+      "updated_at": "2026-12-18T04:03:40Z",
+      "run_id": "50221671106"
+    },
     "industrial-safety-health-sds-notification-2030-amendment": {
       "dossier_id": "industrial-safety-health-sds-notification-2030-amendment",
       "kind": "new",
@@ -724,43 +917,39 @@
       "queue_id": null,
       "seed_item_id": "raw-5a08ed933c98e331",
       "related_item_ids": [
+        "raw-00a62af5711649e2",
         "raw-0ee39e447fef87db",
+        "raw-391dc71cf8e48b1e",
+        "raw-54db7fa101b1b820",
         "raw-5a08ed933c98e331",
-        "raw-d3ccd54b53c6b9d3"
+        "raw-d3ccd54b53c6b9d3",
+        "raw-efbfeef8ebd5abc2"
       ],
-      "source_fingerprint": "sha256:44edc5ef635349c5611fff4a0e29c2fb",
-      "pr": 215,
-      "branch": "explainer/raw-f8257d01868de285",
-      "head_sha": "66e608a887adb39a57dc88f8abeb400e9da86594",
-      "pr_state": "merged",
+      "source_fingerprint": "sha256:75e0ec15b065597c20737911e8859167",
+      "pr": 224,
+      "branch": "explainer/raw-ef8e373fd6a24953",
+      "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+      "pr_state": "open",
       "pr_draft": false,
       "labels": [
         "legal-content-verified"
       ],
-      "pr_created_at": "2026-12-11T03:22:26Z",
+      "pr_created_at": "2026-12-18T00:33:07Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 0,
-        "run_id": 48705931716,
-        "head_sha": "66e608a887adb39a57dc88f8abeb400e9da86594",
+        "failed_runs": 1,
+        "run_id": 50193356397,
+        "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
         "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-11T03:28:43Z",
-        "duration_s": 69
+        "conclusion": "failure",
+        "tests_ok": false,
+        "failed_steps": [
+          "Dossier preflight (changed explainers)"
+        ],
+        "completed_at": "2026-12-18T04:02:48Z",
+        "duration_s": 34
       },
-      "merged_at": "2026-12-11T05:14:17Z",
-      "publish": {
-        "run_id": 48719146838,
-        "completed_at": "2026-12-11T05:18:23Z"
-      },
-      "live": {
-        "run_id": 48719663716,
-        "completed_at": "2026-12-11T05:18:41Z",
-        "version": "c7d0d0c3341e72f6d49ba50cc6e10b0ff63ae1f30b31bef300045a3f12daab57"
-      },
-      "stage": "LIVE_VERIFIED",
+      "stage": "JA_ZH_READY",
       "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-11T03:22:26Z",
@@ -774,10 +963,12 @@
         "PAGES_DEPLOYED": "2026-12-11T05:18:23Z",
         "LIVE_VERIFIED": "2026-12-11T05:18:41Z"
       },
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-11T11:06:19Z",
-      "run_id": "48769702877"
+      "blockers": [
+        "English stamp is behind the official records (explainers.py stamp)"
+      ],
+      "next_action": "Stamp English (explainers.py stamp jogmec-2026-october-bill --verified-on <date>), check each language against it, then explainer_preflight.py sync-stamps jogmec-2026-october-bill --lang ja --lang zh-Hans. First: English stamp is behind the official records (explainers.py stamp)",
+      "updated_at": "2026-12-18T04:03:40Z",
+      "run_id": "50221671106"
     },
     "local-government-childcare-system-forms-2026": {
       "dossier_id": "local-government-childcare-system-forms-2026",
@@ -1124,6 +1315,71 @@
       "updated_at": "2026-12-11T11:06:19Z",
       "run_id": "48769702877"
     },
+    "pension-reform-2026-mhlw-ordinance-138": {
+      "dossier_id": "pension-reform-2026-mhlw-ordinance-138",
+      "kind": "new",
+      "queue_id": "instrument:令和八年厚生労働省令第百三十八号",
+      "seed_item_id": "raw-153640afff5486aa",
+      "related_item_ids": [
+        "raw-153640afff5486aa",
+        "raw-68b4a3ccfd7ecd64"
+      ],
+      "source_fingerprint": "sha256:ec14af5c4bda584f6021eb71da8e1cfa",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:87bda54dd7c414609ce577be507e984d",
+        "pack": "data/explainer_evidence/raw-153640afff5486aa.json"
+      },
+      "pr": 224,
+      "branch": "explainer/raw-ef8e373fd6a24953",
+      "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+      "pr_state": "open",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-18T00:33:07Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 1,
+        "run_id": 50193356397,
+        "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+        "status": "completed",
+        "conclusion": "failure",
+        "tests_ok": false,
+        "failed_steps": [
+          "Dossier preflight (changed explainers)"
+        ],
+        "completed_at": "2026-12-18T04:02:48Z",
+        "duration_s": 34
+      },
+      "stage": "STAMPED_AND_SYNCED",
+      "last_success_stage": "STAMPED_AND_SYNCED",
+      "stage_history": {
+        "DRAFTED": "2026-12-18T00:33:07Z",
+        "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
+        "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
+        "EN_READY": "2026-12-18T04:03:40Z",
+        "JA_ZH_READY": "2026-12-18T04:03:40Z",
+        "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z"
+      },
+      "sources": {
+        "fetched": 6,
+        "failed": 0,
+        "not_fetched": 3,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "End date of the 'for the time being' specified minimum-wage-reduction worker exception not confirmed in sources read 2026-12-18.",
+        "Number of specified workers opting in and individual premium/benefit amounts not confirmed; not stated in article.",
+        "Public-comment history of this Ordinance not confirmed; article makes no claim about it."
+      ],
+      "blockers": [],
+      "next_action": "Fix the failed Pull request checks run 50193356397 (Dossier preflight (changed explainers)); run explainer_preflight.py check pension-reform-2026-mhlw-ordinance-138 before pushing.",
+      "updated_at": "2026-12-18T04:03:40Z",
+      "run_id": "50221671106"
+    },
     "plant-variety-priority-examination-cabinet-order-2026": {
       "dossier_id": "plant-variety-priority-examination-cabinet-order-2026",
       "kind": "new",
@@ -1387,6 +1643,69 @@
       },
       "updated_at": "2026-12-06T19:42:39Z",
       "run_id": "47693018396"
+    },
+    "waste-management-act-2026-ministerial-ordinance-25": {
+      "dossier_id": "waste-management-act-2026-ministerial-ordinance-25",
+      "kind": "new",
+      "queue_id": "draft:raw-ef8e373fd6a24953",
+      "seed_item_id": "raw-ef8e373fd6a24953",
+      "related_item_ids": [
+        "raw-ef8e373fd6a24953"
+      ],
+      "source_fingerprint": "sha256:cb48923c41316aebed84982cb7796930",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:00907ac88b9b5e158ba13b27aabcb05a",
+        "pack": "data/explainer_evidence/raw-ef8e373fd6a24953.json"
+      },
+      "pr": 224,
+      "branch": "explainer/raw-ef8e373fd6a24953",
+      "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+      "pr_state": "open",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-18T00:33:07Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 1,
+        "run_id": 50193356397,
+        "head_sha": "e48df340cb5e781da529c3243ce998f913dea2b1",
+        "status": "completed",
+        "conclusion": "failure",
+        "tests_ok": false,
+        "failed_steps": [
+          "Dossier preflight (changed explainers)"
+        ],
+        "completed_at": "2026-12-18T04:02:48Z",
+        "duration_s": 34
+      },
+      "stage": "SOURCES_VERIFIED",
+      "last_success_stage": "SOURCES_VERIFIED",
+      "stage_history": {
+        "DRAFTED": "2026-12-18T00:33:07Z",
+        "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
+        "SOURCES_VERIFIED": "2026-12-18T04:03:40Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 3,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Counts of concluded disaster-support agreements and granted final-disposal-site designations since 2026-09-16 not confirmed in sources read 2026-12-18.",
+        "Whether model agreement/application forms were published in an enforcement notice not confirmed; public-comment responses indicated they were envisaged.",
+        "EN official_sources s1-s4 numbering differs from state sources s1-s6 (state s1-s3 evidence pack, s4 public comment, s5 ministry release, s6 ministry outline)."
+      ],
+      "blockers": [
+        "comment deadline 2026-08-08 differs from the e-Gov public comment record (2026-08-02)"
+      ],
+      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check waste-management-act-2026-ministerial-ordinance-25. First: comment deadline 2026-08-08 differs from the e-Gov public comment record (2026-08-02)",
+      "updated_at": "2026-12-18T04:03:40Z",
+      "run_id": "50221671106"
     }
   },
   "daily": {
@@ -1458,7 +1777,7 @@
         "pages_deployed": 1,
         "live_verified": 1
       },
-      "updates_merged": 1
+      "updates_merged": 0
     },
     "2026-12-12": {
       "new": {
@@ -1522,7 +1841,7 @@
     },
     "2026-12-18": {
       "new": {
-        "drafted": 0,
+        "drafted": 5,
         "ci_passed": 0,
         "merged": 0,
         "pages_deployed": 0,
@@ -1858,6 +2177,30 @@
     }
   },
   "live_report_index": {
+    "50113114744:1": {
+      "dossiers": [
+        "electricity-business-act-2026-cabinet-order-363",
+        "enkyu-diet-pension-certificate-abolition-2026",
+        "food-consumption-tax-temporary-cut-2026-bill",
+        "fusion-energy-promotion-2026-bill",
+        "industrial-safety-health-sds-notification-2030-amendment",
+        "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
+        "plant-variety-priority-examination-cabinet-order-2026"
+      ],
+      "dossier_versions": {
+        "electricity-business-act-2026-cabinet-order-363": "c200e157ac0eac0e825036dc5a831977c0a058dfe7141b164f08d771900b1862",
+        "enkyu-diet-pension-certificate-abolition-2026": "59984eef999c0fceacfb1c3dfbf4358f6d03527333d4a667e9e8a9a630604a91",
+        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
+        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62",
+        "industrial-safety-health-sds-notification-2030-amendment": "78a8b6aa33063e6495bf619498320a057a83da59abc4f1fd5d6151f7f2d6e93a",
+        "national-public-servants-mutual-aid-short-time-wage-requirement-2026": "d40c44bfc4341fdcd255731e5fe033e6db73f890572337b69ead876177c27658",
+        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2"
+      },
+      "checked_started_at": "2026-12-17T17:23:54.964161+00:00",
+      "source_sha": "39714a89a9b2932662c9df926faa119b125adabc",
+      "publish_run_id": "50112241847",
+      "pages_run_id": "50112625971"
+    },
     "50112560415:1": {
       "dossiers": [
         "electricity-business-act-2026-cabinet-order-363",
@@ -2351,112 +2694,6 @@
       "source_sha": "f23650e5009ef5fe8a215c485bd8fc65ff2ca0eb",
       "publish_run_id": "47412895578",
       "pages_run_id": "47413122345"
-    },
-    "47120688470:1": {
-      "dossiers": [
-        "building-pfas-drinking-water-tests-2026-draft",
-        "fusion-energy-promotion-2026-bill",
-        "local-government-tax-system-standardization-2026",
-        "sme-mutual-aid-cash-payment-abolition-2026"
-      ],
-      "dossier_versions": {
-        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
-        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
-        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b",
-        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
-      },
-      "checked_started_at": "2026-12-03T13:54:48.224282+00:00",
-      "source_sha": "5903ec93838041563f936b20ce1d78c14724daa3",
-      "publish_run_id": null,
-      "pages_run_id": null
-    },
-    "47120036472:1": {
-      "dossiers": [
-        "building-pfas-drinking-water-tests-2026-draft",
-        "fusion-energy-promotion-2026-bill",
-        "local-government-tax-system-standardization-2026",
-        "sme-mutual-aid-cash-payment-abolition-2026"
-      ],
-      "dossier_versions": {
-        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
-        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
-        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b",
-        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
-      },
-      "checked_started_at": "2026-12-03T13:51:10.282356+00:00",
-      "source_sha": "bdc3ba232164db24b98dff340d3333b0407adbd0",
-      "publish_run_id": "47119741591",
-      "pages_run_id": "47048483606"
-    },
-    "47048619746:1": {
-      "dossiers": [
-        "building-pfas-drinking-water-tests-2026-draft",
-        "fusion-energy-promotion-2026-bill",
-        "local-government-tax-system-standardization-2026",
-        "sme-mutual-aid-cash-payment-abolition-2026"
-      ],
-      "dossier_versions": {
-        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
-        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
-        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b",
-        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
-      },
-      "checked_started_at": "2026-12-03T06:15:39.142742+00:00",
-      "source_sha": "9623eeaeb88a3253e51acae7a452f5a5ae472f08",
-      "publish_run_id": "47048295149",
-      "pages_run_id": "47048483606"
-    },
-    "47045965795:1": {
-      "dossiers": [
-        "sme-mutual-aid-cash-payment-abolition-2026"
-      ],
-      "dossier_versions": {
-        "sme-mutual-aid-cash-payment-abolition-2026": "6d18420a065bfa12019ded83c118a15a2682ad86ec81d1ad27fb6eb76a7f1afa"
-      },
-      "checked_started_at": "2026-12-03T05:54:28.660280+00:00",
-      "source_sha": "d12f3c894248a9e4814e599448bd8aaf21eb8466",
-      "publish_run_id": null,
-      "pages_run_id": null
-    },
-    "47013928242:1": {
-      "dossiers": [
-        "building-pfas-drinking-water-tests-2026-draft",
-        "fusion-energy-promotion-2026-bill",
-        "local-government-tax-system-standardization-2026"
-      ],
-      "dossier_versions": {
-        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
-        "fusion-energy-promotion-2026-bill": "d8dd0f0c86f50bbbc5a04df1abd9ae935e45cee61edf74c8cc312dea653c236c",
-        "local-government-tax-system-standardization-2026": "b4878a80323db4385583a06f0bd0d7f5ace71882ef7bc8f27f0fac984568207b"
-      },
-      "checked_started_at": "2026-12-03T01:43:52.414376+00:00",
-      "source_sha": "af2f58761d948868051826c158de19dd51e90316",
-      "publish_run_id": "47013609956",
-      "pages_run_id": "47013824290"
-    },
-    "50113114744:1": {
-      "dossiers": [
-        "electricity-business-act-2026-cabinet-order-363",
-        "enkyu-diet-pension-certificate-abolition-2026",
-        "food-consumption-tax-temporary-cut-2026-bill",
-        "fusion-energy-promotion-2026-bill",
-        "industrial-safety-health-sds-notification-2030-amendment",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
-        "plant-variety-priority-examination-cabinet-order-2026"
-      ],
-      "dossier_versions": {
-        "electricity-business-act-2026-cabinet-order-363": "c200e157ac0eac0e825036dc5a831977c0a058dfe7141b164f08d771900b1862",
-        "enkyu-diet-pension-certificate-abolition-2026": "59984eef999c0fceacfb1c3dfbf4358f6d03527333d4a667e9e8a9a630604a91",
-        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
-        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62",
-        "industrial-safety-health-sds-notification-2030-amendment": "78a8b6aa33063e6495bf619498320a057a83da59abc4f1fd5d6151f7f2d6e93a",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026": "d40c44bfc4341fdcd255731e5fe033e6db73f890572337b69ead876177c27658",
-        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2"
-      },
-      "checked_started_at": "2026-12-17T17:23:54.964161+00:00",
-      "source_sha": "39714a89a9b2932662c9df926faa119b125adabc",
-      "publish_run_id": "50112241847",
-      "pages_run_id": "50112625971"
     }
   }
 }
