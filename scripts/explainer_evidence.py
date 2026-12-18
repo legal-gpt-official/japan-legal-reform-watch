@@ -516,7 +516,7 @@ class EgovClient:
         return self.get_json(f"{API}/laws?law_title={quote(title)}")
 
 
-def http_fetch(url: str, limit: int) -> tuple[bytes, str]:
+def http_fetch(url: str, limit: int, *, session=None) -> tuple[bytes, str]:
     """Live fetch on a GitHub-hosted runner (official hosts only, every redirect re-checked)."""
     import requests
 
@@ -526,7 +526,10 @@ def http_fetch(url: str, limit: int) -> tuple[bytes, str]:
             raise ValueError("redirect to non-official URL")
         for attempt in range(3):
             try:
-                with requests.get(current, timeout=(10, 60), allow_redirects=False, stream=True,
+                if session is not None:
+                    session.cookies.clear()  # Reuse sockets, never carry cookies across requests.
+                get = session.get if session is not None else requests.get
+                with get(current, timeout=(10, 60), allow_redirects=False, stream=True,
                                   headers={"User-Agent": USER_AGENT, "Accept": "application/json"}) as resp:
                     if resp.status_code in (301, 302, 303, 307, 308):
                         current = requests.compat.urljoin(current, resp.headers.get("Location", ""))
@@ -921,6 +924,25 @@ def results_documents(url: str, fetch: Callable[..., tuple[bytes, str, str]]) ->
         if len(excerpt) >= ose.MIN_DOCUMENT_CHARS:
             docs.append({"url": pdf_url, "format": "pdf", "excerpt": excerpt})
     return docs
+
+
+def read_consultation(url, title, stats):
+    """Share only the initial bounded response with diagnostics for this call."""
+    import official_source_evidence as ose
+
+    first = None
+
+    def fetch(target, limit):
+        nonlocal first
+        if target == url and limit == ose.MAX_HTML_BYTES:
+            if first is not None:
+                stats["diagnostic_reuses"] += 1
+                return first
+            first = ose.fetch_bounded(target, limit)
+            return first
+        return ose.fetch_bounded(target, limit)
+
+    return consultation_documents(url, title, gather=lambda u: ose.gather(u, fetch=fetch), fetch=fetch)
 
 
 def consultation_documents(url: str, title: str, *, gather: Callable[[str], list],
@@ -1415,8 +1437,8 @@ def main(argv: Sequence[str] | None = None) -> int:
             index=index, canonical=canonical))
     retention.update(s for s, _ in targets)
     documents = None
+    stats = {"diagnostic_reuses": 0}
     if args.with_documents:
-        import official_source_evidence as ose
 
         titles = {str(r.get("source_url")): str(r.get("title_ja") or "") for r in index.raw_by_id.values()}
 
@@ -1425,34 +1447,39 @@ def main(argv: Sequence[str] | None = None) -> int:
         def documents(url: str) -> tuple[str, str, str]:
             if url in document_cache:
                 return document_cache[url]
-            result = consultation_documents(url, titles.get(url, ""), gather=ose.gather, fetch=ose.fetch_bounded)
+            result = read_consultation(url, titles.get(url, ""), stats)
             if result[0] and result[1].startswith("ok:"):
                 document_cache[url] = result
             return result
-    client = EgovClient(fetch=http_fetch, max_calls=args.max_api_calls,
-                        historical_cache=HistoricalLawCache(args.historical_cache) if args.historical_cache else None)
-    counts: dict[str, int] = {}
-    written, kept = 0, set()
-    for seed, entry in targets:
-        if seed not in index.raw_by_id:
-            print(f"{seed}: not in raw records; skipped")
-            continue
-        try:
-            pack = pack_for(seed, index, client, today, queue_entry=entry, documents=documents,
-                            previous=load_pack(seed, args.dir))
-        except FetchBudgetExceeded:
-            print(f"API budget of {args.max_api_calls} calls reached; remaining seeds wait for the next run")
-            break
-        kept.add(seed)
-        counts[pack["status"]] = counts.get(pack["status"], 0) + 1
-        written += ex.write_if_changed(args.dir / f"{seed}.json", ex.dump(pack))
-        client.errors.clear()
-        print(f"{seed}: {pack['status']} instruments={len(pack['instruments'])} drafts={len(pack['drafts'])}")
+    import requests
+    from functools import partial
+
+    # Keep connections only for this sequential build. No extra workers or retries.
+    with requests.Session() as session:
+        client = EgovClient(fetch=partial(http_fetch, session=session), max_calls=args.max_api_calls,
+                            historical_cache=HistoricalLawCache(args.historical_cache) if args.historical_cache else None)
+        counts: dict[str, int] = {}
+        written, kept = 0, set()
+        for seed, entry in targets:
+            if seed not in index.raw_by_id:
+                print(f"{seed}: not in raw records; skipped")
+                continue
+            try:
+                pack = pack_for(seed, index, client, today, queue_entry=entry, documents=documents,
+                                previous=load_pack(seed, args.dir))
+            except FetchBudgetExceeded:
+                print(f"API budget of {args.max_api_calls} calls reached; remaining seeds wait for the next run")
+                break
+            kept.add(seed)
+            counts[pack["status"]] = counts.get(pack["status"], 0) + 1
+            written += ex.write_if_changed(args.dir / f"{seed}.json", ex.dump(pack))
+            client.errors.clear()
+            print(f"{seed}: {pack['status']} instruments={len(pack['instruments'])} drafts={len(pack['drafts'])}")
     if args.prune and args.dir.is_dir():
         for path in args.dir.glob("raw-*.json"):
             if path.stem not in kept and path.stem not in retention:
                 path.unlink()
-    print("evidence " + json.dumps({"packs": len(kept), "changed": written, "api_calls": client.calls, "historical_cache_hits": client.historical_hits, **counts}))
+    print("evidence " + json.dumps({"packs": len(kept), "changed": written, "api_calls": client.calls, "historical_cache_hits": client.historical_hits, **stats, **counts}))
     return 0
 
 

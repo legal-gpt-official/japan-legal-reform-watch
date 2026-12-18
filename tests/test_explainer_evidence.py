@@ -444,6 +444,36 @@ class ConsultationDocumentTests(unittest.TestCase):
             return pages[url], ("application/pdf" if pages[url].startswith(b"%PDF") else "text/html"), url
         return fetch, calls
 
+    def test_one_call_view_per_consultation_and_no_cross_run_reuse(self):
+        pdf = "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000322261"
+        fetch, calls = self.site({self.URL: self.SORRY, self.RESULTS: self.RESULTS_PAGE, pdf: b"%PDF"})
+        stats = {"diagnostic_reuses": 0}
+        with mock.patch("official_source_evidence.fetch_bounded", side_effect=fetch), \
+             mock.patch("official_source_evidence.pdf_text", return_value=self.BODY):
+            for _ in range(2):
+                text, status, used = ev.read_consultation(self.URL, self.TITLE, stats)
+                self.assertTrue(text and status.startswith("ok:"))
+                self.assertEqual(used, self.RESULTS)
+        self.assertEqual(calls, [self.URL, self.RESULTS, pdf] * 2)
+        self.assertEqual(stats["diagnostic_reuses"], 2)
+
+    def test_session_keeps_size_redirect_and_cookie_guards(self):
+        session = mock.MagicMock()
+        response = mock.MagicMock()
+        session.get.return_value.__enter__.return_value = response
+        response.status_code = 200
+        response.iter_content.return_value = [b"abc"]
+        self.assertEqual(ev.http_fetch(self.URL, 3, session=session), (b"abc", self.URL))
+        with self.assertRaises(ValueError):
+            ev.http_fetch(self.URL, 2, session=session)
+        response.status_code = 302
+        response.headers = {"Location": "https://example.org/x"}
+        with self.assertRaises(ValueError):
+            ev.http_fetch(self.URL, 3, session=session)
+        self.assertEqual(session.get.call_count, 3)
+        self.assertEqual(session.cookies.clear.call_count, 3)
+        self.assertFalse(session.get.call_args.kwargs["allow_redirects"])
+
     def test_page_used_directly(self):
         fetch, _ = self.site({})
         text, status, used = ev.consultation_documents(
