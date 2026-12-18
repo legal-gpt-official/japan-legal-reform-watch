@@ -1271,15 +1271,44 @@ def load_pack(seed: str, directory: Path = EVIDENCE_DIR) -> dict[str, Any] | Non
 # ------------------------------------------------------------------ CLI
 
 
+def refill_order(candidates, day, index, directory, limit):
+    """Select up to one writing day within the existing fetch quota."""
+    ready = 0
+    gaps = []
+    partial = []
+    for item in candidates:
+        seed = item[0]
+        if seed not in index.raw_by_id:
+            continue
+        pack = load_pack(seed, directory)
+        if not pack or pack.get("source_fingerprint") != index.fingerprint([seed]):
+            gaps.append(item)
+        elif pack.get("status") == "ready":
+            ready += 1
+        elif pack.get("status") == "partial":
+            partial.append(item)
+    # One daily batch plus the three-day reserve. Never promote drafts
+    # or change the stored readiness verdict as a side effect of planning.
+    slots = min(limit, 5, max(0, 20 - ready))
+    chosen = []
+    for pool in (gaps, partial):
+        if pool and len(chosen) < slots:
+            start = day.toordinal() % len(pool)
+            chosen.extend((pool[start:] + pool[:start])[:slots - len(chosen)])
+    return chosen
+
+
 def wanted_seeds(queue: Mapping[str, Any], ledger: Mapping[str, Any] | None,
                  top: int | None, include_ledger: bool, *,
                  rotation_day: date | None = None,
+                 pack_dir: Path | None = None,
                  index: ex.OfficialIndex | None = None,
                  canonical: Mapping[str, Mapping[str, Any]] | None = None) -> list[tuple[str, dict]]:
     """Keep unfinished evidence, then select bounded new candidates.
 
     The first ten eligible new candidates remain high priority; the rest of
-    the same per-run quota rotates by JST date. No new timer or API allowance.
+    the same per-run quota rotates by JST date. Low stock promotes up to
+    five evidence gaps within this quota. No new timer or API allowance.
     top=None returns the retention set, not an additional fetch request.
     """
     out: list[tuple[str, dict]] = []
@@ -1319,13 +1348,19 @@ def wanted_seeds(queue: Mapping[str, Any], ledger: Mapping[str, Any] | None,
         return out + candidates
     if top <= 0:
         return out
-    if rotation_day is None or len(candidates) <= top or top <= 1:
+    priority = []
+    if pack_dir is not None and index is not None and rotation_day is not None:
+        priority = refill_order(candidates, rotation_day, index, pack_dir, top // 4)
+    if not priority and (rotation_day is None or len(candidates) <= top or top <= 1):
         return out + candidates[:top]
     core_size = min(10, max(1, top // 2))
     core, tail = candidates[:core_size], candidates[core_size:]
     count = top - core_size
-    offset = rotation_day.toordinal() * count % len(tail)
-    rotating = (tail[offset:] + tail[:offset])[:count]
+    offset = rotation_day.toordinal() * count % max(1, len(tail))
+    first = {seed for seed, _ in priority}
+    rotating = [row for row in tail[offset:] + tail[:offset] if row[0] not in first]
+    selected_tail = [row for row in priority if row in tail]
+    rotating = selected_tail + rotating[:count - len(selected_tail)]
     # Interleave so a tight API budget does not always starve the rotation.
     selected = []
     for i in range(max(len(core), len(rotating))):
@@ -1333,7 +1368,7 @@ def wanted_seeds(queue: Mapping[str, Any], ledger: Mapping[str, Any] | None,
             selected.append(core[i])
         if i < len(rotating):
             selected.append(rotating[i])
-    return out + selected
+    return out + priority + [row for row in selected if row[0] not in first]
 
 
 def main(argv: Sequence[str] | None = None) -> int:
@@ -1371,7 +1406,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     if args.from_queue or args.include_ledger:
         canonical = ex.load_explainers()
         eligible = wanted_seeds(queue, ledger, args.from_queue, args.include_ledger,
-                                rotation_day=today, index=index, canonical=canonical)
+                                rotation_day=today, index=index, canonical=canonical, pack_dir=args.dir)
         targets += [t for t in eligible if t[0] not in {x[0] for x in targets}]
         # Unselected candidates retain their previous packs until they leave
         # the bounded queue. They are not counted as newly fetched today.
