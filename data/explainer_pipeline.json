@@ -92,20 +92,33 @@
         "duration_s": 111
       },
       "merged_at": "2026-12-18T04:45:14Z",
+      "publish": {
+        "run_id": 50227009406,
+        "completed_at": "2026-12-18T04:49:18Z"
+      },
+      "live": {
+        "run_id": 50227499479,
+        "completed_at": "2026-12-18T04:49:38Z",
+        "version": "0a913d5a95790d79c7703bed8e509a75bc99f7cc0f44b99051cfdc63a0517e26"
+      },
       "introduced": {
         "pr": 224,
         "drafted_at": "2026-12-18T00:33:07Z",
         "ci_passed_at": "2026-12-18T04:45:01Z",
-        "merged_at": "2026-12-18T04:45:14Z"
+        "merged_at": "2026-12-18T04:45:14Z",
+        "pages_at": "2026-12-18T04:49:18Z",
+        "live_at": "2026-12-18T04:49:38Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-18T00:33:07Z",
         "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
         "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
         "CI_PASSED": "2026-12-18T04:45:01Z",
-        "MERGED": "2026-12-18T04:45:14Z"
+        "MERGED": "2026-12-18T04:45:14Z",
+        "PAGES_DEPLOYED": "2026-12-18T04:49:18Z",
+        "LIVE_VERIFIED": "2026-12-18T04:49:38Z"
       },
       "sources": {
         "fetched": 4,
@@ -121,9 +134,9 @@
         "Public-comment result PDF read via evidence-pack excerpt for valid count and Art.8-2 amendment; full annex not read, so other comment responses are stated only within excerpt scope."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-18T04:46:08Z",
-      "run_id": "50227014328"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-18T05:18:23Z",
+      "run_id": "50231092468"
     },
     "early-business-revitalization-act-2025": {
       "dossier_id": "early-business-revitalization-act-2025",
@@ -551,14 +564,25 @@
         "duration_s": 111
       },
       "merged_at": "2026-12-18T04:45:14Z",
+      "publish": {
+        "run_id": 50227009406,
+        "completed_at": "2026-12-18T04:49:18Z"
+      },
+      "live": {
+        "run_id": 50227499479,
+        "completed_at": "2026-12-18T04:49:38Z",
+        "version": "e38d40765404321ddc042129a3157c96c4df1b4891ef8a16655171c168c23582"
+      },
       "introduced": {
         "pr": 224,
         "drafted_at": "2026-12-18T00:33:07Z",
         "ci_passed_at": "2026-12-18T04:45:01Z",
-        "merged_at": "2026-12-18T04:45:14Z"
+        "merged_at": "2026-12-18T04:45:14Z",
+        "pages_at": "2026-12-18T04:49:18Z",
+        "live_at": "2026-12-18T04:49:38Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-18T00:33:07Z",
         "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
@@ -567,7 +591,9 @@
         "JA_ZH_READY": "2026-12-18T04:03:40Z",
         "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z",
         "CI_PASSED": "2026-12-18T04:45:01Z",
-        "MERGED": "2026-12-18T04:45:14Z"
+        "MERGED": "2026-12-18T04:45:14Z",
+        "PAGES_DEPLOYED": "2026-12-18T04:49:18Z",
+        "LIVE_VERIFIED": "2026-12-18T04:49:38Z"
       },
       "sources": {
         "fetched": 3,
@@ -582,9 +608,9 @@
         "Actual Article 99-8 payment amounts not confirmed and not stated; not determined by this ordinance."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-18T04:46:08Z",
-      "run_id": "50227014328"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-18T05:18:23Z",
+      "run_id": "50231092468"
     },
     "enkyu-diet-pension-certificate-abolition-2026": {
       "dossier_id": "enkyu-diet-pension-certificate-abolition-2026",
@@ -823,14 +849,25 @@
         "duration_s": 111
       },
       "merged_at": "2026-12-18T04:45:14Z",
+      "publish": {
+        "run_id": 50227009406,
+        "completed_at": "2026-12-18T04:49:18Z"
+      },
+      "live": {
+        "run_id": 50227499479,
+        "completed_at": "2026-12-18T04:49:38Z",
+        "version": "02777fa4ec079e1e2d800c32f694b50ea49df08a8a771abc26d9a59a15c834f1"
+      },
       "introduced": {
         "pr": 224,
         "drafted_at": "2026-12-18T00:33:07Z",
         "ci_passed_at": "2026-12-18T04:45:01Z",
-        "merged_at": "2026-12-18T04:45:14Z"
+        "merged_at": "2026-12-18T04:45:14Z",
+        "pages_at": "2026-12-18T04:49:18Z",
+        "live_at": "2026-12-18T04:49:38Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-18T00:33:07Z",
         "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
@@ -839,7 +876,9 @@
         "JA_ZH_READY": "2026-12-18T04:03:40Z",
         "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z",
         "CI_PASSED": "2026-12-18T04:45:01Z",
-        "MERGED": "2026-12-18T04:45:14Z"
+        "MERGED": "2026-12-18T04:45:14Z",
+        "PAGES_DEPLOYED": "2026-12-18T04:49:18Z",
+        "LIVE_VERIFIED": "2026-12-18T04:49:38Z"
       },
       "sources": {
         "fetched": 6,
@@ -854,9 +893,9 @@
         "Appendix producer lists verified via council consultation document (s9, not_fetched) against Art.2 structure; full appendix text not in evidence diff (unchanged from provisional order)."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-18T04:46:08Z",
-      "run_id": "50227014328"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-18T05:18:23Z",
+      "run_id": "50231092468"
     },
     "industrial-safety-health-sds-notification-2030-amendment": {
       "dossier_id": "industrial-safety-health-sds-notification-2030-amendment",
@@ -967,7 +1006,16 @@
         "duration_s": 111
       },
       "merged_at": "2026-12-18T04:45:14Z",
-      "stage": "MERGED",
+      "publish": {
+        "run_id": 50227009406,
+        "completed_at": "2026-12-18T04:49:18Z"
+      },
+      "live": {
+        "run_id": 50227499479,
+        "completed_at": "2026-12-18T04:49:38Z",
+        "version": "96f71078de7ae1cbd440388c782f2f1dd5f46ebab22dc62e42e69bae20bb8020"
+      },
+      "stage": "LIVE_VERIFIED",
       "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-11T03:22:26Z",
@@ -982,9 +1030,9 @@
         "LIVE_VERIFIED": "2026-12-11T05:18:41Z"
       },
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-18T04:46:08Z",
-      "run_id": "50227014328"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-18T05:18:23Z",
+      "run_id": "50231092468"
     },
     "local-government-childcare-system-forms-2026": {
       "dossier_id": "local-government-childcare-system-forms-2026",
@@ -1368,14 +1416,25 @@
         "duration_s": 111
       },
       "merged_at": "2026-12-18T04:45:14Z",
+      "publish": {
+        "run_id": 50227009406,
+        "completed_at": "2026-12-18T04:49:18Z"
+      },
+      "live": {
+        "run_id": 50227499479,
+        "completed_at": "2026-12-18T04:49:38Z",
+        "version": "bab76aa8e2a730ff89cfced10af68b6b2eabce4e3c26b21b50f9fa1b3a0a30da"
+      },
       "introduced": {
         "pr": 224,
         "drafted_at": "2026-12-18T00:33:07Z",
         "ci_passed_at": "2026-12-18T04:45:01Z",
-        "merged_at": "2026-12-18T04:45:14Z"
+        "merged_at": "2026-12-18T04:45:14Z",
+        "pages_at": "2026-12-18T04:49:18Z",
+        "live_at": "2026-12-18T04:49:38Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-18T00:33:07Z",
         "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
@@ -1384,7 +1443,9 @@
         "JA_ZH_READY": "2026-12-18T04:03:40Z",
         "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z",
         "CI_PASSED": "2026-12-18T04:45:01Z",
-        "MERGED": "2026-12-18T04:45:14Z"
+        "MERGED": "2026-12-18T04:45:14Z",
+        "PAGES_DEPLOYED": "2026-12-18T04:49:18Z",
+        "LIVE_VERIFIED": "2026-12-18T04:49:38Z"
       },
       "sources": {
         "fetched": 6,
@@ -1399,9 +1460,9 @@
         "Public-comment history of this Ordinance not confirmed; article makes no claim about it."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-18T04:46:08Z",
-      "run_id": "50227014328"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-18T05:18:23Z",
+      "run_id": "50231092468"
     },
     "plant-variety-priority-examination-cabinet-order-2026": {
       "dossier_id": "plant-variety-priority-examination-cabinet-order-2026",
@@ -1703,20 +1764,33 @@
         "duration_s": 111
       },
       "merged_at": "2026-12-18T04:45:14Z",
+      "publish": {
+        "run_id": 50227009406,
+        "completed_at": "2026-12-18T04:49:18Z"
+      },
+      "live": {
+        "run_id": 50227499479,
+        "completed_at": "2026-12-18T04:49:38Z",
+        "version": "ac19f88b26431c96e761bec1337db37e5ff3cd140026172ccd29b64b12c1ed96"
+      },
       "introduced": {
         "pr": 224,
         "drafted_at": "2026-12-18T00:33:07Z",
         "ci_passed_at": "2026-12-18T04:45:01Z",
-        "merged_at": "2026-12-18T04:45:14Z"
+        "merged_at": "2026-12-18T04:45:14Z",
+        "pages_at": "2026-12-18T04:49:18Z",
+        "live_at": "2026-12-18T04:49:38Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-18T00:33:07Z",
         "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
         "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
         "CI_PASSED": "2026-12-18T04:45:01Z",
-        "MERGED": "2026-12-18T04:45:14Z"
+        "MERGED": "2026-12-18T04:45:14Z",
+        "PAGES_DEPLOYED": "2026-12-18T04:49:18Z",
+        "LIVE_VERIFIED": "2026-12-18T04:49:38Z"
       },
       "sources": {
         "fetched": 3,
@@ -1731,9 +1805,9 @@
         "EN official_sources s1-s4 numbering differs from state sources s1-s6 (state s1-s3 evidence pack, s4 public comment, s5 ministry release, s6 ministry outline)."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-18T04:46:08Z",
-      "run_id": "50227014328"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-18T05:18:23Z",
+      "run_id": "50231092468"
     }
   },
   "daily": {
@@ -1872,8 +1946,8 @@
         "drafted": 5,
         "ci_passed": 5,
         "merged": 5,
-        "pages_deployed": 0,
-        "live_verified": 0
+        "pages_deployed": 5,
+        "live_verified": 5
       },
       "updates_merged": 1
     }
@@ -2205,6 +2279,30 @@
     }
   },
   "live_report_index": {
+    "50227101051:1": {
+      "dossiers": [
+        "electricity-business-act-2026-cabinet-order-363",
+        "enkyu-diet-pension-certificate-abolition-2026",
+        "food-consumption-tax-temporary-cut-2026-bill",
+        "fusion-energy-promotion-2026-bill",
+        "industrial-safety-health-sds-notification-2030-amendment",
+        "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
+        "plant-variety-priority-examination-cabinet-order-2026"
+      ],
+      "dossier_versions": {
+        "electricity-business-act-2026-cabinet-order-363": "c200e157ac0eac0e825036dc5a831977c0a058dfe7141b164f08d771900b1862",
+        "enkyu-diet-pension-certificate-abolition-2026": "59984eef999c0fceacfb1c3dfbf4358f6d03527333d4a667e9e8a9a630604a91",
+        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
+        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62",
+        "industrial-safety-health-sds-notification-2030-amendment": "78a8b6aa33063e6495bf619498320a057a83da59abc4f1fd5d6151f7f2d6e93a",
+        "national-public-servants-mutual-aid-short-time-wage-requirement-2026": "d40c44bfc4341fdcd255731e5fe033e6db73f890572337b69ead876177c27658",
+        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2"
+      },
+      "checked_started_at": "2026-12-18T04:46:25.113538+00:00",
+      "source_sha": "4559c5449869ff315398005c34b7327a75365ccc",
+      "publish_run_id": "50226702282",
+      "pages_run_id": "50226871961"
+    },
     "50113114744:1": {
       "dossiers": [
         "electricity-business-act-2026-cabinet-order-363",
@@ -2723,29 +2821,41 @@
       "publish_run_id": "47412895578",
       "pages_run_id": "47413122345"
     },
-    "50227101051:1": {
+    "50227499479:1": {
       "dossiers": [
+        "antarctic-environmental-protection-rules-2026-ordinance-24",
         "electricity-business-act-2026-cabinet-order-363",
+        "energy-measures-special-account-rules-2026-ordinance-3",
         "enkyu-diet-pension-certificate-abolition-2026",
         "food-consumption-tax-temporary-cut-2026-bill",
         "fusion-energy-promotion-2026-bill",
+        "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365",
         "industrial-safety-health-sds-notification-2030-amendment",
+        "jogmec-2026-october-bill",
         "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
-        "plant-variety-priority-examination-cabinet-order-2026"
+        "pension-reform-2026-mhlw-ordinance-138",
+        "plant-variety-priority-examination-cabinet-order-2026",
+        "waste-management-act-2026-ministerial-ordinance-25"
       ],
       "dossier_versions": {
+        "antarctic-environmental-protection-rules-2026-ordinance-24": "0a913d5a95790d79c7703bed8e509a75bc99f7cc0f44b99051cfdc63a0517e26",
         "electricity-business-act-2026-cabinet-order-363": "c200e157ac0eac0e825036dc5a831977c0a058dfe7141b164f08d771900b1862",
+        "energy-measures-special-account-rules-2026-ordinance-3": "e38d40765404321ddc042129a3157c96c4df1b4891ef8a16655171c168c23582",
         "enkyu-diet-pension-certificate-abolition-2026": "59984eef999c0fceacfb1c3dfbf4358f6d03527333d4a667e9e8a9a630604a91",
         "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
         "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62",
+        "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365": "02777fa4ec079e1e2d800c32f694b50ea49df08a8a771abc26d9a59a15c834f1",
         "industrial-safety-health-sds-notification-2030-amendment": "78a8b6aa33063e6495bf619498320a057a83da59abc4f1fd5d6151f7f2d6e93a",
+        "jogmec-2026-october-bill": "96f71078de7ae1cbd440388c782f2f1dd5f46ebab22dc62e42e69bae20bb8020",
         "national-public-servants-mutual-aid-short-time-wage-requirement-2026": "d40c44bfc4341fdcd255731e5fe033e6db73f890572337b69ead876177c27658",
-        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2"
+        "pension-reform-2026-mhlw-ordinance-138": "bab76aa8e2a730ff89cfced10af68b6b2eabce4e3c26b21b50f9fa1b3a0a30da",
+        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2",
+        "waste-management-act-2026-ministerial-ordinance-25": "ac19f88b26431c96e761bec1337db37e5ff3cd140026172ccd29b64b12c1ed96"
       },
-      "checked_started_at": "2026-12-18T04:46:25.113538+00:00",
-      "source_sha": "4559c5449869ff315398005c34b7327a75365ccc",
-      "publish_run_id": "50226702282",
-      "pages_run_id": "50226871961"
+      "checked_started_at": "2026-12-18T04:49:33.350180+00:00",
+      "source_sha": "f1fa0e98ee8ae8263055755a8f2529f86e9e2131",
+      "publish_run_id": "50227009406",
+      "pages_run_id": "50227275603"
     }
   }
 }
