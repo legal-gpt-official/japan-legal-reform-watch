@@ -717,3 +717,26 @@ class ProductionPlanTests(unittest.TestCase):
         text = ep.report_markdown(led, [], [], [], scn.t0)
         self.assertIn("on hold", text)
         self.assertNotIn("still in research", text)
+
+class BatchRecoveryTests(unittest.TestCase):
+    def test_split_is_advisory_and_errors_win(self):
+        rows = [dict(dossier_id=d, errors=e, warnings=[])
+                for d, e in [("a", []), ("b", []), ("b", ["bad date"])]]
+        report = pf.render(rows)
+        self.assertIn("Hold for correction: b", report)
+        self.assertIn("recheck separately: a\n", report)
+        self.assertIn("bad date", report)
+        self.assertTrue(rows[-1]["errors"])
+
+    def test_stock_excludes_duplicates_drafts_and_planned_work(self):
+        plan = [dict(tier="new", seed_item_id=str(i), evidence_status="ready") for i in range(16)]
+        plan.extend([plan[0], dict(tier="new", seed_item_id="x", evidence_status="draft_only")])
+        report = "\n".join(ep.production_lines({}, plan, datetime.now(timezone.utc)))
+        self.assertIn("Ready after planned starts: 11", report)
+        self.assertIn("Refill gap: 4 ", report)
+
+    def test_ledger_deployment_does_not_republish(self):
+        source = (ROOT / ".github/workflows/explainer-pipeline.yml").read_text()
+        recovery = source.split("Re-run a failed publication step")[1].split("uses:")[0]
+        self.assertIn("if: github.event_name != 'push'", recovery)
+        self.assertIn('branches: [main]', source)

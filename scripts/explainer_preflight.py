@@ -185,6 +185,14 @@ def render(results: Sequence[Mapping[str, Any]]) -> str:
         for message in result["warnings"]:
             hint = _fix(message)
             lines.append(f"- warning: {message}" + (f"  → {hint}" if hint else ""))
+    if len(results) > 1 and any(r["errors"] for r in results):
+        blocked = {r["dossier_id"] for r in results if r["errors"]}
+        candidates = {r["dossier_id"] for r in results} - blocked
+        lines += ["## Batch triage (not approval)",
+                  "- Hold for correction: " + ", ".join(sorted(blocked)),
+                  "- Preflight only, recheck separately: " + (", ".join(sorted(candidates)) or "none"),
+                  "- Preserve blocked work. Recheck dependencies, sources and translations "
+                  "before submitting a clean subset. Full CI is still required."]
     return "\n".join(lines) + "\n"
 
 

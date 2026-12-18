@@ -8,10 +8,20 @@ name: Explainer pipeline ledger
 # successful LIVE verification after that. Never merges, labels or edits explainers,
 # and never weakens a gate. See operations/EXPLAINER_OPERATIONS.md.
 on:
+  # Reconcile archived evidence after deploying a ledger change. Never
+  # dispatch recovery from this push, including when evidence is missing.
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/explainer-pipeline.yml"
+      - "scripts/explainer_pipeline.py"
   schedule:
-    # 10 minutes before each writing slot (11/12/13/14/15 and 21 JST) so the slot
-    # starts from a fresh plan. GitHub cron is UTC (JST = UTC+9).
-    - cron: "50 1,2,3,4,5,11 * * *"
+    # Six existing sweeps, JST 08:40 (before writing), 09:55, 10:35,
+    # 12:35, 14:35 and 21:20 (after nightly verification). UTC below.
+    - cron: "40 23 * * *"
+    - cron: "55 0 * * *"
+    - cron: "35 1,3,5 * * *"
+    - cron: "20 12 * * *"
   workflow_run:
     workflows:
       - "Pull request checks"
@@ -261,6 +271,7 @@ jobs:
             --actions-out actions.json --report-out pipeline-report.md
 
       - name: Re-run a failed publication step (bounded per dossier)
+        if: github.event_name != 'push'
         uses: actions/github-script@v7
         with:
           script: |
