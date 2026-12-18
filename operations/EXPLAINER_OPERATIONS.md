@@ -371,7 +371,9 @@ fingerprint は、解説の `related_item_ids` から次の範囲（closure）�
 
 ### 2026-12-10: 成功CIによる重複台帳更新の抑制
 
-成功した `pr-checks.yml` の workflow_run に限り、台帳ジョブのランナー起動を省略する。独立した自動マージ側のCI成功イベント、最新head・ラベル・法務ゲート、実際の自動マージ後の明示台帳dispatch、Publish/LIVE完了、失敗CIイベント、既存6定時枠、手動dispatchは変更しない。成功CIのみで未マージのPRは次の定時枠で台帳に反映する（夜間は翌日まで遅れる場合がある）。書き手/Dotが今のCIを判断する際は実runを直接読むこと。イベントpathが不明の場合は従来通り更新する。JLRW_COALESCE_GREEN_CI_LEDGER=false で従来の即時更新に戻せる。新規cron・API予算・品質判定変更なし。
+成功したPRチェック後の台帳更新は実マージ時または定時に集約する。mainの「Publish evidence v2」が正常終了した場合は、最後に起動するLIVE検証の完了時に集約する。LIVEイベントが届かなければ次の定時枠で証跡を再照合する。公開失敗・LIVE失敗・不明なイベント、手動起動、定時枠は維持する。JLRW_COALESCE_GREEN_CI_LEDGER=false と JLRW_COALESCE_PUBLISH_LEDGER=false で各集約を個別に解除できる。
+
+同一リポジトリの ops/ と feat/ は運用・機能開発用とし、PRチェック成功時の解説マージ走査を省く。解説は explainer/、既存記事の更新は update/ を使う。誤って開発用ブランチに置いた解説や、CI成功後にラベルを付けた案件も、既存の所有者コマンド・手動・4時間ごとの回収の対象となる。JLRW_SCAN_OPS_CI=true で従来の走査に戻せる。必須CI・法務確認・最新head照合を省略しない。
 
 ### 2026-12-10: 古い日次キューによる解説の再着手を防止
 
