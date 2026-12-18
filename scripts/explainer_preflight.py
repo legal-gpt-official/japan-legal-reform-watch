@@ -174,7 +174,70 @@ def check_dossier(
     return {"dossier_id": dossier_id, "errors": errors, "warnings": warnings}
 
 
-def render(results: Sequence[Mapping[str, Any]]) -> str:
+def split_candidates(results, explainers, states, bundles, index):
+    """Conservative selection for a fresh, independent review, never publication."""
+    groups = {}
+    held = set()
+    for row in results:
+        key = row["dossier_id"]
+        data = explainers.get(key) or {}
+        state = states.get(key) or {}
+        links = data.get("related_item_ids")
+        if (not ex.DOSSIER_ID_PATTERN.fullmatch(key) or not isinstance(links, list)
+                or not links or any(not isinstance(i, str) or i not in index.raw_by_id for i in links)):
+            return []  # Unknown dependency scope: no safe split.
+        ids = set(links)
+        seed = state.get("seed_item_id")
+        if seed:
+            if not isinstance(seed, str) or seed not in index.raw_by_id:
+                return []
+            ids.add(seed)
+        groups[key] = ids | set(index.closure(sorted(ids)))
+        tr = (bundles.get(key) or {}).get("translations") or {}
+        if (row["errors"] or data.get("status") != "published" or not state
+                or state.get("hold")
+                or not isinstance(tr, Mapping) or not all(tr.get(lang) for lang in el.LOCALES)
+                or any("withheld until synced" in w for w in row["warnings"])):
+            held.add(key)
+    blocked = set().union(*(groups[k] for k in held))
+    while True:
+        extra = {k for k, ids in groups.items() if k not in held and ids & blocked}
+        if not extra:
+            return sorted(set(groups) - held)
+        held.update(extra)
+        for key in extra:
+            blocked.update(groups[key])
+
+
+def export_subset(directory, keys, explainers, states, bundles, root=ex.REPO_ROOT):
+    """Copy exact bytes outside the checkout, preserving original English blobs."""
+    if not keys:
+        return
+    directory = directory.resolve()
+    if directory.is_relative_to(root.resolve()):
+        raise ValueError("Use a new directory outside the checkout")
+    copies = {}
+    for key in keys:
+        if not ex.DOSSIER_ID_PATTERN.fullmatch(key):
+            raise ValueError("Invalid dossier id")
+        for folder, records in (("explainers", explainers), ("explainer_state", states),
+                                ("explainer_locales", bundles)):
+            rel = Path("data") / folder / (key + ".json")
+            source = root / rel
+            if source.is_symlink() or not source.resolve().is_relative_to(root.resolve()):
+                raise ValueError("Unexpected dossier path")
+            raw = source.read_bytes()
+            if json.loads(raw) != records[key]:
+                raise ValueError("Dossier changed since preflight")
+            copies[rel] = raw
+    directory.mkdir(exist_ok=False)
+    for rel, raw in copies.items():
+        (directory / rel.parent).mkdir(parents=True, exist_ok=True)
+        (directory / rel).write_bytes(raw)
+    (directory / "RECHECK_REQUIRED.txt").write_text("\n".join(keys) + "\n", encoding="utf-8")
+
+
+def render(results: Sequence[Mapping[str, Any]], *, subset=None) -> str:
     lines = []
     for result in results:
         state = "OK" if not result["errors"] else f"{len(result['errors'])} ERROR(S)"
@@ -188,6 +251,9 @@ def render(results: Sequence[Mapping[str, Any]]) -> str:
     if len(results) > 1 and any(r["errors"] for r in results):
         blocked = {r["dossier_id"] for r in results if r["errors"]}
         candidates = {r["dossier_id"] for r in results} - blocked
+        if subset is not None:
+            candidates.intersection_update(subset)
+            blocked.update({r["dossier_id"] for r in results} - candidates)
         lines += ["## Batch triage (not approval)",
                   "- Hold for correction: " + ", ".join(sorted(blocked)),
                   "- Preflight only, recheck separately: " + (", ".join(sorted(candidates)) or "none"),
@@ -238,6 +304,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     c = sub.add_parser("check")
     c.add_argument("dossiers", nargs="*")
     c.add_argument("--changed-from", default=None, help="git base ref; checks dossiers changed since it")
+    c.add_argument("--split-dir", type=Path, help="For a failed batch, extract independent candidates outside the repo for recheck")
     c.add_argument("--json", type=Path, default=None, help="also write the results as JSON")
     s = sub.add_parser("sync-stamps")
     s.add_argument("dossier_id")
@@ -258,8 +325,15 @@ def main(argv: Sequence[str] | None = None) -> int:
     if not ids:
         print("No changed dossiers to check.")
         return 0
-    results = [check_dossier(i, explainers=explainers, index=index, today=today) for i in ids]
-    text = render(results)
+    bundles, states = el.load_locales(), es.load_states()
+    results = [check_dossier(i, explainers=explainers, index=index, today=today,
+                             states=states, bundles=bundles) for i in ids]
+    subset = None
+    if len(results) > 1 and any(r["errors"] for r in results):
+        subset = split_candidates(results, explainers, states, bundles, index)
+        if args.split_dir:
+            export_subset(args.split_dir, subset, explainers, states, bundles)
+    text = render(results, subset=subset)
     print(text, end="")
     if args.json:
         args.json.write_text(json.dumps(results, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
