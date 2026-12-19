@@ -9,6 +9,7 @@ import json
 import os
 import re
 import subprocess
+import time
 from pathlib import Path
 
 
@@ -33,8 +34,15 @@ def same_docs(repo: str, sha: str, deployed_sha: str) -> bool:
 
 
 def reusable_deployment(repo: str, mode: str, sha: str) -> int | None:
+    return _lookup_deployment(repo, mode, sha, allow_wait=True)
+
+
+def _lookup_deployment(repo: str, mode: str, sha: str, *, allow_wait: bool) -> int | None:
     """Reuse only the latest run in the configured publishing mode.
 
+    A docs push can start Pages alongside Publish. Give an active deployment
+    of this exact revision one Publish polling interval, then check the newest
+    run again. Never credit a pending deployment.
     If a lookup fails, history is truncated, a newer deployment is pending,
     failed or skipped, or the docs differ, request a fresh deploy instead.
     """
@@ -46,6 +54,11 @@ def reusable_deployment(repo: str, mode: str, sha: str) -> int | None:
         if not candidates:
             return None
         run = max(candidates, key=lambda r: (r.get("created_at") or "", int(r["id"])))
+        if (allow_wait and mode == "workflow" and run.get("status") == "in_progress"
+                and run.get("head_sha") == sha and re.fullmatch(r"[a-f0-9]{40}", sha or "")):
+            print(f"Pages run {run['id']} active for this revision; rechecking once in 15s")
+            time.sleep(15)
+            return _lookup_deployment(repo, mode, sha, allow_wait=False)
         if run.get("status") != "completed" or run.get("conclusion") != "success":
             return None
         if mode == "workflow":
