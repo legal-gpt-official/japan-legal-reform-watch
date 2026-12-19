@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "total_items": 6601,
+  "total_items": 6919,
   "latest_period": "2026",
   "periods": [
     {
       "value": "2026",
       "label": "2026",
       "file": "./data/archive/2026.json",
-      "count": 5595
+      "count": 5893
     },
     {
       "value": "2025",
       "label": "2025",
       "file": "./data/archive/2025.json",
-      "count": 422
+      "count": 430
     },
     {
       "value": "2024",
       "label": "2024",
       "file": "./data/archive/2024.json",
-      "count": 73
+      "count": 80
     },
     {
       "value": "2023",
       "label": "2023",
       "file": "./data/archive/2023.json",
-      "count": 42
+      "count": 44
     },
     {
       "value": "2022",
@@ -88,21 +88,33 @@
       "count": 1
     },
     {
+      "value": "1996",
+      "label": "1996",
+      "file": "./data/archive/1996.json",
+      "count": 1
+    },
+    {
       "value": "1976",
       "label": "1976",
       "file": "./data/archive/1976.json",
       "count": 1
     },
     {
+      "value": "1965",
+      "label": "1965",
+      "file": "./data/archive/1965.json",
+      "count": 1
+    },
+    {
       "value": "undated",
       "label": "Undated",
       "file": "./data/archive/undated.json",
-      "count": 243
+      "count": 244
     }
   ],
   "preview": {
     "period": "2026",
     "file": "./data/archive/preview.json",
-    "count": 120
+    "count": 241
   }
 }

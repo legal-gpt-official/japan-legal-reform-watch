@@ -14,6 +14,7 @@
     "raw-2a7feb94caf0ba8d",
     "raw-2c9319871b2979b5",
     "raw-30c6acf061ccaf92",
+    "raw-3cf2bd2c5f2c316d",
     "raw-3edf27c5a7f38343",
     "raw-4915d4f65ec5ae27",
     "raw-536aeb40b8a2e61e",
@@ -40,6 +41,7 @@
     "raw-b997a65cb243cfcc",
     "raw-ba5042a16fed7a66",
     "raw-bede3efe80ccdd91",
+    "raw-c5129428c4ca6957",
     "raw-c5ee63e72ecdb793",
     "raw-cc6624f3754764b4",
     "raw-e1a95168c37bba44",
@@ -51,8 +53,8 @@
     "raw-f230999f0935c89d",
     "raw-f5fcc6b137ea485c"
   ],
-  "record_count": 43,
-  "source_fingerprint": "sha256:6bed1a2fa47d048208869e945c452246",
+  "record_count": 45,
+  "source_fingerprint": "sha256:5d6753648e739b0a5e0b83f7802b02de",
   "e_gov_law_api": [
     "https://laws.e-gov.go.jp/api/2/law_revisions/211AC0000000070",
     "https://laws.e-gov.go.jp/api/2/law_revisions/314AC0000000073",
@@ -66,9 +68,11 @@
     "https://laws.e-gov.go.jp/api/2/law_revisions/340AC0000000033",
     "https://laws.e-gov.go.jp/api/2/law_revisions/342AC0000000035",
     "https://laws.e-gov.go.jp/api/2/law_revisions/342AC0000000081",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/363AC0000000108",
     "https://laws.e-gov.go.jp/api/2/law_revisions/413AC0000000050",
     "https://laws.e-gov.go.jp/api/2/law_revisions/413AC0000000088",
     "https://laws.e-gov.go.jp/api/2/law_revisions/419AC0000000104",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/425AC0000000027",
     "https://laws.e-gov.go.jp/api/2/law_revisions/507AC0000000074"
   ],
   "records": [
@@ -147,6 +151,17 @@
       "stage_hint": "Scheduled to Take Effect",
       "source_url": "https://elaws.e-gov.go.jp/document?lawid=328AC0000000245_20290901_507AC0000000074",
       "raw_summary": "更新一覧日: 20260918; 対象法令: 私立学校教職員共済法; 法令番号: 昭和二十八年法律第二百四十五号; 改正法令: 社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律; 改正法令番号: 令和七年法律第七十四号; 公布日: 2025-06-20; 施行日: 2029-09-01",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-3cf2bd2c5f2c316d",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+      "published_at": "2025-06-20",
+      "first_seen_at": "2026-12-19",
+      "stage_hint": "Promulgated",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=363AC0000000108_20300619_507AC0000000074",
+      "raw_summary": "更新一覧日: 20261218; 対象法令: 消費税法; 法令番号: 昭和六十三年法律第百八号; 改正法令: 社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律; 改正法令番号: 令和七年法律第七十四号; 公布日: 2025-06-20",
       "raw_summary_truncated": false
     },
     {
@@ -433,6 +448,17 @@
       "stage_hint": "Scheduled to Take Effect",
       "source_url": "https://elaws.e-gov.go.jp/document?lawid=419AC0000000104_20261001_507AC0000000074",
       "raw_summary": "更新一覧日: 20260918; 対象法令: 社会保障協定の実施に伴う厚生年金保険法等の特例等に関する法律; 法令番号: 平成十九年法律第百四号; 改正法令: 社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律; 改正法令番号: 令和七年法律第七十四号; 公布日: 2025-06-20; 施行日: 2026-10-01",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-c5129428c4ca6957",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+      "published_at": "2025-06-20",
+      "first_seen_at": "2026-12-19",
+      "stage_hint": "Promulgated",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=425AC0000000027_20300619_507AC0000000074",
+      "raw_summary": "更新一覧日: 20261218; 対象法令: 行政手続における特定の個人を識別するための番号の利用等に関する法律; 法令番号: 平成二十五年法律第二十七号; 改正法令: 社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律; 改正法令番号: 令和七年法律第七十四号; 公布日: 2025-06-20",
       "raw_summary_truncated": false
     },
     {

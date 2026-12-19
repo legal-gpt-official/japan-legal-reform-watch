@@ -6,24 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:JLRW public comment deadlines — Food / Agriculture
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jlrw-raw-c9f9537de3889fa6-comment-deadline@legal-gpt-official.github.io
-DTSTAMP:20261119T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Public comment closes: Public consultation on draft food health imp
- act assessment results for flupentiofenox
-DESCRIPTION:Closes 2026-12-17 23:59 JST.\nOriginal title: フルペンチ
- オフェノックスに係る食品健康影響評価に関する審議
- 結果（案）についての意見・情報の募集について\ne-Gov 
- Public Comment\nOfficial source: https://public-comment.e-gov.go.jp/servle
- t/Public?CLASSNAME=PCMMSTDETAIL&id=095260950&Mode=0\nMonitoring aid only\;
-  not legal advice or an official translation. Original Japanese official s
- ources remain authoritative.
-TRANSP:TRANSPARENT
-URL:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAI
- L&id=095260950&Mode=0
-END:VEVENT
-BEGIN:VEVENT
 UID:jlrw-raw-6a93e11d326917d1-comment-deadline@legal-gpt-official.github.io
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -207,5 +189,24 @@ DESCRIPTION:Closes 2027-01-13 23:59 JST.\nOriginal title: 「農林水産
 TRANSP:TRANSPARENT
 URL:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAI
  L&id=550004450&Mode=0
+END:VEVENT
+BEGIN:VEVENT
+UID:jlrw-raw-c1a91e2c6f8c492d-comment-deadline@legal-gpt-official.github.io
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Public comment closes: Draft Notice to amend food residue standards
+  for sulfoxaflor and two other pesticides
+DESCRIPTION:Closes 2027-01-22 23:59 JST.\nOriginal title: 「食品、添
+ 加物等の規格基準の一部を改正する告示（案）」（農
+ 薬（スルホキサフロル等３品目）の残留基準の改正）
+ に関する御意見の募集について\ne-Gov Public Comment\nOfficial
+  source: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMS
+ TDETAIL&id=235110038&Mode=0\nMonitoring aid only\; not legal advice or an 
+ official translation. Original Japanese official sources remain authoritat
+ ive.
+TRANSP:TRANSPARENT
+URL:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAI
+ L&id=235110038&Mode=0
 END:VEVENT
 END:VCALENDAR
