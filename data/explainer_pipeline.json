@@ -155,9 +155,11 @@
       "pr": 232,
       "branch": "explainer/raw-0224df2e21f98918",
       "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-      "pr_state": "open",
+      "pr_state": "merged",
       "pr_draft": false,
-      "labels": [],
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-19T01:03:50Z",
       "automerge_eligible_files": true,
       "ci": {
@@ -171,8 +173,15 @@
         "completed_at": "2026-12-19T01:05:32Z",
         "duration_s": 99
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-19T14:04:36Z",
+      "introduced": {
+        "pr": 232,
+        "drafted_at": "2026-12-19T01:03:50Z",
+        "ci_passed_at": "2026-12-19T01:05:32Z",
+        "merged_at": "2026-12-19T14:04:36Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-19T01:03:50Z",
         "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
@@ -180,7 +189,8 @@
         "EN_READY": "2026-12-19T02:39:46Z",
         "JA_ZH_READY": "2026-12-19T02:39:46Z",
         "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
-        "CI_PASSED": "2026-12-19T01:05:32Z"
+        "CI_PASSED": "2026-12-19T01:05:32Z",
+        "MERGED": "2026-12-19T14:04:36Z"
       },
       "sources": {
         "fetched": 16,
@@ -195,9 +205,9 @@
         "Actual take-up of wider investment perimeter: not confirmed."
       ],
       "blockers": [],
-      "next_action": "Add legal-content-verified only after the substantive legal review is complete.",
-      "updated_at": "2026-12-19T02:39:46Z",
-      "run_id": "50432885605"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-19T14:05:16Z",
+      "run_id": "50496582482"
     },
     "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101": {
       "dossier_id": "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101",
@@ -217,9 +227,11 @@
       "pr": 232,
       "branch": "explainer/raw-0224df2e21f98918",
       "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-      "pr_state": "open",
+      "pr_state": "merged",
       "pr_draft": false,
-      "labels": [],
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-19T01:03:50Z",
       "automerge_eligible_files": true,
       "ci": {
@@ -233,8 +245,15 @@
         "completed_at": "2026-12-19T01:05:32Z",
         "duration_s": 99
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-19T14:04:36Z",
+      "introduced": {
+        "pr": 232,
+        "drafted_at": "2026-12-19T01:03:50Z",
+        "ci_passed_at": "2026-12-19T01:05:32Z",
+        "merged_at": "2026-12-19T14:04:36Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-19T01:03:50Z",
         "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
@@ -242,7 +261,8 @@
         "EN_READY": "2026-12-19T02:39:46Z",
         "JA_ZH_READY": "2026-12-19T02:39:46Z",
         "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
-        "CI_PASSED": "2026-12-19T01:05:32Z"
+        "CI_PASSED": "2026-12-19T01:05:32Z",
+        "MERGED": "2026-12-19T14:04:36Z"
       },
       "sources": {
         "fetched": 6,
@@ -257,9 +277,9 @@
         "Financial Service Intermediaries Ordinance amended article number not legibly confirmed from FSA PDF text extraction; article describes it functionally (derivatives definition in deposit-mediation rules) without an article number."
       ],
       "blockers": [],
-      "next_action": "Add legal-content-verified only after the substantive legal review is complete.",
-      "updated_at": "2026-12-19T02:39:46Z",
-      "run_id": "50432885605"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-19T14:05:16Z",
+      "run_id": "50496582482"
     },
     "early-business-revitalization-act-2025": {
       "dossier_id": "early-business-revitalization-act-2025",
@@ -344,92 +364,6 @@
       },
       "updated_at": "2026-12-15T20:55:46Z",
       "run_id": "49645107550"
-    },
-    "electricity-business-act-2026-amendment": {
-      "dossier_id": "electricity-business-act-2026-amendment",
-      "kind": "new",
-      "queue_id": "instrument:令和八年法律第六十八号",
-      "seed_item_id": "raw-2f8b00082baeecdb",
-      "related_item_ids": [
-        "raw-2f8b00082baeecdb",
-        "raw-308f29ac2e3d9013",
-        "raw-4b399de406aea457",
-        "raw-812563aabc3a8e9f",
-        "raw-cb43c85851cf9dd8",
-        "raw-d21055c83269773d"
-      ],
-      "source_fingerprint": "sha256:f93c4361b258594b216e78ecf0f5237a",
-      "pr": 194,
-      "branch": "explainer/raw-2f8b00082baeecdb",
-      "head_sha": "94a837c26c3aba5daf3098ac512d701656f1f4ab",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-05T00:58:42Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 47476756824,
-        "head_sha": "94a837c26c3aba5daf3098ac512d701656f1f4ab",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-05T04:07:14Z",
-        "duration_s": 105
-      },
-      "merged_at": "2026-12-05T09:00:14Z",
-      "publish": {
-        "run_id": 47501939199,
-        "completed_at": "2026-12-05T09:02:36Z"
-      },
-      "live": {
-        "run_id": 47502157232,
-        "completed_at": "2026-12-05T09:02:58Z",
-        "version": "55ba89169c3dab63d555f772dc642762f7fe7603278a740b31b2ef799ebd5fe4"
-      },
-      "introduced": {
-        "pr": 194,
-        "drafted_at": "2026-12-05T00:58:42Z",
-        "ci_passed_at": "2026-12-05T04:07:14Z",
-        "merged_at": "2026-12-05T09:00:14Z",
-        "pages_at": "2026-12-05T09:02:36Z",
-        "live_at": "2026-12-05T09:02:58Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-05T00:58:42Z",
-        "RESEARCH_REQUIRED": "2026-12-05T00:58:42Z",
-        "SOURCES_VERIFIED": "2026-12-05T01:01:10Z",
-        "EN_READY": "2026-12-05T01:01:10Z",
-        "JA_ZH_READY": "2026-12-05T01:01:10Z",
-        "STAMPED_AND_SYNCED": "2026-12-05T01:01:10Z",
-        "CI_PASSED": "2026-12-05T04:07:14Z",
-        "MERGED": "2026-12-05T09:00:14Z",
-        "PAGES_DEPLOYED": "2026-12-05T09:02:36Z",
-        "LIVE_VERIFIED": "2026-12-05T09:02:58Z"
-      },
-      "sources": {
-        "fetched": 11,
-        "failed": 1,
-        "not_fetched": 0,
-        "failed_by_error": {
-          "http_4xx": 1
-        }
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "The thresholds for certified plans, large generators and the solar conformity confirmation are to be set by METI ordinance and are not yet fixed; the exact scope of the solar confirmation (METI material indicates 10 kW or more) is not yet in an ordinance.",
-        "The enforcement Cabinet Order promulgated on 27 November 2026 (basis: Supplementary Provisions Article 1, main clause; effective date 2 December 2026) is confirmed, but its Cabinet Order number has not been verified from the Official Gazette text of 27 November 2026.",
-        "Case-file source s12 (e-Gov public consultation 620340014) returned HTTP 403 to the automated fetch on 2026-12-04 and is recorded as failed (http_4xx); the consultation results are cited in the explainer via official source s7 (same results page, read 2026-12-04)."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-05T09:03:34Z",
-      "run_id": "47502163486"
     },
     "electricity-business-act-2026-cabinet-order-363": {
       "dossier_id": "electricity-business-act-2026-cabinet-order-363",
@@ -528,9 +462,11 @@
       "pr": 232,
       "branch": "explainer/raw-0224df2e21f98918",
       "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-      "pr_state": "open",
+      "pr_state": "merged",
       "pr_draft": false,
-      "labels": [],
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-19T01:03:50Z",
       "automerge_eligible_files": true,
       "ci": {
@@ -544,8 +480,15 @@
         "completed_at": "2026-12-19T01:05:32Z",
         "duration_s": 99
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-19T14:04:36Z",
+      "introduced": {
+        "pr": 232,
+        "drafted_at": "2026-12-19T01:03:50Z",
+        "ci_passed_at": "2026-12-19T01:05:32Z",
+        "merged_at": "2026-12-19T14:04:36Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-19T01:03:50Z",
         "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
@@ -553,7 +496,8 @@
         "EN_READY": "2026-12-19T02:39:46Z",
         "JA_ZH_READY": "2026-12-19T02:39:46Z",
         "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
-        "CI_PASSED": "2026-12-19T01:05:32Z"
+        "CI_PASSED": "2026-12-19T01:05:32Z",
+        "MERGED": "2026-12-19T14:04:36Z"
       },
       "sources": {
         "fetched": 12,
@@ -569,9 +513,9 @@
         "EN official_sources ids s2/s5/s8/s11/s13-s16 are aligned with state source ids; state s1-s12 are evidence-pack template, s13-s16 read via browser 2026-12-19 but recorded not_fetched with no sha256 (no fabricated hash). Locale english_file_sha is placeholder zeros to be finalized by parent from actual EN git blob SHA."
       ],
       "blockers": [],
-      "next_action": "Add legal-content-verified only after the substantive legal review is complete.",
-      "updated_at": "2026-12-19T02:39:46Z",
-      "run_id": "50432885605"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-19T14:05:16Z",
+      "run_id": "50496582482"
     },
     "employment-insurance-rules-147-2026": {
       "dossier_id": "employment-insurance-rules-147-2026",
@@ -1170,9 +1114,11 @@
       "pr": 232,
       "branch": "explainer/raw-0224df2e21f98918",
       "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-      "pr_state": "open",
+      "pr_state": "merged",
       "pr_draft": false,
-      "labels": [],
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-19T01:03:50Z",
       "automerge_eligible_files": true,
       "ci": {
@@ -1186,8 +1132,15 @@
         "completed_at": "2026-12-19T01:05:32Z",
         "duration_s": 99
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-19T14:04:36Z",
+      "introduced": {
+        "pr": 232,
+        "drafted_at": "2026-12-19T01:03:50Z",
+        "ci_passed_at": "2026-12-19T01:05:32Z",
+        "merged_at": "2026-12-19T14:04:36Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-19T01:03:50Z",
         "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
@@ -1195,7 +1148,8 @@
         "EN_READY": "2026-12-19T02:39:46Z",
         "JA_ZH_READY": "2026-12-19T02:39:46Z",
         "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
-        "CI_PASSED": "2026-12-19T01:05:32Z"
+        "CI_PASSED": "2026-12-19T01:05:32Z",
+        "MERGED": "2026-12-19T14:04:36Z"
       },
       "sources": {
         "fetched": 3,
@@ -1211,9 +1165,9 @@
         "Related item raw-aa8d1361418e92f7 in evidence pack: nature not examined in this dossier."
       ],
       "blockers": [],
-      "next_action": "Add legal-content-verified only after the substantive legal review is complete.",
-      "updated_at": "2026-12-19T02:39:46Z",
-      "run_id": "50432885605"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-19T14:05:16Z",
+      "run_id": "50496582482"
     },
     "local-government-childcare-system-forms-2026": {
       "dossier_id": "local-government-childcare-system-forms-2026",
@@ -1998,9 +1952,11 @@
       "pr": 232,
       "branch": "explainer/raw-0224df2e21f98918",
       "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-      "pr_state": "open",
+      "pr_state": "merged",
       "pr_draft": false,
-      "labels": [],
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-19T01:03:50Z",
       "automerge_eligible_files": true,
       "ci": {
@@ -2014,8 +1970,15 @@
         "completed_at": "2026-12-19T01:05:32Z",
         "duration_s": 99
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-19T14:04:36Z",
+      "introduced": {
+        "pr": 232,
+        "drafted_at": "2026-12-19T01:03:50Z",
+        "ci_passed_at": "2026-12-19T01:05:32Z",
+        "merged_at": "2026-12-19T14:04:36Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-19T01:03:50Z",
         "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
@@ -2023,7 +1986,8 @@
         "EN_READY": "2026-12-19T02:39:46Z",
         "JA_ZH_READY": "2026-12-19T02:39:46Z",
         "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
-        "CI_PASSED": "2026-12-19T01:05:32Z"
+        "CI_PASSED": "2026-12-19T01:05:32Z",
+        "MERGED": "2026-12-19T14:04:36Z"
       },
       "sources": {
         "fetched": 6,
@@ -2039,9 +2003,9 @@
         "Premium Rules Art.18(3) categories beyond absence compensation/disability pension/disability lump sum were truncated in evidence diff; article limits claim to categories read."
       ],
       "blockers": [],
-      "next_action": "Add legal-content-verified only after the substantive legal review is complete.",
-      "updated_at": "2026-12-19T02:39:46Z",
-      "run_id": "50432885605"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-19T14:05:16Z",
+      "run_id": "50496582482"
     }
   },
   "daily": {
@@ -2179,7 +2143,7 @@
       "new": {
         "drafted": 5,
         "ci_passed": 5,
-        "merged": 0,
+        "merged": 5,
         "pages_deployed": 0,
         "live_verified": 0
       },
