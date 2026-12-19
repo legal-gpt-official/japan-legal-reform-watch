@@ -43,6 +43,7 @@ import unicodedata
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
+from functools import lru_cache
 from typing import Any, Iterable, Mapping, Sequence
 
 from alert_common import comment_deadline_display
@@ -113,8 +114,13 @@ def egov_law_fields(raw_summary: Any) -> dict[str, str]:
 def parse_date(value: Any) -> date | None:
     if not isinstance(value, str) or len(value.strip()) < 10:
         return None
+    return _parse_day(value.strip()[:10])
+
+
+@lru_cache(maxsize=2048)
+def _parse_day(day: str) -> date | None:
     try:
-        return datetime.strptime(value.strip()[:10], "%Y-%m-%d").date()
+        return datetime.strptime(day, "%Y-%m-%d").date()
     except ValueError:
         return None
 
