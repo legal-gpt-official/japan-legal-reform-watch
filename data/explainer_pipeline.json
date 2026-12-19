@@ -211,7 +211,7 @@
       "source_fingerprint": "sha256:24d1164a9262b8f1c2308cc24963aee8",
       "evidence": {
         "status": "ready",
-        "digest": "sha256:6b208e5ddc6b98177d6ce11c4a3a87c1",
+        "digest": "sha256:d6f7363898d44fec3528259067edacc3",
         "pack": "data/explainer_evidence/raw-440ca9fb86c3fae9.json"
       },
       "pr": 232,
@@ -2233,7 +2233,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:3f51bc7f7e99fdcda9bc2d2059ed7c02",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-0688c3250939ab49": {
       "status": "ready",
@@ -2243,8 +2243,8 @@
     },
     "raw-07c96c286b96c9e2": {
       "status": "partial",
-      "source_fingerprint": "sha256:6bed1a2fa47d048208869e945c452246",
-      "instruments": 43,
+      "source_fingerprint": "sha256:5d6753648e739b0a5e0b83f7802b02de",
+      "instruments": 45,
       "draft_documents": false
     },
     "raw-135fae3c75aebfac": {
@@ -2257,12 +2257,18 @@
       "status": "ready",
       "source_fingerprint": "sha256:b10a860da8d3cb299e595643549a85ad",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-1f6bbbc3b3da60eb": {
       "status": "ready",
       "source_fingerprint": "sha256:2ec43e2d212bc146964ef3c81baa57f7",
       "instruments": 4,
+      "draft_documents": false
+    },
+    "raw-20e21c1aa899517e": {
+      "status": "ready",
+      "source_fingerprint": "sha256:6e0cebe48ee83a480167a0a0bdd5635b",
+      "instruments": 5,
       "draft_documents": false
     },
     "raw-26c22564e9530751": {
@@ -2277,10 +2283,22 @@
       "instruments": 7,
       "draft_documents": false
     },
+    "raw-277df451571437ee": {
+      "status": "draft_only",
+      "source_fingerprint": "sha256:126180929c239f55004ac3e1e05def13",
+      "instruments": 0,
+      "draft_documents": false
+    },
     "raw-2b9e935fe1dbc7d5": {
       "status": "draft_only",
       "source_fingerprint": "sha256:2ab42d9f10eb18bc6f2fdc9b5ce0f540",
       "instruments": 0,
+      "draft_documents": false
+    },
+    "raw-2dd388f1cd677908": {
+      "status": "partial",
+      "source_fingerprint": "sha256:ad6fb56cb389b68a3f3ef274bb9eb47a",
+      "instruments": 15,
       "draft_documents": false
     },
     "raw-32c2b5c35c14c47c": {
@@ -2401,7 +2419,7 @@
       "status": "ready",
       "source_fingerprint": "sha256:dfbb377f039bc0fc7879866b99d2375f",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-adfa4f126ee9710e": {
       "status": "partial",
@@ -2413,7 +2431,7 @@
       "status": "ready",
       "source_fingerprint": "sha256:15adc261cc591f137c3830d862659707",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-b2af6417a4c9ab61": {
       "status": "draft_only",
@@ -2461,6 +2479,12 @@
       "status": "ready",
       "source_fingerprint": "sha256:05fa7258ae8d7bfd11bdb813b22f5900",
       "instruments": 1,
+      "draft_documents": false
+    },
+    "raw-e5b40b9fd1ef756a": {
+      "status": "draft_only",
+      "source_fingerprint": "sha256:d8ace0013ecca9392fb84610a577d6bf",
+      "instruments": 0,
       "draft_documents": false
     },
     "raw-e9c26a34823f35f9": {
