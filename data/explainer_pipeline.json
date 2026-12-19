@@ -147,11 +147,6 @@
         "raw-b3256cf0a594e8a4"
       ],
       "source_fingerprint": "sha256:5c7d6a65cd3210d5c40f6c2918dacc44",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:5f24b065996ccdda96cd6aef0e02c366",
-        "pack": "data/explainer_evidence/raw-26c22564e9530751.json"
-      },
       "pr": 232,
       "branch": "explainer/raw-0224df2e21f98918",
       "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
@@ -174,14 +169,25 @@
         "duration_s": 99
       },
       "merged_at": "2026-12-19T14:04:36Z",
+      "publish": {
+        "run_id": 50496580935,
+        "completed_at": "2026-12-19T14:08:02Z"
+      },
+      "live": {
+        "run_id": 50496923098,
+        "completed_at": "2026-12-19T14:08:23Z",
+        "version": "02eb088a4b3730b8456cbd310c6caae29b7486c88fe4550143bc0004f9b592b8"
+      },
       "introduced": {
         "pr": 232,
         "drafted_at": "2026-12-19T01:03:50Z",
         "ci_passed_at": "2026-12-19T01:05:32Z",
-        "merged_at": "2026-12-19T14:04:36Z"
+        "merged_at": "2026-12-19T14:04:36Z",
+        "pages_at": "2026-12-19T14:08:02Z",
+        "live_at": "2026-12-19T14:08:23Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-19T01:03:50Z",
         "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
@@ -190,7 +196,9 @@
         "JA_ZH_READY": "2026-12-19T02:39:46Z",
         "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
         "CI_PASSED": "2026-12-19T01:05:32Z",
-        "MERGED": "2026-12-19T14:04:36Z"
+        "MERGED": "2026-12-19T14:04:36Z",
+        "PAGES_DEPLOYED": "2026-12-19T14:08:02Z",
+        "LIVE_VERIFIED": "2026-12-19T14:08:23Z"
       },
       "sources": {
         "fetched": 16,
@@ -205,9 +213,9 @@
         "Actual take-up of wider investment perimeter: not confirmed."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-19T14:05:16Z",
-      "run_id": "50496582482"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-19T15:59:54Z",
+      "run_id": "50508113605"
     },
     "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101": {
       "dossier_id": "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101",
@@ -219,11 +227,6 @@
         "raw-45062c0c174816f3"
       ],
       "source_fingerprint": "sha256:24d1164a9262b8f1c2308cc24963aee8",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:d6f7363898d44fec3528259067edacc3",
-        "pack": "data/explainer_evidence/raw-440ca9fb86c3fae9.json"
-      },
       "pr": 232,
       "branch": "explainer/raw-0224df2e21f98918",
       "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
@@ -246,14 +249,25 @@
         "duration_s": 99
       },
       "merged_at": "2026-12-19T14:04:36Z",
+      "publish": {
+        "run_id": 50496580935,
+        "completed_at": "2026-12-19T14:08:02Z"
+      },
+      "live": {
+        "run_id": 50496923098,
+        "completed_at": "2026-12-19T14:08:23Z",
+        "version": "fd921471815ac3a8e6e72c67cf2eaed9852e3abd547cdbbf20b5bd0cff8ed8d7"
+      },
       "introduced": {
         "pr": 232,
         "drafted_at": "2026-12-19T01:03:50Z",
         "ci_passed_at": "2026-12-19T01:05:32Z",
-        "merged_at": "2026-12-19T14:04:36Z"
+        "merged_at": "2026-12-19T14:04:36Z",
+        "pages_at": "2026-12-19T14:08:02Z",
+        "live_at": "2026-12-19T14:08:23Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-19T01:03:50Z",
         "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
@@ -262,7 +276,9 @@
         "JA_ZH_READY": "2026-12-19T02:39:46Z",
         "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
         "CI_PASSED": "2026-12-19T01:05:32Z",
-        "MERGED": "2026-12-19T14:04:36Z"
+        "MERGED": "2026-12-19T14:04:36Z",
+        "PAGES_DEPLOYED": "2026-12-19T14:08:02Z",
+        "LIVE_VERIFIED": "2026-12-19T14:08:23Z"
       },
       "sources": {
         "fetched": 6,
@@ -277,9 +293,9 @@
         "Financial Service Intermediaries Ordinance amended article number not legibly confirmed from FSA PDF text extraction; article describes it functionally (derivatives definition in deposit-mediation rules) without an article number."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-19T14:05:16Z",
-      "run_id": "50496582482"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-19T15:59:54Z",
+      "run_id": "50508113605"
     },
     "early-business-revitalization-act-2025": {
       "dossier_id": "early-business-revitalization-act-2025",
@@ -454,11 +470,6 @@
         "raw-e85d98d0fa5ee54e"
       ],
       "source_fingerprint": "sha256:bd83b828738507ece81c4edd85993d77",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:0cdcc32e93ee32fbbf608aad49b4cd2a",
-        "pack": "data/explainer_evidence/raw-0224df2e21f98918.json"
-      },
       "pr": 232,
       "branch": "explainer/raw-0224df2e21f98918",
       "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
@@ -481,14 +492,25 @@
         "duration_s": 99
       },
       "merged_at": "2026-12-19T14:04:36Z",
+      "publish": {
+        "run_id": 50496580935,
+        "completed_at": "2026-12-19T14:08:02Z"
+      },
+      "live": {
+        "run_id": 50496923098,
+        "completed_at": "2026-12-19T14:08:23Z",
+        "version": "e0a6e35135948e509e59d6f5b1b19cdfcdb6a1dd2800c2a658ec4871d9234591"
+      },
       "introduced": {
         "pr": 232,
         "drafted_at": "2026-12-19T01:03:50Z",
         "ci_passed_at": "2026-12-19T01:05:32Z",
-        "merged_at": "2026-12-19T14:04:36Z"
+        "merged_at": "2026-12-19T14:04:36Z",
+        "pages_at": "2026-12-19T14:08:02Z",
+        "live_at": "2026-12-19T14:08:23Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-19T01:03:50Z",
         "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
@@ -497,7 +519,9 @@
         "JA_ZH_READY": "2026-12-19T02:39:46Z",
         "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
         "CI_PASSED": "2026-12-19T01:05:32Z",
-        "MERGED": "2026-12-19T14:04:36Z"
+        "MERGED": "2026-12-19T14:04:36Z",
+        "PAGES_DEPLOYED": "2026-12-19T14:08:02Z",
+        "LIVE_VERIFIED": "2026-12-19T14:08:23Z"
       },
       "sources": {
         "fetched": 12,
@@ -513,9 +537,9 @@
         "EN official_sources ids s2/s5/s8/s11/s13-s16 are aligned with state source ids; state s1-s12 are evidence-pack template, s13-s16 read via browser 2026-12-19 but recorded not_fetched with no sha256 (no fabricated hash). Locale english_file_sha is placeholder zeros to be finalized by parent from actual EN git blob SHA."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-19T14:05:16Z",
-      "run_id": "50496582482"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-19T15:59:54Z",
+      "run_id": "50508113605"
     },
     "employment-insurance-rules-147-2026": {
       "dossier_id": "employment-insurance-rules-147-2026",
@@ -1106,11 +1130,6 @@
         "raw-aa8d1361418e92f7"
       ],
       "source_fingerprint": "sha256:3075a7ecc7444c16d718539914f470cb",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:adb36de075c37d299b5058cfff06d3b4",
-        "pack": "data/explainer_evidence/raw-32c2b5c35c14c47c.json"
-      },
       "pr": 232,
       "branch": "explainer/raw-0224df2e21f98918",
       "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
@@ -1133,14 +1152,25 @@
         "duration_s": 99
       },
       "merged_at": "2026-12-19T14:04:36Z",
+      "publish": {
+        "run_id": 50496580935,
+        "completed_at": "2026-12-19T14:08:02Z"
+      },
+      "live": {
+        "run_id": 50496923098,
+        "completed_at": "2026-12-19T14:08:23Z",
+        "version": "7c882b4bf2778710158606a0ef9ad30ef26a6349346c8c9714e4fc83b9255e9d"
+      },
       "introduced": {
         "pr": 232,
         "drafted_at": "2026-12-19T01:03:50Z",
         "ci_passed_at": "2026-12-19T01:05:32Z",
-        "merged_at": "2026-12-19T14:04:36Z"
+        "merged_at": "2026-12-19T14:04:36Z",
+        "pages_at": "2026-12-19T14:08:02Z",
+        "live_at": "2026-12-19T14:08:23Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-19T01:03:50Z",
         "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
@@ -1149,7 +1179,9 @@
         "JA_ZH_READY": "2026-12-19T02:39:46Z",
         "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
         "CI_PASSED": "2026-12-19T01:05:32Z",
-        "MERGED": "2026-12-19T14:04:36Z"
+        "MERGED": "2026-12-19T14:04:36Z",
+        "PAGES_DEPLOYED": "2026-12-19T14:08:02Z",
+        "LIVE_VERIFIED": "2026-12-19T14:08:23Z"
       },
       "sources": {
         "fetched": 3,
@@ -1165,9 +1197,9 @@
         "Related item raw-aa8d1361418e92f7 in evidence pack: nature not examined in this dossier."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-19T14:05:16Z",
-      "run_id": "50496582482"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-19T15:59:54Z",
+      "run_id": "50508113605"
     },
     "local-government-childcare-system-forms-2026": {
       "dossier_id": "local-government-childcare-system-forms-2026",
@@ -1944,11 +1976,6 @@
         "raw-e05d268b237b5df1"
       ],
       "source_fingerprint": "sha256:3a0cdf5e6d439f96d6caff0981b921ec",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:d30206c338c9d9bc1af3f41bbb97b745",
-        "pack": "data/explainer_evidence/raw-8b1cf1f24dcb14dc.json"
-      },
       "pr": 232,
       "branch": "explainer/raw-0224df2e21f98918",
       "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
@@ -1971,14 +1998,25 @@
         "duration_s": 99
       },
       "merged_at": "2026-12-19T14:04:36Z",
+      "publish": {
+        "run_id": 50496580935,
+        "completed_at": "2026-12-19T14:08:02Z"
+      },
+      "live": {
+        "run_id": 50496923098,
+        "completed_at": "2026-12-19T14:08:23Z",
+        "version": "c259ffe8afba637840583cfe2210a8629404017d0ec8c456c8f25f21ed99924f"
+      },
       "introduced": {
         "pr": 232,
         "drafted_at": "2026-12-19T01:03:50Z",
         "ci_passed_at": "2026-12-19T01:05:32Z",
-        "merged_at": "2026-12-19T14:04:36Z"
+        "merged_at": "2026-12-19T14:04:36Z",
+        "pages_at": "2026-12-19T14:08:02Z",
+        "live_at": "2026-12-19T14:08:23Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-19T01:03:50Z",
         "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
@@ -1987,7 +2025,9 @@
         "JA_ZH_READY": "2026-12-19T02:39:46Z",
         "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
         "CI_PASSED": "2026-12-19T01:05:32Z",
-        "MERGED": "2026-12-19T14:04:36Z"
+        "MERGED": "2026-12-19T14:04:36Z",
+        "PAGES_DEPLOYED": "2026-12-19T14:08:02Z",
+        "LIVE_VERIFIED": "2026-12-19T14:08:23Z"
       },
       "sources": {
         "fetched": 6,
@@ -2003,22 +2043,12 @@
         "Premium Rules Art.18(3) categories beyond absence compensation/disability pension/disability lump sum were truncated in evidence diff; article limits claim to categories read."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-19T14:05:16Z",
-      "run_id": "50496582482"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-19T15:59:54Z",
+      "run_id": "50508113605"
     }
   },
   "daily": {
-    "2026-12-06": {
-      "new": {
-        "drafted": 1,
-        "ci_passed": 1,
-        "merged": 1,
-        "pages_deployed": 1,
-        "live_verified": 1
-      },
-      "updates_merged": 0
-    },
     "2026-12-07": {
       "new": {
         "drafted": 0,
@@ -2144,6 +2174,16 @@
         "drafted": 5,
         "ci_passed": 5,
         "merged": 5,
+        "pages_deployed": 5,
+        "live_verified": 5
+      },
+      "updates_merged": 0
+    },
+    "2026-12-20": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
       },
@@ -2187,17 +2227,11 @@
       "instruments": 70,
       "draft_documents": false
     },
-    "raw-0224df2e21f98918": {
-      "status": "ready",
-      "source_fingerprint": "sha256:bd83b828738507ece81c4edd85993d77",
-      "instruments": 4,
-      "draft_documents": false
-    },
     "raw-0549bdaf78bfe729": {
       "status": "draft_only",
       "source_fingerprint": "sha256:3f51bc7f7e99fdcda9bc2d2059ed7c02",
       "instruments": 0,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-0688c3250939ab49": {
       "status": "ready",
@@ -2221,7 +2255,7 @@
       "status": "ready",
       "source_fingerprint": "sha256:b10a860da8d3cb299e595643549a85ad",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-1f6bbbc3b3da60eb": {
       "status": "ready",
@@ -2233,12 +2267,6 @@
       "status": "ready",
       "source_fingerprint": "sha256:6e0cebe48ee83a480167a0a0bdd5635b",
       "instruments": 5,
-      "draft_documents": false
-    },
-    "raw-26c22564e9530751": {
-      "status": "ready",
-      "source_fingerprint": "sha256:5c7d6a65cd3210d5c40f6c2918dacc44",
-      "instruments": 6,
       "draft_documents": false
     },
     "raw-275968e53a583f44": {
@@ -2265,23 +2293,11 @@
       "instruments": 15,
       "draft_documents": false
     },
-    "raw-32c2b5c35c14c47c": {
-      "status": "ready",
-      "source_fingerprint": "sha256:3075a7ecc7444c16d718539914f470cb",
-      "instruments": 2,
-      "draft_documents": false
-    },
     "raw-37f8e60f31a1169b": {
       "status": "draft_only",
       "source_fingerprint": "sha256:6dbf1f89df9d21629e6b6d25efc9d7c6",
       "instruments": 0,
       "draft_documents": true
-    },
-    "raw-440ca9fb86c3fae9": {
-      "status": "ready",
-      "source_fingerprint": "sha256:24d1164a9262b8f1c2308cc24963aee8",
-      "instruments": 2,
-      "draft_documents": false
     },
     "raw-48d7dfe44637ea30": {
       "status": "draft_only",
@@ -2355,12 +2371,6 @@
       "instruments": 0,
       "draft_documents": true
     },
-    "raw-8b1cf1f24dcb14dc": {
-      "status": "ready",
-      "source_fingerprint": "sha256:3a0cdf5e6d439f96d6caff0981b921ec",
-      "instruments": 2,
-      "draft_documents": false
-    },
     "raw-93670851098ebe73": {
       "status": "ready",
       "source_fingerprint": "sha256:8cdfd7864428c4fd0fc2fe4307922572",
@@ -2383,7 +2393,7 @@
       "status": "ready",
       "source_fingerprint": "sha256:dfbb377f039bc0fc7879866b99d2375f",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-adfa4f126ee9710e": {
       "status": "partial",
@@ -2395,7 +2405,7 @@
       "status": "ready",
       "source_fingerprint": "sha256:15adc261cc591f137c3830d862659707",
       "instruments": 1,
-      "draft_documents": false
+      "draft_documents": true
     },
     "raw-b2af6417a4c9ab61": {
       "status": "draft_only",
@@ -3134,6 +3144,52 @@
       "source_sha": "255ad92c513375fb178c8bf6341dc7da2a4e6fa4",
       "publish_run_id": "47476259763",
       "pages_run_id": "47476449168"
+    },
+    "50496923098:1": {
+      "dossiers": [
+        "antarctic-environmental-protection-rules-2026-ordinance-24",
+        "bank-insurance-subsidiary-leasing-2026-ordinance-55",
+        "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101",
+        "electricity-business-act-2026-cabinet-order-363",
+        "electricity-business-act-2026-ministerial-ordinance-86",
+        "energy-measures-special-account-rules-2026-ordinance-3",
+        "enkyu-diet-pension-certificate-abolition-2026",
+        "food-consumption-tax-temporary-cut-2026-bill",
+        "fusion-energy-promotion-2026-bill",
+        "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365",
+        "industrial-safety-health-sds-notification-2030-amendment",
+        "jogmec-2026-october-bill",
+        "labour-bank-early-business-regeneration-subsidiary-2026-ordinance-11",
+        "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
+        "pension-reform-2026-mhlw-ordinance-138",
+        "plant-variety-priority-examination-cabinet-order-2026",
+        "waste-management-act-2026-ministerial-ordinance-25",
+        "workers-compensation-latent-disease-2026-mhlw-ordinance-160"
+      ],
+      "dossier_versions": {
+        "antarctic-environmental-protection-rules-2026-ordinance-24": "0a913d5a95790d79c7703bed8e509a75bc99f7cc0f44b99051cfdc63a0517e26",
+        "bank-insurance-subsidiary-leasing-2026-ordinance-55": "02eb088a4b3730b8456cbd310c6caae29b7486c88fe4550143bc0004f9b592b8",
+        "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101": "fd921471815ac3a8e6e72c67cf2eaed9852e3abd547cdbbf20b5bd0cff8ed8d7",
+        "electricity-business-act-2026-cabinet-order-363": "c200e157ac0eac0e825036dc5a831977c0a058dfe7141b164f08d771900b1862",
+        "electricity-business-act-2026-ministerial-ordinance-86": "e0a6e35135948e509e59d6f5b1b19cdfcdb6a1dd2800c2a658ec4871d9234591",
+        "energy-measures-special-account-rules-2026-ordinance-3": "e38d40765404321ddc042129a3157c96c4df1b4891ef8a16655171c168c23582",
+        "enkyu-diet-pension-certificate-abolition-2026": "59984eef999c0fceacfb1c3dfbf4358f6d03527333d4a667e9e8a9a630604a91",
+        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
+        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62",
+        "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365": "02777fa4ec079e1e2d800c32f694b50ea49df08a8a771abc26d9a59a15c834f1",
+        "industrial-safety-health-sds-notification-2030-amendment": "78a8b6aa33063e6495bf619498320a057a83da59abc4f1fd5d6151f7f2d6e93a",
+        "jogmec-2026-october-bill": "96f71078de7ae1cbd440388c782f2f1dd5f46ebab22dc62e42e69bae20bb8020",
+        "labour-bank-early-business-regeneration-subsidiary-2026-ordinance-11": "7c882b4bf2778710158606a0ef9ad30ef26a6349346c8c9714e4fc83b9255e9d",
+        "national-public-servants-mutual-aid-short-time-wage-requirement-2026": "d40c44bfc4341fdcd255731e5fe033e6db73f890572337b69ead876177c27658",
+        "pension-reform-2026-mhlw-ordinance-138": "bab76aa8e2a730ff89cfced10af68b6b2eabce4e3c26b21b50f9fa1b3a0a30da",
+        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2",
+        "waste-management-act-2026-ministerial-ordinance-25": "ac19f88b26431c96e761bec1337db37e5ff3cd140026172ccd29b64b12c1ed96",
+        "workers-compensation-latent-disease-2026-mhlw-ordinance-160": "c259ffe8afba637840583cfe2210a8629404017d0ec8c456c8f25f21ed99924f"
+      },
+      "checked_started_at": "2026-12-19T14:08:17.213082+00:00",
+      "source_sha": "a1973bc4d0edade6baf14312bf6490fa45b88b29",
+      "publish_run_id": "50496580935",
+      "pages_run_id": "50496734977"
     }
   }
 }
