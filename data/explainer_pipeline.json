@@ -2233,6 +2233,12 @@
       "instruments": 0,
       "draft_documents": true
     },
+    "raw-05cc97a90eac2544": {
+      "status": "ready",
+      "source_fingerprint": "sha256:3e5e839e7623b5472ec11b42a4bec983",
+      "instruments": 1,
+      "draft_documents": false
+    },
     "raw-0688c3250939ab49": {
       "status": "ready",
       "source_fingerprint": "sha256:8893e5f2d95e1b0673c48197ee1c6b20",
@@ -2243,6 +2249,12 @@
       "status": "partial",
       "source_fingerprint": "sha256:5d6753648e739b0a5e0b83f7802b02de",
       "instruments": 45,
+      "draft_documents": false
+    },
+    "raw-087e2870c3c93bf0": {
+      "status": "ready",
+      "source_fingerprint": "sha256:d858817facbaf6340790fa2baaaf45f6",
+      "instruments": 1,
       "draft_documents": false
     },
     "raw-135fae3c75aebfac": {
@@ -2298,6 +2310,12 @@
       "source_fingerprint": "sha256:6dbf1f89df9d21629e6b6d25efc9d7c6",
       "instruments": 0,
       "draft_documents": true
+    },
+    "raw-478aed8d187d97e4": {
+      "status": "ready",
+      "source_fingerprint": "sha256:dcd5ac47c4d3f640308230b414c3e21e",
+      "instruments": 1,
+      "draft_documents": false
     },
     "raw-48d7dfe44637ea30": {
       "status": "draft_only",
@@ -2377,6 +2395,12 @@
       "instruments": 1,
       "draft_documents": false
     },
+    "raw-972590644c56ca31": {
+      "status": "ready",
+      "source_fingerprint": "sha256:a178bacb10932c492f7273516688e810",
+      "instruments": 1,
+      "draft_documents": false
+    },
     "raw-9b23b040d93ee91a": {
       "status": "draft_only",
       "source_fingerprint": "sha256:8c4c994ad00195d827052257f164c191",
@@ -2437,6 +2461,12 @@
       "instruments": 0,
       "draft_documents": false
     },
+    "raw-ccd7115cf37d212a": {
+      "status": "ready",
+      "source_fingerprint": "sha256:426c17555b0d769fe15e49768cc6470f",
+      "instruments": 2,
+      "draft_documents": false
+    },
     "raw-cfdcf910c315e827": {
       "status": "draft_only",
       "source_fingerprint": "sha256:8e5ed59eaca80d6b22259cd9bd85c770",
@@ -2487,6 +2517,38 @@
     }
   },
   "live_report_index": {
+    "50508774616:1": {
+      "dossiers": [
+        "antarctic-environmental-protection-rules-2026-ordinance-24",
+        "bank-insurance-subsidiary-leasing-2026-ordinance-55",
+        "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101",
+        "electricity-business-act-2026-ministerial-ordinance-86",
+        "energy-measures-special-account-rules-2026-ordinance-3",
+        "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365",
+        "jogmec-2026-october-bill",
+        "labour-bank-early-business-regeneration-subsidiary-2026-ordinance-11",
+        "pension-reform-2026-mhlw-ordinance-138",
+        "waste-management-act-2026-ministerial-ordinance-25",
+        "workers-compensation-latent-disease-2026-mhlw-ordinance-160"
+      ],
+      "dossier_versions": {
+        "antarctic-environmental-protection-rules-2026-ordinance-24": "0a913d5a95790d79c7703bed8e509a75bc99f7cc0f44b99051cfdc63a0517e26",
+        "bank-insurance-subsidiary-leasing-2026-ordinance-55": "02eb088a4b3730b8456cbd310c6caae29b7486c88fe4550143bc0004f9b592b8",
+        "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101": "fd921471815ac3a8e6e72c67cf2eaed9852e3abd547cdbbf20b5bd0cff8ed8d7",
+        "electricity-business-act-2026-ministerial-ordinance-86": "e0a6e35135948e509e59d6f5b1b19cdfcdb6a1dd2800c2a658ec4871d9234591",
+        "energy-measures-special-account-rules-2026-ordinance-3": "e38d40765404321ddc042129a3157c96c4df1b4891ef8a16655171c168c23582",
+        "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365": "02777fa4ec079e1e2d800c32f694b50ea49df08a8a771abc26d9a59a15c834f1",
+        "jogmec-2026-october-bill": "96f71078de7ae1cbd440388c782f2f1dd5f46ebab22dc62e42e69bae20bb8020",
+        "labour-bank-early-business-regeneration-subsidiary-2026-ordinance-11": "7c882b4bf2778710158606a0ef9ad30ef26a6349346c8c9714e4fc83b9255e9d",
+        "pension-reform-2026-mhlw-ordinance-138": "bab76aa8e2a730ff89cfced10af68b6b2eabce4e3c26b21b50f9fa1b3a0a30da",
+        "waste-management-act-2026-ministerial-ordinance-25": "ac19f88b26431c96e761bec1337db37e5ff3cd140026172ccd29b64b12c1ed96",
+        "workers-compensation-latent-disease-2026-mhlw-ordinance-160": "c259ffe8afba637840583cfe2210a8629404017d0ec8c456c8f25f21ed99924f"
+      },
+      "checked_started_at": "2026-12-19T16:05:49.168270+00:00",
+      "source_sha": "ffb4ac8713d19d07bf8a9a46883b30ea936034eb",
+      "publish_run_id": "50508380841",
+      "pages_run_id": "50508565561"
+    },
     "50508661416:1": {
       "dossiers": [
         "antarctic-environmental-protection-rules-2026-ordinance-24",
@@ -3160,100 +3222,6 @@
       "source_sha": "354e004de4167b84caae560bc5b3cd179461bf74",
       "publish_run_id": "47691746645",
       "pages_run_id": "47692900324"
-    },
-    "47560368845:1": {
-      "dossiers": [
-        "electricity-business-act-2026-amendment",
-        "energy-cargo-marine-insurance-2026-bill"
-      ],
-      "dossier_versions": {
-        "electricity-business-act-2026-amendment": "55ba89169c3dab63d555f772dc642762f7fe7603278a740b31b2ef799ebd5fe4",
-        "energy-cargo-marine-insurance-2026-bill": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c"
-      },
-      "checked_started_at": "2026-12-05T19:34:43.995624+00:00",
-      "source_sha": "14af61498d095b8860d5617a12dc3e3d269e1e7d",
-      "publish_run_id": null,
-      "pages_run_id": null
-    },
-    "47560050006:1": {
-      "dossiers": [
-        "electricity-business-act-2026-amendment",
-        "energy-cargo-marine-insurance-2026-bill"
-      ],
-      "dossier_versions": {
-        "electricity-business-act-2026-amendment": "55ba89169c3dab63d555f772dc642762f7fe7603278a740b31b2ef799ebd5fe4",
-        "energy-cargo-marine-insurance-2026-bill": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c"
-      },
-      "checked_started_at": "2026-12-05T19:31:25.333017+00:00",
-      "source_sha": "7ac0dfc14745d008e90a9b7c27d49fdd4c97779f",
-      "publish_run_id": "47559821460",
-      "pages_run_id": "47559962817"
-    },
-    "47502157232:1": {
-      "dossiers": [
-        "building-pfas-drinking-water-tests-2026-draft",
-        "electricity-business-act-2026-amendment",
-        "energy-cargo-marine-insurance-2026-bill",
-        "sme-mutual-aid-cash-payment-abolition-2026"
-      ],
-      "dossier_versions": {
-        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
-        "electricity-business-act-2026-amendment": "55ba89169c3dab63d555f772dc642762f7fe7603278a740b31b2ef799ebd5fe4",
-        "energy-cargo-marine-insurance-2026-bill": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c",
-        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
-      },
-      "checked_started_at": "2026-12-05T09:02:54.398937+00:00",
-      "source_sha": "e7c58ee02a5a24c2020b82071e55a9032c99e7b1",
-      "publish_run_id": "47501939199",
-      "pages_run_id": "47502058650"
-    },
-    "47476525693:1": {
-      "dossiers": [
-        "building-pfas-drinking-water-tests-2026-draft",
-        "energy-cargo-marine-insurance-2026-bill",
-        "sme-mutual-aid-cash-payment-abolition-2026"
-      ],
-      "dossier_versions": {
-        "building-pfas-drinking-water-tests-2026-draft": "c3fae5d0a5300663dfb9bab3791357dfe6f6cb044d029d8b60c0392909b5b719",
-        "energy-cargo-marine-insurance-2026-bill": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c",
-        "sme-mutual-aid-cash-payment-abolition-2026": "e86e0fbcf34d7cb24719023abf708c8434b789672d8d8caf31e8d4e9e72aae30"
-      },
-      "checked_started_at": "2026-12-05T04:03:22.836986+00:00",
-      "source_sha": "255ad92c513375fb178c8bf6341dc7da2a4e6fa4",
-      "publish_run_id": "47476259763",
-      "pages_run_id": "47476449168"
-    },
-    "50508774616:1": {
-      "dossiers": [
-        "antarctic-environmental-protection-rules-2026-ordinance-24",
-        "bank-insurance-subsidiary-leasing-2026-ordinance-55",
-        "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101",
-        "electricity-business-act-2026-ministerial-ordinance-86",
-        "energy-measures-special-account-rules-2026-ordinance-3",
-        "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365",
-        "jogmec-2026-october-bill",
-        "labour-bank-early-business-regeneration-subsidiary-2026-ordinance-11",
-        "pension-reform-2026-mhlw-ordinance-138",
-        "waste-management-act-2026-ministerial-ordinance-25",
-        "workers-compensation-latent-disease-2026-mhlw-ordinance-160"
-      ],
-      "dossier_versions": {
-        "antarctic-environmental-protection-rules-2026-ordinance-24": "0a913d5a95790d79c7703bed8e509a75bc99f7cc0f44b99051cfdc63a0517e26",
-        "bank-insurance-subsidiary-leasing-2026-ordinance-55": "02eb088a4b3730b8456cbd310c6caae29b7486c88fe4550143bc0004f9b592b8",
-        "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101": "fd921471815ac3a8e6e72c67cf2eaed9852e3abd547cdbbf20b5bd0cff8ed8d7",
-        "electricity-business-act-2026-ministerial-ordinance-86": "e0a6e35135948e509e59d6f5b1b19cdfcdb6a1dd2800c2a658ec4871d9234591",
-        "energy-measures-special-account-rules-2026-ordinance-3": "e38d40765404321ddc042129a3157c96c4df1b4891ef8a16655171c168c23582",
-        "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365": "02777fa4ec079e1e2d800c32f694b50ea49df08a8a771abc26d9a59a15c834f1",
-        "jogmec-2026-october-bill": "96f71078de7ae1cbd440388c782f2f1dd5f46ebab22dc62e42e69bae20bb8020",
-        "labour-bank-early-business-regeneration-subsidiary-2026-ordinance-11": "7c882b4bf2778710158606a0ef9ad30ef26a6349346c8c9714e4fc83b9255e9d",
-        "pension-reform-2026-mhlw-ordinance-138": "bab76aa8e2a730ff89cfced10af68b6b2eabce4e3c26b21b50f9fa1b3a0a30da",
-        "waste-management-act-2026-ministerial-ordinance-25": "ac19f88b26431c96e761bec1337db37e5ff3cd140026172ccd29b64b12c1ed96",
-        "workers-compensation-latent-disease-2026-mhlw-ordinance-160": "c259ffe8afba637840583cfe2210a8629404017d0ec8c456c8f25f21ed99924f"
-      },
-      "checked_started_at": "2026-12-19T16:05:49.168270+00:00",
-      "source_sha": "ffb4ac8713d19d07bf8a9a46883b30ea936034eb",
-      "publish_run_id": "50508380841",
-      "pages_run_id": "50508565561"
     }
   }
 }
