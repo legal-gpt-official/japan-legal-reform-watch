@@ -297,6 +297,75 @@
       "updated_at": "2026-12-19T15:59:54Z",
       "run_id": "50508113605"
     },
+    "early-business-regeneration-related-cabinet-orders-2026-order-191": {
+      "dossier_id": "early-business-regeneration-related-cabinet-orders-2026-order-191",
+      "kind": "new",
+      "queue_id": "instrument:令和八年政令第百九十一号",
+      "seed_item_id": "raw-1f6bbbc3b3da60eb",
+      "related_item_ids": [
+        "raw-1f6bbbc3b3da60eb",
+        "raw-7ae8351de29d31bc",
+        "raw-b42dd7c4787c8bf3",
+        "raw-ebb7c8942dd52ece"
+      ],
+      "source_fingerprint": "sha256:2ec43e2d212bc146964ef3c81baa57f7",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:b3ca74b7f595aa7ac0eea9973d87dd0a",
+        "pack": "data/explainer_evidence/raw-1f6bbbc3b3da60eb.json"
+      },
+      "pr": 235,
+      "branch": "explainer/raw-20e21c1aa899517e",
+      "head_sha": "bd31f85e2cb2506d6e14d946e400d6dd65adf030",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-21T00:51:12Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 50703582356,
+        "head_sha": "bd31f85e2cb2506d6e14d946e400d6dd65adf030",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-21T00:53:15Z",
+        "duration_s": 119
+      },
+      "merged_at": "2026-12-21T01:01:56Z",
+      "introduced": {
+        "pr": 235,
+        "drafted_at": "2026-12-21T00:51:12Z",
+        "ci_passed_at": "2026-12-21T00:53:15Z",
+        "merged_at": "2026-12-21T01:01:56Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-21T00:51:12Z",
+        "CI_PASSED": "2026-12-21T00:53:15Z",
+        "MERGED": "2026-12-21T01:01:56Z"
+      },
+      "sources": {
+        "fetched": 9,
+        "failed": 0,
+        "not_fetched": 2,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "No transitional rule in the Order for reports/investigations/plans predating 2026-12-11; parent-statute treatment not confirmed 2026-12-20.",
+        "Effect on any specific Industrial Competitiveness Enhancement Act certification/support measure depends on that measure's requirements; not confirmed.",
+        "Parent Act No.67 of 2025 offences/penalties not re-verified here; article claims only list inclusion."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-21T01:02:38Z",
+      "run_id": "50704729260"
+    },
     "early-business-revitalization-act-2025": {
       "dossier_id": "early-business-revitalization-act-2025",
       "kind": "new",
@@ -779,6 +848,81 @@
       "updated_at": "2026-12-17T02:00:34Z",
       "run_id": "49955400530"
     },
+    "financial-institutions-early-business-regeneration-subsidiary-2026-ordinance-60": {
+      "dossier_id": "financial-institutions-early-business-regeneration-subsidiary-2026-ordinance-60",
+      "kind": "new",
+      "queue_id": "instrument:令和八年内閣府令第六十号",
+      "seed_item_id": "raw-135fae3c75aebfac",
+      "related_item_ids": [
+        "raw-135fae3c75aebfac",
+        "raw-4747b7d1ddcdf22e",
+        "raw-48c81b3621bbbf56",
+        "raw-57bb9deed98b536c",
+        "raw-6b6cc1aa043a896a",
+        "raw-81684b247dcdb7f8",
+        "raw-dbc09269caab1d53",
+        "raw-f5dd2c492ff11b47"
+      ],
+      "source_fingerprint": "sha256:9a539108a3762c5db55aa417be1cfee1",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:d8c6e603b6bb3c2556acad35d958ad31",
+        "pack": "data/explainer_evidence/raw-135fae3c75aebfac.json"
+      },
+      "pr": 235,
+      "branch": "explainer/raw-20e21c1aa899517e",
+      "head_sha": "bd31f85e2cb2506d6e14d946e400d6dd65adf030",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-21T00:51:12Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 50703582356,
+        "head_sha": "bd31f85e2cb2506d6e14d946e400d6dd65adf030",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-21T00:53:15Z",
+        "duration_s": 119
+      },
+      "merged_at": "2026-12-21T01:01:56Z",
+      "introduced": {
+        "pr": 235,
+        "drafted_at": "2026-12-21T00:51:12Z",
+        "ci_passed_at": "2026-12-21T00:53:15Z",
+        "merged_at": "2026-12-21T01:01:56Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-21T00:51:12Z",
+        "CI_PASSED": "2026-12-21T00:53:15Z",
+        "MERGED": "2026-12-21T01:01:56Z"
+      },
+      "sources": {
+        "fetched": 12,
+        "failed": 0,
+        "not_fetched": 2,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Content of the 2 public comments and whether the draft was changed in response: not confirmed from FSA release text read.",
+        "Completed early-regeneration cases and any institutional acquisition under new item (viii): unconfirmed as of 2026-12-20.",
+        "FSA supervisory-guideline amendment text effective 2026-12-11: not read.",
+        "Sector-specific holding/disposal periods under parent Acts/rules: not stated numerically in article; existing conditions continue unchanged apart from renumbering (diff-verified), specific periods not separately verified for all 4 sectors.",
+        "Duplicate check: no existing dossier for 令和八年内閣府令第六十号 found in local_repo explainers/locales/state or 2026-12-19 staging (grep, 2026-12-20); parent to recheck main/PRs before submission."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-21T01:02:38Z",
+      "run_id": "50704729260"
+    },
     "food-consumption-tax-temporary-cut-2026-bill": {
       "dossier_id": "food-consumption-tax-temporary-cut-2026-bill",
       "kind": "update",
@@ -982,6 +1126,76 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-18T05:18:23Z",
       "run_id": "50231092468"
+    },
+    "industrial-safety-health-act-amendment-2025-act-33": {
+      "dossier_id": "industrial-safety-health-act-amendment-2025-act-33",
+      "kind": "new",
+      "queue_id": "instrument:令和七年法律第三十三号",
+      "seed_item_id": "raw-20e21c1aa899517e",
+      "related_item_ids": [
+        "raw-20e21c1aa899517e",
+        "raw-27619bfbb11cf45c",
+        "raw-59bd7131e3d93b8d",
+        "raw-6848feac09ad1220",
+        "raw-7fd72449a95096dd"
+      ],
+      "source_fingerprint": "sha256:6e0cebe48ee83a480167a0a0bdd5635b",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:2e4d33627cebad9cbf9e28525878b32c",
+        "pack": "data/explainer_evidence/raw-20e21c1aa899517e.json"
+      },
+      "pr": 235,
+      "branch": "explainer/raw-20e21c1aa899517e",
+      "head_sha": "bd31f85e2cb2506d6e14d946e400d6dd65adf030",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-21T00:51:12Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 50703582356,
+        "head_sha": "bd31f85e2cb2506d6e14d946e400d6dd65adf030",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-21T00:53:15Z",
+        "duration_s": 119
+      },
+      "merged_at": "2026-12-21T01:01:56Z",
+      "introduced": {
+        "pr": 235,
+        "drafted_at": "2026-12-21T00:51:12Z",
+        "ci_passed_at": "2026-12-21T00:53:15Z",
+        "merged_at": "2026-12-21T01:01:56Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-21T00:51:12Z",
+        "CI_PASSED": "2026-12-21T00:53:15Z",
+        "MERGED": "2026-12-21T01:01:56Z"
+      },
+      "sources": {
+        "fetched": 13,
+        "failed": 0,
+        "not_fetched": 2,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Future ordinance content specifying dangerous/harmful work for Art.30-4 coordination and special education not confirmed 2026-12-20.",
+        "ILO Convention No.155 ratification status/timing not confirmed in sources read.",
+        "Cabinet order number fixing 2028-04-01/2030-04-01 stages not confirmed; dates taken from e-Gov revision records."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-21T01:02:38Z",
+      "run_id": "50704729260"
     },
     "industrial-safety-health-sds-notification-2030-amendment": {
       "dossier_id": "industrial-safety-health-sds-notification-2030-amendment",
@@ -1700,6 +1914,73 @@
       "updated_at": "2026-12-17T02:00:34Z",
       "run_id": "49955400530"
     },
+    "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367": {
+      "dossier_id": "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367",
+      "kind": "new",
+      "queue_id": "instrument:令和八年政令第三百六十七号",
+      "seed_item_id": "raw-721bb92291e9ea21",
+      "related_item_ids": [
+        "raw-721bb92291e9ea21"
+      ],
+      "source_fingerprint": "sha256:e1084dd67637e27a028a2d86ab41e4e0",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:f26a2e00d1e7a23447738027da4a401d",
+        "pack": "data/explainer_evidence/raw-721bb92291e9ea21.json"
+      },
+      "pr": 235,
+      "branch": "explainer/raw-20e21c1aa899517e",
+      "head_sha": "bd31f85e2cb2506d6e14d946e400d6dd65adf030",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-21T00:51:12Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 50703582356,
+        "head_sha": "bd31f85e2cb2506d6e14d946e400d6dd65adf030",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-21T00:53:15Z",
+        "duration_s": 119
+      },
+      "merged_at": "2026-12-21T01:01:56Z",
+      "introduced": {
+        "pr": 235,
+        "drafted_at": "2026-12-21T00:51:12Z",
+        "ci_passed_at": "2026-12-21T00:53:15Z",
+        "merged_at": "2026-12-21T01:01:56Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-21T00:51:12Z",
+        "CI_PASSED": "2026-12-21T00:53:15Z",
+        "MERGED": "2026-12-21T01:01:56Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 2,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Dumping margins, import volumes and injury indicators behind the likelihood finding: not in sources read; not stated in article.",
+        "Council consultation/advice documents linked from MOF release: not read; article relies on MOF/METI release summaries for the 2026-11-20 advice.",
+        "Post-2031-12-01 treatment (review/extension/expiry): undetermined in sources read.",
+        "Locale english_file_sha is placeholder zeros; parent to set from actual git blob SHA."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-21T01:02:38Z",
+      "run_id": "50704729260"
+    },
     "septic-tank-manager-license-nationality-2026": {
       "dossier_id": "septic-tank-manager-license-nationality-2026",
       "kind": "new",
@@ -1756,6 +2037,72 @@
       "next_action": "ON HOLD (BLOCKED): Promulgated Forms 2–5 have not been independently checked against the full official final forms. Article 15/18 and supplementary clauses are supported by e-Gov, but public-comment summaries alone do not establish every final form field. Substantive EN/JA/zh-Hans review is incomplete. Skip until released; work on another candidate.",
       "updated_at": "2026-12-03T13:52:06Z",
       "run_id": "47120064295"
+    },
+    "smrj-non-industrial-business-method-2026-meti-ordinance-82": {
+      "dossier_id": "smrj-non-industrial-business-method-2026-meti-ordinance-82",
+      "kind": "new",
+      "queue_id": "instrument:令和八年経済産業省令第八十二号",
+      "seed_item_id": "raw-93670851098ebe73",
+      "related_item_ids": [
+        "raw-93670851098ebe73"
+      ],
+      "source_fingerprint": "sha256:8cdfd7864428c4fd0fc2fe4307922572",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:344d03506f8389f19bf87f99ef8b0f77",
+        "pack": "data/explainer_evidence/raw-93670851098ebe73.json"
+      },
+      "pr": 235,
+      "branch": "explainer/raw-20e21c1aa899517e",
+      "head_sha": "bd31f85e2cb2506d6e14d946e400d6dd65adf030",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-21T00:51:12Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 50703582356,
+        "head_sha": "bd31f85e2cb2506d6e14d946e400d6dd65adf030",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-21T00:53:15Z",
+        "duration_s": 119
+      },
+      "merged_at": "2026-12-21T01:01:56Z",
+      "introduced": {
+        "pr": 235,
+        "drafted_at": "2026-12-21T00:51:12Z",
+        "ci_passed_at": "2026-12-21T00:53:15Z",
+        "merged_at": "2026-12-21T01:01:56Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-21T00:51:12Z",
+        "CI_PASSED": "2026-12-21T00:53:15Z",
+        "MERGED": "2026-12-21T01:01:56Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 3,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Text of SMRJ updated business method statement and internal criteria for advice / Art.12-5(2) lending beyond parent Acts not confirmed 2026-12-20.",
+        "Public-comment history of this Ordinance not confirmed; article makes no claim about it.",
+        "SMRJ press release body not extracted; only title/date relied on."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-21T01:02:38Z",
+      "run_id": "50704729260"
     },
     "tax-special-measures-research-designation-notice-2026": {
       "dossier_id": "tax-special-measures-research-designation-notice-2026",
@@ -2099,9 +2446,9 @@
     },
     "2026-12-21": {
       "new": {
-        "drafted": 0,
-        "ci_passed": 0,
-        "merged": 0,
+        "drafted": 5,
+        "ci_passed": 5,
+        "merged": 5,
         "pages_deployed": 0,
         "live_verified": 0
       },
