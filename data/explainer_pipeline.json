@@ -336,18 +336,31 @@
         "duration_s": 119
       },
       "merged_at": "2026-12-21T01:01:56Z",
+      "publish": {
+        "run_id": 50704726865,
+        "completed_at": "2026-12-21T01:05:49Z"
+      },
+      "live": {
+        "run_id": 50705148554,
+        "completed_at": "2026-12-21T01:06:08Z",
+        "version": "6b39b784b3e4b53e23c30597c293fd41e11cd335ccfb610620397a30d3845efa"
+      },
       "introduced": {
         "pr": 235,
         "drafted_at": "2026-12-21T00:51:12Z",
         "ci_passed_at": "2026-12-21T00:53:15Z",
-        "merged_at": "2026-12-21T01:01:56Z"
+        "merged_at": "2026-12-21T01:01:56Z",
+        "pages_at": "2026-12-21T01:05:49Z",
+        "live_at": "2026-12-21T01:06:08Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-21T00:51:12Z",
         "CI_PASSED": "2026-12-21T00:53:15Z",
-        "MERGED": "2026-12-21T01:01:56Z"
+        "MERGED": "2026-12-21T01:01:56Z",
+        "PAGES_DEPLOYED": "2026-12-21T01:05:49Z",
+        "LIVE_VERIFIED": "2026-12-21T01:06:08Z"
       },
       "sources": {
         "fetched": 9,
@@ -362,9 +375,9 @@
         "Parent Act No.67 of 2025 offences/penalties not re-verified here; article claims only list inclusion."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-21T01:02:38Z",
-      "run_id": "50704729260"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-21T02:40:48Z",
+      "run_id": "50715866129"
     },
     "early-business-revitalization-act-2025": {
       "dossier_id": "early-business-revitalization-act-2025",
@@ -891,18 +904,31 @@
         "duration_s": 119
       },
       "merged_at": "2026-12-21T01:01:56Z",
+      "publish": {
+        "run_id": 50704726865,
+        "completed_at": "2026-12-21T01:05:49Z"
+      },
+      "live": {
+        "run_id": 50705148554,
+        "completed_at": "2026-12-21T01:06:08Z",
+        "version": "325938a6996555a7f7a78b0e949d976c6d1069f51afdccc242c2381b4fa3537e"
+      },
       "introduced": {
         "pr": 235,
         "drafted_at": "2026-12-21T00:51:12Z",
         "ci_passed_at": "2026-12-21T00:53:15Z",
-        "merged_at": "2026-12-21T01:01:56Z"
+        "merged_at": "2026-12-21T01:01:56Z",
+        "pages_at": "2026-12-21T01:05:49Z",
+        "live_at": "2026-12-21T01:06:08Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-21T00:51:12Z",
         "CI_PASSED": "2026-12-21T00:53:15Z",
-        "MERGED": "2026-12-21T01:01:56Z"
+        "MERGED": "2026-12-21T01:01:56Z",
+        "PAGES_DEPLOYED": "2026-12-21T01:05:49Z",
+        "LIVE_VERIFIED": "2026-12-21T01:06:08Z"
       },
       "sources": {
         "fetched": 12,
@@ -919,9 +945,9 @@
         "Duplicate check: no existing dossier for 令和八年内閣府令第六十号 found in local_repo explainers/locales/state or 2026-12-19 staging (grep, 2026-12-20); parent to recheck main/PRs before submission."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-21T01:02:38Z",
-      "run_id": "50704729260"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-21T02:40:48Z",
+      "run_id": "50715866129"
     },
     "food-consumption-tax-temporary-cut-2026-bill": {
       "dossier_id": "food-consumption-tax-temporary-cut-2026-bill",
@@ -1167,18 +1193,31 @@
         "duration_s": 119
       },
       "merged_at": "2026-12-21T01:01:56Z",
+      "publish": {
+        "run_id": 50704726865,
+        "completed_at": "2026-12-21T01:05:49Z"
+      },
+      "live": {
+        "run_id": 50705148554,
+        "completed_at": "2026-12-21T01:06:08Z",
+        "version": "3feca8f76fae70855803607973c9be21f448f120f078878146a71fbed6fd61d2"
+      },
       "introduced": {
         "pr": 235,
         "drafted_at": "2026-12-21T00:51:12Z",
         "ci_passed_at": "2026-12-21T00:53:15Z",
-        "merged_at": "2026-12-21T01:01:56Z"
+        "merged_at": "2026-12-21T01:01:56Z",
+        "pages_at": "2026-12-21T01:05:49Z",
+        "live_at": "2026-12-21T01:06:08Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-21T00:51:12Z",
         "CI_PASSED": "2026-12-21T00:53:15Z",
-        "MERGED": "2026-12-21T01:01:56Z"
+        "MERGED": "2026-12-21T01:01:56Z",
+        "PAGES_DEPLOYED": "2026-12-21T01:05:49Z",
+        "LIVE_VERIFIED": "2026-12-21T01:06:08Z"
       },
       "sources": {
         "fetched": 13,
@@ -1193,9 +1232,9 @@
         "Cabinet order number fixing 2028-04-01/2030-04-01 stages not confirmed; dates taken from e-Gov revision records."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-21T01:02:38Z",
-      "run_id": "50704729260"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-21T02:40:48Z",
+      "run_id": "50715866129"
     },
     "industrial-safety-health-sds-notification-2030-amendment": {
       "dossier_id": "industrial-safety-health-sds-notification-2030-amendment",
@@ -1950,18 +1989,31 @@
         "duration_s": 119
       },
       "merged_at": "2026-12-21T01:01:56Z",
+      "publish": {
+        "run_id": 50704726865,
+        "completed_at": "2026-12-21T01:05:49Z"
+      },
+      "live": {
+        "run_id": 50705148554,
+        "completed_at": "2026-12-21T01:06:08Z",
+        "version": "e0a5d05e5b0bdd409e3d3e2e6424b8898824d9db27530f7bfe2950d10229344a"
+      },
       "introduced": {
         "pr": 235,
         "drafted_at": "2026-12-21T00:51:12Z",
         "ci_passed_at": "2026-12-21T00:53:15Z",
-        "merged_at": "2026-12-21T01:01:56Z"
+        "merged_at": "2026-12-21T01:01:56Z",
+        "pages_at": "2026-12-21T01:05:49Z",
+        "live_at": "2026-12-21T01:06:08Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-21T00:51:12Z",
         "CI_PASSED": "2026-12-21T00:53:15Z",
-        "MERGED": "2026-12-21T01:01:56Z"
+        "MERGED": "2026-12-21T01:01:56Z",
+        "PAGES_DEPLOYED": "2026-12-21T01:05:49Z",
+        "LIVE_VERIFIED": "2026-12-21T01:06:08Z"
       },
       "sources": {
         "fetched": 3,
@@ -1977,9 +2029,9 @@
         "Locale english_file_sha is placeholder zeros; parent to set from actual git blob SHA."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-21T01:02:38Z",
-      "run_id": "50704729260"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-21T02:40:48Z",
+      "run_id": "50715866129"
     },
     "septic-tank-manager-license-nationality-2026": {
       "dossier_id": "septic-tank-manager-license-nationality-2026",
@@ -2074,18 +2126,31 @@
         "duration_s": 119
       },
       "merged_at": "2026-12-21T01:01:56Z",
+      "publish": {
+        "run_id": 50704726865,
+        "completed_at": "2026-12-21T01:05:49Z"
+      },
+      "live": {
+        "run_id": 50705148554,
+        "completed_at": "2026-12-21T01:06:08Z",
+        "version": "aa7b51224c8641c03e3a8387cd74beb2024406b70b3be743571f1f1dd0fb358a"
+      },
       "introduced": {
         "pr": 235,
         "drafted_at": "2026-12-21T00:51:12Z",
         "ci_passed_at": "2026-12-21T00:53:15Z",
-        "merged_at": "2026-12-21T01:01:56Z"
+        "merged_at": "2026-12-21T01:01:56Z",
+        "pages_at": "2026-12-21T01:05:49Z",
+        "live_at": "2026-12-21T01:06:08Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-21T00:51:12Z",
         "CI_PASSED": "2026-12-21T00:53:15Z",
-        "MERGED": "2026-12-21T01:01:56Z"
+        "MERGED": "2026-12-21T01:01:56Z",
+        "PAGES_DEPLOYED": "2026-12-21T01:05:49Z",
+        "LIVE_VERIFIED": "2026-12-21T01:06:08Z"
       },
       "sources": {
         "fetched": 3,
@@ -2100,9 +2165,9 @@
         "SMRJ press release body not extracted; only title/date relied on."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-21T01:02:38Z",
-      "run_id": "50704729260"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-21T02:40:48Z",
+      "run_id": "50715866129"
     },
     "tax-special-measures-research-designation-notice-2026": {
       "dossier_id": "tax-special-measures-research-designation-notice-2026",
@@ -2449,8 +2514,8 @@
         "drafted": 5,
         "ci_passed": 5,
         "merged": 5,
-        "pages_deployed": 0,
-        "live_verified": 0
+        "pages_deployed": 5,
+        "live_verified": 5
       },
       "updates_merged": 0
     }
@@ -3513,6 +3578,36 @@
       "source_sha": "1ff3159a8943f9fb7637e4787c6693ead83f8ce5",
       "publish_run_id": null,
       "pages_run_id": null
+    },
+    "50705148554:1": {
+      "dossiers": [
+        "bank-insurance-subsidiary-leasing-2026-ordinance-55",
+        "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101",
+        "early-business-regeneration-related-cabinet-orders-2026-order-191",
+        "electricity-business-act-2026-ministerial-ordinance-86",
+        "financial-institutions-early-business-regeneration-subsidiary-2026-ordinance-60",
+        "industrial-safety-health-act-amendment-2025-act-33",
+        "labour-bank-early-business-regeneration-subsidiary-2026-ordinance-11",
+        "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367",
+        "smrj-non-industrial-business-method-2026-meti-ordinance-82",
+        "workers-compensation-latent-disease-2026-mhlw-ordinance-160"
+      ],
+      "dossier_versions": {
+        "bank-insurance-subsidiary-leasing-2026-ordinance-55": "02eb088a4b3730b8456cbd310c6caae29b7486c88fe4550143bc0004f9b592b8",
+        "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101": "fd921471815ac3a8e6e72c67cf2eaed9852e3abd547cdbbf20b5bd0cff8ed8d7",
+        "early-business-regeneration-related-cabinet-orders-2026-order-191": "6b39b784b3e4b53e23c30597c293fd41e11cd335ccfb610620397a30d3845efa",
+        "electricity-business-act-2026-ministerial-ordinance-86": "e0a6e35135948e509e59d6f5b1b19cdfcdb6a1dd2800c2a658ec4871d9234591",
+        "financial-institutions-early-business-regeneration-subsidiary-2026-ordinance-60": "325938a6996555a7f7a78b0e949d976c6d1069f51afdccc242c2381b4fa3537e",
+        "industrial-safety-health-act-amendment-2025-act-33": "3feca8f76fae70855803607973c9be21f448f120f078878146a71fbed6fd61d2",
+        "labour-bank-early-business-regeneration-subsidiary-2026-ordinance-11": "7c882b4bf2778710158606a0ef9ad30ef26a6349346c8c9714e4fc83b9255e9d",
+        "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367": "e0a5d05e5b0bdd409e3d3e2e6424b8898824d9db27530f7bfe2950d10229344a",
+        "smrj-non-industrial-business-method-2026-meti-ordinance-82": "aa7b51224c8641c03e3a8387cd74beb2024406b70b3be743571f1f1dd0fb358a",
+        "workers-compensation-latent-disease-2026-mhlw-ordinance-160": "c259ffe8afba637840583cfe2210a8629404017d0ec8c456c8f25f21ed99924f"
+      },
+      "checked_started_at": "2026-12-21T01:06:04.127871+00:00",
+      "source_sha": "4a1e3e0f965c9af7efa50993f4fa463c27ae75aa",
+      "publish_run_id": "50704726865",
+      "pages_run_id": "50704940508"
     }
   }
 }
