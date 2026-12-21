@@ -1808,88 +1808,6 @@
       "updated_at": "2026-11-29T08:53:19Z",
       "run_id": "46244651122"
     },
-    "waste-disposal-act-enforcement-order-2026-amendment": {
-      "dossier_id": "waste-disposal-act-enforcement-order-2026-amendment",
-      "kind": "new",
-      "queue_id": "draft:raw-65580538b2985c30",
-      "seed_item_id": "raw-65580538b2985c30",
-      "related_item_ids": [
-        "raw-65580538b2985c30"
-      ],
-      "source_fingerprint": "sha256:471145b49130fd21be6e5d8d5f49bf58",
-      "pr": 196,
-      "branch": "explainer/raw-65580538b2985c30",
-      "head_sha": "96698dc5c8626ed1e1d7907b344c4659e916b479",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [],
-      "pr_created_at": "2026-12-06T05:26:39Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 47613109676,
-        "head_sha": "96698dc5c8626ed1e1d7907b344c4659e916b479",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-06T05:28:17Z",
-        "duration_s": 96
-      },
-      "merged_at": "2026-12-06T11:56:52Z",
-      "publish": {
-        "run_id": 47691746645,
-        "completed_at": "2026-12-06T19:41:47Z"
-      },
-      "live": {
-        "run_id": 47693009475,
-        "completed_at": "2026-12-06T19:42:04Z",
-        "version": "3d46bcde835addaae2faf4c0727e03457c7b2eac2888a9d26cdb66e23e929273"
-      },
-      "introduced": {
-        "pr": 196,
-        "drafted_at": "2026-12-06T05:26:39Z",
-        "ci_passed_at": "2026-12-06T05:28:17Z",
-        "merged_at": "2026-12-06T11:56:52Z",
-        "pages_at": "2026-12-06T19:41:47Z",
-        "live_at": "2026-12-06T19:42:04Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-06T05:26:39Z",
-        "RESEARCH_REQUIRED": "2026-12-06T05:26:39Z",
-        "SOURCES_VERIFIED": "2026-12-06T05:29:19Z",
-        "EN_READY": "2026-12-06T05:29:19Z",
-        "JA_ZH_READY": "2026-12-06T05:29:19Z",
-        "STAMPED_AND_SYNCED": "2026-12-06T05:29:19Z",
-        "CI_PASSED": "2026-12-06T05:28:17Z",
-        "MERGED": "2026-12-06T11:56:52Z",
-        "PAGES_DEPLOYED": "2026-12-06T19:41:47Z",
-        "LIVE_VERIFIED": "2026-12-06T19:42:04Z"
-      },
-      "sources": {
-        "fetched": 15,
-        "failed": 0,
-        "not_fetched": 0,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "House of Representatives plenary passage date and Diet submission date for Cabinet Bill No. 59 (221st session): committee passage 2026-05-22 and enactment 2026-06-12 are confirmed; the plenary date was not confirmed from the sources read.",
-        "Cabinet Order number of the enforcement-date Cabinet Order (\"Order Fixing the Enforcement Date of Part of the Act Partially Amending the Waste Disposal Act\"): Cabinet decision 2026-09-11 confirmed; the number is not stated in the MOE release or the enforcement notice read.",
-        "Specific commencement date for the scrapyard-regulation part of Law No. 43 of 2026 (Supplementary Provisions Art. 1, main clause): 2028-12-18 in the e-Gov revision record is the outer limit set by the Act, not a fixed date.",
-        "Whether the public comment results led to any textual change to the draft Order: the results document (2026-09-11, 25 comments) records no change to the draft; no affirmative statement of \"no change\" was found, so this is recorded as no change recorded rather than confirmed unchanged.",
-        "The enforcement notice states the 5-year renewal rationale (periodic inspection cycle of 5 years 3 months) via the public comment results; the renewal period itself (5 years) is confirmed in the Order text."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "dispatches": {
-        "publish": 1
-      },
-      "updated_at": "2026-12-06T19:42:39Z",
-      "run_id": "47693018396"
-    },
     "waste-management-act-2026-ministerial-ordinance-25": {
       "dossier_id": "waste-management-act-2026-ministerial-ordinance-25",
       "kind": "new",
@@ -2233,12 +2151,6 @@
       "instruments": 0,
       "draft_documents": true
     },
-    "raw-05cc97a90eac2544": {
-      "status": "ready",
-      "source_fingerprint": "sha256:3e5e839e7623b5472ec11b42a4bec983",
-      "instruments": 1,
-      "draft_documents": false
-    },
     "raw-0688c3250939ab49": {
       "status": "ready",
       "source_fingerprint": "sha256:8893e5f2d95e1b0673c48197ee1c6b20",
@@ -2249,12 +2161,6 @@
       "status": "partial",
       "source_fingerprint": "sha256:5d6753648e739b0a5e0b83f7802b02de",
       "instruments": 45,
-      "draft_documents": false
-    },
-    "raw-087e2870c3c93bf0": {
-      "status": "ready",
-      "source_fingerprint": "sha256:d858817facbaf6340790fa2baaaf45f6",
-      "instruments": 1,
       "draft_documents": false
     },
     "raw-135fae3c75aebfac": {
@@ -2329,6 +2235,12 @@
       "instruments": 2,
       "draft_documents": false
     },
+    "raw-4c520f39fb39e866": {
+      "status": "draft_only",
+      "source_fingerprint": "sha256:6dcac594489c39b55aa8aa4b424e7637",
+      "instruments": 0,
+      "draft_documents": true
+    },
     "raw-4ce23364bd81184a": {
       "status": "draft_only",
       "source_fingerprint": "sha256:f7707847d40ee0b8c0c8d7325d6cd87e",
@@ -2389,15 +2301,15 @@
       "instruments": 0,
       "draft_documents": true
     },
+    "raw-8bd08d4083d34049": {
+      "status": "draft_only",
+      "source_fingerprint": "sha256:a344a8eaec3abd91a82e506ab58fcba8",
+      "instruments": 0,
+      "draft_documents": true
+    },
     "raw-93670851098ebe73": {
       "status": "ready",
       "source_fingerprint": "sha256:8cdfd7864428c4fd0fc2fe4307922572",
-      "instruments": 1,
-      "draft_documents": false
-    },
-    "raw-972590644c56ca31": {
-      "status": "ready",
-      "source_fingerprint": "sha256:a178bacb10932c492f7273516688e810",
       "instruments": 1,
       "draft_documents": false
     },
@@ -2434,6 +2346,12 @@
     "raw-b2af6417a4c9ab61": {
       "status": "draft_only",
       "source_fingerprint": "sha256:9ddb548f1941a9106b3abfaa154f80bb",
+      "instruments": 0,
+      "draft_documents": true
+    },
+    "raw-ba7db1107cbc6710": {
+      "status": "draft_only",
+      "source_fingerprint": "sha256:f5bc078cb62e525f5b2aabd57edcb146",
       "instruments": 0,
       "draft_documents": true
     },
@@ -3248,20 +3166,6 @@
       "source_sha": "1ff3159a8943f9fb7637e4787c6693ead83f8ce5",
       "publish_run_id": null,
       "pages_run_id": null
-    },
-    "47693009475:1": {
-      "dossiers": [
-        "energy-cargo-marine-insurance-2026-bill",
-        "waste-disposal-act-enforcement-order-2026-amendment"
-      ],
-      "dossier_versions": {
-        "energy-cargo-marine-insurance-2026-bill": "3da0298a57472a37014e4b70088621eea4295a5bffc22e003f0a615b2804f70c",
-        "waste-disposal-act-enforcement-order-2026-amendment": "3d46bcde835addaae2faf4c0727e03457c7b2eac2888a9d26cdb66e23e929273"
-      },
-      "checked_started_at": "2026-12-06T19:42:00.407616+00:00",
-      "source_sha": "354e004de4167b84caae560bc5b3cd179461bf74",
-      "publish_run_id": "47691746645",
-      "pages_run_id": "47692900324"
     }
   }
 }
