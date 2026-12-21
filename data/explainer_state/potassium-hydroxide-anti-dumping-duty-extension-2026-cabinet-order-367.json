@@ -1,0 +1,206 @@
+{
+ "created_on": "2026-12-20",
+ "dossier_id": "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367",
+ "facts": [
+  {
+   "category": "instrument_form",
+   "evidence_ref": "raw-721bb92291e9ea21#instrument_form",
+   "id": "f1",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+   "status": "confirmed",
+   "value": "in_force_instrument"
+  },
+  {
+   "category": "promulgation_date",
+   "evidence_ref": "raw-721bb92291e9ea21#promulgation_date",
+   "id": "f2",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Promulgated 2026-12-02 (e-Gov revision record).",
+   "status": "confirmed"
+  },
+  {
+   "category": "effective_date",
+   "evidence_ref": "raw-721bb92291e9ea21#effective_date",
+   "id": "f3",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Effective 2026-12-03 (e-Gov revision record; supplementary provision: day after promulgation).",
+   "status": "confirmed"
+  },
+  {
+   "category": "partial_effective_date",
+   "evidence_ref": "raw-721bb92291e9ea21#partial_effective_date",
+   "id": "f4",
+   "source_ids": [
+    "s1"
+   ],
+   "statement": "Single commencement stage.",
+   "status": "not_applicable"
+  },
+  {
+   "category": "amended_provisions",
+   "evidence_ref": "raw-721bb92291e9ea21#amended_provisions",
+   "id": "f5",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Provisions changed (e-Gov old/new text): 第1条, 第2条, 第3条, 第4条, 第5条",
+   "status": "confirmed"
+  },
+  {
+   "category": "old_vs_new",
+   "id": "f6",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Old vs new: Art.1 duty period end 2026-08-12 -> 2031-12-01 (period from 2016-08-09); provisional-duty paragraph (imports 2016-04-09 to 2016-08-08) deleted, origin paragraph renumbered (3)->(2). Art.2 rates unchanged (South Korea 49.5%, China excl. Hong Kong/Macao 73.7%), provisional-goods reference deleted. Art.3(2) reading substitution added for Temporary Measures Enforcement Order Art.28 '前条第一項'. Arts.4-5 provisional-goods references deleted. No product/origin/rate change.",
+   "status": "confirmed"
+  },
+  {
+   "category": "scope",
+   "id": "f7",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Scope: potassium hydroxide under tariff subheading 2815.20 originating in South Korea or China (excluding Hong Kong and Macao), imported 2016-08-09 to 2031-12-01. Origin per Customs Act Enforcement Order Art.4-2(4). Other origins and Hong Kong/Macao origin outside Art.1. No producer-specific rates.",
+   "status": "confirmed"
+  },
+  {
+   "category": "obligation_type",
+   "id": "f8",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Obligation type: anti-dumping duty charged on importation in addition to ordinary duty (separate duties, Art.4); customs director may require origin-certifying documents (Art.3(1), discretionary power, incl. bonded-factory/integrated-bonded-area manufactured goods); refund claims under Customs Tariff Act Art.8(32) per Art.5 calculation periods. No direct duty/filing/endeavour obligation on domestic users or producers.",
+   "status": "confirmed",
+   "value": [
+    "obligation"
+   ]
+  },
+  {
+   "category": "transitional_measures",
+   "evidence_ref": "raw-721bb92291e9ea21#transitional_measures",
+   "id": "f9",
+   "source_ids": [
+    "s1",
+    "s5"
+   ],
+   "statement": "The amending instrument's supplementary provisions contain no transitional provision (effect day after promulgation only). Continuity 2026-08-13 to 2026-12-02 rests on Customs Tariff Act Art.8(29) during the review, per METI release, not on a transitional clause in this Order.",
+   "status": "not_applicable"
+  },
+  {
+   "category": "delegation",
+   "id": "f10",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Delegation: implements Customs Tariff Act Art.8(1) (definitive anti-dumping duty by cabinet order); origin rules delegated to Customs Act Enforcement Order Art.4-2(4); document rules apply Customs Act Enforcement Order Art.61(2)-(3) and Temporary Measures Enforcement Order Art.28 with substitutions. No further delegation created by this amendment.",
+   "status": "confirmed"
+  },
+  {
+   "category": "policy_background",
+   "id": "f11",
+   "source_ids": [],
+   "statement": "Policy background (ministries' account): duties since 2016-08-09, original end 2026-08-12; カリ電解工業会 applied Aug 2025; joint MOF/METI review from 2025-12-25 found likelihood of continuation/recurrence of dumped imports and material injury etc. after expiry; council Special Tariff Subcommittee advised 5-year extension 2026-11-20; cabinet approval 2026-11-27. Likelihood finding attributed to ministries, not independently verified.",
+   "status": "inference"
+  },
+  {
+   "category": "business_impact",
+   "id": "f12",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Business impact: importers keep paying 49.5%/73.7% on top of ordinary duty to 2031-12-01 and must be ready to file origin documents under Art.3; refund claims follow 1 Aug-31 Jul calculation periods; domestic users/producers affected only indirectly, no direct obligation.",
+   "status": "confirmed"
+  }
+ ],
+ "hold": null,
+ "kind": "new",
+ "next_action": "Parent: set locale english_file_sha from actual git blob SHA of English explainer, run preflight/validate, then submit with batch. METI/MOF releases read via browser 2026-12-20 but not via official fetch tool (not_fetched, no hash).",
+ "queue_id": "instrument:令和八年政令第三百六十七号",
+ "schema_version": 1,
+ "seed_item_id": "raw-721bb92291e9ea21",
+ "sources": [
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-721bb92291e9ea21",
+   "fetched_at": "2026-12-11T11:04:57Z",
+   "id": "s1",
+   "kind": "egov_law",
+   "sha256": "cf0e54b55494a111639ad95ee13046cf7644ba2d859a141c3d4dfec943349e45",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/428CO0000000196"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-721bb92291e9ea21",
+   "fetched_at": "2026-12-11T11:04:58Z",
+   "id": "s2",
+   "kind": "egov_law",
+   "sha256": "483c381b0f8c36114f54032a3d3058d4d4ed73708d32db4efcc1758ee15e5796",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/428CO0000000196_20261203_508CO0000000367?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-721bb92291e9ea21",
+   "fetched_at": "2026-12-11T11:04:58Z",
+   "id": "s3",
+   "kind": "egov_law",
+   "sha256": "de354a75b55ced9cc29f550f674398ab6da5f3dbe6a02d73a2affeaeea25f45f",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/428CO0000000196_20210814_503CO0000000231?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 0,
+   "error_class": null,
+   "fetched_at": null,
+   "id": "s4",
+   "kind": "ministry",
+   "note": "Read in full via browser 2026-12-20; not fetched via official fetch tool, no hash recorded.",
+   "sha256": null,
+   "status": "not_fetched",
+   "url": "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-3.html"
+  },
+  {
+   "attempts": 0,
+   "error_class": null,
+   "fetched_at": null,
+   "id": "s5",
+   "kind": "ministry",
+   "note": "Read in full via browser 2026-12-20; not fetched via official fetch tool, no hash recorded.",
+   "sha256": null,
+   "status": "not_fetched",
+   "url": "https://www.meti.go.jp/press/2026/11/20261127002.html"
+  }
+ ],
+ "unresolved": [
+  "Dumping margins, import volumes and injury indicators behind the likelihood finding: not in sources read; not stated in article.",
+  "Council consultation/advice documents linked from MOF release: not read; article relies on MOF/METI release summaries for the 2026-11-20 advice.",
+  "Post-2031-12-01 treatment (review/extension/expiry): undetermined in sources read.",
+  "Locale english_file_sha is placeholder zeros; parent to set from actual git blob SHA."
+ ]
+}
