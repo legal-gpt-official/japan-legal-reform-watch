@@ -2354,16 +2354,6 @@
     }
   },
   "daily": {
-    "2026-12-08": {
-      "new": {
-        "drafted": 1,
-        "ci_passed": 1,
-        "merged": 1,
-        "pages_deployed": 1,
-        "live_verified": 1
-      },
-      "updates_merged": 0
-    },
     "2026-12-09": {
       "new": {
         "drafted": 1,
@@ -2491,6 +2481,16 @@
         "merged": 5,
         "pages_deployed": 5,
         "live_verified": 5
+      },
+      "updates_merged": 0
+    },
+    "2026-12-22": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
       },
       "updates_merged": 0
     }
@@ -3551,6 +3551,26 @@
       },
       "checked_started_at": "2026-12-08T00:50:18.469214+00:00",
       "source_sha": "1ff3159a8943f9fb7637e4787c6693ead83f8ce5",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
+    "50891840562:1": {
+      "dossiers": [
+        "early-business-regeneration-related-cabinet-orders-2026-order-191",
+        "financial-institutions-early-business-regeneration-subsidiary-2026-ordinance-60",
+        "industrial-safety-health-act-amendment-2025-act-33",
+        "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367",
+        "smrj-non-industrial-business-method-2026-meti-ordinance-82"
+      ],
+      "dossier_versions": {
+        "early-business-regeneration-related-cabinet-orders-2026-order-191": "6b39b784b3e4b53e23c30597c293fd41e11cd335ccfb610620397a30d3845efa",
+        "financial-institutions-early-business-regeneration-subsidiary-2026-ordinance-60": "325938a6996555a7f7a78b0e949d976c6d1069f51afdccc242c2381b4fa3537e",
+        "industrial-safety-health-act-amendment-2025-act-33": "3feca8f76fae70855803607973c9be21f448f120f078878146a71fbed6fd61d2",
+        "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367": "e0a5d05e5b0bdd409e3d3e2e6424b8898824d9db27530f7bfe2950d10229344a",
+        "smrj-non-industrial-business-method-2026-meti-ordinance-82": "aa7b51224c8641c03e3a8387cd74beb2024406b70b3be743571f1f1dd0fb358a"
+      },
+      "checked_started_at": "2026-12-21T20:28:22.709298+00:00",
+      "source_sha": "4f09a9cd84f758e7e239cf5b732f97f39f173d08",
       "publish_run_id": null,
       "pages_run_id": null
     }
