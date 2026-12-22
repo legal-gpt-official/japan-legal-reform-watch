@@ -111,9 +111,8 @@ ITEM_DIR_NAME = "u"
 ITEM_ID_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,79}$")
 ITEM_DESCRIPTION_MAX_CHARS = 155
 
-# Pages a search engine should index, relative to SITE_URL. The thank-you
-# page is noindex and the feeds are not pages, so neither is listed.
-STATIC_SITEMAP_PATHS = ("legal/disclaimer_en.html", "legal/disclaimer_ja.html")
+# Both legal notices are noindex. Keep their footer links, but omit them from the sitemap.
+JA_DIRECTORY = "areas/explainers-ja/"
 
 
 @dataclass(frozen=True)
@@ -521,9 +520,17 @@ def render_area_links(prefix: str, current: str = "") -> str:
     return "\n".join("          " + link for link in links)
 
 
-def render_area_nav() -> str:
+def render_area_nav(entries=()) -> str:
+    featured = ""
+    if entries:
+        links = "".join(f'<li class="static-latest-item"><a href="./{escape(path)}">'
+                        f'{escape(clean_text(entry.data.get("title_en")))}</a></li>'
+                        for path, _, entry in entries[:5])
+        featured = ('    <section class="area-nav" lang="ja"><h2 class="area-nav-title">最近確認した法改正解説</h2>'
+                    f'<ul class="static-latest-list">{links}</ul>'
+                    f'<a href="./{JA_DIRECTORY}">分野別にすべての解説を見る</a></section>\n')
     return (
-        f"{AREA_NAV_START}\n"
+        f"{AREA_NAV_START}\n{featured}"
         '    <nav class="area-nav" aria-labelledby="area-nav-title">\n'
         '      <h2 id="area-nav-title" class="area-nav-title">Browse Japan legal updates by area</h2>\n'
         '        <ul class="area-nav-list">\n'
@@ -1512,6 +1519,45 @@ def render_item_page(
     )
 
 
+def japanese_directory(rows):
+    """Choose one stable link per dossier from the Japanese pages actually built."""
+    selected = {}
+    for path, area, entry in sorted(rows, key=lambda row: row[0]):
+        selected.setdefault(entry.dossier_id, (path, area, entry))
+    return sorted(selected.values(), key=lambda row: row[2].data.get("verified_at") or "", reverse=True)
+
+
+def render_japanese_directory(entries):
+    groups = {}
+    for row in entries:
+        groups.setdefault(pl.area_label(row[1] or "Other", "ja"), []).append(row)
+    parts = [
+        f'<p class="area-page-intro">日本の法改正・法案・意見募集を制度ごとにまとめた日本語解説、全{len(entries)}件です。'
+        '日付は解説の最終確認日です。公布日や施行日は各解説と公式資料でご確認ください。</p>',
+        '<nav id="topics" class="area-nav" aria-label="分野別目次"><ul class="area-nav-list">',
+    ]
+    for i, (area, rows) in enumerate(groups.items()):
+        parts.append(f'<li><a href="#topic-{i}">{escape(area)}（{len(rows)}）</a></li>')
+    parts.append('</ul></nav>')
+    for i, (area, rows) in enumerate(groups.items()):
+        parts.append(f'<section class="area-page-section" id="topic-{i}"><h2>{escape(area)}</h2>'
+                     '<ul class="static-latest-list">')
+        for path, _, entry in rows:
+            title = escape(clean_text(entry.data.get("title_en")))
+            verified = escape(clean_text(entry.data.get("verified_at")))
+            note = freshness_note(entry, "ja")
+            summary = "" if "facts" not in entry.visible else clean_text(
+                (entry.data.get("quick_take") or {}).get("what_changed"))
+            detail = note or shorten(summary, 115)
+            parts.append(f'<li class="static-latest-item"><strong><a href="../../{escape(path)}">{title}</a></strong>'
+                         f'<br>確認日 {verified}　{escape(detail)}</li>')
+        parts.append('</ul><a href="#topics">分野別目次に戻る</a></section>')
+    return render_page(path=JA_DIRECTORY, title="日本の法改正解説一覧｜分野別・企業の実務対応 — Japan Legal Reform Watch",
+                       description="日本の法改正や法案、意見募集の背景、企業への影響と実務対応を分野別に解説。最終確認日とともに、各制度の解説から法令や所管省庁の一次資料を確認できます。",
+                       heading="日本の法改正解説一覧", breadcrumb="法改正解説一覧", body="\n".join(parts),
+                       current="", area_nav=False, lang="ja", indexable=bool(entries))
+
+
 def render_sitemap(entries: Sequence[tuple[str, date | None]]) -> str:
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for loc, lastmod in entries:
@@ -1562,8 +1608,7 @@ def build(
 
     html = index_path.read_text(encoding="utf-8")
     html = replace_static_block(html, render_static_latest(latest_items(items, today, STATIC_LATEST_COUNT), updated))
-    html = replace_block(html, AREA_NAV_START, AREA_NAV_END, render_area_nav())
-    changed = {"index": write_if_changed(index_path, html)}
+    changed = {}
 
     sitemap_entries: list[tuple[str, date | None]] = [(SITE_URL, updated)]
     for page in AREA_PAGES:
@@ -1573,7 +1618,7 @@ def build(
     path = f"{PUBLIC_COMMENTS_DIR_NAME}/"
     changed[path] = write_if_changed(site_dir / path / "index.html", render_public_comments_page(items, today))
     sitemap_entries.append((SITE_URL + path, updated))
-    sitemap_entries += [(SITE_URL + path, None) for path in STATIC_SITEMAP_PATHS]
+    japanese_rows = []
     import weekly_roundups  # noqa: PLC0415 -- it imports this module's renderers
 
     weekly_summary, weekly_entries = weekly_roundups.build(items, site_dir, today)
@@ -1629,15 +1674,30 @@ def build(
                                  index.page_status(item_page_id(item)) if index else None,
                                  locale=lang, available_locales=tuple(local_entries)),
             )
+            if lang == "ja":
+                japanese_rows.append((local_path, clean_text(item.get("area")), translated))
             localized_pages += 1
             sitemap_entries.append((SITE_URL + local_path, item_lastmod(item, dossier, explainer)))
         if item_page_id(item) in indexable_ids:
             sitemap_entries.append((SITE_URL + path, item_lastmod(item, dossier, explainer)))
     removed = prune_item_pages(site_dir / ITEM_DIR_NAME, {item_page_id(item) for item in with_pages})
+    entries = japanese_directory(japanese_rows)
+    html = replace_block(html, AREA_NAV_START, AREA_NAV_END, render_area_nav(entries))
+    link = f'<a class="follow-strip-link" lang="ja" href="./{JA_DIRECTORY}">日本語の法改正解説一覧</a>'
+    anchor = '<a class="follow-strip-link" href="./weekly/"'
+    html = html.replace(link + "\n        ", "")
+    directory_file = site_dir / JA_DIRECTORY / "index.html"
+    if entries:
+        html = html.replace(anchor, link + "\n        " + anchor, 1)
+        sitemap_entries.append((SITE_URL + JA_DIRECTORY, None))
+    if entries or directory_file.exists():
+        changed[JA_DIRECTORY] = write_if_changed(directory_file, render_japanese_directory(entries))
+    changed["index"] = write_if_changed(index_path, html)
     changed["sitemap"] = write_if_changed(sitemap_path, render_sitemap(sitemap_entries))
 
     return {
-        "pages_written": len(AREA_PAGES) + 1,
+        "pages_written": len(AREA_PAGES) + 1 + int(JA_DIRECTORY in changed),
+        "japanese_dossiers": len(entries),
         **weekly_summary,
         "item_pages": len(with_pages),
         "item_pages_indexable": len(indexable_ids),

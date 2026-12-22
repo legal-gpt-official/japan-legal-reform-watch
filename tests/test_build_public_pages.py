@@ -567,5 +567,49 @@ class FreshnessTests(unittest.TestCase):
         self.assertIn("公的記録", bpp.freshness_note(entry, "ja"))
 
 
+class JapaneseDirectoryTests(unittest.TestCase):
+    def test_directory_and_home_links_are_idempotent(self):
+        from unittest.mock import patch
+
+        entry = bpp.ex.Published("sample", {"title_en": "法改正", "verified_at": "2026-10-01"},
+                                 bpp.ex.Report("sample"))
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            index, sitemap = root / "index.html", root / "sitemap.xml"
+            index.write_text('<a class="follow-strip-link" href="./weekly/">Weekly</a>' + page(), encoding="utf-8")
+            data = root / "data.json"
+            data.write_text(json.dumps([item("raw-example")]), encoding="utf-8")
+            raw = root / "raw.json"
+            raw.write_text("[]", encoding="utf-8")
+            with patch.object(bpp.ex, "published_by_item", return_value=({"raw-example": entry}, {})), \
+                    patch.object(bpp.el, "localized_entry", side_effect=lambda e, b, lang: entry if lang == "ja" else None):
+                for _ in range(2):
+                    result = bpp.build(data, index, sitemap, TODAY, raw_path=raw, explainers_dir=root / "en")
+            self.assertEqual(result["files_changed"], [])
+            self.assertEqual(index.read_text(encoding="utf-8").count("日本語の法改正解説一覧"), 1)
+            self.assertTrue((root / bpp.JA_DIRECTORY / "index.html").is_file())
+            xml = sitemap.read_text(encoding="utf-8")
+            self.assertIn(bpp.JA_DIRECTORY, xml)
+            self.assertNotIn("disclaimer_", xml)
+
+    def test_unique_sorted_local_links_and_notices(self):
+        def entry(key, day, warnings):
+            return bpp.ex.Published(key, {"verified_at": day, "title_en": key + "<改正>",
+                "quick_take": {"what_changed": "old claim"}}, bpp.ex.Report(key, warnings=warnings))
+        old = entry("old", "2026-01-01", [])
+        new = entry("new", "2026-12-01", ["stage_overtaken:comment_closed"])
+        rows = [("u/z/ja/", "Other", old), ("u/a/ja/", "Other", old), ("u/b/ja/", "Other", new)]
+        chosen = bpp.japanese_directory(rows)
+        self.assertEqual(chosen, bpp.japanese_directory(reversed(rows)))
+        self.assertEqual([r[0] for r in chosen], ["u/b/ja/", "u/a/ja/"])
+        html = bpp.render_japanese_directory(chosen)
+        self.assertIn('href="../../u/a/ja/"', html)
+        self.assertIn("new&lt;改正&gt;", html)
+        self.assertIn("意見募集期限は過ぎています", html)
+        self.assertEqual(html.count("old claim"), 1)
+        self.assertIn('href="./u/b/ja/"', bpp.render_area_nav(chosen))
+        self.assertIn('noindex', bpp.render_japanese_directory([]))
+
+
 if __name__ == "__main__":
     unittest.main()
