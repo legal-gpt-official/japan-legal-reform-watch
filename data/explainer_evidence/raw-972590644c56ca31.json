@@ -1,58 +1,58 @@
 {
   "schema_version": 1,
-  "seed_item_id": "raw-d582e50f0c8c4a49",
-  "queue_id": "instrument:令和八年内閣府・厚生労働省令第十号",
-  "title_ja": "確定拠出年金運営管理機関に関する命令の一部を改正する命令",
+  "seed_item_id": "raw-972590644c56ca31",
+  "queue_id": "instrument:令和八年総務省令第三十号",
+  "title_ja": "電気通信番号規則及び電気通信事業報告規則の一部を改正する省令",
   "related_item_ids": [
-    "raw-d582e50f0c8c4a49"
+    "raw-972590644c56ca31"
   ],
-  "source_fingerprint": "sha256:05fa7258ae8d7bfd11bdb813b22f5900",
+  "source_fingerprint": "sha256:a178bacb10932c492f7273516688e810",
   "status": "ready",
   "instruments": [
     {
       "status": "ok",
-      "law_id": "413M60000102006",
-      "law_title": "確定拠出年金運営管理機関に関する命令",
-      "law_num": "平成十三年内閣府・厚生労働省令第六号",
-      "revision_id": "413M60000102006_20261201_508M60000102010",
-      "previous_revision_id": "413M60000102006_20250601_507M60000102007",
-      "amendment_law_id": "508M60000102010",
-      "amendment_law_num": "令和八年内閣府・厚生労働省令第十号",
-      "amendment_law_title": "確定拠出年金運営管理機関に関する命令の一部を改正する命令",
-      "promulgation_date": "2026-06-30",
+      "law_id": "363M50001000046",
+      "law_title": "電気通信事業報告規則",
+      "law_num": "昭和六十三年郵政省令第四十六号",
+      "revision_id": "363M50001000046_20260527_508M60000008030",
+      "previous_revision_id": "363M50001000046_20260428_508M60000008067",
+      "amendment_law_id": "508M60000008030",
+      "amendment_law_num": "令和八年総務省令第三十号",
+      "amendment_law_title": "電気通信番号規則及び電気通信事業報告規則の一部を改正する省令",
+      "promulgation_date": "2026-03-25",
       "effective_stages": [
         {
-          "revision_id": "413M60000102006_20261201_508M60000102010",
-          "effective_date": "2026-12-01",
+          "revision_id": "363M50001000046_20260527_508M60000008030",
+          "effective_date": "2026-05-27",
           "delegated": false,
           "enforcement_comment": null,
           "outer_limit": null,
-          "status": "CurrentEnforced"
+          "status": "PreviousEnforced"
         }
       ],
       "instrument_form": "in_force_instrument",
       "stage": "in_force",
       "revisions_source": {
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/413M60000102006",
-        "sha256": "1042aa0f614447462cb6450411e389db91f009c3e31e2ead2597b73a8551ebf5",
-        "fetched_at": "2026-12-11T16:31:56Z"
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/363M50001000046",
+        "sha256": "76b0ae2fd93530ea9cc96262952098103eb26cad798d8d7ab394880f0d07a82b",
+        "fetched_at": "2026-12-22T02:52:39Z"
       },
       "law_data_source": {
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000102006_20261201_508M60000102010?response_format=json&law_full_text_format=json",
-        "sha256": "05dc0fb9232e214ff66fb6becfe40f33160dd069c181c795ad2375cae7b77335",
-        "fetched_at": "2026-12-11T16:31:56Z"
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/363M50001000046_20260527_508M60000008030?response_format=json&law_full_text_format=json",
+        "sha256": "4336c77434c054719e3b305c13113135fcdb5b53d81182e8ae538813595004b4",
+        "fetched_at": "2026-12-22T02:52:40Z"
       },
-      "supplementary_provisions": "附 則（施行期日） 第一条 この命令は、令和八年十二月一日から施行する。\n（経過措置） 第二条 この命令による改正後の確定拠出年金運営管理機関に関する命令様式第七号は、この命令の施行の日以後に終了する事業年度に係る報告書について適用し、同日前に終了した事業年度に係る報告書については、なお従前の例による。\n２ この命令の施行の際現にあるこの命令による改正前の様式（次項において「旧様式」という。）により使用されている書類は、この命令による改正後の様式によるものとみなす。\n３ この命令の施行の際現にある旧様式による用紙については、当分の間、これを取り繕って使用することができる。",
+      "supplementary_provisions": "附 則（施行期日） １ この省令は、電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律（令和七年法律第四十六号）の施行の日から施行する。\n（経過措置） ２ 第二条の規定による改正後の電気通信事業報告規則の規定は、報告期限が令和八年七月一日以降である報告から適用する。",
       "effective_sentences": [
-        "附 則（施行期日） 第一条 この命令は、令和八年十二月一日から施行する。"
+        "附 則（施行期日） １ この省令は、電気通信事業法及び日本電信電話株式会社等に関する法律の一部を改正する法律（令和七年法律第四十六号）の施行の日から施行する。"
       ],
       "transitional_sentences": [
-        "（経過措置） 第二条 この命令による改正後の確定拠出年金運営管理機関に関する命令様式第七号は、この命令の施行の日以後に終了する事業年度に係る報告書について適用し、同日前に終了した事業年度に係る報告書については、なお従前の例による。"
+        "（経過措置） ２ 第二条の規定による改正後の電気通信事業報告規則の規定は、報告期限が令和八年七月一日以降である報告から適用する。"
       ],
       "previous_law_data_source": {
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000102006_20250601_507M60000102007?response_format=json&law_full_text_format=json",
-        "sha256": "0107c311d31f7b7f4089a664dea89665e906d303bdb87a3cc60325070a52380f",
-        "fetched_at": "2026-12-11T16:31:57Z"
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/363M50001000046_20260428_508M60000008067?response_format=json&law_full_text_format=json",
+        "sha256": "78ba62e4771869bf93060dcf6979ef613e43ec3050cfc3a0d0b66fbd887bf1da",
+        "fetched_at": "2026-12-22T02:52:40Z"
       },
       "diff": {
         "added": [],
@@ -68,7 +68,7 @@
       "text_status": "ok",
       "delegation_sentences": [],
       "modality_sentences": [],
-      "raw_id": "raw-d582e50f0c8c4a49"
+      "raw_id": "raw-972590644c56ca31"
     }
   ],
   "drafts": [],
@@ -80,22 +80,22 @@
       "value": "in_force_instrument",
       "stage": "in_force",
       "evidence": [
-        "413M60000102006_20261201_508M60000102010"
+        "363M50001000046_20260527_508M60000008030"
       ]
     },
     "promulgation_date": {
       "status": "machine_confirmed",
-      "value": "2026-06-30",
+      "value": "2026-03-25",
       "evidence": [
-        "413M60000102006_20261201_508M60000102010"
+        "363M50001000046_20260527_508M60000008030"
       ]
     },
     "effective_date": {
       "status": "machine_confirmed",
-      "value": "2026-12-01",
+      "value": "2026-05-27",
       "delegated": [],
       "evidence": [
-        "413M60000102006_20261201_508M60000102010"
+        "363M50001000046_20260527_508M60000008030"
       ]
     },
     "partial_effective_date": {
@@ -107,7 +107,7 @@
       "status": "machine_confirmed",
       "value": [],
       "evidence": [
-        "413M60000102006_20261201_508M60000102010"
+        "363M50001000046_20260527_508M60000008030"
       ]
     },
     "old_vs_new": {
@@ -117,7 +117,7 @@
     "transitional_measures": {
       "status": "requires_ai",
       "value": [
-        "（経過措置） 第二条 この命令による改正後の確定拠出年金運営管理機関に関する命令様式第七号は、この命令の施行の日以後に終了する事業年度に係る報告書について適用し、同日前に終了した事業年度に係る報告書については、なお従前の例による。"
+        "（経過措置） ２ 第二条の規定による改正後の電気通信事業報告規則の規定は、報告期限が令和八年七月一日以降である報告から適用する。"
       ],
       "note": "transitional sentences found in the amending instrument's supplementary provisions"
     },
@@ -144,43 +144,43 @@
     "schema_version": 1,
     "dossier_id": "REPLACE-WITH-DOSSIER-ID",
     "kind": "new",
-    "queue_id": "instrument:令和八年内閣府・厚生労働省令第十号",
-    "seed_item_id": "raw-d582e50f0c8c4a49",
+    "queue_id": "instrument:令和八年総務省令第三十号",
+    "seed_item_id": "raw-972590644c56ca31",
     "hold": null,
     "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
     "sources": [
       {
         "id": "s1",
-        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/413M60000102006",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/363M50001000046",
         "kind": "egov_law",
         "status": "fetched",
-        "fetched_at": "2026-12-11T16:31:56Z",
-        "sha256": "1042aa0f614447462cb6450411e389db91f009c3e31e2ead2597b73a8551ebf5",
+        "fetched_at": "2026-12-22T02:52:39Z",
+        "sha256": "76b0ae2fd93530ea9cc96262952098103eb26cad798d8d7ab394880f0d07a82b",
         "error_class": null,
         "attempts": 1,
-        "evidence_pack": "raw-d582e50f0c8c4a49"
+        "evidence_pack": "raw-972590644c56ca31"
       },
       {
         "id": "s2",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000102006_20261201_508M60000102010?response_format=json&law_full_text_format=json",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/363M50001000046_20260527_508M60000008030?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
-        "fetched_at": "2026-12-11T16:31:56Z",
-        "sha256": "05dc0fb9232e214ff66fb6becfe40f33160dd069c181c795ad2375cae7b77335",
+        "fetched_at": "2026-12-22T02:52:40Z",
+        "sha256": "4336c77434c054719e3b305c13113135fcdb5b53d81182e8ae538813595004b4",
         "error_class": null,
         "attempts": 1,
-        "evidence_pack": "raw-d582e50f0c8c4a49"
+        "evidence_pack": "raw-972590644c56ca31"
       },
       {
         "id": "s3",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000102006_20250601_507M60000102007?response_format=json&law_full_text_format=json",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/363M50001000046_20260428_508M60000008067?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
-        "fetched_at": "2026-12-11T16:31:57Z",
-        "sha256": "0107c311d31f7b7f4089a664dea89665e906d303bdb87a3cc60325070a52380f",
+        "fetched_at": "2026-12-22T02:52:40Z",
+        "sha256": "78ba62e4771869bf93060dcf6979ef613e43ec3050cfc3a0d0b66fbd887bf1da",
         "error_class": null,
         "attempts": 1,
-        "evidence_pack": "raw-d582e50f0c8c4a49"
+        "evidence_pack": "raw-972590644c56ca31"
       }
     ],
     "facts": [
@@ -194,32 +194,32 @@
           "s2",
           "s3"
         ],
-        "evidence_ref": "raw-d582e50f0c8c4a49#instrument_form",
+        "evidence_ref": "raw-972590644c56ca31#instrument_form",
         "value": "in_force_instrument"
       },
       {
         "id": "f2",
         "category": "promulgation_date",
         "status": "confirmed",
-        "statement": "Promulgated 2026-06-30 (e-Gov revision record).",
+        "statement": "Promulgated 2026-03-25 (e-Gov revision record).",
         "source_ids": [
           "s1",
           "s2",
           "s3"
         ],
-        "evidence_ref": "raw-d582e50f0c8c4a49#promulgation_date"
+        "evidence_ref": "raw-972590644c56ca31#promulgation_date"
       },
       {
         "id": "f3",
         "category": "effective_date",
         "status": "confirmed",
-        "statement": "Effective 2026-12-01 (e-Gov revision record).",
+        "statement": "Effective 2026-05-27 (e-Gov revision record).",
         "source_ids": [
           "s1",
           "s2",
           "s3"
         ],
-        "evidence_ref": "raw-d582e50f0c8c4a49#effective_date"
+        "evidence_ref": "raw-972590644c56ca31#effective_date"
       },
       {
         "id": "f4",
@@ -229,7 +229,7 @@
         "source_ids": [
           "s1"
         ],
-        "evidence_ref": "raw-d582e50f0c8c4a49#partial_effective_date"
+        "evidence_ref": "raw-972590644c56ca31#partial_effective_date"
       },
       {
         "id": "f5",
@@ -241,7 +241,7 @@
           "s2",
           "s3"
         ],
-        "evidence_ref": "raw-d582e50f0c8c4a49#amended_provisions"
+        "evidence_ref": "raw-972590644c56ca31#amended_provisions"
       },
       {
         "id": "f6",
