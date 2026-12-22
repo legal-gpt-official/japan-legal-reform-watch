@@ -1294,8 +1294,10 @@ def explainer_records(items, explained, statuses):
             continue
         records.sort(key=item_page_path)  # same stable lead as japanese_directory
         equivalents = {}
-        labels = set()
-        for item in records:
+        # Preserve the established JOGMEC search landing URL within its
+        # equivalent lower-house records. Never override the directory lead.
+        preferred = "raw-d3ccd54b53c6b9d3"
+        for item in sorted(records, key=lambda r: (r is not records[0], item_page_id(r) != preferred)):
             key = item_page_id(item)
             status = statuses.get(key) or {}
             source = safe_http_url(item.get("source_url"))
@@ -1306,15 +1308,9 @@ def explainer_records(items, explained, statuses):
                 "source_name", "published_at", "stage", "comment_deadline", "area", "impact_level"
             )), render_page_status(status, "ja") if status else "")
             representative = equivalents.setdefault(identity, item) if source and title else item
-            label = clean_text(status.get("target") or status.get("instrument")) or title
-            day = strict_iso_date(item.get("published_at"))
-            if day and label:
-                label = f"{day.isoformat()} · {label}"
-            if label in labels and status.get("number"):
+            label = clean_text(status.get("target") or status.get("instrument"))
+            if label and status.get("number") and not status.get("target"):
                 label += " · " + clean_text(status["number"])
-            if label in labels:
-                label += " · " + clean_text(item.get("title_en"))
-            labels.add(label)
             result[key] = (item_page_path(records[0]), item_page_path(representative), label)
     return result
 
@@ -1430,6 +1426,14 @@ def render_item_page(
             link = {"en": "Reform overview", "ja": "改正全体の解説", "zh-Hans": "改革综述"}[locale]
             parts.append(f'<p class="area-page-intro"><a href="{prefix}{lead}{suffix}">'
                          f'{link} — {escape(clean_text(explainer.data.get("title_en")))}</a></p>')
+            if translated:
+                if not label:
+                    label = " · ".join(filter(None, (
+                        pl.source_label(clean_text(item.get("source_name")), source, locale) if source else "",
+                        pl.stage_label(stage, locale) if stage else "",
+                    )))
+                if published:
+                    label = " · ".join(filter(None, (published.isoformat(), label)))
             if translated and label:
                 title_en = f"{label}｜{title_en}"
                 if not freshness_note(explainer, locale):
