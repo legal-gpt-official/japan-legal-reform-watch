@@ -568,6 +568,34 @@ class FreshnessTests(unittest.TestCase):
 
 
 class JapaneseDirectoryTests(unittest.TestCase):
+    def test_equivalent_records_and_distinct_targets(self):
+        entry = bpp.ex.Published("same", {"title_en": "共通解説"}, bpp.ex.Report("same"))
+        rows = [item("raw-" + x, source_url="https://example.org/law") for x in "abcd"]
+        rows[-1]["stage"] = "In Force"
+        entries = {row["id"]: entry for row in rows}
+        status = dict(instrument="省令", number="第1号", target="施行規則")
+        statuses = dict.fromkeys(entries, status)
+        statuses["raw-c"] = dict(status, target="別の<規則>")
+        records = bpp.explainer_records(reversed(rows), entries, statuses)
+        self.assertEqual(records, bpp.explainer_records(rows, entries, statuses))
+        self.assertEqual(records["raw-b"][1], "u/raw-a/")
+        self.assertEqual(records["raw-d"][1], "u/raw-d/")
+        for lang, slug in (("ja", "ja"), ("zh-Hans", "zh")):
+            def render(row):
+                key = row["id"]
+                return bpp.render_item_page(row, explainer=entry, page_status=statuses[key],
+                                            locale=lang, available_locales=("ja", "zh-Hans"),
+                                            record=records[key])
+            self.assertIn(f'rel="canonical" href="{ac.SITE_URL}u/raw-a/{slug}/"', render(rows[1]))
+            html = render(rows[2])
+            self.assertIn(f'rel="canonical" href="{ac.SITE_URL}u/raw-c/{slug}/"', html)
+            self.assertIn(f'href="../../../u/raw-a/{slug}/"', html)
+            self.assertIn("別の&lt;規則&gt;｜共通解説", html)
+            self.assertIn('<h2 id="explainer-title">共通解説</h2>', html)
+            self.assertIn('hreflang="ja"', html)
+        english = bpp.render_item_page(rows[1], explainer=entry, record=records["raw-b"])
+        self.assertIn(f'rel="canonical" href="{ac.SITE_URL}u/raw-b/"', english)
+
     def test_directory_and_home_links_are_idempotent(self):
         from unittest.mock import patch
 
@@ -578,10 +606,11 @@ class JapaneseDirectoryTests(unittest.TestCase):
             index, sitemap = root / "index.html", root / "sitemap.xml"
             index.write_text('<a class="follow-strip-link" href="./weekly/">Weekly</a>' + page(), encoding="utf-8")
             data = root / "data.json"
-            data.write_text(json.dumps([item("raw-example")]), encoding="utf-8")
+            data.write_text(json.dumps([item("raw-example"), item("raw-other",
+                source_url="https://www.fsa.go.jp/raw-example")]), encoding="utf-8")
             raw = root / "raw.json"
             raw.write_text("[]", encoding="utf-8")
-            with patch.object(bpp.ex, "published_by_item", return_value=({"raw-example": entry}, {})), \
+            with patch.object(bpp.ex, "published_by_item", return_value=({"raw-example": entry, "raw-other": entry}, {})), \
                     patch.object(bpp.el, "localized_entry", side_effect=lambda e, b, lang: entry if lang == "ja" else None):
                 for _ in range(2):
                     result = bpp.build(data, index, sitemap, TODAY, raw_path=raw, explainers_dir=root / "en")
@@ -590,6 +619,10 @@ class JapaneseDirectoryTests(unittest.TestCase):
             self.assertTrue((root / bpp.JA_DIRECTORY / "index.html").is_file())
             xml = sitemap.read_text(encoding="utf-8")
             self.assertIn(bpp.JA_DIRECTORY, xml)
+            self.assertIn("/u/raw-example/ja/", xml)
+            self.assertNotIn("/u/raw-other/ja/", xml)
+            self.assertIn("/u/raw-other/</loc>", xml)
+            self.assertTrue((root / "u/raw-other/ja/index.html").is_file())
             self.assertNotIn("disclaimer_", xml)
 
     def test_unique_sorted_local_links_and_notices(self):
