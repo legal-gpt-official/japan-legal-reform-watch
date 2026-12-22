@@ -56,6 +56,72 @@
       "updated_at": "2026-12-04T13:45:14Z",
       "run_id": "47346680302"
     },
+    "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": {
+      "dossier_id": "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+      "kind": "new",
+      "queue_id": "instrument:令和八年内閣府・農林水産省令第七号",
+      "seed_item_id": "raw-0107f199eff12c63",
+      "related_item_ids": [
+        "raw-0107f199eff12c63"
+      ],
+      "source_fingerprint": "sha256:64cf9bc4c0513b7d37a1c5ad7fe53488",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:0320d624f2cb01fc8a6795007eb5ff99",
+        "pack": "data/explainer_evidence/raw-0107f199eff12c63.json"
+      },
+      "pr": 236,
+      "branch": "explainer/raw-f07acb3b9f2bd2d3",
+      "head_sha": "3148a0df0f7e517e1df2c19b1cf68cb6077f2401",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-22T01:24:48Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 50944357052,
+        "head_sha": "3148a0df0f7e517e1df2c19b1cf68cb6077f2401",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-22T01:26:37Z",
+        "duration_s": 105
+      },
+      "merged_at": "2026-12-22T01:55:13Z",
+      "introduced": {
+        "pr": 236,
+        "drafted_at": "2026-12-22T01:24:48Z",
+        "ci_passed_at": "2026-12-22T01:26:37Z",
+        "merged_at": "2026-12-22T01:55:13Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-22T01:24:48Z",
+        "CI_PASSED": "2026-12-22T01:26:37Z",
+        "MERGED": "2026-12-22T01:55:13Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Long articles/forms truncated in evidence pack (250 truncated texts): attachment-by-attachment and form-field detail beyond quoted text unverified.",
+        "Parent Act specified-event/special-case concepts in individual cases and any actual use of new routes: unconfirmed in sources read.",
+        "Diff counts field says changed=41 while changed list/amended list total 73 (=31 added+40 changed+2 removed); explainer uses 73 listed provisions and avoids the 40/41 figure."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-22T01:55:55Z",
+      "run_id": "50949047284"
+    },
     "antarctic-environmental-protection-rules-2026-ordinance-24": {
       "dossier_id": "antarctic-environmental-protection-rules-2026-ordinance-24",
       "kind": "new",
@@ -296,6 +362,72 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-19T15:59:54Z",
       "run_id": "50508113605"
+    },
+    "dc-pension-administrator-form-7-2026-ordinance-10": {
+      "dossier_id": "dc-pension-administrator-form-7-2026-ordinance-10",
+      "kind": "new",
+      "queue_id": "instrument:令和八年内閣府・厚生労働省令第十号",
+      "seed_item_id": "raw-d582e50f0c8c4a49",
+      "related_item_ids": [
+        "raw-d582e50f0c8c4a49"
+      ],
+      "source_fingerprint": "sha256:05fa7258ae8d7bfd11bdb813b22f5900",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:826120cf157b4074e2ad2a73d49c3ba8",
+        "pack": "data/explainer_evidence/raw-d582e50f0c8c4a49.json"
+      },
+      "pr": 236,
+      "branch": "explainer/raw-f07acb3b9f2bd2d3",
+      "head_sha": "3148a0df0f7e517e1df2c19b1cf68cb6077f2401",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-22T01:24:48Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 50944357052,
+        "head_sha": "3148a0df0f7e517e1df2c19b1cf68cb6077f2401",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-22T01:26:37Z",
+        "duration_s": 105
+      },
+      "merged_at": "2026-12-22T01:55:13Z",
+      "introduced": {
+        "pr": 236,
+        "drafted_at": "2026-12-22T01:24:48Z",
+        "ci_passed_at": "2026-12-22T01:26:37Z",
+        "merged_at": "2026-12-22T01:55:13Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-22T01:24:48Z",
+        "CI_PASSED": "2026-12-22T01:26:37Z",
+        "MERGED": "2026-12-22T01:55:13Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "What changed inside Form No. 7 (fields/labels/classifications/notes) not confirmed: pack diff lists no amended articles and does not reproduce the form.",
+        "Official reason for the form revision and any ministry explanatory/public-comment material not confirmed as of 2026-12-22.",
+        "End date, if any, for using existing old-form paper with corrections under 'for the time being' (supplementary Art.2(3)) not fixed in confirmed text."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-22T01:55:55Z",
+      "run_id": "50949047284"
     },
     "early-business-regeneration-related-cabinet-orders-2026-order-191": {
       "dossier_id": "early-business-regeneration-related-cabinet-orders-2026-order-191",
@@ -1630,6 +1762,75 @@
       "updated_at": "2026-11-29T19:34:31Z",
       "run_id": "46301583491"
     },
+    "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": {
+      "dossier_id": "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+      "kind": "new",
+      "queue_id": "instrument:令和七年政令第四百四十二号",
+      "seed_item_id": "raw-62625277c5496f75",
+      "related_item_ids": [
+        "raw-62625277c5496f75",
+        "raw-e1969e27e080a917",
+        "raw-eac1207a44dd45f9",
+        "raw-fddcc336b00cf89f"
+      ],
+      "source_fingerprint": "sha256:1ad362af82a016243d20e8cbca3fd218",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:ab632403d875d2c33236d4aa6d0ff941",
+        "pack": "data/explainer_evidence/raw-62625277c5496f75.json"
+      },
+      "pr": 236,
+      "branch": "explainer/raw-f07acb3b9f2bd2d3",
+      "head_sha": "3148a0df0f7e517e1df2c19b1cf68cb6077f2401",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-22T01:24:48Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 50944357052,
+        "head_sha": "3148a0df0f7e517e1df2c19b1cf68cb6077f2401",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-22T01:26:37Z",
+        "duration_s": 105
+      },
+      "merged_at": "2026-12-22T01:55:13Z",
+      "introduced": {
+        "pr": 236,
+        "drafted_at": "2026-12-22T01:24:48Z",
+        "ci_passed_at": "2026-12-22T01:26:37Z",
+        "merged_at": "2026-12-22T01:55:13Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-22T01:24:48Z",
+        "CI_PASSED": "2026-12-22T01:26:37Z",
+        "MERGED": "2026-12-22T01:55:13Z"
+      },
+      "sources": {
+        "fetched": 9,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Ministry rationale for 75,000/62,000/112,500 yen not in evidence pack (unconfirmed).",
+        "MHLW ordinance content for other-system/mutual-aid equivalent calculation not in pack (unconfirmed).",
+        "Any practical DC transitional handling for months straddling 2026-12-01 beyond quoted text unconfirmed; only NPF transitional measure stated."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-22T01:55:55Z",
+      "run_id": "50949047284"
+    },
     "national-public-servants-mutual-aid-short-time-wage-requirement-2026": {
       "dossier_id": "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
       "kind": "new",
@@ -2070,6 +2271,139 @@
       "updated_at": "2026-12-03T13:52:06Z",
       "run_id": "47120064295"
     },
+    "sme-credit-insurance-rules-2026-meti-ordinance-84": {
+      "dossier_id": "sme-credit-insurance-rules-2026-meti-ordinance-84",
+      "kind": "new",
+      "queue_id": "instrument:令和八年経済産業省令第八十四号",
+      "seed_item_id": "raw-f07acb3b9f2bd2d3",
+      "related_item_ids": [
+        "raw-f07acb3b9f2bd2d3"
+      ],
+      "source_fingerprint": "sha256:d634d01b1f496b25a50b39610d344e1a",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:2bb9c78439ead681853357bcf3161622",
+        "pack": "data/explainer_evidence/raw-f07acb3b9f2bd2d3.json"
+      },
+      "pr": 236,
+      "branch": "explainer/raw-f07acb3b9f2bd2d3",
+      "head_sha": "3148a0df0f7e517e1df2c19b1cf68cb6077f2401",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-22T01:24:48Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 50944357052,
+        "head_sha": "3148a0df0f7e517e1df2c19b1cf68cb6077f2401",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-22T01:26:37Z",
+        "duration_s": 105
+      },
+      "merged_at": "2026-12-22T01:55:13Z",
+      "introduced": {
+        "pr": 236,
+        "drafted_at": "2026-12-22T01:24:48Z",
+        "ci_passed_at": "2026-12-22T01:26:37Z",
+        "merged_at": "2026-12-22T01:55:13Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-22T01:24:48Z",
+        "CI_PASSED": "2026-12-22T01:26:37Z",
+        "MERGED": "2026-12-22T01:55:13Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Treatment of borrowings/applications in progress on 2026-11-20 not confirmed; supplementary provision states no transitional measure.",
+        "Substantive conditions and policy rationale of the Article 140-6(1) guarantee under Act No. 29 of 2026 are outside the evidence pack and not confirmed.",
+        "Official purpose of the exclusion beyond parent-act linkage not confirmed in pack; anti-overlap reading is labelled inference."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-22T01:55:55Z",
+      "run_id": "50949047284"
+    },
+    "smrj-industrial-infrastructure-operations-2026-ordinance-3": {
+      "dossier_id": "smrj-industrial-infrastructure-operations-2026-ordinance-3",
+      "kind": "new",
+      "queue_id": "instrument:令和八年財務省・経済産業省令第三号",
+      "seed_item_id": "raw-509bcb42519b3f58",
+      "related_item_ids": [
+        "raw-509bcb42519b3f58"
+      ],
+      "source_fingerprint": "sha256:d3ad3f90bf5c60d2856d38f8256e38db",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:ea20e83836cf3117f93124d027172c07",
+        "pack": "data/explainer_evidence/raw-509bcb42519b3f58.json"
+      },
+      "pr": 236,
+      "branch": "explainer/raw-f07acb3b9f2bd2d3",
+      "head_sha": "3148a0df0f7e517e1df2c19b1cf68cb6077f2401",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-22T01:24:48Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 50944357052,
+        "head_sha": "3148a0df0f7e517e1df2c19b1cf68cb6077f2401",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-22T01:26:37Z",
+        "duration_s": 105
+      },
+      "merged_at": "2026-12-22T01:55:13Z",
+      "introduced": {
+        "pr": 236,
+        "drafted_at": "2026-12-22T01:24:48Z",
+        "ci_passed_at": "2026-12-22T01:26:37Z",
+        "merged_at": "2026-12-22T01:55:13Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-22T01:24:48Z",
+        "CI_PASSED": "2026-12-22T01:26:37Z",
+        "MERGED": "2026-12-22T01:55:13Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Substance of Industrial Competitiveness Enhancement Act Arts.21-23-6 and 140-9 and any business eligibility/funding/procedure not in pack.",
+        "Ministry rationale / public-comment record for adding the 2 references not in pack.",
+        "Whether SMRJ has revised/published its business-method statement reflecting expanded item 5 not confirmed as of 2026-12-22.",
+        "Parent amending Act number not in pack (supplementary provision gives title only); not stated in explainer."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-22T01:55:55Z",
+      "run_id": "50949047284"
+    },
     "smrj-non-industrial-business-method-2026-meti-ordinance-82": {
       "dossier_id": "smrj-non-industrial-business-method-2026-meti-ordinance-82",
       "kind": "new",
@@ -2486,9 +2820,9 @@
     },
     "2026-12-22": {
       "new": {
-        "drafted": 0,
-        "ci_passed": 0,
-        "merged": 0,
+        "drafted": 5,
+        "ci_passed": 5,
+        "merged": 5,
         "pages_deployed": 0,
         "live_verified": 0
       },
@@ -2792,6 +3126,26 @@
     }
   },
   "live_report_index": {
+    "50892135138:1": {
+      "dossiers": [
+        "early-business-regeneration-related-cabinet-orders-2026-order-191",
+        "financial-institutions-early-business-regeneration-subsidiary-2026-ordinance-60",
+        "industrial-safety-health-act-amendment-2025-act-33",
+        "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367",
+        "smrj-non-industrial-business-method-2026-meti-ordinance-82"
+      ],
+      "dossier_versions": {
+        "early-business-regeneration-related-cabinet-orders-2026-order-191": "6b39b784b3e4b53e23c30597c293fd41e11cd335ccfb610620397a30d3845efa",
+        "financial-institutions-early-business-regeneration-subsidiary-2026-ordinance-60": "325938a6996555a7f7a78b0e949d976c6d1069f51afdccc242c2381b4fa3537e",
+        "industrial-safety-health-act-amendment-2025-act-33": "3feca8f76fae70855803607973c9be21f448f120f078878146a71fbed6fd61d2",
+        "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367": "e0a5d05e5b0bdd409e3d3e2e6424b8898824d9db27530f7bfe2950d10229344a",
+        "smrj-non-industrial-business-method-2026-meti-ordinance-82": "aa7b51224c8641c03e3a8387cd74beb2024406b70b3be743571f1f1dd0fb358a"
+      },
+      "checked_started_at": "2026-12-21T20:30:05.675150+00:00",
+      "source_sha": "4f09a9cd84f758e7e239cf5b732f97f39f173d08",
+      "publish_run_id": "50891420512",
+      "pages_run_id": "50891771893"
+    },
     "50891840562:1": {
       "dossiers": [
         "early-business-regeneration-related-cabinet-orders-2026-order-191",
@@ -3573,26 +3927,6 @@
       "source_sha": "1ff3159a8943f9fb7637e4787c6693ead83f8ce5",
       "publish_run_id": null,
       "pages_run_id": null
-    },
-    "50892135138:1": {
-      "dossiers": [
-        "early-business-regeneration-related-cabinet-orders-2026-order-191",
-        "financial-institutions-early-business-regeneration-subsidiary-2026-ordinance-60",
-        "industrial-safety-health-act-amendment-2025-act-33",
-        "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367",
-        "smrj-non-industrial-business-method-2026-meti-ordinance-82"
-      ],
-      "dossier_versions": {
-        "early-business-regeneration-related-cabinet-orders-2026-order-191": "6b39b784b3e4b53e23c30597c293fd41e11cd335ccfb610620397a30d3845efa",
-        "financial-institutions-early-business-regeneration-subsidiary-2026-ordinance-60": "325938a6996555a7f7a78b0e949d976c6d1069f51afdccc242c2381b4fa3537e",
-        "industrial-safety-health-act-amendment-2025-act-33": "3feca8f76fae70855803607973c9be21f448f120f078878146a71fbed6fd61d2",
-        "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367": "e0a5d05e5b0bdd409e3d3e2e6424b8898824d9db27530f7bfe2950d10229344a",
-        "smrj-non-industrial-business-method-2026-meti-ordinance-82": "aa7b51224c8641c03e3a8387cd74beb2024406b70b3be743571f1f1dd0fb358a"
-      },
-      "checked_started_at": "2026-12-21T20:30:05.675150+00:00",
-      "source_sha": "4f09a9cd84f758e7e239cf5b732f97f39f173d08",
-      "publish_run_id": "50891420512",
-      "pages_run_id": "50891771893"
     }
   }
 }
