@@ -1,0 +1,196 @@
+{
+  "created_on": "2026-12-22",
+  "dossier_id": "smrj-industrial-infrastructure-operations-2026-ordinance-3",
+  "facts": [
+    {
+      "category": "instrument_form",
+      "evidence_ref": "raw-509bcb42519b3f58#instrument_form",
+      "id": "f1",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+      "status": "confirmed",
+      "value": "in_force_instrument"
+    },
+    {
+      "category": "promulgation_date",
+      "evidence_ref": "raw-509bcb42519b3f58#promulgation_date",
+      "id": "f2",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Promulgated 2026-11-19 (e-Gov revision record).",
+      "status": "confirmed"
+    },
+    {
+      "category": "effective_date",
+      "evidence_ref": "raw-509bcb42519b3f58#effective_date",
+      "id": "f3",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Effective 2026-11-20 (e-Gov revision record).",
+      "status": "confirmed"
+    },
+    {
+      "category": "partial_effective_date",
+      "evidence_ref": "raw-509bcb42519b3f58#partial_effective_date",
+      "id": "f4",
+      "source_ids": [
+        "s1"
+      ],
+      "statement": "Single commencement stage.",
+      "status": "not_applicable"
+    },
+    {
+      "category": "amended_provisions",
+      "evidence_ref": "raw-509bcb42519b3f58#amended_provisions",
+      "id": "f5",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Provisions changed (e-Gov old/new text): 第1条の2",
+      "status": "confirmed"
+    },
+    {
+      "category": "old_vs_new",
+      "evidence_ref": "raw-509bcb42519b3f58#old_vs_new",
+      "id": "f6",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Old vs new (Art.1-2 only): item 5 previously listed Industrial Competitiveness Enhancement Act Arts.18, 21-5, 34 and 51; amendment inserts Art.21-23-6 and adds Art.140-9 (6 bases). Other 9 items unchanged; nothing removed.",
+      "status": "confirmed"
+    },
+    {
+      "category": "scope",
+      "evidence_ref": "raw-509bcb42519b3f58#scope",
+      "id": "f7",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Scope: directly SMRJ only — contents of its business-method statement for industrial infrastructure development operations (10 items). No direct duty on SMEs/other businesses in the text; indirect effect only via SMRJ documentation/operation of added operations.",
+      "status": "confirmed"
+    },
+    {
+      "category": "obligation_type",
+      "evidence_ref": "raw-509bcb42519b3f58#obligation_type",
+      "id": "f8",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Obligation type: mandatory contents listing for SMRJ's business-method statement under General Rules Act Art.28(2); item 5 linked to SMRJ Act Art.15(1)(xiv). No application/fee/reporting/prohibition/penalty for private businesses in the amended text.",
+      "status": "confirmed",
+      "value": [
+        "obligation"
+      ]
+    },
+    {
+      "category": "transitional_measures",
+      "evidence_ref": "raw-509bcb42519b3f58#transitional_measures",
+      "id": "f9",
+      "source_ids": [
+        "s1"
+      ],
+      "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+      "status": "not_applicable"
+    },
+    {
+      "category": "delegation",
+      "evidence_ref": "raw-509bcb42519b3f58#delegation",
+      "id": "f10",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Delegation: Art.1-2 implements General Rules Act Art.28(2) (matters to be stated in business-method statement as prescribed by competent ministerial ordinance); operations enumerated via SMRJ Act Art.15(1) items. No further delegation in amended text.",
+      "status": "confirmed"
+    },
+    {
+      "category": "policy_background",
+      "evidence_ref": "raw-509bcb42519b3f58#policy_background",
+      "id": "f11",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "statement": "Policy background: no ministry rationale in pack — unconfirmed beyond statutory linkage to parent Act supplementary Art.1 item 2 commencement 2026-11-20. Structural inference (labelled in explainer): list updated so statement cannot omit expanded operation bases.",
+      "status": "unconfirmed"
+    },
+    {
+      "category": "business_impact",
+      "evidence_ref": "raw-509bcb42519b3f58#business_impact",
+      "id": "f12",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Business impact: indirect/documentary only on pack evidence. Check updated SMRJ statement for Arts.21-23-6/140-9 coverage; eligibility/procedure must come from parent Act/SMRJ materials outside pack. No new direct corporate duty.",
+      "status": "confirmed"
+    }
+  ],
+  "hold": null,
+  "kind": "new",
+  "next_action": "Parent to run preflight/validate, then PR. Recheck SMRJ business-method statement publication and substance of Industrial Competitiveness Enhancement Act Arts.21-23-6/140-9 before describing any business-facing scheme.",
+  "queue_id": "instrument:令和八年財務省・経済産業省令第三号",
+  "schema_version": 1,
+  "seed_item_id": "raw-509bcb42519b3f58",
+  "sources": [
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-509bcb42519b3f58",
+      "fetched_at": "2026-12-11T16:30:58Z",
+      "id": "s1",
+      "kind": "egov_law",
+      "sha256": "53da10c1c55d70f11cbd7bc4daf4beaae5d1e86fdbcfc3974e99903e65725f28",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/416M60000440002"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-509bcb42519b3f58",
+      "fetched_at": "2026-12-11T16:30:58Z",
+      "id": "s2",
+      "kind": "egov_law",
+      "sha256": "72b2733aa24af39186e577d488ca5d456bc0b53972c7e0717cae9ada479cb689",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/416M60000440002_20261120_508M60000440003?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-509bcb42519b3f58",
+      "fetched_at": "2026-12-11T16:30:59Z",
+      "id": "s3",
+      "kind": "egov_law",
+      "sha256": "3992107e2d0d0788812f9c2170f3fff7b11954a91f7327a2024bb142921f04bb",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/416M60000440002_20260807_508M60000440002?response_format=json&law_full_text_format=json"
+    }
+  ],
+  "unresolved": [
+    "Substance of Industrial Competitiveness Enhancement Act Arts.21-23-6 and 140-9 and any business eligibility/funding/procedure not in pack.",
+    "Ministry rationale / public-comment record for adding the 2 references not in pack.",
+    "Whether SMRJ has revised/published its business-method statement reflecting expanded item 5 not confirmed as of 2026-12-22.",
+    "Parent amending Act number not in pack (supplementary provision gives title only); not stated in explainer."
+  ]
+}

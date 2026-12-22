@@ -1,0 +1,199 @@
+{
+  "author": "Muse",
+  "background": {
+    "paragraphs": [
+      "Cabinet Order No. 442 of 2025 (Reiwa 7), the Order Partially Amending the National Pension Fund Order and Other Orders, is a commencement-linked implementing order, not a stand-alone pension reform. Its supplementary provisions tie commencement to specified provisions of the Act Partially Amending the National Pension Act and Other Acts to Strengthen Pension Functions in Light of Socio-Economic Changes (Act No. 74 of 2025, the '2025 Amendment Act'), including amendments to Articles 8(1), 54-2(1), 62, 64, 69, 70(2), 71 and 74-2(1) of the Defined Contribution Pension Act and Article 33 of the 2025 Amendment Act's supplementary provisions. The evidence pack contains no ministry explanation of the policy rationale for the new amounts, so this explainer does not attribute a stated purpose beyond the parent Act's title and structure.",
+      "The design visible in the text is alignment around two monthly ceilings. For people outside employee pension coverage, the National Pension Fund cap and the individual-type defined contribution (iDeCo) cap for Category 1 and Category 4 participants both move from 68,000 yen to 75,000 yen. For employees, the corporate-type defined contribution ceiling and most iDeCo ceilings for Category 2 and the newly listed Category 5 participants are expressed through a common 62,000 yen figure, reduced by employer contributions or by an 'other-system contribution equivalent' or 'mutual-aid contribution equivalent' where another scheme already covers the person. That is an inference from the amended formulas, not a quoted official rationale.",
+      "The old employee iDeCo structure was more fragmented: 23,000 yen for some Category 2 participants and 20,000 yen, with adjustments only above a 35,000 yen threshold, for those also in a corporate-type plan, another system, or a mutual-aid scheme. The amendment replaces those category amounts with the 62,000 yen-minus-contributions formula and adds parallel Category 5 items. It does not raise every cap: the iDeCo cap for Category 3 participants stays at 23,000 yen, and the National Pension Fund special caps remain time-limited exceptions rather than the general ceiling."
+    ],
+    "source_ids": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ]
+  },
+  "business_impact": {
+    "checklist": [
+      "Corporate-type plans: update contribution-limit logic from 55,000 yen to 62,000 yen, including the other-system deduction and zero floor, and check surviving-fund read-replacement cases formerly at 25,500 yen.",
+      "iDeCo: reclassify participants by Article 36 category before applying amounts — 75,000 yen (Categories 1 and 4, with deductions), 62,000 yen-based formulas (Categories 2 and 5), and an unchanged 23,000 yen for Category 3; apply the Article 34-2 minimum-contribution test on the new basis.",
+      "National Pension Fund: apply 75,000 yen generally and 112,500 yen only within the Article 35 special periods; for months before 1 December 2026 keep the former caps under the transitional measure.",
+      "Confirm how the other-system and mutual-aid equivalents are calculated under the Ministry ordinance for each participant, including simultaneous membership of two or more systems, before changing actual contribution amounts."
+    ],
+    "paragraphs": [
+      "Corporate-type defined contribution plans (Article 11 of the Defined Contribution Pension Act Enforcement Order): the amount prescribed under Article 20 of the Act is the sum, for each month-end in the contribution-period calculation, of the category amount. For a corporate-type participant who is not an 'other-system participant' it rises from 55,000 yen to 62,000 yen. For an other-system participant it changes from 55,000 yen minus the other-system contribution equivalent to 62,000 yen minus that equivalent, floored at zero. 'Other-system participant' here means a member of the private-school teachers' mutual-aid system, a pit worker (including a surface worker where the Coal Mining Pension Fund conducts the specified business) under the Coal Mining Pension Fund Act, or a defined-benefit corporate pension participant, excluding a person whose month is not counted in the defined-benefit calculation under Article 54-5(1) of that Act's enforcement order. The equivalent is calculated as prescribed by Ministry of Health, Labour and Welfare ordinance, summing the amounts where two or more categories apply at once.",
+      "Individual-type plans (Article 36): Category 1 and Category 4 participants move from 68,000 yen to 75,000 yen, reduced in a month of payment of the Article 87-2(1) National Pension premium or a National Pension Fund contribution by that premium or contribution (capped at 75,000 yen for the deduction), and zero in a month that is not a National Pension premium-paid month. Category 2 participants not in items 3 to 5 move from 23,000 yen to 62,000 yen. Category 2 participants who are corporate-type participants (other than item 4) move from 20,000 yen, reduced only by the part of the employer contribution above 35,000 yen, to 62,000 yen minus the employer contribution for that month.",
+      "Category 2 other-system participants move from 20,000 yen with a similar above-35,000 yen adjustment to 62,000 yen minus the other-system equivalent (including the employer contribution where the person is also a corporate-type participant and it is an employer-contribution month), floored at zero; Category 2 participants who are Category 2 or Category 3 employees' pension insured persons move likewise from the 20,000 yen formula to 62,000 yen minus the mutual-aid contribution equivalent, floored at zero. Category 3 participants remain at 23,000 yen. New items 7 to 10 add Category 5 participants (Article 62(4)(ii) of the Act) on the same pattern: 62,000 yen generally, 62,000 yen minus the employer contribution if a corporate-type participant, and 62,000 yen minus the other-system or mutual-aid equivalent, floored at zero, in the respective cases.",
+      "National Pension Fund (Articles 34 and 35 of its Order): the general contribution cap rises from 68,000 yen to 75,000 yen per month. Two special caps each rise from 102,000 yen to 112,500 yen per month, but only within their existing limited periods: first, where a member has made full back-payment of premiums under Article 94(1) of the National Pension Act (or became a member after doing so), for a period corresponding to the specified back-payment period (post-1 April 1991 insured periods covered by the back-payment, capped at 60 months) from the month of the reference date; and second, for a 'middle-aged or older entrant' who first acquired membership within 2 years of the fund's establishment at age 46 or over, for a period corresponding to the specified Category 1 insured period, capped by age at entry (12 months at 46, 24 at 47, 36 at 48, 48 at 49, 60 at ages 50 to under 55, and from the entry month to the month before reaching 60 at ages 55 to under 60). These are permissions to contribute up to the higher amount ('may'), within a hard ceiling; the Order does not require any member to contribute the maximum.",
+      "Supporting provisions move with the new formulas. Article 34-2 (persons prescribed under Article 62(1)(ii) of the Act) replaces the old test — other-system or mutual-aid equivalent above 35,000 yen and 20,000 yen minus the excess below the individual-type plan's minimum contribution — with a single test: 62,000 yen minus the equivalent is below that minimum, for other-system participants who are not corporate-type participants and for Category 2 or 3 employees' pension insured persons respectively. Article 35 extends the monthly contribution method from Article 36 items 3 to 5 to items 3 to 5 and 7 to 10, and Article 36-2 makes the same extension in the exclusions used when calculating lump-sum or small-employer contributions.",
+      "Article 27 item 7 updates the definition of residual assets to Article 62(1)(v) of the Act, and Article 34-3, which listed specified old-age basic and old-age employees' pension benefits as prescribed pension benefits under former Article 62(2)(ii), is removed. In the transitional-measures order for surviving employees' pension funds, the Article 3 read-replacement of Article 11 changes 55,000 yen to 62,000 yen and replaces the flat 25,500 yen read-replacement for corporate-type participants in the listed other systems (items (a) to (d), including a surviving employees' pension fund) with 62,000 yen minus the other-system equivalent, floored at zero. Employers, funds and participants are the direct addressees of these ceilings; payroll providers and record-keepers are affected operationally, but this Order's text imposes no separate duty on them."
+    ],
+    "source_ids": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ]
+  },
+  "current_stage": "in_force",
+  "dossier_id": "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+  "history": {
+    "paragraphs": [
+      "Cabinet Order No. 442 of 2025 was promulgated on 24 December 2025. It amends three orders: the National Pension Fund Order (Cabinet Order No. 304 of 1990), the Order for Enforcement of the Defined Contribution Pension Act (Cabinet Order No. 248 of 2001 (Heisei 13)), and the transitional-measures order accompanying the 2013 public-pension reform Act (Cabinet Order No. 74 of 2014 (Heisei 26)).",
+      "Commencement was not on promulgation. Supplementary provision 1 provides that the Order takes effect on the day the specified provisions of the 2025 Amendment Act (Act No. 74 of 2025) listed in Article 1(1)(ix) of its supplementary provisions take effect, and states that day as 1 December 2026. The e-Gov revision records for all three amended orders show a single commencement stage on 1 December 2026, so the Order is in force.",
+      "Supplementary provision 2 is a transitional measure confined to the National Pension Fund: for each month before commencement that forms the basis for calculating a pension amount under Article 134(2) of the National Pension Act, the cap on contributions under Article 134(1) remains governed by the former rules, notwithstanding new Articles 34 and 35. The pack shows no equivalent transitional sentence for the defined contribution caps, so none is asserted here."
+    ],
+    "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  "instrument_type": "cabinet_order",
+  "instruments": [
+    {
+      "name_en": "Order Partially Amending the National Pension Fund Order and Other Orders",
+      "name_ja": "国民年金基金令等の一部を改正する政令",
+      "number": "令和七年政令第四百四十二号"
+    },
+    {
+      "name_en": "National Pension Fund Order (amended)",
+      "name_ja": "国民年金基金令",
+      "number": "平成二年政令第三百四号"
+    },
+    {
+      "name_en": "Order for Enforcement of the Defined Contribution Pension Act (amended)",
+      "name_ja": "確定拠出年金法施行令",
+      "number": "平成十三年政令第二百四十八号"
+    },
+    {
+      "name_en": "Cabinet Order on Transitional Measures Accompanying Enforcement of the Act Partially Amending the Employees' Pension Insurance Act and Other Acts to Ensure Soundness and Reliability of the Public Pension System (amended)",
+      "name_ja": "公的年金制度の健全性及び信頼性の確保のための厚生年金保険法等の一部を改正する法律の施行に伴う経過措置に関する政令",
+      "number": "平成二十六年政令第七十四号"
+    }
+  ],
+  "key_dates": [
+    {
+      "date": "2025-12-24",
+      "kind": "promulgated",
+      "label": "Cabinet Order No. 442 of 2025 promulgated",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "effective",
+      "label": "In force: National Pension Fund caps 75,000 yen (special 112,500 yen); corporate-type and most employee iDeCo ceilings on a 62,000 yen basis; Category 3 iDeCo unchanged at 23,000 yen",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "next_steps": {
+    "confirmed": [
+      {
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "text": "The Order has been in force since 1 December 2026 in a single commencement stage; for National Pension Fund months before that date the former caps continue to apply under supplementary provision 2."
+      }
+    ],
+    "expected": [
+      "Funds, employers and plan administrators apply the new ceilings month by month according to each participant's category, with other-system and mutual-aid equivalents calculated under Ministry of Health, Labour and Welfare ordinance."
+    ],
+    "uncertainties": [
+      "The evidence pack contains no ministry overview explaining the policy rationale for 75,000 yen, 62,000 yen or 112,500 yen; any purpose beyond the parent Act's title and the formulas' structure is unconfirmed.",
+      "The content of the Ministry ordinance prescribing calculation of other-system and mutual-aid contribution equivalents was not in the pack and is unconfirmed here.",
+      "Whether any transitional handling applies in practice to defined contribution caps for months straddling 1 December 2026 beyond the text in the pack is unconfirmed; only the National Pension Fund transitional measure is stated."
+    ]
+  },
+  "official_sources": [
+    {
+      "accessed_at": "2026-12-22",
+      "id": "s1",
+      "kind": "primary",
+      "publisher": "e-Gov Laws (Digital Agency)",
+      "title": "National Pension Fund Order, revision by Cabinet Order No. 442 of 2025 effective 1 December 2026 (Articles 34-35 and supplementary provisions)",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/402CO0000000304_20261201_507CO0000000442?response_format=json&law_full_text_format=json"
+    },
+    {
+      "accessed_at": "2026-12-22",
+      "id": "s2",
+      "kind": "primary",
+      "publisher": "e-Gov Laws (Digital Agency)",
+      "title": "Order for Enforcement of the Defined Contribution Pension Act, revision by Cabinet Order No. 442 of 2025 effective 1 December 2026 (Articles 11, 27, 34-2, 35, 36, 36-2; Article 34-3 removed)",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/413CO0000000248_20261201_507CO0000000442?response_format=json&law_full_text_format=json"
+    },
+    {
+      "accessed_at": "2026-12-22",
+      "id": "s3",
+      "kind": "primary",
+      "publisher": "e-Gov Laws (Digital Agency)",
+      "title": "Transitional-measures Cabinet Order for the 2013 public-pension reform, revision by Cabinet Order No. 442 of 2025 effective 1 December 2026 (Article 3 read-replacement table)",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/426CO0000000074_20261201_507CO0000000442?response_format=json&law_full_text_format=json"
+    },
+    {
+      "accessed_at": "2026-12-22",
+      "id": "s4",
+      "kind": "primary",
+      "publisher": "e-Gov Laws (Digital Agency)",
+      "title": "National Pension Fund Order, previous revision (Articles 34-35 before amendment)",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/402CO0000000304_20250501_507CO0000000101?response_format=json&law_full_text_format=json"
+    },
+    {
+      "accessed_at": "2026-12-22",
+      "id": "s5",
+      "kind": "primary",
+      "publisher": "e-Gov Laws (Digital Agency)",
+      "title": "Order for Enforcement of the Defined Contribution Pension Act, previous revision (Articles 11, 27, 34-2, 34-3, 35, 36, 36-2 before amendment)",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/413CO0000000248_20261001_508CO0000000153?response_format=json&law_full_text_format=json"
+    },
+    {
+      "accessed_at": "2026-12-22",
+      "id": "s6",
+      "kind": "primary",
+      "publisher": "e-Gov Laws (Digital Agency)",
+      "title": "Transitional-measures Cabinet Order, previous revision (Article 3 read-replacement table before amendment)",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/426CO0000000074_20261001_508CO0000000276?response_format=json&law_full_text_format=json"
+    }
+  ],
+  "quick_take": {
+    "what_changed": "Cabinet Order No. 442 of 2025, in force 1 December 2026, raises National Pension Fund and Category 1/4 iDeCo caps from 68,000 to 75,000 yen a month (fund specials 102,000 to 112,500 yen), and moves corporate-type and Category 2/5 iDeCo ceilings to a 62,000 yen basis less other contributions.",
+    "what_to_do_now": "Apply the new ceilings by participant category from December 2026, keep former National Pension Fund caps for earlier months, and verify other-system and mutual-aid equivalent calculations under the Ministry ordinance before changing contribution amounts.",
+    "who_is_affected": "National Pension Fund members and funds; employers and participants in corporate-type defined contribution plans; iDeCo participants in Categories 1, 2, 4 and 5 (Category 3 stays at 23,000 yen); and surviving employees' pension fund cases under the transitional order."
+  },
+  "related_item_ids": [
+    "raw-62625277c5496f75",
+    "raw-e1969e27e080a917",
+    "raw-eac1207a44dd45f9",
+    "raw-fddcc336b00cf89f"
+  ],
+  "review_notes": "Written and self-reviewed 2026-12-22 solely from the e-Gov evidence pack (old/new text of the three amended orders and supplementary provisions). Every amount was checked old-to-new by category, period and exception; category caps are not described as universal minima or maxima. No ministry rationale was in the pack, so none is asserted. Not human-reviewed.",
+  "review_state": "ai_checked",
+  "schema_version": 1,
+  "source_fingerprint": "sha256:1ad362af82a016243d20e8cbca3fd218",
+  "status": "published",
+  "title_en": "Pension caps rise: National Pension Fund and iDeCo to 75,000 yen (Cabinet Order No. 442 of 2025)",
+  "verified_at": "2026-12-22",
+  "watch_pages": [
+    {
+      "label": "e-Gov Laws: National Pension Fund Order",
+      "url": "https://laws.e-gov.go.jp/law/402CO0000000304"
+    },
+    {
+      "label": "e-Gov Laws: Order for Enforcement of the Defined Contribution Pension Act",
+      "url": "https://laws.e-gov.go.jp/law/413CO0000000248"
+    }
+  ]
+}
