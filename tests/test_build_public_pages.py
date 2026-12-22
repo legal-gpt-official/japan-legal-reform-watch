@@ -543,5 +543,29 @@ class TestItemPages(unittest.TestCase):
         self.assertEqual(result["item_pages_removed"], 1)
 
 
+class FreshnessTests(unittest.TestCase):
+    def test_closed_deadline_in_explainer_and_metadata(self):
+        report = bpp.ex.Report("example", warnings=["stage_overtaken:comment_closed"])
+        entry = bpp.ex.Published("example", {"current_stage": "public_comment_open",
+            "title_en": "Consultation", "verified_at": "2026-10-01"}, report)
+        for lang, label, notice in [
+            ("en", "Stage when verified", "The stated public comment deadline has passed"),
+            ("ja", "解説確認時点の段階", "意見募集期限は過ぎています"),
+            ("zh-Hans", "核实时的阶段", "意见征集截止日期已过"),
+        ]:
+            html = bpp.render_item_page(item("example", stage="Public Comment Open"),
+                                        explainer=entry, locale=lang)
+            self.assertIn(label, html)
+            self.assertIn(notice, html.split("</head>")[0])
+            self.assertIn(notice, html.split("</head>")[1])
+
+    def test_scheduled_review_alone_is_not_a_change(self):
+        report = bpp.ex.Report("example", warnings=["scheduled_recheck"])
+        entry = bpp.ex.Published("example", {}, report)
+        self.assertFalse(bpp.freshness_note(entry, "ja"))
+        report.warnings.append("official_records_changed")
+        self.assertIn("公的記録", bpp.freshness_note(entry, "ja"))
+
+
 if __name__ == "__main__":
     unittest.main()
