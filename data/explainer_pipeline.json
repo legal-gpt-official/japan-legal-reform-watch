@@ -2645,16 +2645,6 @@
     }
   },
   "daily": {
-    "2026-12-09": {
-      "new": {
-        "drafted": 1,
-        "ci_passed": 0,
-        "merged": 0,
-        "pages_deployed": 0,
-        "live_verified": 0
-      },
-      "updates_merged": 0
-    },
     "2026-12-10": {
       "new": {
         "drafted": 0,
@@ -2782,6 +2772,16 @@
         "merged": 5,
         "pages_deployed": 5,
         "live_verified": 5
+      },
+      "updates_merged": 0
+    },
+    "2026-12-23": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
       },
       "updates_merged": 0
     }
@@ -3944,6 +3944,46 @@
       "source_sha": "1ff3159a8943f9fb7637e4787c6693ead83f8ce5",
       "publish_run_id": null,
       "pages_run_id": null
+    },
+    "51134687941:1": {
+      "dossiers": [
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
+      ],
+      "dossier_versions": {
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
+      },
+      "checked_started_at": "2026-12-22T18:21:23.218076+00:00",
+      "source_sha": "0c5993f2979b8135ed4f838e81b3b3033eaf0c1f",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
+    "51133654120:1": {
+      "dossiers": [
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
+      ],
+      "dossier_versions": {
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
+      },
+      "checked_started_at": "2026-12-22T18:16:41.525029+00:00",
+      "source_sha": "0c5993f2979b8135ed4f838e81b3b3033eaf0c1f",
+      "publish_run_id": "51133195982",
+      "pages_run_id": "50957628772"
     }
   }
 }
