@@ -1066,6 +1066,27 @@ def render_page_status(status: Mapping[str, Any], locale: str = "en") -> str:
     return "This page's record: " + ", ".join(pieces) + (" — " + "; ".join(facts) if facts else "") + "."
 
 
+def freshness_note(entry: ex.Published, locale: str) -> str:
+    """Summarize existing review signals without inferring a new legal stage."""
+    warnings = entry.report.warnings
+    if "stage_overtaken:comment_closed" in warnings:
+        return {
+            "ja": "この解説に記載した意見募集期限は過ぎています。最新の募集状況や結果は公式資料をご確認ください。",
+            "zh-Hans": "本解读所列的意见征集截止日期已过。请查阅官方资料，确认最新进展及结果。",
+        }.get(locale, "The stated public comment deadline has passed. Check the official source for updates and results.")
+    if "official_records_changed" in warnings:
+        return {
+            "ja": "解説の確認後に関連する公的記録の追加または変更がありました。最新の状況は公式資料をご確認ください。",
+            "zh-Hans": "本解读核实后，相关官方记录有新增或变更。请查阅官方资料确认最新情况。",
+        }.get(locale, "Related official records have changed since verification. Check the official sources for updates.")
+    if any(w.startswith("stage_overtaken:") for w in warnings):
+        return {
+            "ja": "解説の確認後に関連する公的記録が更新されたか、記載の期日が到来しました。最新の状況は公式資料をご確認ください。",
+            "zh-Hans": "核实本解读后，相关官方记录有更新或所列日期已到。请查阅官方资料确认最新情况。",
+        }.get(locale, "Official records have changed or a listed date has arrived. Check the official source for the latest status.")
+    return ""
+
+
 def render_explainer(entry: "ex.Published", page_status: Mapping[str, Any] | None = None, locale: str = "en") -> list[str]:
     """The explainer sections the review policy allows. Every value is escaped; links pass ``safe_http_url``.
 
@@ -1081,10 +1102,16 @@ def render_explainer(entry: "ex.Published", page_status: Mapping[str, Any] | Non
     stage = ex.STAGE_LABELS.get(str(data.get("current_stage")), "")
     instrument = INSTRUMENT_TYPE_LABELS.get(str(data.get("instrument_type")), "")
     verified = clean_text(data.get("verified_at"))
+    note = freshness_note(entry, locale)
+    stage_label = ui["current_stage"]
+    if note:
+        stage_label = {"ja": "解説確認時点の段階", "zh-Hans": "核实时的阶段"}.get(locale, "Stage when verified")
+        if data.get("current_stage") == "public_comment_open":
+            stage = {"ja": "意見募集中", "zh-Hans": "征求意见中"}.get(locale, stage)
     meta = " · ".join(
         part
         for part in (
-            f"{ui['current_stage']}: {stage}" if stage else "",
+            f"{stage_label}: {stage}" if stage else "",
             f"{ui['instrument']}: {instrument}" if instrument else "",
             f"{ui['verified']}: {verified}" if verified else "",
         )
@@ -1109,6 +1136,8 @@ def render_explainer(entry: "ex.Published", page_status: Mapping[str, Any] | Non
         )
     if page_status:
         parts.append(f'      <p class="explainer-meta">{escape(render_page_status(page_status, locale))}</p>')
+    if note:
+        parts.append(f'      <p class="explainer-alert" role="note"><strong>{escape(note)}</strong></p>')
     for notice in entry.report.notices:
         parts.append(f'      <p class="explainer-alert" role="note">{escape(notice)}</p>')
     held = [CATEGORY_LABELS[c] for c in ex.CATEGORIES if c not in visible]
@@ -1273,6 +1302,9 @@ def render_item_page(
     source = source_display_name(item.get("source_name"))
     area = clean_text(item.get("area"))
     stage = public_stage(item)
+    if (explainer is not None and "stage_overtaken:comment_closed" in explainer.report.warnings
+            and stage == "Public Comment Open"):
+        stage = ""  # The dated explanation and notice below supersede this label.
     ai = summary_is_ai(item)
     # ``build`` decides with ``select_indexable``; a direct call without a decision
     # is indexable only with a published explainer.
@@ -1332,6 +1364,9 @@ def render_item_page(
             "Unofficial English label for an official Japanese update"
             f"{' from ' + source if source else ''}, with a link to the original Japanese source."
         )
+
+    if explainer is not None and (note := freshness_note(explainer, locale)):
+        description = shorten(f"{note} {title_en}", ITEM_DESCRIPTION_MAX_CHARS)
 
     parts = []
     if explainer is not None and locale == "en":
