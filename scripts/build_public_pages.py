@@ -616,6 +616,7 @@ def render_page(
     lang: str = "en",
     alternates: Mapping[str, str] | None = None,
     swap: bool = False,
+    canonical_path: str | None = None,
     heading_l10n: Mapping[str, str] | None = None,
     breadcrumb_l10n: Mapping[str, str] | None = None,
     parent_l10n: Mapping[str, str] | None = None,
@@ -700,7 +701,7 @@ def render_page(
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{escape(title)}</title>
   <meta name="description" content="{escape(description)}" />
-  <link rel="canonical" href="{escape(url)}" />{alternate_links}{robots}
+  <link rel="canonical" href="{escape(SITE_URL + canonical_path if canonical_path else url)}" />{alternate_links}{robots}
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Japan Legal Reform Watch by LegalOS" />
   <meta property="og:title" content="{escape(heading)}" />
@@ -1280,6 +1281,44 @@ def render_explainer(entry: "ex.Published", page_status: Mapping[str, Any] | Non
     return parts
 
 
+def explainer_records(items, explained, statuses):
+    """Map each page to its dossier lead, equivalent translated record and search label."""
+    groups = {}
+    for item in items:
+        entry = explained.get(item_page_id(item))
+        if entry:
+            groups.setdefault(entry.dossier_id, []).append(item)
+    result = {}
+    for records in groups.values():
+        if len(records) < 2:
+            continue
+        records.sort(key=item_page_path)  # same stable lead as japanese_directory
+        equivalents = {}
+        labels = set()
+        for item in records:
+            key = item_page_id(item)
+            status = statuses.get(key) or {}
+            source = safe_http_url(item.get("source_url"))
+            title = clean_text(item.get("title_ja"))
+            # Translations share the full article. Never merge different sources,
+            # instruments, targets, deadlines, or stages on title similarity alone.
+            identity = (source, title, tuple(clean_text(item.get(k)) for k in (
+                "source_name", "published_at", "stage", "comment_deadline", "area", "impact_level"
+            )), render_page_status(status, "ja") if status else "")
+            representative = equivalents.setdefault(identity, item) if source and title else item
+            label = clean_text(status.get("target") or status.get("instrument")) or title
+            day = strict_iso_date(item.get("published_at"))
+            if day and label:
+                label = f"{day.isoformat()} · {label}"
+            if label in labels and status.get("number"):
+                label += " · " + clean_text(status["number"])
+            if label in labels:
+                label += " · " + clean_text(item.get("title_en"))
+            labels.add(label)
+            result[key] = (item_page_path(records[0]), item_page_path(representative), label)
+    return result
+
+
 def render_item_page(
     item: Mapping[str, Any],
     dossier: Dossier | None = None,
@@ -1289,6 +1328,7 @@ def render_item_page(
     locale: str = "en",
     available_locales: Sequence[str] = (),
     indexable: bool | None = None,
+    record: tuple[str, str, str] | None = None,
 ) -> str:
     """The standalone page for one published item.
 
@@ -1376,6 +1416,24 @@ def render_item_page(
         description = shorten(f"{note} {title_en}", ITEM_DESCRIPTION_MAX_CHARS)
 
     parts = []
+    canonical_path = None
+    if record and explainer is not None:
+        lead, representative, label = record
+        suffix = el.URL_SLUGS[locale] + "/" if translated else ""
+        if representative != item_page_path(item):
+            # English has its own source-specific summary. Only consolidate
+            # translations, and keep the visible language switcher record-specific.
+            if translated:
+                canonical_path = representative + suffix
+            alternates = {}
+        if lead != item_page_path(item):
+            link = {"en": "Reform overview", "ja": "改正全体の解説", "zh-Hans": "改革综述"}[locale]
+            parts.append(f'<p class="area-page-intro"><a href="{prefix}{lead}{suffix}">'
+                         f'{link} — {escape(clean_text(explainer.data.get("title_en")))}</a></p>')
+            if translated and label:
+                title_en = f"{label}｜{title_en}"
+                if not freshness_note(explainer, locale):
+                    description = shorten(f"{label} — {description}", ITEM_DESCRIPTION_MAX_CHARS)
     if explainer is not None and locale == "en":
         parts.append('<p id="explainer-locale-fallback" class="explainer-alert" role="status" hidden></p>')
     if explainer is not None:
@@ -1495,6 +1553,7 @@ def render_item_page(
 
     return render_page(
         path=path,
+        canonical_path=canonical_path,
         title=f"{title_en} — Japan Legal Reform Watch",
         description=description,
         heading=title_en,
@@ -1634,6 +1693,8 @@ def build(
         if item_page_id(item) in raw_by_id
     }
     indexable_ids = select_indexable(with_pages, explained, evidence)
+    statuses = {key: index.page_status(key) for key in page_ids if key in explained} if index else {}
+    records = explainer_records(with_pages, explained, statuses)
     item_pages_changed = 0
     timeline_pages = 0
     explainer_pages = 0
@@ -1642,6 +1703,7 @@ def build(
         path = item_page_path(item)
         dossier = dossiers.get(item_page_id(item))
         explainer = explained.get(item_page_id(item))
+        record = records.get(item_page_id(item))
         timeline_pages += dossier is not None
         explainer_pages += explainer is not None
         bundle = locale_bundles.get(explainer.dossier_id, {}) if explainer else {}
@@ -1655,7 +1717,7 @@ def build(
             site_dir / path / "index.html",
             render_item_page(
                 item, dossier, page_ids, explainer,
-                index.page_status(item_page_id(item)) if explainer is not None and index else None,
+                statuses.get(item_page_id(item)), record=record,
                 available_locales=tuple(local_entries),
                 indexable=item_page_id(item) in indexable_ids,
             ),
@@ -1671,13 +1733,14 @@ def build(
             item_pages_changed += write_if_changed(
                 site_dir / local_path / "index.html",
                 render_item_page(item, dossier, page_ids, translated,
-                                 index.page_status(item_page_id(item)) if index else None,
+                                 statuses.get(item_page_id(item)), record=record,
                                  locale=lang, available_locales=tuple(local_entries)),
             )
             if lang == "ja":
                 japanese_rows.append((local_path, clean_text(item.get("area")), translated))
             localized_pages += 1
-            sitemap_entries.append((SITE_URL + local_path, item_lastmod(item, dossier, explainer)))
+            if not record or record[1] == path:
+                sitemap_entries.append((SITE_URL + local_path, item_lastmod(item, dossier, explainer)))
         if item_page_id(item) in indexable_ids:
             sitemap_entries.append((SITE_URL + path, item_lastmod(item, dossier, explainer)))
     removed = prune_item_pages(site_dir / ITEM_DIR_NAME, {item_page_id(item) for item in with_pages})
