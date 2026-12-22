@@ -860,8 +860,58 @@ def production_lines(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]
     return lines
 
 
+def update_plan(ledger, queue, today, canonical):
+    """Read-only JST rotation, separate from new starts. Never claim a dossier."""
+    groups = {"records": [], "stage": [], "review": []}
+    seen = set()
+    for row in queue.get("entries") or []:
+        key = row.get("explainer_id")
+        if row.get("kind") != "update" or not key or key in seen:
+            continue
+        article = canonical.get(key) or {}
+        state = (ledger.get("dossiers") or {}).get(key) or {}
+        reasons = row.get("reasons") or []
+        if (article.get("status") != "published" or row.get("errors") or "validation_errors" in reasons
+                or article.get("verified_at") != row.get("verified_at")
+                or state.get("pr_state") == "open" or (state.get("hold") or {}).get("active")
+                or (state and state.get("stage") != "LIVE_VERIFIED")):
+            continue
+        if "official_records_changed" in reasons:
+            group = "records"
+        elif any(r.startswith("stage_overtaken:") for r in reasons):
+            group = "stage"
+        elif "scheduled_recheck" in reasons:
+            group = "review"
+        else:
+            continue
+        seen.add(key)
+        groups[group].append(key)
+    for group, keys in groups.items():
+        keys.sort()
+        if keys:
+            offset = (today.toordinal() // 7 if group == "review" else today.toordinal()) % len(keys)
+            groups[group] = keys[offset:] + keys[:offset]
+    ranked = []
+    for i in range(max(map(len, groups.values()))):
+        for group in ("records", "stage", "review"):
+            if i < len(groups[group]):
+                ranked.append({"dossier_id": groups[group][i], "reason": group})
+    if today.weekday() == 0 and groups["review"] and ranked[0]["reason"] != "review":
+        ranked.insert(1, ranked.pop(next(i for i, r in enumerate(ranked) if r["reason"] == "review")))
+    return ranked
+
+
+def update_lines(ranked):
+    lines = ["", "### Existing articles (separate from five new LIVE dossiers)", "",
+             f"- Eligible for review: {len(ranked)}. Check main, open PRs, holds and sources before starting."]
+    for i, row in enumerate(ranked[:5]):
+        role = "Review" if i < 2 else "Reserve"
+        lines.append(f"- {role}: {row['dossier_id']} ({row['reason']})")
+    return lines
+
+
 def report_markdown(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]], actions: Sequence[Mapping[str, Any]],
-                    ci_runs: Sequence[Mapping[str, Any]] = (), now: datetime | None = None) -> str:
+                    ci_runs: Sequence[Mapping[str, Any]] = (), now: datetime | None = None, *, updates=None) -> str:
     now = now or datetime.now(timezone.utc)
     today = now.astimezone(JST).date().isoformat()
     daily = ledger.get("daily") or {}
@@ -908,6 +958,8 @@ def report_markdown(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]]
     if ci_fail:
         lines.append("**CI failures by step (14 days):** " + ", ".join(f"{k} {v}" for k, v in ci_fail.most_common()))
     lines += production_lines(ledger, plan, now)
+    if updates is not None:
+        lines += update_lines(updates)
     lines += capacity_lines(ledger, plan, now)
     lines += ["", "### Unfinished dossiers", "", "| dossier | stage | last success | PR | CI fails | next action |", "|---|---|---|---|---|---|"]
     for e in sorted(dossiers.values(), key=lambda e: (-RANK.get(e.get("stage"), 0), e["dossier_id"])):
@@ -979,14 +1031,22 @@ def main(argv: Sequence[str] | None = None) -> int:
     n = sub.add_parser("next")
     n.add_argument("--top", type=int, default=8)
     n.add_argument("--json", action="store_true")
+    sub.add_parser("updates").add_argument("--json", action="store_true")
     sub.add_parser("report")
     args = parser.parse_args(argv)
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     now = _ts(args.now) if args.now else datetime.now(timezone.utc)
     previous = ex.load_json(args.ledger) if args.ledger.is_file() else None
-    index, explainers, bundles, states = _load_repo(args.raw)
     queue = ex.load_json(ex.QUEUE_PATH) if ex.QUEUE_PATH.is_file() else {}
+    day = now.astimezone(JST).date()
+    if args.command == "updates":
+        if previous is None or not queue:
+            raise SystemExit("Missing ledger or queue")
+        ranked = update_plan(previous, queue, day, ex.load_explainers())
+        print(json.dumps(ranked, ensure_ascii=False, indent=2) if args.json else "\n".join(update_lines(ranked)))
+        return 0
+    index, explainers, bundles, states = _load_repo(args.raw)
     if args.command == "reconcile":
         snapshot = ex.load_json(args.snapshot)
         live_report = ex.load_json(args.live_report) if args.live_report and args.live_report.is_file() else None
@@ -996,7 +1056,8 @@ def main(argv: Sequence[str] | None = None) -> int:
                                     packs=load_packs())
         changed = ex.write_if_changed(args.ledger, dump(ledger))
         plan = slot_plan(ledger, queue, index=index, research_dir=es.RESEARCH_DIR, today=now.astimezone(JST).date(), top=0)
-        text = report_markdown(ledger, plan, actions, snapshot.get("ci_runs") or [], now)
+        text = report_markdown(ledger, plan, actions, snapshot.get("ci_runs") or [], now,
+                               updates=update_plan(ledger, queue, day, explainers))
         if args.actions_out:
             args.actions_out.write_text(json.dumps(actions, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if args.report_out:
@@ -1022,7 +1083,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             for n_, step in enumerate(plan, start=1):
                 print(f"{n_}. [{step['tier']}] {step.get('dossier_id') or step.get('queue_id')}: {step['action']}")
         return 0
-    print(report_markdown(previous, plan, [], [], now), end="")
+    print(report_markdown(previous, plan, [], [], now, updates=update_plan(previous, queue, day, explainers)), end="")
     return 0
 
 
