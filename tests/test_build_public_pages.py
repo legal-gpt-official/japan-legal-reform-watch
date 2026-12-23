@@ -568,6 +568,21 @@ class FreshnessTests(unittest.TestCase):
 
 
 class JapaneseDirectoryTests(unittest.TestCase):
+    def test_established_landing_page_wins_only_for_equivalent_records(self):
+        entry = bpp.ex.Published("same", {"title_en": "共通解説"}, bpp.ex.Report("same"))
+        other = item("raw-5a08ed933c98e331")
+        preferred = item("raw-d3ccd54b53c6b9d3", source_url=other["source_url"])
+        rows = [preferred, other, item("raw-00a62af5711649e2")]
+        entries = {row["id"]: entry for row in rows}
+        records = bpp.explainer_records(rows, entries, {})
+        self.assertEqual(records[other["id"]][1], bpp.item_page_path(preferred))
+        html = bpp.render_item_page(preferred, explainer=entry, locale="ja", record=records[preferred["id"]])
+        self.assertNotIn("Title raw-", html.split("</title>")[0])
+        self.assertIn("共通解説", html.split("</title>")[0])
+        preferred["stage"] = "In Force"
+        records = bpp.explainer_records(rows, entries, {})
+        self.assertEqual(records[other["id"]][1], bpp.item_page_path(other))
+
     def test_equivalent_records_and_distinct_targets(self):
         entry = bpp.ex.Published("same", {"title_en": "共通解説"}, bpp.ex.Report("same"))
         rows = [item("raw-" + x, source_url="https://example.org/law") for x in "abcd"]
