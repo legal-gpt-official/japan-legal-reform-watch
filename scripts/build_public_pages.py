@@ -1340,6 +1340,36 @@ ANNOUNCEMENT_SNIPPETS = {
 }
 
 
+# Japanese search copy is specific to one record and verified article.
+# Leave the canonical explainer, its locale bundle and sibling records alone.
+JA_EXPLAINER_SNIPPETS = {
+    ("raw-22524fb54e7ce1d5", "2026-11-02",
+     "高圧ガス資格免状のカード化と技術基準の見直し（2026年）"): (
+        "高圧ガス製造保安責任者免状のカード化｜受験時の写真と交付手続",
+        "高圧ガス免状のプラスチックカード化に伴う変更点を解説します。"
+        "受験時の写真の利用や氏名変更時の再交付について、申請前に交付機関に確認したい点をまとめました。",
+    ),
+    ("raw-b89b90af15734114", "2026-11-11",
+     "2026年経済安全保障・抗菌性物質製剤の供給確保計画省令改正：協力申出手続"): (
+        "抗菌性物質製剤の供給確保計画｜協力を求める申出の手続と様式",
+        "認定供給確保事業者が、関係者に協力を求めるよう厚生労働大臣に申し出る際の手続を解説します。"
+        "経済安全保障推進法に基づく厚労省令第8条の2と様式第12の2がポイントです。",
+    ),
+    ("raw-9fd50fb384946b39", "2026-11-11",
+     "2026年環境影響評価法施行令改正：発電所建替えの300メートル・出力比要件"): (
+        "発電所の建替えと環境アセスメント｜300メートルの範囲と出力比の要件",
+        "環境影響評価法施行令の改正で、火力・地熱・風力発電所の建替えにはどのような要件が設けられたのか。"
+        "近接区域の範囲と電源別の出力比を解説します。",
+    ),
+    ("raw-2f0cae05538055e0", "2026-12-03",
+     "中小企業共済の掛金：現金納付は2026年12月31日で終了、2027年1月1日から口座振替へ"): (
+        "小規模企業共済・経営セーフティ共済の掛金｜現金納付の終了と口座振替",
+        "2027年1月から掛金の納付方法はどう変わるのか。"
+        "小規模企業共済と中小企業倒産防止共済の違い、新規加入時の扱い、口座振替が難しい場合の手続を解説します。",
+    ),
+}
+
+
 def render_item_page(
     item: Mapping[str, Any],
     dossier: Dossier | None = None,
@@ -1581,6 +1611,12 @@ def render_item_page(
         parts += render_timeline(item_page_id(item), dossier, page_ids or set(), locale, swap, prefix)
 
     search_title = f"{title_en} — Japan Legal Reform Watch"
+    if (locale == "ja" and explainer is not None and indexable and not canonical_path
+            and (not record or record[0] == item_page_path(item)) and not freshness_note(explainer, locale)):
+        key = (item_page_id(item), explainer.data.get("verified_at"), title_en)
+        if key in JA_EXPLAINER_SNIPPETS:
+            search_title, description = JA_EXPLAINER_SNIPPETS[key]
+            title_en = search_title
     if locale == "en" and explainer is None and ai and indexable:
         search_title, description = ANNOUNCEMENT_SNIPPETS.get(
             (item_page_id(item), url, title_en), (search_title, description)
