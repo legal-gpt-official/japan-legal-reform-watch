@@ -930,11 +930,6 @@
         "raw-9f83cf57517175c1"
       ],
       "source_fingerprint": "sha256:12a085cbb238864fa9ac135699ecf01a",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:7bdf4c97840b4a45b831bb86707b1ad6",
-        "pack": "data/explainer_evidence/raw-9f83cf57517175c1.json"
-      },
       "pr": 243,
       "branch": "explainer/raw-0e515967ae2d69ca",
       "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
@@ -957,14 +952,25 @@
         "duration_s": 96
       },
       "merged_at": "2026-12-23T00:43:11Z",
+      "publish": {
+        "run_id": 51211058899,
+        "completed_at": "2026-12-23T00:47:13Z"
+      },
+      "live": {
+        "run_id": 51211742515,
+        "completed_at": "2026-12-23T00:47:41Z",
+        "version": "0ec431de7e4a3671425132162ec8fe84abdac22e4115bf5b1ea6b524b927ffb7"
+      },
       "introduced": {
         "pr": 243,
         "drafted_at": "2026-12-23T00:26:17Z",
         "ci_passed_at": "2026-12-23T00:40:48Z",
-        "merged_at": "2026-12-23T00:43:11Z"
+        "merged_at": "2026-12-23T00:43:11Z",
+        "pages_at": "2026-12-23T00:47:13Z",
+        "live_at": "2026-12-23T00:47:41Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-23T00:26:17Z",
         "RESEARCH_REQUIRED": "2026-12-23T00:26:17Z",
@@ -973,7 +979,9 @@
         "JA_ZH_READY": "2026-12-23T00:27:59Z",
         "STAMPED_AND_SYNCED": "2026-12-23T00:27:59Z",
         "CI_PASSED": "2026-12-23T00:40:48Z",
-        "MERGED": "2026-12-23T00:43:11Z"
+        "MERGED": "2026-12-23T00:43:11Z",
+        "PAGES_DEPLOYED": "2026-12-23T00:47:13Z",
+        "LIVE_VERIFIED": "2026-12-23T00:47:41Z"
       },
       "sources": {
         "fetched": 3,
@@ -989,9 +997,9 @@
         "Event starting the 4-month period in Article 115-2 is in Act Article 34-15(1), not quoted in the pack."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-23T00:43:55Z",
-      "run_id": "51211061515"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-23T01:40:00Z",
+      "run_id": "51220436769"
     },
     "financial-institutions-early-business-regeneration-subsidiary-2026-ordinance-60": {
       "dossier_id": "financial-institutions-early-business-regeneration-subsidiary-2026-ordinance-60",
@@ -1087,50 +1095,45 @@
         "raw-e99b922033c552b4"
       ],
       "source_fingerprint": "sha256:f53a9beaa2526ec9cc2340f2316cb878",
-      "pr": 222,
-      "branch": "update/fusion-food-repairs-2026-12-17",
-      "head_sha": "59b064342a00aa612a39ec66cb28d3a1095d4a75",
-      "pr_state": "merged",
+      "pr": 245,
+      "branch": "explainer/promulgation-update-20261223",
+      "head_sha": "47950fb88c8fc611f6553a7783c44c7f133a1738",
+      "pr_state": "open",
       "pr_draft": false,
       "labels": [
         "legal-content-verified"
       ],
-      "pr_created_at": "2026-12-17T00:28:56Z",
+      "pr_created_at": "2026-12-23T01:08:47Z",
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 0,
-        "run_id": 49941701902,
-        "head_sha": "59b064342a00aa612a39ec66cb28d3a1095d4a75",
+        "run_id": 51215392741,
+        "head_sha": "47950fb88c8fc611f6553a7783c44c7f133a1738",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-12-17T00:30:28Z",
-        "duration_s": 89
+        "completed_at": "2026-12-23T01:10:13Z",
+        "duration_s": 84
       },
-      "merged_at": "2026-12-17T00:45:32Z",
-      "publish": {
-        "run_id": 49944344025,
-        "completed_at": "2026-12-17T00:49:40Z"
-      },
-      "live": {
-        "run_id": 49944976317,
-        "completed_at": "2026-12-17T00:50:03Z",
-        "version": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae"
-      },
-      "stage": "LIVE_VERIFIED",
+      "stage": "CI_PASSED",
       "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-17T00:28:56Z",
+        "RESEARCH_REQUIRED": "2026-12-17T00:28:56Z",
+        "SOURCES_VERIFIED": "2026-12-23T01:40:00Z",
+        "EN_READY": "2026-12-23T01:40:00Z",
+        "JA_ZH_READY": "2026-12-23T01:40:00Z",
+        "STAMPED_AND_SYNCED": "2026-12-23T01:40:00Z",
         "CI_PASSED": "2026-12-17T00:30:28Z",
         "MERGED": "2026-12-17T00:45:32Z",
         "PAGES_DEPLOYED": "2026-12-17T00:49:40Z",
         "LIVE_VERIFIED": "2026-12-17T00:50:03Z"
       },
       "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-17T01:02:56Z",
-      "run_id": "49946913094"
+      "next_action": "Automerge will merge on the next event or the hourly safety run (:10).",
+      "updated_at": "2026-12-23T01:40:00Z",
+      "run_id": "51220436769"
     },
     "fusion-energy-promotion-2026-bill": {
       "dossier_id": "fusion-energy-promotion-2026-bill",
@@ -1143,62 +1146,57 @@
         "raw-b0ae3fe675f5911a"
       ],
       "source_fingerprint": "sha256:b4b0db358a6fa37b9a787b7b04442e4c",
-      "pr": 222,
-      "branch": "update/fusion-food-repairs-2026-12-17",
-      "head_sha": "59b064342a00aa612a39ec66cb28d3a1095d4a75",
-      "pr_state": "merged",
+      "pr": 245,
+      "branch": "explainer/promulgation-update-20261223",
+      "head_sha": "47950fb88c8fc611f6553a7783c44c7f133a1738",
+      "pr_state": "open",
       "pr_draft": false,
       "labels": [
         "legal-content-verified"
       ],
-      "pr_created_at": "2026-12-17T00:28:56Z",
+      "pr_created_at": "2026-12-23T01:08:47Z",
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 0,
-        "run_id": 49941701902,
-        "head_sha": "59b064342a00aa612a39ec66cb28d3a1095d4a75",
+        "run_id": 51215392741,
+        "head_sha": "47950fb88c8fc611f6553a7783c44c7f133a1738",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-12-17T00:30:28Z",
-        "duration_s": 89
+        "completed_at": "2026-12-23T01:10:13Z",
+        "duration_s": 84
       },
-      "merged_at": "2026-12-17T00:45:32Z",
-      "publish": {
-        "run_id": 49944344025,
-        "completed_at": "2026-12-17T00:49:40Z"
-      },
-      "live": {
-        "run_id": 49944976317,
-        "completed_at": "2026-12-17T00:50:03Z",
-        "version": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62"
-      },
-      "stage": "LIVE_VERIFIED",
+      "stage": "CI_PASSED",
       "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-16T01:59:45Z",
+        "RESEARCH_REQUIRED": "2026-12-16T01:59:45Z",
+        "SOURCES_VERIFIED": "2026-12-23T01:40:00Z",
+        "EN_READY": "2026-12-23T01:40:00Z",
+        "JA_ZH_READY": "2026-12-23T01:40:00Z",
+        "STAMPED_AND_SYNCED": "2026-12-23T01:40:00Z",
         "CI_PASSED": "2026-12-16T02:00:58Z",
         "MERGED": "2026-12-16T02:21:40Z",
         "PAGES_DEPLOYED": "2026-12-16T02:24:45Z",
         "LIVE_VERIFIED": "2026-12-16T02:25:12Z"
       },
       "sources": {
-        "fetched": 5,
+        "fetched": 6,
         "failed": 0,
         "not_fetched": 0,
         "failed_by_error": {}
       },
       "unconfirmed": [],
       "unresolved": [
-        "Promulgation date and Act number blank in House record as of 2026-12-17; recheck before treating as in force.",
         "No Councillors supplementary-resolution text or vote breakdown confirmed from a primary source; none stated.",
-        "Basic Plan timing and content not established."
+        "Basic Plan timing and content not established.",
+        "Full Official Gazette text pages not separately collated; promulgation confirmed from gazette contents and House progress record."
       ],
       "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-17T01:02:56Z",
-      "run_id": "49946913094"
+      "next_action": "Automerge will merge on the next event or the hourly safety run (:10).",
+      "updated_at": "2026-12-23T01:40:00Z",
+      "run_id": "51220436769"
     },
     "high-pressure-gas-safety-act-amendment-2022-act-74": {
       "dossier_id": "high-pressure-gas-safety-act-amendment-2022-act-74",
@@ -1213,11 +1211,6 @@
         "raw-ce7019e5eb0ef2c3"
       ],
       "source_fingerprint": "sha256:029e9d0ad7f7227397f1e16007daf177",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:aa386a1b37ea27cf4fe70fa23818d899",
-        "pack": "data/explainer_evidence/raw-410c05052fb4d11a.json"
-      },
       "pr": 243,
       "branch": "explainer/raw-0e515967ae2d69ca",
       "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
@@ -1240,20 +1233,33 @@
         "duration_s": 96
       },
       "merged_at": "2026-12-23T00:43:11Z",
+      "publish": {
+        "run_id": 51211058899,
+        "completed_at": "2026-12-23T00:47:13Z"
+      },
+      "live": {
+        "run_id": 51211742515,
+        "completed_at": "2026-12-23T00:47:41Z",
+        "version": "21a2dcc424ab9fbd512bf80cda4fa824eaf1ae71204996fc0367aaeda5b59bc7"
+      },
       "introduced": {
         "pr": 243,
         "drafted_at": "2026-12-23T00:26:17Z",
         "ci_passed_at": "2026-12-23T00:40:48Z",
-        "merged_at": "2026-12-23T00:43:11Z"
+        "merged_at": "2026-12-23T00:43:11Z",
+        "pages_at": "2026-12-23T00:47:13Z",
+        "live_at": "2026-12-23T00:47:41Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-23T00:26:17Z",
         "RESEARCH_REQUIRED": "2026-12-23T00:26:17Z",
         "SOURCES_VERIFIED": "2026-12-23T00:27:59Z",
         "CI_PASSED": "2026-12-23T00:40:48Z",
-        "MERGED": "2026-12-23T00:43:11Z"
+        "MERGED": "2026-12-23T00:43:11Z",
+        "PAGES_DEPLOYED": "2026-12-23T00:47:13Z",
+        "LIVE_VERIFIED": "2026-12-23T00:47:41Z"
       },
       "sources": {
         "fetched": 12,
@@ -1268,9 +1274,9 @@
         "Site-specific transitional treatment of individual old-certification holders not confirmed."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-23T00:43:55Z",
-      "run_id": "51211061515"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-23T01:40:00Z",
+      "run_id": "51220436769"
     },
     "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365": {
       "dossier_id": "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365",
@@ -2002,11 +2008,6 @@
         "raw-ef65305480583a2a"
       ],
       "source_fingerprint": "sha256:971012308255fb080a3e5269c9a9b948",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:054f6879206f0a4ad574050a29fa2fe3",
-        "pack": "data/explainer_evidence/raw-0e515967ae2d69ca.json"
-      },
       "pr": 243,
       "branch": "explainer/raw-0e515967ae2d69ca",
       "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
@@ -2029,14 +2030,25 @@
         "duration_s": 96
       },
       "merged_at": "2026-12-23T00:43:11Z",
+      "publish": {
+        "run_id": 51211058899,
+        "completed_at": "2026-12-23T00:47:13Z"
+      },
+      "live": {
+        "run_id": 51211742515,
+        "completed_at": "2026-12-23T00:47:41Z",
+        "version": "82480e039dbc908b310164404e8650a3b95abc41a0450ef47e344c48d11aa067"
+      },
       "introduced": {
         "pr": 243,
         "drafted_at": "2026-12-23T00:26:17Z",
         "ci_passed_at": "2026-12-23T00:40:48Z",
-        "merged_at": "2026-12-23T00:43:11Z"
+        "merged_at": "2026-12-23T00:43:11Z",
+        "pages_at": "2026-12-23T00:47:13Z",
+        "live_at": "2026-12-23T00:47:41Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-23T00:26:17Z",
         "RESEARCH_REQUIRED": "2026-12-23T00:26:17Z",
@@ -2045,7 +2057,9 @@
         "JA_ZH_READY": "2026-12-23T00:27:59Z",
         "STAMPED_AND_SYNCED": "2026-12-23T00:27:59Z",
         "CI_PASSED": "2026-12-23T00:40:48Z",
-        "MERGED": "2026-12-23T00:43:11Z"
+        "MERGED": "2026-12-23T00:43:11Z",
+        "PAGES_DEPLOYED": "2026-12-23T00:47:13Z",
+        "LIVE_VERIFIED": "2026-12-23T00:47:41Z"
       },
       "sources": {
         "fetched": 6,
@@ -2060,9 +2074,9 @@
         "Whether ordinance amends further MHLW ordinances beyond the 2 in the pack not confirmed."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-23T00:43:55Z",
-      "run_id": "51211061515"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-23T01:40:00Z",
+      "run_id": "51220436769"
     },
     "osh-sds-notification-items-2026": {
       "dossier_id": "osh-sds-notification-items-2026",
@@ -2233,11 +2247,6 @@
         "raw-8c3310aa010386f7"
       ],
       "source_fingerprint": "sha256:8893e5f2d95e1b0673c48197ee1c6b20",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:3b7a578b772a22323ebd1bf98d52ee57",
-        "pack": "data/explainer_evidence/raw-0688c3250939ab49.json"
-      },
       "pr": 243,
       "branch": "explainer/raw-0e515967ae2d69ca",
       "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
@@ -2260,14 +2269,25 @@
         "duration_s": 96
       },
       "merged_at": "2026-12-23T00:43:11Z",
+      "publish": {
+        "run_id": 51211058899,
+        "completed_at": "2026-12-23T00:47:13Z"
+      },
+      "live": {
+        "run_id": 51211742515,
+        "completed_at": "2026-12-23T00:47:41Z",
+        "version": "53059d471fdd3d679fae676f74a3db1c0b905f3e03eeab3133e35f4fba2e01a8"
+      },
       "introduced": {
         "pr": 243,
         "drafted_at": "2026-12-23T00:26:17Z",
         "ci_passed_at": "2026-12-23T00:40:48Z",
-        "merged_at": "2026-12-23T00:43:11Z"
+        "merged_at": "2026-12-23T00:43:11Z",
+        "pages_at": "2026-12-23T00:47:13Z",
+        "live_at": "2026-12-23T00:47:41Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-23T00:26:17Z",
         "RESEARCH_REQUIRED": "2026-12-23T00:26:17Z",
@@ -2276,7 +2296,9 @@
         "JA_ZH_READY": "2026-12-23T00:27:59Z",
         "STAMPED_AND_SYNCED": "2026-12-23T00:27:59Z",
         "CI_PASSED": "2026-12-23T00:40:48Z",
-        "MERGED": "2026-12-23T00:43:11Z"
+        "MERGED": "2026-12-23T00:43:11Z",
+        "PAGES_DEPLOYED": "2026-12-23T00:47:13Z",
+        "LIVE_VERIFIED": "2026-12-23T00:47:41Z"
       },
       "sources": {
         "fetched": 9,
@@ -2292,9 +2314,9 @@
         "Official policy rationale beyond partial enforcement of the pension-strengthening Act not in pack."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-23T00:43:55Z",
-      "run_id": "51211061515"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-23T01:40:00Z",
+      "run_id": "51220436769"
     },
     "plant-variety-priority-examination-cabinet-order-2026": {
       "dossier_id": "plant-variety-priority-examination-cabinet-order-2026",
@@ -2512,11 +2534,6 @@
         "raw-fd52d3dde365de1a"
       ],
       "source_fingerprint": "sha256:426c17555b0d769fe15e49768cc6470f",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:8aa5b609a617b7af2a9a4eb62b0742ae",
-        "pack": "data/explainer_evidence/raw-ccd7115cf37d212a.json"
-      },
       "pr": 243,
       "branch": "explainer/raw-0e515967ae2d69ca",
       "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
@@ -2539,14 +2556,25 @@
         "duration_s": 96
       },
       "merged_at": "2026-12-23T00:43:11Z",
+      "publish": {
+        "run_id": 51211058899,
+        "completed_at": "2026-12-23T00:47:13Z"
+      },
+      "live": {
+        "run_id": 51211742515,
+        "completed_at": "2026-12-23T00:47:41Z",
+        "version": "6a9631ee671ae01fb8091f89c026d72e343358792266eb4c92268c8556ed19ce"
+      },
       "introduced": {
         "pr": 243,
         "drafted_at": "2026-12-23T00:26:17Z",
         "ci_passed_at": "2026-12-23T00:40:48Z",
-        "merged_at": "2026-12-23T00:43:11Z"
+        "merged_at": "2026-12-23T00:43:11Z",
+        "pages_at": "2026-12-23T00:47:13Z",
+        "live_at": "2026-12-23T00:47:41Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-23T00:26:17Z",
         "RESEARCH_REQUIRED": "2026-12-23T00:26:17Z",
@@ -2555,7 +2583,9 @@
         "JA_ZH_READY": "2026-12-23T00:27:59Z",
         "STAMPED_AND_SYNCED": "2026-12-23T00:27:59Z",
         "CI_PASSED": "2026-12-23T00:40:48Z",
-        "MERGED": "2026-12-23T00:43:11Z"
+        "MERGED": "2026-12-23T00:43:11Z",
+        "PAGES_DEPLOYED": "2026-12-23T00:47:13Z",
+        "LIVE_VERIFIED": "2026-12-23T00:47:41Z"
       },
       "sources": {
         "fetched": 6,
@@ -2570,9 +2600,9 @@
         "Official rationale and missed-premium consequences outside pack."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-23T00:43:55Z",
-      "run_id": "51211061515"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-23T01:40:00Z",
+      "run_id": "51220436769"
     },
     "sme-credit-insurance-rules-2026-meti-ordinance-84": {
       "dossier_id": "sme-credit-insurance-rules-2026-meti-ordinance-84",
@@ -3085,7 +3115,7 @@
         "pages_deployed": 5,
         "live_verified": 5
       },
-      "updates_merged": 2
+      "updates_merged": 0
     },
     "2026-12-18": {
       "new": {
@@ -3142,8 +3172,8 @@
         "drafted": 5,
         "ci_passed": 5,
         "merged": 5,
-        "pages_deployed": 0,
-        "live_verified": 0
+        "pages_deployed": 5,
+        "live_verified": 5
       },
       "updates_merged": 0
     }
@@ -3189,7 +3219,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:3f51bc7f7e99fdcda9bc2d2059ed7c02",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-05cc97a90eac2544": {
       "status": "ready",
@@ -3197,28 +3227,16 @@
       "instruments": 1,
       "draft_documents": false
     },
-    "raw-0688c3250939ab49": {
-      "status": "ready",
-      "source_fingerprint": "sha256:8893e5f2d95e1b0673c48197ee1c6b20",
-      "instruments": 3,
-      "draft_documents": false
-    },
     "raw-07c96c286b96c9e2": {
       "status": "partial",
-      "source_fingerprint": "sha256:5d6753648e739b0a5e0b83f7802b02de",
-      "instruments": 45,
+      "source_fingerprint": "sha256:a7d2bd41385ea5f641d68d36c6eeffb5",
+      "instruments": 47,
       "draft_documents": false
     },
     "raw-087e2870c3c93bf0": {
       "status": "ready",
       "source_fingerprint": "sha256:d858817facbaf6340790fa2baaaf45f6",
       "instruments": 1,
-      "draft_documents": false
-    },
-    "raw-0e515967ae2d69ca": {
-      "status": "ready",
-      "source_fingerprint": "sha256:971012308255fb080a3e5269c9a9b948",
-      "instruments": 2,
       "draft_documents": false
     },
     "raw-13e8ec9c622f3a8a": {
@@ -3231,7 +3249,7 @@
       "status": "ready",
       "source_fingerprint": "sha256:b10a860da8d3cb299e595643549a85ad",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-275968e53a583f44": {
       "status": "partial",
@@ -3262,12 +3280,6 @@
       "source_fingerprint": "sha256:6dbf1f89df9d21629e6b6d25efc9d7c6",
       "instruments": 0,
       "draft_documents": true
-    },
-    "raw-410c05052fb4d11a": {
-      "status": "ready",
-      "source_fingerprint": "sha256:029e9d0ad7f7227397f1e16007daf177",
-      "instruments": 5,
-      "draft_documents": false
     },
     "raw-478aed8d187d97e4": {
       "status": "ready",
@@ -3365,17 +3377,17 @@
       "instruments": 0,
       "draft_documents": true
     },
-    "raw-9f83cf57517175c1": {
+    "raw-9d2ddf21601b7faa": {
       "status": "ready",
-      "source_fingerprint": "sha256:12a085cbb238864fa9ac135699ecf01a",
-      "instruments": 1,
+      "source_fingerprint": "sha256:45593ad3fbba6f380bd80965c55cfcbf",
+      "instruments": 3,
       "draft_documents": false
     },
     "raw-a774a90138a1dcf2": {
       "status": "ready",
       "source_fingerprint": "sha256:dfbb377f039bc0fc7879866b99d2375f",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-adfa4f126ee9710e": {
       "status": "partial",
@@ -3387,7 +3399,7 @@
       "status": "ready",
       "source_fingerprint": "sha256:15adc261cc591f137c3830d862659707",
       "instruments": 1,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-b2af6417a4c9ab61": {
       "status": "draft_only",
@@ -3413,6 +3425,12 @@
       "instruments": 0,
       "draft_documents": true
     },
+    "raw-c774005f8ac03a1d": {
+      "status": "partial",
+      "source_fingerprint": "sha256:cc5880e3e5462ffa4103875e0c6b66d1",
+      "instruments": 2,
+      "draft_documents": false
+    },
     "raw-c8d78951b3642645": {
       "status": "draft_only",
       "source_fingerprint": "sha256:31b8ffc296c1508c81c6412676a68ba1",
@@ -3423,12 +3441,6 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:3eed54ddb70bffa8c1f3fd982c1b6298",
       "instruments": 0,
-      "draft_documents": false
-    },
-    "raw-ccd7115cf37d212a": {
-      "status": "ready",
-      "source_fingerprint": "sha256:426c17555b0d769fe15e49768cc6470f",
-      "instruments": 2,
       "draft_documents": false
     },
     "raw-cfdcf910c315e827": {
@@ -3442,6 +3454,18 @@
       "source_fingerprint": "sha256:5e999982e7eb6a21a5508fc40f925f03",
       "instruments": 0,
       "draft_documents": true
+    },
+    "raw-d4e3948034a99261": {
+      "status": "draft_only",
+      "source_fingerprint": "sha256:97092558a3603dfaa51bafe02af326e9",
+      "instruments": 0,
+      "draft_documents": false
+    },
+    "raw-e42f860ab8299877": {
+      "status": "ready",
+      "source_fingerprint": "sha256:c975c6b998cde90f1ea663433abf0707",
+      "instruments": 2,
+      "draft_documents": false
     },
     "raw-e5b40b9fd1ef756a": {
       "status": "draft_only",
@@ -4396,6 +4420,96 @@
       "source_sha": "26c8b8f6fc84719c6b3a6e747b0dd0bdd1eefcf4",
       "publish_run_id": "48450682054",
       "pages_run_id": "48450893200"
+    },
+    "51217350994:1": {
+      "dossiers": [
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57",
+        "high-pressure-gas-safety-act-amendment-2022-act-74",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161",
+        "pension-system-strengthening-2026-mhlw-ordinance-111",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
+      ],
+      "dossier_versions": {
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57": "0ec431de7e4a3671425132162ec8fe84abdac22e4115bf5b1ea6b524b927ffb7",
+        "high-pressure-gas-safety-act-amendment-2022-act-74": "21a2dcc424ab9fbd512bf80cda4fa824eaf1ae71204996fc0367aaeda5b59bc7",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161": "82480e039dbc908b310164404e8650a3b95abc41a0450ef47e344c48d11aa067",
+        "pension-system-strengthening-2026-mhlw-ordinance-111": "53059d471fdd3d679fae676f74a3db1c0b905f3e03eeab3133e35f4fba2e01a8",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81": "6a9631ee671ae01fb8091f89c026d72e343358792266eb4c92268c8556ed19ce",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
+      },
+      "checked_started_at": "2026-12-23T01:20:40.788010+00:00",
+      "source_sha": "e6f88e1b83bfc3560a3f9f709947c5b2da115120",
+      "publish_run_id": "51216669092",
+      "pages_run_id": "51217034162"
+    },
+    "51212371970:1": {
+      "dossiers": [
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57",
+        "high-pressure-gas-safety-act-amendment-2022-act-74",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161",
+        "pension-system-strengthening-2026-mhlw-ordinance-111",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
+      ],
+      "dossier_versions": {
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57": "0ec431de7e4a3671425132162ec8fe84abdac22e4115bf5b1ea6b524b927ffb7",
+        "high-pressure-gas-safety-act-amendment-2022-act-74": "21a2dcc424ab9fbd512bf80cda4fa824eaf1ae71204996fc0367aaeda5b59bc7",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161": "82480e039dbc908b310164404e8650a3b95abc41a0450ef47e344c48d11aa067",
+        "pension-system-strengthening-2026-mhlw-ordinance-111": "53059d471fdd3d679fae676f74a3db1c0b905f3e03eeab3133e35f4fba2e01a8",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81": "6a9631ee671ae01fb8091f89c026d72e343358792266eb4c92268c8556ed19ce",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
+      },
+      "checked_started_at": "2026-12-23T00:51:12.444251+00:00",
+      "source_sha": "4a80fa6c2b7e72f1614b95a3ca8f7a1e6573c643",
+      "publish_run_id": "51211475108",
+      "pages_run_id": "51212053606"
+    },
+    "51211742515:1": {
+      "dossiers": [
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57",
+        "high-pressure-gas-safety-act-amendment-2022-act-74",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161",
+        "pension-system-strengthening-2026-mhlw-ordinance-111",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
+      ],
+      "dossier_versions": {
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57": "0ec431de7e4a3671425132162ec8fe84abdac22e4115bf5b1ea6b524b927ffb7",
+        "high-pressure-gas-safety-act-amendment-2022-act-74": "21a2dcc424ab9fbd512bf80cda4fa824eaf1ae71204996fc0367aaeda5b59bc7",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161": "82480e039dbc908b310164404e8650a3b95abc41a0450ef47e344c48d11aa067",
+        "pension-system-strengthening-2026-mhlw-ordinance-111": "53059d471fdd3d679fae676f74a3db1c0b905f3e03eeab3133e35f4fba2e01a8",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81": "6a9631ee671ae01fb8091f89c026d72e343358792266eb4c92268c8556ed19ce",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
+      },
+      "checked_started_at": "2026-12-23T00:47:36.446029+00:00",
+      "source_sha": "350e9ca60a2feccc8d0a145138f932777ac5eb63",
+      "publish_run_id": "51211058899",
+      "pages_run_id": "51211412749"
     }
   }
 }
