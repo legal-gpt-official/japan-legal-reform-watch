@@ -221,6 +221,27 @@ class TestBuild(unittest.TestCase):
 
 
 class TestAreaPages(unittest.TestCase):
+    def test_search_snippets_keep_original_headings_and_fall_back(self):
+        for (key, url, title), (headline, description) in bpp.ANNOUNCEMENT_SNIPPETS.items():
+            row = item(key, title_en=title, source_url=url, **AI_ITEM)
+            html = bpp.render_item_page(row, indexable=True)
+            self.assertIn(f"<title>{headline}</title>", html)
+            self.assertIn(f'content="{description}"', html)
+            self.assertIn(f">{title}</h1>", html)
+            self.assertLessEqual(len(description), 155)
+            for change in (dict(title_en="Corrected"), dict(source_url="https://example.org/new")):
+                self.assertNotIn(headline, bpp.render_item_page({**row, **change}, indexable=True))
+
+    def test_landing_search_descriptions(self):
+        for slug, phrase in (("consumer-advertising", "product labelling"),
+                             ("data-privacy-ai", "AI governance")):
+            area = next(a for a in bpp.AREA_PAGES if a.slug == slug)
+            html = bpp.render_area_page(area, [], TODAY)
+            self.assertIn(phrase, area.search_description)
+            self.assertIn(f'content="{area.search_description}"', html)
+            self.assertLessEqual(len(area.search_description), 155)
+        self.assertIn("Check deadlines in JST", bpp.render_public_comments_page([], TODAY))
+
     def test_every_area_channel_has_exactly_one_page(self):
         areas = sorted(c.value for c in ac.CHANNELS if c.area)
         self.assertEqual(sorted(a.channel for a in bpp.AREA_PAGES), areas)

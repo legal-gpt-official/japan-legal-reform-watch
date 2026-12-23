@@ -128,13 +128,16 @@ class AreaPage:
     slug: str
     heading: str
     topics: str
+    search_description: str = ""
 
 
 AREA_PAGES: tuple[AreaPage, ...] = (
     AreaPage(
-        "dataprivacyai", "data-privacy-ai", "Japan Data Privacy & AI Regulation Updates",
+        "dataprivacyai", "data-privacy-ai", "Japan Data Privacy & AI Rules — Updates and Consultations",
         "personal information protection, AI governance, cybersecurity, telecommunications, "
         "broadcasting, and digital administration",
+        "Track Japanese proposals on personal data, AI governance and cybersecurity. "
+        "Check consultation deadlines and follow links to official sources.",
     ),
     AreaPage(
         "financeaml", "finance-aml", "Japan Financial Regulation & AML Updates",
@@ -146,8 +149,10 @@ AREA_PAGES: tuple[AreaPage, ...] = (
         "competition law enforcement, merger review, fair-trade guidelines, and subcontracting rules",
     ),
     AreaPage(
-        "consumeradvertising", "consumer-advertising", "Japan Consumer Protection & Advertising Regulation Updates",
+        "consumeradvertising", "consumer-advertising", "Japan Consumer Protection — Advertising and Labelling Rules",
         "consumer contracts, labelling and advertising rules, product safety, and consumer administration",
+        "Follow Japan’s advertising, product labelling and consumer contract updates in English. "
+        "Check agency notices, proposals and links to official sources.",
     ),
     AreaPage(
         "laboremployment", "labor-employment", "Japan Employment & Labor Law Updates",
@@ -780,7 +785,7 @@ def render_area_page(page: AreaPage, items: Sequence[Mapping[str, Any]], today: 
     open_items = open_comments(in_area, today)
     latest = latest_items(in_area, today, AREA_LATEST_COUNT)
     ai_count = sum(1 for item in in_area if summary_is_ai(item))
-    description = (
+    description = page.search_description or (
         f"English monitoring of Japanese {page.topics}: the latest official updates, open public "
         "comments and deadlines, and their original Japanese sources. Updated daily; not legal advice."
     )
@@ -829,7 +834,7 @@ def render_area_page(page: AreaPage, items: Sequence[Mapping[str, Any]], today: 
         ]
     return render_page(
         path=area_page_path(page),
-        title=f"{page.heading} — Japan Legal Reform Watch",
+        title=page.heading if page.search_description else f"{page.heading} — Japan Legal Reform Watch",
         description=description,
         heading=page.heading,
         breadcrumb=channel.label,
@@ -863,10 +868,10 @@ def render_public_comments_page(items: Sequence[Mapping[str, Any]], today: date)
     ]
     return render_page(
         path=f"{PUBLIC_COMMENTS_DIR_NAME}/",
-        title="Open Japan Public Comments and Deadlines — Japan Legal Reform Watch",
+        title="Japan Public Consultations — Open Calls and Deadlines",
         description=(
-            "Japanese public comment consultations still accepting comments, with deadlines, English titles, "
-            "and links to the official e-Gov, JPX, and JSDA sources. Updated daily; not legal advice."
+            "Find open public comment periods in Japan by closing date. Check deadlines in JST "
+            "and follow links to e-Gov, JPX and JSDA for submission details."
         ),
         heading=PUBLIC_COMMENTS_HEADING,
         breadcrumb="Open public comments",
@@ -1315,6 +1320,26 @@ def explainer_records(items, explained, statuses):
     return result
 
 
+# Only use reviewed snippets for the matching English announcement and title.
+# Translations, changed titles and future full explainers use normal metadata.
+ANNOUNCEMENT_SNIPPETS = {
+    ("raw-fe710836d1069b01",
+     "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo17_hh_000001_00091.html",
+     "MLIT announcement: Real Estate Information Library adds special monitoring area data"): (
+        "Japan’s MLIT adds special monitoring area maps and API data",
+        "Japan’s Real Estate Information Library now shows special monitoring area boundaries "
+        "on maps and offers API access. Read the MLIT update in English.",
+    ),
+    ("raw-d6aabe52626231f5",
+     "https://www.fsa.go.jp/inter/fsf/20261124/20261124.html",
+     "FSB publishes list of 24 insurers subject to resolution-planning standards"): (
+        "FSB 2026 list — 24 insurers subject to resolution planning",
+        "Japan’s FSA explains the 2026 FSB list of 24 insurers. Inclusion reflects resolution "
+        "planning and does not imply systemic importance.",
+    ),
+}
+
+
 def render_item_page(
     item: Mapping[str, Any],
     dossier: Dossier | None = None,
@@ -1555,10 +1580,15 @@ def render_item_page(
     if dossier is not None:
         parts += render_timeline(item_page_id(item), dossier, page_ids or set(), locale, swap, prefix)
 
+    search_title = f"{title_en} — Japan Legal Reform Watch"
+    if locale == "en" and explainer is None and ai and indexable:
+        search_title, description = ANNOUNCEMENT_SNIPPETS.get(
+            (item_page_id(item), url, title_en), (search_title, description)
+        )
     return render_page(
         path=path,
         canonical_path=canonical_path,
-        title=f"{title_en} — Japan Legal Reform Watch",
+        title=search_title,
         description=description,
         heading=title_en,
         breadcrumb=shorten(title_en, 60),
