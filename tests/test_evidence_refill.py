@@ -63,3 +63,42 @@ class RefillTests(unittest.TestCase):
             self.assertEqual(len(set(rows)), len(rows))
             if top >= 20:
                 self.assertTrue(set(self.seeds[:10]) <= set(rows))
+
+    def test_revision_window_keeps_rank_and_uses_linked_text(self):
+        rows = [{"suggested_seed_item_id": str(i)} for i in range(90)]
+        url = "https://laws.e-gov.go.jp/law/?lawid=335M50000100012_20261001_508M60000100121"
+        idx = SimpleNamespace(raw_by_id={str(i): {"source_url": url} for i in range(51, 90)},
+                              closure=lambda ids: ids + (["linked"] if ids == ["50"] else []))
+        idx.raw_by_id["linked"] = {"source_url": url}
+        self.assertEqual(ev.ex.candidate_window(rows, idx), rows[:75])
+        idx.raw_by_id.update({str(i): {"source_url": url} for i in range(21)})
+        self.assertEqual(ev.ex.candidate_window(rows, idx), rows[:69])
+        idx.raw_by_id.clear()
+        self.assertEqual(ev.ex.candidate_window(rows, idx), rows[:50])
+
+    def test_direct_missing_before_drafts_with_bounded_rotation(self):
+        self.packs.clear()
+        for seed in self.seeds[-15:]:
+            self.index.raw_by_id[seed] = {"source_url": "https://laws.e-gov.go.jp/?lawid=A_20260101_B"}
+        rows = self.plan()
+        self.assertTrue(set(rows[:10]) <= set(self.seeds[-15:]))
+        self.assertTrue(set(self.seeds[:10]) <= set(rows))
+        self.assertEqual(len(set(rows)), 25)
+        for seed in self.seeds[:24]:
+            self.packs[seed] = dict(status="ready", source_fingerprint="fresh")
+        self.assertIn(self.plan()[0], self.seeds[-15:])
+        self.packs[self.seeds[24]] = dict(status="ready", source_fingerprint="fresh")
+        self.assertEqual(self.plan()[0], self.seeds[0])
+
+    def test_fixed_refill_does_not_starve_other_candidates(self):
+        for seed in self.seeds:
+            self.packs[seed]["status"] = "draft_only"
+        for seed in self.seeds[-10:]:
+            del self.packs[seed]
+        seen = set()
+        with patch.object(ev, "load_pack", side_effect=lambda seed, _: self.packs.get(seed)):
+            for n in range(6):
+                rows = ev.wanted_seeds(self.queue, None, 25, True, rotation_day=date(2026, 12, 1 + n),
+                                       index=self.index, pack_dir=Path("."))
+                seen.update(seed for seed, _ in rows)
+        self.assertEqual(seen, set(self.seeds))
