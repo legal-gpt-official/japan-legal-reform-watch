@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "notice": "Repository-derived context ONLY, not independently verified. Reopen and read original government/Diet/e-Gov sources, including later results and enforcement instruments. A truncated raw_summary is never evidence that its omitted portion is unimportant.",
+  "queue_id": "explainer:appi-2026-amendment",
+  "kind": "update",
+  "priority": 60,
+  "first_queued_on": "2026-11-04",
+  "seed_item_id": "raw-1ee8756a4a76280e",
+  "related_item_ids": [
+    "raw-1ee8756a4a76280e",
+    "raw-929efc6b19ee3f4d",
+    "raw-bc73d55ab418c98d",
+    "raw-c4b40a5c0ab3c41d",
+    "raw-fbb5154032fd8e6b"
+  ],
+  "record_count": 5,
+  "source_fingerprint": "sha256:50a7acab78e869b431477ef66000d87e",
+  "e_gov_law_api": [
+    "https://laws.e-gov.go.jp/api/2/law_revisions/425AC0000000027",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/508AC0000000056"
+  ],
+  "records": [
+    {
+      "id": "raw-1ee8756a4a76280e",
+      "source_name": "個人情報保護委員会 (PPC) 新着情報",
+      "title_ja": "「令和８年度改正個人情報保護法について」のページに「個人情報の保護に関する法律等の一部を改正する法律 政令・規則・ガイドライン等の整備に関する今後の進め方について」を掲載しました。",
+      "published_at": "2026-09-09",
+      "first_seen_at": "2026-09-10",
+      "stage_hint": null,
+      "source_url": "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou?ref=ninf#susumekata",
+      "raw_summary": "個人情報保護法等",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-929efc6b19ee3f4d",
+      "source_name": "個人情報保護委員会 (PPC) 新着情報",
+      "title_ja": "「令和８年度改正個人情報保護法について」のページに「個人情報の保護に関する法律等の一部を改正する法律 政令・規則の整備に向けた基本的な考え方について①（適正なデータ利活用の推進、リスクに適切に対応した規律①）」を掲載しました。",
+      "published_at": "2026-09-16",
+      "first_seen_at": "2026-09-17",
+      "stage_hint": null,
+      "source_url": "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou?ref=ninf#kangaekata",
+      "raw_summary": "個人情報保護法等",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-bc73d55ab418c98d",
+      "source_name": "個人情報保護委員会 (PPC) 新着情報",
+      "title_ja": "「令和８年 改正個人情報保護法について」を公表しました。",
+      "published_at": "2026-07-17",
+      "first_seen_at": "2026-08-04",
+      "stage_hint": null,
+      "source_url": "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou?ref=ninf",
+      "raw_summary": "個人情報保護法等",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-c4b40a5c0ab3c41d",
+      "source_name": "House of Representatives (衆議院) 議案情報",
+      "title_ja": "個人情報の保護に関する法律等の一部を改正する法律案",
+      "published_at": "",
+      "first_seen_at": "2026-08-06",
+      "stage_hint": "Enacted",
+      "source_url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE26F2.htm",
+      "raw_summary": "閣法; 審議状況: 成立; 提出回次: 221; 番号: 54",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-fbb5154032fd8e6b",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "個人情報の保護に関する法律等の一部を改正する法律",
+      "published_at": "2026-07-17",
+      "first_seen_at": "2026-12-19",
+      "stage_hint": "Promulgated",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=425AC0000000027_20280716_508AC0000000056",
+      "raw_summary": "更新一覧日: 20261218; 対象法令: 行政手続における特定の個人を識別するための番号の利用等に関する法律; 法令番号: 平成二十五年法律第二十七号; 改正法令: 個人情報の保護に関する法律等の一部を改正する法律; 改正法令番号: 令和八年法律第五十六号; 公布日: 2026-07-17",
+      "raw_summary_truncated": false
+    }
+  ]
+}

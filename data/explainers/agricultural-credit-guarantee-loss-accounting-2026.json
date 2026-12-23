@@ -41,20 +41,26 @@
     "source_ids": [
       "s1",
       "s2",
-      "s3"
+      "s3",
+      "s4",
+      "s5"
     ]
   },
   "history": {
     "paragraphs": [
-      "MAFF opened consultation on 10 July 2026 and closed it on 8 August. Its results dated 18 September record eight submissions and state that the proposed ordinance would be adopted without substantive amendment in response to the submissions.",
+      "MAFF received eight submissions during the 10 July–8 August 2026 consultation. The e-Gov result flags a revision, while MAFF’s summary says the order was adopted as proposed. The promulgated text governs the analysis below.",
       "The final Cabinet Office–MAFF Ordinance No. 12 was promulgated on 18 September 2026 and commenced on 1 October 2026. The e-Gov revision record identifies a new Article 3-2 in the enforcement regulation. The ordinance's supplementary provision specifies commencement on that date without a separate transitional rule.",
+      "Article 10(1) of the Act requires the associations to set aside all relevant annual surplus. Article 10(2) allows reserves to cover losses or to be transferred into the Article 9 fund. Article 9 expressly identifies those transfers as a distinct component of the fund. Article 10(3) restricts withdrawals. The new rule addresses the separate accounts under Article 11(i)–(iii), excluding item (iv). It gives no general permission to draw on members’ contributions or the fund as a whole.",
       "Under new Article 3-2(1), when the accounts for the specified guarantee operations show a year-end deficit, the institution may first draw down the reserve under Act Article 10(1). If a deficit remains, it may draw down the transfer-in amount under Article 10(2). Paragraph 2 separately permits that transfer-in amount to cover a deficit carried forward from the previous business year. The statutory Japanese uses できる, so the provision confers permission rather than requiring every institution to exhaust reserves automatically.",
       "The order matters because it makes the accounting treatment of specified guarantee-business shortfalls explicit. It does not itself prescribe the price, availability or approval of agricultural loans, and it should not be confused with separate 2026 reforms to agricultural modernisation financing."
     ],
     "source_ids": [
       "s1",
       "s2",
-      "s3"
+      "s3",
+      "s4",
+      "s5",
+      "s6"
     ]
   },
   "next_steps": {
@@ -95,8 +101,7 @@
     ],
     "uncertainties": [
       "The amendment does not itself establish the amount of reserves available to any particular institution or prove that any deficit will be fully covered.",
-      "The consultation's suggestions about explanatory charts or procedural changes must not be treated as adopted legal requirements unless separately confirmed.",
-      "The parent Act Articles 10 and 11 and the complete consultation response still require independent final cross-check before this draft can be approved for publication."
+      "The consultation's suggestions about explanatory charts or procedural changes must not be treated as adopted legal requirements unless separately confirmed."
     ]
   },
   "business_impact": {
@@ -175,12 +180,36 @@
       "kind": "primary",
       "publisher": "Ministry of Agriculture, Forestry and Fisheries via e-Gov",
       "title": "Consultation outcome on amendment of the Agricultural Credit Guarantee Insurance Act Enforcement Regulation",
-      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=550004376&Mode=1",
-      "accessed_at": "2026-11-15"
+      "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&Mode=1&id=550004376",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s4",
+      "url": "https://laws.e-gov.go.jp/law/336AC0000000204",
+      "kind": "primary",
+      "publisher": "e-Gov Laws",
+      "title": "Agricultural Credit Guarantee Insurance Act, Articles 9–11",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s5",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000320851",
+      "kind": "primary",
+      "publisher": "MAFF",
+      "title": "Consultation responses, especially Nos. 3, 6 and 7",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s6",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000320850",
+      "kind": "primary",
+      "publisher": "MAFF",
+      "title": "Consultation summary, 18 September 2026",
+      "accessed_at": "2026-12-23"
     }
   ],
-  "verified_at": "2026-11-20",
+  "verified_at": "2026-12-23",
   "source_fingerprint": "sha256:dfbb377f039bc0fc7879866b99d2375f",
   "author": "chatgpt",
-  "review_notes": "Draft written from e-Gov official amendment evidence and MAFF consultation excerpt; independent parent Act and full response verification, final source fingerprint calculation and trilingual substantive review remain pending. Not approved for publication."
+  "review_notes": "Articles 9–11 and MAFF responses checked on 2026-12-23. Draft pending translations and substantive three-language review."
 }

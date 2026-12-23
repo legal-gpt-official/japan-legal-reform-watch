@@ -186,6 +186,22 @@ class TestLocalizedOrdinaryDetail(unittest.TestCase):
 
 
 class TestBuild(unittest.TestCase):
+    def test_archive_uses_listed_paths_and_keeps_undated_and_other_records(self):
+        items = [item("raw-old", published_at="2025-01-01"), item("raw-new", title_en="<new>"),
+                 item("raw-undated", area="Other", published_at=""), item("raw-thin")]
+        paths = {"u/raw-old/", "u/raw-new/", "u/raw-undated/", "u/raw-new/ja/", "u/raw-old/zh/"}
+        html = bpp.render_update_archive(items, paths)
+        self.assertEqual(html, bpp.render_update_archive(reversed(items), paths))
+        self.assertLess(html.index("&lt;new&gt;"), html.index("Title raw-old"))
+        self.assertIn("Undated", html)
+        self.assertIn('href="#other"', html)
+        self.assertNotIn("raw-thin", html)
+        self.assertNotIn("raw-new/zh/", html)
+        for path in paths:
+            self.assertEqual(html.count(f'href="../../{path}"'), 1)
+        self.assertIn('name="robots" content="noindex', bpp.render_update_archive([], set()))
+
+
     def test_build_writes_every_page_and_is_idempotent(self):
         with tempfile.TemporaryDirectory() as tmp:
             tmp_path = Path(tmp)
@@ -221,6 +237,27 @@ class TestBuild(unittest.TestCase):
 
 
 class TestAreaPages(unittest.TestCase):
+    def test_search_snippets_keep_original_headings_and_fall_back(self):
+        for (key, url, title), (headline, description) in bpp.ANNOUNCEMENT_SNIPPETS.items():
+            row = item(key, title_en=title, source_url=url, **AI_ITEM)
+            html = bpp.render_item_page(row, indexable=True)
+            self.assertIn(f"<title>{headline}</title>", html)
+            self.assertIn(f'content="{description}"', html)
+            self.assertIn(f">{title}</h1>", html)
+            self.assertLessEqual(len(description), 155)
+            for change in (dict(title_en="Corrected"), dict(source_url="https://example.org/new")):
+                self.assertNotIn(headline, bpp.render_item_page({**row, **change}, indexable=True))
+
+    def test_landing_search_descriptions(self):
+        for slug, phrase in (("consumer-advertising", "product labelling"),
+                             ("data-privacy-ai", "AI governance")):
+            area = next(a for a in bpp.AREA_PAGES if a.slug == slug)
+            html = bpp.render_area_page(area, [], TODAY)
+            self.assertIn(phrase, area.search_description)
+            self.assertIn(f'content="{area.search_description}"', html)
+            self.assertLessEqual(len(area.search_description), 155)
+        self.assertIn("Check deadlines in JST", bpp.render_public_comments_page([], TODAY))
+
     def test_every_area_channel_has_exactly_one_page(self):
         areas = sorted(c.value for c in ac.CHANNELS if c.area)
         self.assertEqual(sorted(a.channel for a in bpp.AREA_PAGES), areas)
@@ -541,6 +578,201 @@ class TestItemPages(unittest.TestCase):
         self.assertEqual(result["item_pages"], 3)
         self.assertEqual(result["item_pages_indexable"], 1)
         self.assertEqual(result["item_pages_removed"], 1)
+
+
+class FreshnessTests(unittest.TestCase):
+    def test_japanese_search_copy_is_record_and_version_specific(self):
+        for (key, verified, title), (headline, description) in bpp.JA_EXPLAINER_SNIPPETS.items():
+            def render(day=verified, lang="ja", warnings=(), row=key, original=title):
+                entry = bpp.ex.Published("sample", {"title_en": original, "verified_at": day},
+                                         bpp.ex.Report("sample", warnings=list(warnings)))
+                return bpp.render_item_page(item(row), explainer=entry, locale=lang)
+
+            html = render()
+            self.assertIn(f"<title>{headline}</title>", html)
+            self.assertIn(f">{headline}</h1>", html)
+            self.assertIn(f'<h2 id="explainer-title">{title}</h2>', html)
+            self.assertIn(f'content="{description}"', html)
+            self.assertIn(f'rel="canonical" href="{ac.SITE_URL}u/{key}/ja/"', html)
+            for other in (render(day="2027-01-01"), render(lang="zh-Hans"), render(lang="en"),
+                          render(row="raw-other"), render(original="更新後")):
+                self.assertNotIn(headline, other)
+            stale = render(warnings=["official_records_changed"])
+            self.assertNotIn(headline, stale)
+            self.assertIn("最新の状況は公式資料", stale.split("</head>")[0])
+
+
+    def test_closed_deadline_in_explainer_and_metadata(self):
+        report = bpp.ex.Report("example", warnings=["stage_overtaken:comment_closed"])
+        entry = bpp.ex.Published("example", {"current_stage": "public_comment_open",
+            "title_en": "Consultation", "verified_at": "2026-10-01"}, report)
+        for lang, label, notice in [
+            ("en", "Stage when verified", "The stated public comment deadline has passed"),
+            ("ja", "解説確認時点の段階", "意見募集期限は過ぎています"),
+            ("zh-Hans", "核实时的阶段", "意见征集截止日期已过"),
+        ]:
+            html = bpp.render_item_page(item("example", stage="Public Comment Open"),
+                                        explainer=entry, locale=lang)
+            self.assertIn(label, html)
+            self.assertIn(notice, html.split("</head>")[0])
+            self.assertIn(notice, html.split("</head>")[1])
+
+    def test_scheduled_review_alone_is_not_a_change(self):
+        report = bpp.ex.Report("example", warnings=["scheduled_recheck"])
+        entry = bpp.ex.Published("example", {}, report)
+        self.assertFalse(bpp.freshness_note(entry, "ja"))
+        report.warnings.append("official_records_changed")
+        self.assertIn("公的記録", bpp.freshness_note(entry, "ja"))
+
+
+class RelatedExplainerTests(unittest.TestCase):
+    def test_rank_published_leads_and_reject_duplicates_stale_and_missing_locales(self):
+        from unittest.mock import patch
+
+        def article(key, number, day, warning=False):
+            report = bpp.ex.Report(key, warnings=["official_records_changed"] if warning else [])
+            data = {"title_en": "高圧ガス<" + key + ">", "verified_at": day,
+                    "instruments": [{"name_ja": "高圧ガス保安法", "number": number}]}
+            return bpp.ex.Published(key, data, report)
+
+        root = article("root", "1", "2026-09-01")
+        entries = {"raw-root": root, "raw-sibling": root,
+                   "raw-dup": article("dup", "1", "2026-12-18"),
+                   "raw-stale": article("stale", "2", "2026-12-18", True)}
+        for i in range(3, 8):
+            entries[f"raw-{i}"] = article(str(i), str(i), f"2026-11-0{i}")
+        entries["raw-z"] = entries["raw-6"]
+        rows = [item(key) for key in entries]
+
+        def translate(entry, bundle, lang):
+            return entry if lang == "ja" and entry.dossier_id != "7" else None
+
+        with patch.object(bpp.el, "localized_entry", side_effect=translate):
+            _, links = bpp.related_explainers(rows, entries, {}, set(entries))
+            _, reverse = bpp.related_explainers(reversed(rows), entries, {}, set(entries))
+        self.assertEqual(links, reverse)
+        self.assertEqual([v[0] for v in links["root", "ja"]], ["u/raw-6/ja/", "u/raw-5/ja/", "u/raw-4/ja/"])
+        self.assertEqual(links["root", "en"][0][0], "u/raw-7/")
+        self.assertNotIn(("root", "zh-Hans"), links)
+        html = bpp.render_item_page(rows[0], explainer=root, locale="ja", related=links["root", "ja"])
+        self.assertIn('href="../../../u/raw-6/ja/">高圧ガス&lt;6&gt;', html)
+        self.assertIn("最終確認日 2026-11-06", html)
+        self.assertIn('../../../' + bpp.JA_DIRECTORY, html)
+        self.assertEqual(bpp.render_related([], "en", "../../"), [])
+
+    def test_shared_instrument_across_areas_and_no_area_only_matches(self):
+        from unittest.mock import patch
+
+        entries = {}
+        for key in ("a", "b", "c"):
+            data = {"title_en": key, "instruments": [{"name_ja": key, "number": key}]}
+            if key != "c":
+                data["instruments"].append({"name_ja": "共通法", "number": "令和八年法律第一号"})
+            entries[key] = bpp.ex.Published(key, data, bpp.ex.Report(key))
+        with patch.object(bpp.el, "localized_entry", side_effect=lambda e, b, lang: e):
+            _, links = bpp.related_explainers([item("a"), item("b", area="Other"), item("c")],
+                                               entries, {}, {"a", "c"})
+        self.assertEqual(links["a", "zh-Hans"], [("u/b/zh/", "b", "")])
+        self.assertEqual(links["a", "en"], [])
+        self.assertEqual(links["c", "ja"], [])
+
+
+class JapaneseDirectoryTests(unittest.TestCase):
+    def test_established_landing_page_wins_only_for_equivalent_records(self):
+        entry = bpp.ex.Published("same", {"title_en": "共通解説"}, bpp.ex.Report("same"))
+        other = item("raw-5a08ed933c98e331")
+        preferred = item("raw-d3ccd54b53c6b9d3", source_url=other["source_url"])
+        rows = [preferred, other, item("raw-00a62af5711649e2")]
+        entries = {row["id"]: entry for row in rows}
+        records = bpp.explainer_records(rows, entries, {})
+        self.assertEqual(records[other["id"]][1], bpp.item_page_path(preferred))
+        html = bpp.render_item_page(preferred, explainer=entry, locale="ja", record=records[preferred["id"]])
+        self.assertNotIn("Title raw-", html.split("</title>")[0])
+        self.assertIn("共通解説", html.split("</title>")[0])
+        preferred["stage"] = "In Force"
+        records = bpp.explainer_records(rows, entries, {})
+        self.assertEqual(records[other["id"]][1], bpp.item_page_path(other))
+
+    def test_equivalent_records_and_distinct_targets(self):
+        entry = bpp.ex.Published("same", {"title_en": "共通解説"}, bpp.ex.Report("same"))
+        rows = [item("raw-" + x, source_url="https://example.org/law") for x in "abcd"]
+        rows[-1]["stage"] = "In Force"
+        entries = {row["id"]: entry for row in rows}
+        status = dict(instrument="省令", number="第1号", target="施行規則")
+        statuses = dict.fromkeys(entries, status)
+        statuses["raw-c"] = dict(status, target="別の<規則>")
+        records = bpp.explainer_records(reversed(rows), entries, statuses)
+        self.assertEqual(records, bpp.explainer_records(rows, entries, statuses))
+        self.assertEqual(records["raw-b"][1], "u/raw-a/")
+        self.assertEqual(records["raw-d"][1], "u/raw-d/")
+        for lang, slug in (("ja", "ja"), ("zh-Hans", "zh")):
+            def render(row):
+                key = row["id"]
+                return bpp.render_item_page(row, explainer=entry, page_status=statuses[key],
+                                            locale=lang, available_locales=("ja", "zh-Hans"),
+                                            record=records[key])
+            self.assertIn(f'rel="canonical" href="{ac.SITE_URL}u/raw-a/{slug}/"', render(rows[1]))
+            html = render(rows[2])
+            self.assertIn(f'rel="canonical" href="{ac.SITE_URL}u/raw-c/{slug}/"', html)
+            self.assertIn(f'href="../../../u/raw-a/{slug}/"', html)
+            self.assertIn("別の&lt;規則&gt;｜共通解説", html)
+            self.assertIn('<h2 id="explainer-title">共通解説</h2>', html)
+            self.assertIn('hreflang="ja"', html)
+        english = bpp.render_item_page(rows[1], explainer=entry, record=records["raw-b"])
+        self.assertIn(f'rel="canonical" href="{ac.SITE_URL}u/raw-b/"', english)
+
+    def test_directory_and_home_links_are_idempotent(self):
+        from unittest.mock import patch
+
+        entry = bpp.ex.Published("sample", {"title_en": "法改正", "verified_at": "2026-10-01"},
+                                 bpp.ex.Report("sample"))
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            index, sitemap = root / "index.html", root / "sitemap.xml"
+            index.write_text('<a class="follow-strip-link" href="./weekly/">Weekly</a>' + page(), encoding="utf-8")
+            data = root / "data.json"
+            data.write_text(json.dumps([item("raw-example"), item("raw-other",
+                source_url="https://www.fsa.go.jp/raw-example")]), encoding="utf-8")
+            raw = root / "raw.json"
+            raw.write_text("[]", encoding="utf-8")
+            with patch.object(bpp.ex, "published_by_item", return_value=({"raw-example": entry, "raw-other": entry}, {})), \
+                    patch.object(bpp.el, "localized_entry", side_effect=lambda e, b, lang: entry if lang == "ja" else None):
+                for _ in range(2):
+                    result = bpp.build(data, index, sitemap, TODAY, raw_path=raw, explainers_dir=root / "en")
+            self.assertEqual(result["files_changed"], [])
+            self.assertEqual(index.read_text(encoding="utf-8").count("日本語の法改正解説一覧"), 1)
+            self.assertTrue((root / bpp.JA_DIRECTORY / "index.html").is_file())
+            xml = sitemap.read_text(encoding="utf-8")
+            self.assertIn(bpp.JA_DIRECTORY, xml)
+            archive = (root / bpp.UPDATE_ARCHIVE / "index.html").read_text(encoding="utf-8")
+            self.assertIn(bpp.UPDATE_ARCHIVE, xml)
+            self.assertIn(f'href="./{bpp.UPDATE_ARCHIVE}"', index.read_text(encoding="utf-8"))
+            self.assertIn('href="../../u/raw-example/ja/"', archive)
+            self.assertNotIn("raw-other/ja/", archive)
+            self.assertIn('href="../../u/raw-other/"', archive)
+            self.assertIn("/u/raw-example/ja/", xml)
+            self.assertNotIn("/u/raw-other/ja/", xml)
+            self.assertIn("/u/raw-other/</loc>", xml)
+            self.assertTrue((root / "u/raw-other/ja/index.html").is_file())
+            self.assertNotIn("disclaimer_", xml)
+
+    def test_unique_sorted_local_links_and_notices(self):
+        def entry(key, day, warnings):
+            return bpp.ex.Published(key, {"verified_at": day, "title_en": key + "<改正>",
+                "quick_take": {"what_changed": "old claim"}}, bpp.ex.Report(key, warnings=warnings))
+        old = entry("old", "2026-01-01", [])
+        new = entry("new", "2026-12-01", ["stage_overtaken:comment_closed"])
+        rows = [("u/z/ja/", "Other", old), ("u/a/ja/", "Other", old), ("u/b/ja/", "Other", new)]
+        chosen = bpp.japanese_directory(rows)
+        self.assertEqual(chosen, bpp.japanese_directory(reversed(rows)))
+        self.assertEqual([r[0] for r in chosen], ["u/b/ja/", "u/a/ja/"])
+        html = bpp.render_japanese_directory(chosen)
+        self.assertIn('href="../../u/a/ja/"', html)
+        self.assertIn("new&lt;改正&gt;", html)
+        self.assertIn("意見募集期限は過ぎています", html)
+        self.assertEqual(html.count("old claim"), 1)
+        self.assertIn('href="./u/b/ja/"', bpp.render_area_nav(chosen))
+        self.assertIn('noindex', bpp.render_japanese_directory([]))
 
 
 if __name__ == "__main__":

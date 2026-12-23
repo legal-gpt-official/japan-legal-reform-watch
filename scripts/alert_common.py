@@ -265,6 +265,14 @@ def comment_deadline_last_day(value: Any) -> date | None:
     return (closes_at - timedelta(microseconds=1)).date()
 
 
+def public_stage(item: Mapping[str, Any]) -> str:
+    """Display uncertainty without rewriting canonical stages or summary caches."""
+    stage = clean_text(item.get("stage"))
+    if stage == "Public Comment Open" and comment_deadline_last_day(item.get("comment_deadline")) is None:
+        return "Public Comment Deadline Unverified"
+    return stage
+
+
 def comment_deadline_display(value: Any) -> str:
     """Human-readable deadline that never overstates precision."""
     if not isinstance(value, str) or not value.strip():

@@ -239,6 +239,31 @@ class ReconcileTests(unittest.TestCase):
         day = led["daily"]["2026-11-13"]["new"]
         self.assertEqual(day, {"drafted": 1, "ci_passed": 1, "merged": 1, "pages_deployed": 1, "live_verified": 1})
 
+    def test_pending_publisher_does_not_consume_recovery_budget(self):
+        scn = Scenario()
+        scn.add_files()
+        scn.pr.update({"state": "closed", "merged_at": iso(scn.t0), "contents": {}})
+        scn.publish = [{"id": 21, "status": "pending", "created_at": iso(scn.t0 - timedelta(minutes=5))}]
+        led, actions = run(scn, None, scn.t0 + timedelta(minutes=45))
+        self.assertEqual(led["dossiers"][NEW_ID]["stage"], "MERGED")
+        self.assertEqual(actions, [])
+        self.assertFalse(led["dossiers"][NEW_ID].get("dispatches"))
+
+    def test_batched_publisher_must_checkout_after_merge(self):
+        done = datetime(2026, 11, 13, 2, 0, tzinfo=timezone.utc)
+        r = {"id": 21, "status": "completed", "conclusion": "success",
+             "display_title": "Publish evidence v2", "created_at": iso(done - timedelta(minutes=5)),
+             "checkout_started_at": iso(done + timedelta(minutes=2))}
+        self.assertEqual(ep.first_success_after([r], done), r)
+        self.assertIsNone(ep.first_success_after([dict(r, checkout_started_at=iso(done-timedelta(minutes=1)))], done))
+        self.assertIsNone(ep.first_success_after([dict(r, checkout_started_at=None)], done))
+
+    def test_writer_group_preserves_pending_runs_without_parallel_writers(self):
+        for name in ("daily-update.yml", "publish-explainer-pages.yml", "weekly-blog-post.yml",
+                     "english-summary-backfill.yml", "japanese-summary-backfill.yml", "translation-backfill.yml"):
+            w = (ROOT / ".github/workflows" / name).read_text(encoding="utf-8")
+            self.assertIn("group: japan-legal-reform-data-writer\n  cancel-in-progress: false\n  queue: max", w)
+
     def test_live_evidence_from_a_report_persists_on_later_runs(self):
         # Regression (production 2026-11-14): a named LIVE report verified 16 older dossiers,
         # and the next ledger run, which had no report, recomputed them as PAGES_DEPLOYED.
@@ -281,6 +306,24 @@ class ReconcileTests(unittest.TestCase):
         self.assertTrue(ep.live_covers(run, "x", "2026-11-08"))
         self.assertFalse(ep.live_covers(run, "x", "2026-11-12"), "re-stamped after the run")
         self.assertFalse(ep.live_covers(run, "x", "2026-11-01"), "outside the verifier window")
+
+    def test_v2_success_without_exact_report_cannot_credit_any_dossier(self):
+        run = {"display_title": "LIVE evidence v2", "created_at": "2026-11-09T10:00:00Z"}
+        self.assertFalse(ep.live_covers(run, "x", "2026-11-08"))
+        self.assertFalse(ep.live_covers(dict(run, dossiers=[]), "x", "2026-11-08"))
+        self.assertTrue(ep.live_covers(dict(run, dossiers=["x"]), "x", "2026-11-08"))
+
+    def test_v3_live_proof_requires_current_version_and_actual_check_time(self):
+        done = datetime(2026, 11, 9, 10, 1, tzinfo=timezone.utc)
+        r = {"id": 1, "display_title": "LIVE evidence v3", "status": "completed",
+             "conclusion": "success", "created_at": "2026-11-09T10:00:00Z",
+             "checked_started_at": "2026-11-09T10:02:00Z", "dossiers": ["x"],
+             "dossier_versions": {"x": "a"*64}}
+        self.assertEqual(ep.first_live_after([r], done, "x", "2026-11-09", "a"*64), r)
+        self.assertIsNone(ep.first_live_after([r], done, "x", "2026-11-09", "b"*64))
+        self.assertIsNone(ep.first_live_after([dict(r, checked_started_at="2026-11-09T09:59:00Z")],
+                                              done, "x", "2026-11-09", "a"*64))
+        self.assertIsNone(ep.first_live_after([dict(r, dossier_versions={})], done, "x", "2026-11-09", "a"*64))
 
     def test_live_report_listing_other_dossiers_does_not_count(self):
         scn = Scenario()
@@ -381,12 +424,53 @@ class SlotPlanTests(unittest.TestCase):
         }}
         queue = ex.load_json(ex.QUEUE_PATH)
         plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR, today=TODAY, top=0)
-        self.assertEqual([p["dossier_id"] for p in plan[:2]], ["b", "a"])
+        # A real daily queue can include a global repair; the relative order
+        # of the unrelated resumptions must still be preserved.
+        self.assertEqual([p["dossier_id"] for p in plan if p["tier"] == "resume"], ["b", "a"])
         news = [p for p in plan if p["tier"] == "new"]
         self.assertTrue(news)
         seeds = [p["seed_item_id"] for p in news]
         self.assertEqual(len(seeds), len(set(seeds)))
         self.assertTrue(all(p["branch"] == f"explainer/{p['seed_item_id']}" for p in news))
+
+    def test_published_validation_blocker_precedes_unrelated_resume(self):
+        ledger = {"dossiers": {
+            "a": {"dossier_id": "a", "stage": "EN_READY", "next_action": "translate", "related_item_ids": ["raw-1"]},
+        }}
+        queue = {"entries": [{"kind": "update", "explainer_id": "missing-test-dossier",
+                              "reasons": ["validation_errors"], "errors": ["stage mismatch"]}]}
+        plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR, today=TODAY, top=0)
+        self.assertEqual([p["tier"] for p in plan[:2]], ["repair", "resume"])
+
+    def test_stale_queue_does_not_offer_completed_or_canonical_dossiers(self):
+        en, _, _, state = fixture()
+        covered = state["seed_item_id"]
+        other = "raw-0000000000000001"
+        queue = {"entries": [
+            {"kind": "new", "queue_id": "stale", "suggested_seed_item_id": covered},
+            {"kind": "new", "queue_id": "other", "suggested_seed_item_id": other},
+        ]}
+        for stage in ("MERGED", "PAGES_DEPLOYED", "LIVE_VERIFIED"):
+            ledger = {"dossiers": {NEW_ID: {"dossier_id": NEW_ID, "stage": stage,
+                       "related_item_ids": en["related_item_ids"], "seed_item_id": covered}}}
+            plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR,
+                                today=TODAY, top=0, main_explainers={})
+            self.assertEqual([p["queue_id"] for p in plan if p["tier"] == "new"], ["other"])
+        # A completed dossier may have aged out of the ledger.
+        plan = ep.slot_plan({"dossiers": {}}, queue, index=INDEX, research_dir=es.RESEARCH_DIR,
+                            today=TODAY, top=0, main_explainers={NEW_ID: en})
+        self.assertEqual([p["queue_id"] for p in plan if p["tier"] == "new"], ["other"])
+
+    def test_explicitly_withdrawn_canonical_dossier_does_not_block_new_work(self):
+        en, _, _, state = fixture()
+        covered = state["seed_item_id"]
+        en["status"] = "withdrawn"
+        ledger = {"dossiers": {NEW_ID: {"dossier_id": NEW_ID, "stage": "LIVE_VERIFIED",
+                   "related_item_ids": en["related_item_ids"], "seed_item_id": covered}}}
+        queue = {"entries": [{"kind": "new", "queue_id": "replacement", "suggested_seed_item_id": covered}]}
+        plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR,
+                            today=TODAY, top=0, main_explainers={NEW_ID: en})
+        self.assertEqual([p["queue_id"] for p in plan if p["tier"] == "new"], ["replacement"])
 
     def test_report_names_shortfall_and_plan(self):
         scn = Scenario()
@@ -402,7 +486,7 @@ class ResearchNotesAndCauseTests(unittest.TestCase):
         queue = {"entries": [{"kind": "new", "queue_id": "draft:raw-056b16304cad2bfc",
                               "suggested_seed_item_id": "raw-056b16304cad2bfc"}]}
         ledger = {"dossiers": {}, "research_notes": {"raw-056b16304cad2bfc": [147]}}
-        plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR, today=TODAY)
+        plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR, today=TODAY, main_explainers={})
         self.assertEqual(plan[0]["prior_research_issues"], [147])
         self.assertTrue(plan[0]["action"].startswith("Prior research exists in issue(s) #147"))
 
@@ -452,7 +536,8 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("allowed = new Set(['publish-explainer-pages.yml', 'verify-live-explainers.yml'])", text)
         for forbidden in ("pulls.merge", "addLabels", "legal-content-verified"):
             self.assertNotIn(forbidden, text)
-        self.assertIn('"50 1,2,3,4,5,11 * * *"', text)
+        self.assertEqual([line.strip() for line in text.splitlines() if line.strip().startswith("- cron:")],
+                         ["- cron: \"40 23 * * *\"","- cron: \"55 0 * * *\"","- cron: \"35 1,3,5 * * *\"","- cron: \"20 12 * * *\""])
         # A LIVE re-run names its dossiers: the verifier's default 2-day window never covers older ones.
         self.assertIn("{dossiers: a.dossiers.filter(", text)
         self.assertNotIn("{dossiers: ''}", text)
@@ -466,6 +551,22 @@ class WorkflowTests(unittest.TestCase):
         self.assertFalse(ep.automerge_eligible_files([{"filename": "data/explainer_state/a.json"}]))
         self.assertFalse(ep.automerge_eligible_files([{"filename": "data/explainers/a.json"},
                                                        {"filename": "scripts/x.py"}]))
+
+    def test_idle_merge_scan_does_not_trigger_ledger(self):
+        ledger = (ROOT / ".github/workflows/explainer-pipeline.yml").read_text(encoding="utf-8")
+        merge = (ROOT / ".github/workflows/explainer-safe-automerge.yml").read_text(encoding="utf-8")
+        self.assertNotIn('"Safely merge verified reform explainer PRs"', ledger)
+        self.assertIn('10 */4 * * *', merge)
+        self.assertIn("github.event.comment.author_association == 'OWNER'", merge)
+        self.assertIn("current.labels.some(l => l.name === 'legal-content-verified')", merge)
+        self.assertNotIn("  pull_request_target:", merge)
+        self.assertIn("current.labels.some", merge)
+        self.assertGreater(merge.index("workflow_id:'explainer-pipeline.yml'"),
+                           merge.index("if (mergedPRs.length > 0)"))
+        source = self.scripts("explainer-safe-automerge.yml")[0]
+        result = subprocess.run(["node", "--check", "-"], input="(async () => {\n" + source + "\n})();\n",
+                                text=True, capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
 
     def test_pr_checks_run_preflight_before_the_suite(self):
         text = (ROOT / ".github/workflows/pr-checks.yml").read_text(encoding="utf-8")
@@ -491,6 +592,14 @@ class EvidenceIntegrationTests(unittest.TestCase):
         released, _ = run(scn, again, scn.t0 + timedelta(hours=2), packs={seed: found})
         hold = released["dossiers"][NEW_ID]["hold"]
         self.assertEqual((hold["active"], hold.get("released_by")), (False, "evidence_changed"))
+
+    def test_retained_stale_pack_is_not_ready(self):
+        seed = "raw-0000000000000001"
+        queue = {"entries": [{"kind": "new", "queue_id": "q", "suggested_seed_item_id": seed}]}
+        ledger = {"dossiers": {}, "evidence_index": {seed: {"status": "ready", "source_fingerprint": "sha256:old"}}}
+        plan = ep.slot_plan(ledger, queue, index=INDEX, research_dir=es.RESEARCH_DIR, today=TODAY, main_explainers={})
+        self.assertEqual(plan[0]["evidence_status"], "stale")
+        self.assertIn("refresh and recheck official sources", plan[0]["action"])
 
     def test_plan_puts_evidence_ready_candidates_first(self):
         queue = {"entries": [
@@ -575,3 +684,83 @@ new AsyncFunction('github', 'context', 'core', 'require', SOURCE)(github, contex
                               now=datetime.now(timezone.utc))
         self.assertEqual(led["dossiers"]["x"]["stage"], "RESEARCH_REQUIRED")
         self.assertEqual(led["research_notes"], {"raw-056b16304cad2bfc": [147]})
+
+
+class ProductionPlanTests(unittest.TestCase):
+    def test_editorial_mix_applies_only_to_ready_unclaimed_pool(self):
+        rows = [dict(seed_item_id=str(i), title_ja=title, priority=5, evidence_status="ready")
+                for i, title in enumerate(["農業", "個人情報", "給付", "株式", "年金", "その他", "免状"])]
+        rows[-1]["evidence_status"] = "stale"
+        original = copy.deepcopy(rows)
+        ranked = ep.editorial_order(rows, 5, ["6", "5", "absent"])
+        self.assertEqual([r["seed_item_id"] for r in ranked], list("5213046"))
+        self.assertEqual([r["selection_basis"] for r in ranked[:5]],
+                         ["matched search demand", "reader hypothesis", "business", "business", "specialist"])
+        self.assertEqual(rows, original)
+        self.assertEqual(ep.editorial_order(rows, 0), rows)
+        self.assertEqual(ep.editorial_order(rows, 2)[0]["seed_item_id"], "1")
+        rows[0]["priority"] = 35
+        self.assertEqual(ep.editorial_order(rows, 5, ["5"])[0]["seed_item_id"], "0")
+
+    def test_no_claim_of_demand_without_data_and_no_promotion_beyond_twenty(self):
+        rows = [dict(seed_item_id=str(i), evidence_status="ready") for i in range(21)]
+        rows[-1]["title_ja"] = "国民年金"
+        ranked = ep.editorial_order(rows, 5, ["20"])
+        self.assertEqual([row["seed_item_id"] for row in ranked], [str(i) for i in range(21)])
+        self.assertTrue(all(row["selection_basis"] == "queue priority" for row in ranked[:5]))
+
+
+    def test_ready_only_and_distinct_reserve(self):
+        plan = [{"tier": "new", "seed_item_id": seed, "evidence_status": status}
+                for seed, status in [("skip", "stale"), ("skip2", "partial"), ("a", "ready"),
+                                     ("a", "ready"), ("b", "ready"), ("c", "ready"), ("d", "ready")]]
+        now = datetime(2026, 12, 15, 16, tzinfo=timezone.utc)
+        led = {"daily": {"2026-12-16": {"new": {"merged": 2, "live_verified": 1}}},
+               "dossiers": {"draft": {"kind": "new", "stage": "EN_READY", "pr_state": "open"},
+                            "hold": {"kind": "new", "stage": "EN_READY", "pr_state": "open",
+                                     "hold": {"active": True}},
+                            "update": {"kind": "update", "stage": "EN_READY", "pr_state": "open"}}}
+        text = "\n".join(ep.production_lines(led, plan, now))
+        self.assertIn("LIVE gap 4. Merged awaiting verification 1. Open new PR dossiers 1. New starts needed 2", text)
+        self.assertIn("stop at target): a, b", text)
+        self.assertIn("blocked: c, d", text)
+        self.assertNotIn("skip", text)
+
+    def test_pending_is_not_a_reason_to_start_five_more(self):
+        led = {"daily": {"2026-12-16": {"new": {"merged": 5, "live_verified": 0}}}}
+        text = "\n".join(ep.production_lines(led, [{"tier": "new", "seed_item_id": "skip",
+                                                  "evidence_status": "ready"}],
+                                              datetime(2026, 12, 16, tzinfo=timezone.utc)))
+        self.assertIn("No additional starts", text)
+        self.assertNotIn("skip", text)
+
+    def test_hold_is_not_also_drafting(self):
+        scn = Scenario()
+        led, _ = run(scn, None, scn.t0)
+        led["dossiers"][NEW_ID].update(stage="RESEARCH_REQUIRED", hold={"active": True})
+        text = ep.report_markdown(led, [], [], [], scn.t0)
+        self.assertIn("on hold", text)
+        self.assertNotIn("still in research", text)
+
+class BatchRecoveryTests(unittest.TestCase):
+    def test_split_is_advisory_and_errors_win(self):
+        rows = [dict(dossier_id=d, errors=e, warnings=[])
+                for d, e in [("a", []), ("b", []), ("b", ["bad date"])]]
+        report = pf.render(rows)
+        self.assertIn("Hold for correction: b", report)
+        self.assertIn("recheck separately: a\n", report)
+        self.assertIn("bad date", report)
+        self.assertTrue(rows[-1]["errors"])
+
+    def test_stock_excludes_duplicates_drafts_and_planned_work(self):
+        plan = [dict(tier="new", seed_item_id=str(i), evidence_status="ready") for i in range(16)]
+        plan.extend([plan[0], dict(tier="new", seed_item_id="x", evidence_status="draft_only")])
+        report = "\n".join(ep.production_lines({}, plan, datetime.now(timezone.utc)))
+        self.assertIn("Ready after planned starts: 11", report)
+        self.assertIn("Refill gap: 4 ", report)
+
+    def test_ledger_deployment_does_not_republish(self):
+        source = (ROOT / ".github/workflows/explainer-pipeline.yml").read_text()
+        recovery = source.split("Re-run a failed publication step")[1].split("uses:")[0]
+        self.assertIn("if: github.event_name != 'push'", recovery)
+        self.assertIn('branches: [main]', source)

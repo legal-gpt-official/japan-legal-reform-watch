@@ -1,0 +1,5 @@
+# Optional offline report renderer dependencies. No new SaaS or API.
+# Do not install on the scheduled pipeline until monthly delivery is enabled.
+reportlab>=4.2,<5
+XlsxWriter>=3.2,<4
+pypdf>=5.0

@@ -204,13 +204,18 @@ def ci_facts(pr: Mapping[str, Any], ci_runs: Sequence[Mapping[str, Any]]) -> dic
 def first_success_after(runs: Sequence[Mapping[str, Any]], after: datetime | None) -> Mapping[str, Any] | None:
     if after is None:
         return None
+    def began(r):
+        key = ("checkout_started_at" if str(r.get("display_title") or "").startswith("Publish evidence v2")
+               else "created_at")
+        return _ts(r.get(key)) or datetime.min.replace(tzinfo=timezone.utc)
     ok = [r for r in runs if r.get("status") == "completed" and r.get("conclusion") == "success"
-          and (_ts(r.get("created_at")) or datetime.min.replace(tzinfo=timezone.utc)) >= after]
-    ok.sort(key=lambda r: (str(r.get("created_at")), int(r.get("id") or 0)))
+          and began(r) >= after]
+    ok.sort(key=lambda r: (began(r), int(r.get("id") or 0)))
     return ok[0] if ok else None
 
 
-def live_covers(run: Mapping[str, Any], dossier_id: str, verified_at: str | None) -> bool:
+def live_covers(run: Mapping[str, Any], dossier_id: str, verified_at: str | None,
+                version: str | None = None) -> bool:
     """A successful LIVE run verified this dossier.
 
     Exact when the run's report lists dossiers. Otherwise the verifier's own
@@ -218,8 +223,15 @@ def live_covers(run: Mapping[str, Any], dossier_id: str, verified_at: str | None
     LIVE_WINDOW_DAYS (JST) of the run and fails if any one of them fails.
     """
     listed = run.get("dossiers")
+    if str(run.get("display_title") or "").startswith("LIVE evidence v3"):
+        versions = run.get("dossier_versions")
+        return bool(version and isinstance(versions, dict) and versions.get(dossier_id) == version
+                    and isinstance(listed, list) and dossier_id in listed)
     if isinstance(listed, list):
         return dossier_id in listed
+    # V2 permits successful NO_WORK runs; never infer coverage from success/date.
+    if str(run.get("display_title") or "").startswith("LIVE evidence v2"):
+        return False
     day = jst_day(run.get("created_at"))
     if not day or not verified_at:
         return False
@@ -278,12 +290,14 @@ def _cycles(
 
 
 def first_live_after(live_runs: Sequence[Mapping[str, Any]], done: datetime | None, dossier_id: str,
-                     verified_at: str | None) -> Mapping[str, Any] | None:
+                     verified_at: str | None, version: str | None = None) -> Mapping[str, Any] | None:
     if done is None:
         return None
     for run in sorted(live_runs, key=lambda r: (str(r.get("created_at")), int(r.get("id") or 0))):
+        v3 = str(run.get("display_title") or "").startswith("LIVE evidence v3")
+        checked = _ts(run.get("checked_started_at")) if v3 else _ts(run.get("created_at"))
         if run.get("status") == "completed" and run.get("conclusion") == "success" \
-                and (_ts(run.get("created_at")) or done) >= done and live_covers(run, dossier_id, verified_at):
+                and checked is not None and checked >= done and live_covers(run, dossier_id, verified_at, version):
             return run
     return None
 
@@ -309,10 +323,12 @@ def reconcile(
     live_runs = [dict(r) for r in snapshot.get("live_runs") or []]
     if live_report and live_report.get("run_id") is not None:
         for run in live_runs:
+            if str(run.get("display_title") or "").startswith(("LIVE evidence v2", "LIVE evidence v3")):
+                continue  # v2 reports are validated and attached by the collector
             if str(run.get("id")) == str(live_report["run_id"]) and isinstance(live_report.get("dossiers_verified"), list):
                 run["dossiers"] = list(live_report["dossiers_verified"])
-    publish_busy = any(r.get("status") in ("queued", "in_progress", "waiting", "requested") for r in publish_runs)
-    live_busy = any(r.get("status") in ("queued", "in_progress", "waiting", "requested") for r in live_runs)
+    publish_busy = any(r.get("status") in ("queued", "pending", "in_progress", "waiting", "requested") for r in publish_runs)
+    live_busy = any(r.get("status") in ("queued", "pending", "in_progress", "waiting", "requested") for r in live_runs)
 
     cycles, introduced = _cycles(snapshot.get("pulls") or [])
     dossiers: dict[str, Any] = {}
@@ -332,6 +348,9 @@ def reconcile(
         else:  # case file / translations only: new unless the English already exists on main
             kind = (prev.get("kind") or "update") if dossier_id in main_explainers else "new"
         entry: dict[str, Any] = {"dossier_id": dossier_id, "kind": kind}
+        from verify_live_explainers import dossier_version
+        version = (dossier_version(main_explainers[dossier_id], main_bundles[dossier_id])
+                   if dossier_id in main_explainers and dossier_id in main_bundles else None)
         contents = (pr or {}).get("contents") or {}
         is_open = bool(pr) and pr.get("state") == "open"
         if is_open:
@@ -406,16 +425,20 @@ def reconcile(
                 entry["publish"] = {"run_id": publish.get("id"), "completed_at": publish.get("updated_at")}
                 history.setdefault("PAGES_DEPLOYED", publish.get("updated_at"))
                 verified_at = (main_explainers.get(dossier_id) or {}).get("verified_at")
-                live = first_live_after(live_runs, _ts(publish.get("updated_at")), dossier_id, verified_at)
+                live = first_live_after(live_runs, _ts(publish.get("updated_at")), dossier_id, verified_at, version)
                 # A per-dossier LIVE report is read only by the run its LIVE workflow triggers;
                 # keep that evidence while it postdates this cycle's Publish.
                 prev_live = prev.get("live") or {}
                 if live is None and _ts(prev_live.get("completed_at")) and \
-                        _ts(prev_live["completed_at"]) >= _ts(publish.get("updated_at")):
-                    live = {"id": prev_live.get("run_id"), "updated_at": prev_live["completed_at"]}
+                        _ts(prev_live["completed_at"]) >= _ts(publish.get("updated_at")) and \
+                        (not prev_live.get("version") or prev_live.get("version") == version):
+                    live = {"id": prev_live.get("run_id"), "updated_at": prev_live["completed_at"],
+                            "dossier_versions": {dossier_id: prev_live["version"]} if prev_live.get("version") else {}}
                 if live:
                     stage = "LIVE_VERIFIED"
                     entry["live"] = {"run_id": live.get("id"), "completed_at": live.get("updated_at")}
+                    if (live.get("dossier_versions") or {}).get(dossier_id):
+                        entry["live"]["version"] = live["dossier_versions"][dossier_id]
                     history.setdefault("LIVE_VERIFIED", live.get("updated_at"))
         # Content stages of open work get a first-observed time; merged history is never back-filled.
         if is_open:
@@ -431,7 +454,7 @@ def reconcile(
             ici = ci_facts(intro_pr, ci_runs)
             pub = first_success_after(publish_runs, merged)
             lv = first_live_after(live_runs, _ts((pub or {}).get("updated_at")), dossier_id,
-                                  (main_explainers.get(dossier_id) or {}).get("verified_at")) if pub else None
+                                  (main_explainers.get(dossier_id) or {}).get("verified_at"), version) if pub else None
             facts = {
                 "pr": intro_pr.get("number"), "drafted_at": intro_pr.get("created_at"),
                 "ci_passed_at": ici.get("completed_at") if ici.get("conclusion") == "success" else None,
@@ -526,6 +549,8 @@ def reconcile(
         "research_notes": research_notes(snapshot.get("issues") or []),
         "evidence_index": evidence_index(packs or {}),
     }
+    if "live_report_index" in snapshot:
+        ledger["live_report_index"] = snapshot["live_report_index"]
     return ledger, list(merged_actions.values())
 
 
@@ -539,6 +564,7 @@ def evidence_index(packs: Mapping[str, Mapping[str, Any]]) -> dict[str, dict[str
         drafts = [d for d in pack.get("drafts") or [] if isinstance(d, Mapping)]
         out[seed] = {
             "status": pack.get("status"),
+            "source_fingerprint": pack.get("source_fingerprint"),
             "instruments": len([i for i in pack.get("instruments") or [] if i.get("status") == "ok"]),
             "draft_documents": any(d.get("document_excerpt") for d in drafts),
         }
@@ -643,12 +669,16 @@ WORK_ORDER = ("CI_PASSED", "CI_RUNNING", "STAMPED_AND_SYNCED", "JA_ZH_READY", "E
 
 
 def new_candidate_action(seed: str, queue_id: Any, evidence: Mapping[str, Any]) -> str:
-    claim = (f"Claim by pushing branch explainer/{seed} with the case file and opening a draft PR at once. ")
+    claim = ("Check main, branches and open PR files for overlap before work and submission. "
+             "Follow EXPLAINER_OPERATIONS.md for batch submission or coordinated claims. ")
     status = evidence.get("status")
     if status in ("ready", "partial"):
         return claim + (f"Copy case_file_template from data/explainer_evidence/{seed}.json into "
                         "data/explainer_state/<dossier-id>.json (record-data facts are already confirmed from e-Gov), "
                         "then interpret scope, obligation type, old vs new and delegation from the quoted texts.")
+    if status == "stale":
+        return claim + ("The retained evidence pack predates the current official-record fingerprint; "
+                        "refresh and recheck official sources before treating any fact as current.")
     if status == "ambiguous":
         return claim + (f"data/explainer_evidence/{seed}.json lists several promulgated candidates for this draft; "
                         "identify the right one from the quoted texts and record why, or hold it.")
@@ -659,6 +689,57 @@ def new_candidate_action(seed: str, queue_id: Any, evidence: Mapping[str, Any]) 
                     f"--queue-id {queue_id}) and confirm the sources.")
 
 
+# Editorial suggestions only. Titles indicate possible reader questions,
+# never measured search volume, legal effect or evidence sufficiency.
+EDITORIAL_TOPICS = {
+    "reader hypothesis": ("年金", "健康保険", "社会保険", "雇用保険", "給付", "育児", "子育て", "介護",
+                          "免状", "資格", "賃金", "所得税", "消費税", "掛金", "マイナンバー"),
+    "business": ("金融商品取引", "資金決済", "個人情報", "労働安全", "労働基準", "会社法", "課徴金",
+                 "電気通信事業", "本人確認", "中小企業", "外為", "外国為替", "取引適正化", "情報開示",
+                 "下請", "株式", "独占禁止", "サイバー", "経済安全保障"),
+    "specialist": ("不当廉売", "廃棄物", "水質", "化学物質", "ガス消費機器", "電気事業", "電気通信番号",
+                   "発電", "浄化槽", "種苗", "信用保証", "農業", "放射性", "エネルギー", "技術基準"),
+}
+
+
+def editorial_order(news, room, demand_seeds=()):
+    """Reorder only the first twenty unclaimed ready entries. Never fill a gap with a draft."""
+    pool = [row for row in news if row.get("evidence_status") == "ready"][:20]
+    selected = []
+    slots = ("reader hypothesis", "reader hypothesis", "business", "business", "specialist")
+    if not room or not pool:
+        return news
+    for slot in slots[max(0, len(slots) - room):]:
+        if not pool:
+            break
+        # Preserve leading high-priority statutory work and the queue's tie order.
+        row, reason = pool[0], "queue priority"
+        if (row.get("priority") or 0) < 30:
+            matches = [r for r in pool if any(term in (r.get("title_ja") or "")
+                                               for term in EDITORIAL_TOPICS[slot])]
+            measured = [r for r in pool if r["seed_item_id"] in demand_seeds]
+            if slot == "reader hypothesis" and measured:
+                row, reason = measured[0], "matched search demand"
+            elif matches:
+                row, reason = matches[0], slot
+        pool.remove(row)
+        selected.append({**row, "selection_basis": reason})
+    chosen = {row["seed_item_id"] for row in selected}
+    return selected + [row for row in news if row["seed_item_id"] not in chosen]
+
+
+def open_new_dossiers(ledger):
+    return [entry for entry in (ledger.get("dossiers") or {}).values()
+            if entry.get("kind") == "new" and entry.get("pr_state") == "open"
+            and entry.get("stage") in WORK_ORDER and not (entry.get("hold") or {}).get("active")]
+
+
+def remaining_starts(ledger, today):
+    counts = ((ledger.get("daily") or {}).get(today.isoformat()) or {}).get("new") or {}
+    used = max(counts.get("merged", 0), counts.get("live_verified", 0)) + len(open_new_dossiers(ledger))
+    return max(0, DAILY_TARGET - used)
+
+
 def slot_plan(
     ledger: Mapping[str, Any],
     queue: Mapping[str, Any],
@@ -667,15 +748,32 @@ def slot_plan(
     research_dir: Path,
     today: date,
     top: int = 8,
+    demand_seeds: Sequence[str] = (),
+    main_explainers: Mapping[str, Mapping[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
-    """What the next writing slot should do, most advanced unfinished work first."""
+    """Prioritize repairs, resume unfinished work, then unclaimed candidates."""
     plan: list[dict[str, Any]] = []
     dossiers = ledger.get("dossiers") or {}
+    canonical = ex.load_explainers() if main_explainers is None else main_explainers
     claimed: set[str] = set()
-    for entry in dossiers.values():
-        if entry.get("stage") in ("MERGED", "PAGES_DEPLOYED", "LIVE_VERIFIED") and not (entry.get("hold") or {}).get("active"):
+
+    def reserve(ids: Iterable[str]) -> None:
+        related = {item_id for item_id in ids if isinstance(item_id, str) and item_id}
+        claimed.update(related)
+        claimed.update(index.closure(sorted(related)))
+
+    # The daily queue can be older than a newly merged dossier, and the ledger
+    # prunes old completed entries. Apply the same coverage rule as build_queue
+    # to the current canonical files, not merely the unfinished ledger entries.
+    for entry in canonical.values():
+        if entry.get("status") != "withdrawn":
+            reserve(entry.get("related_item_ids") or [])
+    for dossier_id, entry in dossiers.items():
+        if (entry.get("stage") in ("MERGED", "PAGES_DEPLOYED", "LIVE_VERIFIED")
+                and not (entry.get("hold") or {}).get("active")
+                and (canonical.get(dossier_id) or {}).get("status") == "withdrawn"):
             continue
-        claimed.update(entry.get("related_item_ids") or [])
+        reserve([*(entry.get("related_item_ids") or []), entry.get("seed_item_id")])
     active = [e for e in dossiers.values()
               if e.get("stage") in WORK_ORDER and not (e.get("hold") or {}).get("active")]
     active.sort(key=lambda e: (WORK_ORDER.index(e["stage"]), str(e.get("pr_created_at") or ""), e["dossier_id"]))
@@ -687,23 +785,39 @@ def slot_plan(
                 max((e.get("dispatches") or {}).values()) >= MAX_DISPATCHES_PER_DOSSIER:
             plan.append({"tier": "investigate", "dossier_id": e["dossier_id"], "stage": e["stage"],
                          "action": "Automatic Publish/LIVE recovery exhausted: read the failed run logs and fix the cause."})
+    current_reports = None
     for q in queue.get("entries") or []:
         if q.get("kind") == "update" and "validation_errors" in (q.get("reasons") or []):
             if q.get("explainer_id") in dossiers and dossiers[q["explainer_id"]].get("stage") in WORK_ORDER:
                 continue
-            plan.append({"tier": "repair", "dossier_id": q.get("explainer_id"), "stage": "PUBLISHED_INVALID",
-                         "action": "A published explainer fails validation and is withheld: fix " + "; ".join(q.get("errors") or [])[:300]})
+            # The daily queue can be stale. Use the full validator, not a
+            # single-dossier check: duplicate coverage is a global constraint.
+            dossier_id = q.get("explainer_id")
+            errors = q.get("errors") or []
+            if current_reports is None:
+                current_reports = ex.validate_all(canonical, index, today)
+            report = current_reports.get(dossier_id)
+            if report is not None:
+                if not report.errors:
+                    continue
+                errors = report.errors
+            plan.append({"tier": "repair", "dossier_id": dossier_id, "stage": "PUBLISHED_INVALID",
+                         "action": "A published explainer fails validation and is withheld: fix " + "; ".join(errors)[:300]})
     for q in queue.get("entries") or []:
         if q.get("kind") != "new":
             continue
         seed = q.get("suggested_seed_item_id") or (q.get("item_ids") or [None])[0]
         if not seed:
             continue
-        closure = set(index.closure([seed])) or {seed}
+        closure = set(index.closure([seed])) | {seed}
         if closure & claimed:
             continue
         packet = research_dir / f"{seed}.json"
         evidence = (ledger.get("evidence_index") or {}).get(seed) or {}
+        if evidence.get("source_fingerprint") and evidence["source_fingerprint"] != index.fingerprint([seed]):
+            # Historical evidence remains available, but do not advertise a
+            # stale pack as ready for immediate drafting.
+            evidence = {**evidence, "status": "stale"}
         notes = sorted({n for raw in closure for n in (ledger.get("research_notes") or {}).get(raw, [])})
         prior = (f"Prior research exists in issue(s) {', '.join('#' + str(n) for n in notes)}: read it first, "
                  "carry its verified sources into the case file, and do not repeat what it already established. ") if notes else ""
@@ -717,10 +831,14 @@ def slot_plan(
             "action": prior + new_candidate_action(seed, q.get("queue_id"), evidence),
         })
         claimed |= closure
+    # A stale published dossier can block every PR through the global CI gate.
+    # Resolve these before resuming unrelated drafts, without weakening validation.
+    plan.sort(key=lambda p: 0 if p["tier"] == "repair" else 1)
     # Candidates whose official text is already in hand come first: a writer can finish
     # them without any network access. Queue order breaks ties.
     news = [p for p in plan if p["tier"] == "new"]
     news.sort(key=lambda p: EVIDENCE_RANK.get(p.get("evidence_status"), 3))
+    news = editorial_order(news, remaining_starts(ledger, today), demand_seeds)
     plan = [p for p in plan if p["tier"] != "new"] + news
     for q in queue.get("entries") or []:
         reasons = q.get("reasons") or []
@@ -750,15 +868,129 @@ def capacity_lines(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]],
     wip = Counter(e.get("stage") for e in (ledger.get("dossiers") or {}).values()
                   if e.get("stage") in WORK_ORDER and not (e.get("hold") or {}).get("active"))
     return ["", "### Capacity", "",
-            f"- New dossiers LIVE-verified in the last 7 days: {live7} ({live7 / 7:.1f}/day; target {DAILY_TARGET}/day).",
+            f"- New dossiers LIVE-verified in the previous 7 complete JST days: {live7} ({live7 / 7:.1f}/day; target {DAILY_TARGET}/day).",
             "- Unclaimed new candidates by evidence: " + (", ".join(f"{k} {v}" for k, v in sorted(by.items())) or "none")
             + " (ready = promulgated text, diff, dates and supplementary provisions already in "
               "data/explainer_evidence; no network needed to write).",
             "- Work in progress: " + (", ".join(f"{k} {v}" for k, v in sorted(wip.items())) or "none") + "."]
 
 
+def production_lines(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]], now: datetime) -> list[str]:
+    """Plan work, never grant review/merge authority or count pending work as LIVE."""
+    today = now.astimezone(JST).date().isoformat()
+    counts = ((ledger.get("daily") or {}).get(today) or {}).get("new") or {}
+    live, merged = counts.get("live_verified", 0), counts.get("merged", 0)
+    pending = max(0, merged - live)
+    open_new = open_new_dossiers(ledger)
+    room = remaining_starts(ledger, now.astimezone(JST).date())
+    ready = list(dict.fromkeys(step["seed_item_id"] for step in plan
+                              if step.get("tier") == "new" and step.get("evidence_status") == "ready"
+                              and step.get("seed_item_id")))
+    primary, reserve = ready[:room], ready[room:room + DAILY_TARGET] if room or open_new else []
+    lines = ["", "### Today's production plan (JST)", "",
+             f"- LIVE gap {max(0, DAILY_TARGET - live)}. Merged awaiting verification {pending}. "
+             f"Open new PR dossiers {len(open_new)}. New starts needed {room}.",
+             "- Resolve repairs and resume active work first. Recheck main and open claims before each start."]
+    # Count distinct, unclaimed, ready seeds only. This is a stock signal,
+    # never a request to bypass holds or launch a paid job.
+    floor = 3 * DAILY_TARGET
+    after_plan = len(ready) - len(primary)
+    lines.append(f"- Ready after planned starts: {after_plan} ({after_plan // DAILY_TARGET} full target days).")
+    if after_plan < floor:
+        lines.append(f"- Refill gap: {floor - after_plan} to restore a three-day reserve. "
+                     "Review missing or stale evidence at the next regular refresh; do not count drafts.")
+    if primary:
+        lines.append("- New work in order (2 + 2 + 1, stop at target): " + ", ".join(primary))
+        basis = {step.get("seed_item_id"): step["selection_basis"] for step in plan if step.get("selection_basis")}
+        if basis:
+            lines.append("- Editorial basis in order: " + ", ".join(basis.get(seed, "queue priority") for seed in primary)
+                         + ". Check actual demand and legal urgency before choosing. Topic matches are provisional.")
+    if reserve:
+        lines.append("- Replacements only if blocked: " + ", ".join(reserve))
+    if len(primary) < room:
+        lines.append(f"- Ready candidates missing from this view: {room - len(primary)}. "
+                     "Check the full queue and evidence before drafting.")
+    if not room:
+        lines.append("- No additional starts now. Finish outstanding review and LIVE checks.")
+    return lines
+
+
+def update_plan(ledger, queue, today, canonical):
+    """Read-only JST rotation, separate from new starts. Never claim a dossier."""
+    groups = {"records": [], "stage": [], "review": []}
+    urgent = []
+    seen = set()
+    for row in queue.get("entries") or []:
+        key = row.get("explainer_id")
+        if row.get("kind") != "update" or not key or key in seen:
+            continue
+        article = canonical.get(key) or {}
+        state = (ledger.get("dossiers") or {}).get(key) or {}
+        reasons = row.get("reasons") or []
+        if (article.get("status") != "published" or row.get("errors") or "validation_errors" in reasons
+                or article.get("verified_at") != row.get("verified_at")
+                or state.get("pr_state") == "open" or (state.get("hold") or {}).get("active")
+                or (state and state.get("stage") != "LIVE_VERIFIED")):
+            continue
+        triggers = sorted(set(reasons) & {"stage_overtaken:promulgated",
+                                          "stage_overtaken:effective_date_passed"})
+        if triggers:
+            urgent.append({"dossier_id": key, "reason": "urgent", "triggers": triggers})
+            seen.add(key)
+            continue
+        if "official_records_changed" in reasons:
+            group = "records"
+        elif any(r.startswith("stage_overtaken:") for r in reasons):
+            group = "stage"
+        elif {"scheduled_recheck", "verification_old"}.intersection(reasons):
+            group = "review"
+        else:
+            continue
+        seen.add(key)
+        groups[group].append(key)
+    for group, keys in groups.items():
+        keys.sort()
+        if keys:
+            # Two routine slots a week. Advance on each slot, even with an even pool.
+            week = (today.toordinal() - 1) // 7
+            step = today.toordinal()
+            if group == "review":
+                step = 2 * week + int(today.weekday() >= 3)
+            elif group == "stage" and groups["review"] and groups["records"]:
+                # Skip reserved routine days without stranding a seven-item pool.
+                step = 5 * week + (0, 0, 1, 2, 2, 3, 4)[today.weekday()]
+            offset = step % len(keys)
+            groups[group] = keys[offset:] + keys[:offset]
+    ranked = []
+    for i in range(max(map(len, groups.values()))):
+        for group in ("records", "stage", "review"):
+            if i < len(groups[group]):
+                ranked.append({"dossier_id": groups[group][i], "reason": group})
+    if today.weekday() in (0, 3) and groups["review"] and ranked[0]["reason"] != "review":
+        ranked.insert(1, ranked.pop(next(i for i, r in enumerate(ranked) if r["reason"] == "review")))
+    return urgent + ranked
+
+
+def update_lines(ranked):
+    lines = ["", "### Existing articles (separate from five new LIVE dossiers)", "",
+             f"- Eligible for review: {len(ranked)}. Check main, open PRs, holds and sources before starting."]
+    counts = Counter(row["reason"] for row in ranked)
+    lines.append("- Signals: " + ", ".join(f"{k}={counts[k]}" for k in ("urgent", "records", "stage", "review")))
+    regular = []
+    for row in ranked:
+        if row["reason"] == "urgent":
+            lines.append(f"- Urgent: {row['dossier_id']} ({', '.join(row['triggers'])}). "
+                         "Check today in addition to ordinary reviews. Verify legal effect first.")
+        else:
+            regular.append(row)
+    for i, row in enumerate(regular[:5]):
+        role = "Review" if i < 2 else "Reserve"
+        lines.append(f"- {role}: {row['dossier_id']} ({row['reason']})")
+    return lines
+
+
 def report_markdown(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]], actions: Sequence[Mapping[str, Any]],
-                    ci_runs: Sequence[Mapping[str, Any]] = (), now: datetime | None = None) -> str:
+                    ci_runs: Sequence[Mapping[str, Any]] = (), now: datetime | None = None, *, updates=None) -> str:
     now = now or datetime.now(timezone.utc)
     today = now.astimezone(JST).date().isoformat()
     daily = ledger.get("daily") or {}
@@ -804,6 +1036,21 @@ def report_markdown(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]]
                  if dwell and to_live and ci_d else "**Durations:** not enough data in the window yet.")
     if ci_fail:
         lines.append("**CI failures by step (14 days):** " + ", ".join(f"{k} {v}" for k, v in ci_fail.most_common()))
+    lines += production_lines(ledger, plan, now)
+    if updates is not None:
+        lines += update_lines(updates)
+    if held:
+        lines += ["", "### Hold review (no automatic clearance)", "",
+                  "See operations/EXPLAINER_OPERATIONS.md for the 2026-12-23 source review."]
+        for entry in sorted(held, key=lambda row: row["dossier_id"]):
+            hold = entry["hold"]
+            evidence = entry.get("evidence") or {}
+            at_hold = hold.get("evidence_digest_at_hold")
+            current = evidence.get("digest")
+            change = ("unknown" if not (at_hold and current)
+                      else "unchanged" if at_hold == current else "changed")
+            lines.append(f"- {entry['dossier_id']}: {hold.get('unblock_condition') or 'check case file'}"
+                         f", pack={evidence.get('status') or 'unknown'}, evidence change={change}")
     lines += capacity_lines(ledger, plan, now)
     lines += ["", "### Unfinished dossiers", "", "| dossier | stage | last success | PR | CI fails | next action |", "|---|---|---|---|---|---|"]
     for e in sorted(dossiers.values(), key=lambda e: (-RANK.get(e.get("stage"), 0), e["dossier_id"])):
@@ -814,7 +1061,7 @@ def report_markdown(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]]
                      f"{e.get('last_success_stage')} | {pr} | {(e.get('ci') or {}).get('failed_runs', 0)} | "
                      f"{str(e.get('next_action')).replace('|', '/')[:220]} |")
     lines += ["", "### Next slot plan", ""]
-    for n, step in enumerate(plan, start=1):
+    for n, step in enumerate(plan[:10], start=1):
         target = step.get("dossier_id") or step.get("queue_id")
         lines.append(f"{n}. [{step['tier']}] {target} — {step['action'][:300]}")
     if actions:
@@ -824,11 +1071,14 @@ def report_markdown(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]]
         reasons = []
         if held:
             reasons.append(f"{len(held)} on hold ({', '.join(sorted(e['dossier_id'] for e in held))[:200]})")
-        stuck = [e for e in dossiers.values() if e.get("stage") in ("RESEARCH_REQUIRED", "SOURCES_VERIFIED")]
+        stuck = [e for e in dossiers.values() if e.get("stage") in ("RESEARCH_REQUIRED", "SOURCES_VERIFIED")
+                 and not (e.get("hold") or {}).get("active")]
         if stuck:
             reasons.append(f"{len(stuck)} still in research/English drafting")
-        if not any(p["tier"] == "new" for p in plan):
-            reasons.append("no unclaimed new queue candidates")
+        if merged > live:
+            reasons.append(f"{merged - live} merged pending LIVE")
+        if merged < DAILY_TARGET and not any(p["tier"] == "new" for p in plan):
+            reasons.append("no unclaimed new candidates in this view")
         lines += ["", "**Why the target is not met yet:** " + ("; ".join(reasons) or "not enough dossiers started today") + "."]
     return "\n".join(lines) + "\n"
 
@@ -872,14 +1122,23 @@ def main(argv: Sequence[str] | None = None) -> int:
     n = sub.add_parser("next")
     n.add_argument("--top", type=int, default=8)
     n.add_argument("--json", action="store_true")
+    n.add_argument("--demand-seed", action="append", default=[], help="Ready seed matched to current search data (repeatable, local only)")
+    sub.add_parser("updates").add_argument("--json", action="store_true")
     sub.add_parser("report")
     args = parser.parse_args(argv)
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     now = _ts(args.now) if args.now else datetime.now(timezone.utc)
     previous = ex.load_json(args.ledger) if args.ledger.is_file() else None
-    index, explainers, bundles, states = _load_repo(args.raw)
     queue = ex.load_json(ex.QUEUE_PATH) if ex.QUEUE_PATH.is_file() else {}
+    day = now.astimezone(JST).date()
+    if args.command == "updates":
+        if previous is None or not queue:
+            raise SystemExit("Missing ledger or queue")
+        ranked = update_plan(previous, queue, day, ex.load_explainers())
+        print(json.dumps(ranked, ensure_ascii=False, indent=2) if args.json else "\n".join(update_lines(ranked)))
+        return 0
+    index, explainers, bundles, states = _load_repo(args.raw)
     if args.command == "reconcile":
         snapshot = ex.load_json(args.snapshot)
         live_report = ex.load_json(args.live_report) if args.live_report and args.live_report.is_file() else None
@@ -888,8 +1147,9 @@ def main(argv: Sequence[str] | None = None) -> int:
                                     run_id=os.environ.get("GITHUB_RUN_ID"), live_report=live_report,
                                     packs=load_packs())
         changed = ex.write_if_changed(args.ledger, dump(ledger))
-        plan = slot_plan(ledger, queue, index=index, research_dir=es.RESEARCH_DIR, today=now.astimezone(JST).date())
-        text = report_markdown(ledger, plan, actions, snapshot.get("ci_runs") or [], now)
+        plan = slot_plan(ledger, queue, index=index, research_dir=es.RESEARCH_DIR, today=now.astimezone(JST).date(), top=0)
+        text = report_markdown(ledger, plan, actions, snapshot.get("ci_runs") or [], now,
+                               updates=update_plan(ledger, queue, day, explainers))
         if args.actions_out:
             args.actions_out.write_text(json.dumps(actions, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if args.report_out:
@@ -906,15 +1166,16 @@ def main(argv: Sequence[str] | None = None) -> int:
     if previous is None:
         raise SystemExit(f"{args.ledger} does not exist yet; it is written by the explainer-pipeline workflow")
     plan = slot_plan(previous, queue, index=index, research_dir=es.RESEARCH_DIR, today=now.astimezone(JST).date(),
-                     top=getattr(args, "top", 8))
+                     top=getattr(args, "top", 8), demand_seeds=getattr(args, "demand_seed", ()))
     if args.command == "next":
         if args.json:
             print(json.dumps(plan, ensure_ascii=False, indent=2))
         else:
+            print("\n".join(production_lines(previous, plan, now)))
             for n_, step in enumerate(plan, start=1):
                 print(f"{n_}. [{step['tier']}] {step.get('dossier_id') or step.get('queue_id')}: {step['action']}")
         return 0
-    print(report_markdown(previous, plan, [], [], now), end="")
+    print(report_markdown(previous, plan, [], [], now, updates=update_plan(previous, queue, day, explainers)), end="")
     return 0
 
 

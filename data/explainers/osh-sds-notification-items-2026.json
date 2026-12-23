@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "dossier_id": "osh-sds-notification-items-2026",
+  "status": "published",
+  "review_state": "ai_checked",
+  "title_en": "Chemical SDS notification items expanded from 2030: identifiers, respirators, gloves and classifications",
+  "quick_take": {
+    "what_changed": "MHLW Ordinance No. 158 of 2026 (Reiwa 8) expands the items that must be notified for covered chemicals from 6 to 10, adding ingredient identifiers, suitable respirator types, unsuitable glove materials and chemical classifications, effective 1 April 2030.",
+    "who_is_affected": "Businesses that transfer or provide covered chemicals in Japan, and downstream employers that rely on safety data sheets for risk assessment and protective-equipment selection, are affected.",
+    "what_to_do_now": "Map current SDS data fields against the new Article 34-2-4 items and plan supplier data collection well before 1 April 2030; the expanded items are not yet in force."
+  },
+  "instrument_type": "ministerial_ordinance",
+  "current_stage": "promulgated",
+  "related_item_ids": [
+    "raw-f8257d01868de285"
+  ],
+  "instruments": [
+    {
+      "number": "令和八年厚生労働省令第百五十八号",
+      "name_ja": "労働安全衛生規則の一部を改正する省令",
+      "name_en": "Ministerial Ordinance Partially Amending the Ordinance on Industrial Safety and Health (MHLW Ordinance No. 158 of 2026)"
+    },
+    {
+      "number": "昭和四十七年労働省令第三十二号",
+      "name_ja": "労働安全衛生規則",
+      "name_en": "Ordinance on Industrial Safety and Health (Ministry of Labour Ordinance No. 32 of 1972), as amended"
+    }
+  ],
+  "watch_pages": [
+    {
+      "label": "e-Gov Law Search: Ordinance on Industrial Safety and Health revision history",
+      "url": "https://laws.e-gov.go.jp/law/347M50002000032"
+    },
+    {
+      "label": "MHLW: chemical substances management expert meeting interim summary (30 August 2024)",
+      "url": "https://www.mhlw.go.jp/stf/newpage_42999.html"
+    }
+  ],
+  "background": {
+    "paragraphs": [
+      "Japan has been shifting chemical regulation from substance-by-substance controls to autonomous management: for substances whose hazards the government has confirmed, employers are expected to use labels and safety data sheets (SDS) to assess risk and reduce exposure. MHLW explained to the Labour Policy Council that the substances covered by labelling, SDS notification, risk assessment and exposure-reduction duties would expand to about 2,900 in April 2026, making the accuracy and completeness of hazard information passed from manufacturers to users more important, not less.",
+      "The expert meeting on chemical substances management reported in August 2024 that SDS notification items needed to be enriched so that risk assessment can be done properly, and identified four items that should be mandatory: a common identifier such as a CAS number so users can identify ingredients whose names are hard to read; the laws and classifications applying to each ingredient; a negative list of unsuitable protective-glove materials, because a supplier who does not know the user's exact work cannot sensibly prescribe one recommended glove; and the type of respiratory protective equipment, including canister type for gas masks. Ordinance No. 158 of 2026 writes that design into Article 34-2-4 of the Ordinance on Industrial Safety and Health.",
+      "Article 34-2-4 lists the matters specified by MHLW ordinance under Article 57-2(1)(7) of the Industrial Safety and Health Act, which requires a person transferring or providing a covered substance to notify the recipient of its name, ingredients and content, properties, effects on the body, storage and handling precautions, emergency measures, and the ordinance-specified matters. The amendment therefore expands the content of an existing notification duty; it does not create a free-standing SDS regime, and the Act's exclusion for products mainly for general consumer use is unchanged by this ordinance."
+    ],
+    "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  "history": {
+    "paragraphs": [
+      "The policy path runs from the phased introduction of the new chemical regulation from April 2023, through the expert meeting's interim summary of 30 August 2024 on improving hazard-information notification, to deliberation in the Safety and Health Subcommittee of the Labour Policy Council, where MHLW presented the four mandatory items and the reasons for choosing a glove negative list over a positive recommendation.",
+      "MHLW Ordinance No. 158 of 2026 was promulgated on 24 November 2026. Its supplementary provision fixes commencement on 1 April 2030, giving suppliers and users a preparation period of more than three years, consistent with the expert discussion that SDS items should be expanded with a long lead time while electronic and standardised notification is promoted. Article 42-5, on when personal exposure measurement rules apply, is also listed in the e-Gov diff, but the reproduced text is substantively unchanged."
+    ],
+    "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  "next_steps": {
+    "confirmed": [
+      {
+        "text": "The supplementary provision of Ordinance No. 158 of 2026 provides that the ordinance enters into force on 1 April 2030.",
+        "source_ids": [
+          "s1"
+        ]
+      }
+    ],
+    "expected": [
+      "MHLW guidance, model SDS entries and any standard electronic format are expected to be developed during the preparation period; suppliers will need ingredient-level data on identifiers, classifications, respirators and glove materials before commencement."
+    ],
+    "uncertainties": [
+      "How MHLW will treat ingredient identifiers for mixtures and trade-secret alternative names in practice, beyond the exceptions written into Article 34-2-4 item 3, is not settled by the ordinance text alone.",
+      "Whether the website-address alternative for the glove negative list in item 6 will be supported by standard formats, and how often linked information must be updated, remains to be clarified in guidance."
+    ]
+  },
+  "business_impact": {
+    "paragraphs": [
+      "From 1 April 2030, suppliers must add four kinds of information to the current 6 ordinance items. Item 3 requires a widely used ingredient-specific identifier, except where none exists or ingredient information is notified by an alternative chemical name under Article 57-2(3) of the Act. Item 5 requires the appropriate respirator type for the ingredient, limited to substances whose composition at use is clear, including canister type for gas masks and powered air-purifying respirators with gas-filtering function. Item 6 requires, only for skin-damaging chemicals, specified chemical substances and tetraalkyl lead, the impermeable glove materials unsuitable because the ingredient permeates them quickly, which may instead be notified by a website address including a two-dimensional code. Item 9 requires the ingredient's chemical classification where it falls in the listed categories, such as dangerous substances, specified chemical substances, organic solvents, risk-assessment substances, concentration-standard substances, carcinogenic substances, skin-damaging chemicals and substances restricted for pregnant and nursing workers; prescribed abbreviations may be used.",
+      "For downstream employers, the practical effect is better inputs for risk assessment and protective-equipment selection, but also a data-management task: SDS libraries, purchasing specifications and chemical inventories will need fields for identifiers and classifications, and contracts should allocate who supplies respirator and glove information for mixtures. The duty in Article 57-2 of the Act remains a notification duty on transfer or provision; this ordinance does not by itself impose a new exposure limit or ban a substance."
+    ],
+    "checklist": [
+      "Inventory covered chemicals supplied or received in Japan and check which SDS fields are missing for items 3, 5, 6 and 9 of new Article 34-2-4.",
+      "Confirm with suppliers how ingredient identifiers will be shown where an alternative chemical name is used, and whether glove information will be given by website address.",
+      "Update SDS templates, chemical inventory systems and protective-equipment selection procedures in time for 1 April 2030."
+    ],
+    "source_ids": [
+      "s1",
+      "s2",
+      "s3"
+    ]
+  },
+  "key_dates": [
+    {
+      "kind": "promulgated",
+      "date": "2026-11-24",
+      "label": "MHLW Ordinance No. 158 of 2026 promulgated",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "kind": "effective",
+      "date": "2030-04-01",
+      "label": "Expanded SDS notification items enter into force",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "official_sources": [
+    {
+      "id": "s1",
+      "kind": "primary",
+      "publisher": "e-Gov Law Search",
+      "title": "Revision history of the Ordinance on Industrial Safety and Health, including MHLW Ordinance No. 158 of 2026 promulgated on 24 November 2026 and effective on 1 April 2030",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/347M50002000032",
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s2",
+      "kind": "primary",
+      "publisher": "Ministry of Health, Labour and Welfare",
+      "title": "Interim summary of the expert meeting on chemical substances management (30 August 2024)",
+      "url": "https://www.mhlw.go.jp/stf/newpage_42999.html",
+      "accessed_at": "2026-12-11"
+    },
+    {
+      "id": "s3",
+      "kind": "primary",
+      "publisher": "Ministry of Health, Labour and Welfare",
+      "title": "167th Safety and Health Subcommittee of the Labour Policy Council: improving chemical risk assessment and SDS notification items",
+      "url": "https://www.mhlw.go.jp/stf/newpage_45549.html",
+      "accessed_at": "2026-12-11"
+    }
+  ],
+  "verified_at": "2026-12-11",
+  "source_fingerprint": "sha256:f685b45c77df7983e74d018113a789be",
+  "author": "muse",
+  "review_notes": "New dossier 2026-12-11 from queue seed raw-f8257d01868de285 (evidence pack ready). Article 34-2-4 old/new text, promulgation 2026-11-24 and commencement 2030-04-01 checked against the evidence pack diff and e-Gov revision history; Article 42-5 diff is substantively unchanged. Background from MHLW interim summary of 2024-08-30 and the 167th Safety and Health Subcommittee record (about 2,900 covered substances from April 2026; four mandatory items; glove negative-list rationale). The public-comment detail page for the draft now returns the e-Gov system-error page, so comment count and results are unconfirmed and not stated."
+}

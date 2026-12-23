@@ -22,6 +22,17 @@ EGOV_PC = "e-Gov Public Comment (意見募集案件一覧)"
 DIET = "House of Representatives (衆議院) 議案情報"
 
 
+class TimelineDateTests(unittest.TestCase):
+    def test_day_prefix_reuse_preserves_date_validation(self):
+        lt._parse_day.cache_clear()
+        self.addCleanup(lt._parse_day.cache_clear)
+        self.assertEqual(lt.parse_date(" 2024-02-29T23:59:00+09:00 "), date(2024, 2, 29))
+        self.assertEqual(lt.parse_date("2024-02-29"), date(2024, 2, 29))
+        self.assertEqual(lt._parse_day.cache_info().hits, 1)
+        for value in (None, [], {}, "2024-2-9", "2023-02-29", "2024-02-30"):
+            self.assertIsNone(lt.parse_date(value))
+
+
 def law(item_id, target, number, amending, amending_number, promulgated, effective="", **extra):
     summary = (
         f"更新一覧日: 20261016; 対象法令: {target}; 法令番号: {number}; 改正法令: {amending}; "

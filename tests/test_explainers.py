@@ -309,6 +309,33 @@ class TestQueue(Base):
         published = {"raw-order-a": {"id": "raw-order-a", "area": "Other", "stage": "Promulgated"}}
         self.assertEqual(ex.build_queue(self.index, published, {}, TODAY)["entries"], [])
 
+    def test_new_queue_retains_recency_tiebreak(self):
+        # Build a synthetic timeline with equal priority and differing recency.
+        from types import SimpleNamespace
+        rows = {}
+        timeline = {}
+        published = {}
+        for i in range(55):
+            raw_id = f"raw-{i:016x}"
+            key = f"draft:{raw_id}"
+            rows[raw_id] = {"source_name": "e-Gov Public Comment", "title_ja": str(i),
+                           "first_seen_at": f"2026-10-{1 + i // 2:02d}"}
+            timeline[raw_id] = SimpleNamespace(member_ids=[raw_id], key=key, cross_source=False,
+                                               next_step="comment", events=[])
+            published[raw_id] = {"area": "Energy / Environment", "impact_level": "Medium",
+                                 "stage": "Public Comment Open"}
+        class SyntheticIndex:
+            raw_by_id = rows
+            def closure(self, ids):
+                return list(ids)
+        index = SyntheticIndex()
+        index.timeline = timeline
+        entries = ex.build_queue(index, published, {}, TODAY)["entries"]
+        self.assertEqual(len(entries), 50)
+        dates = [row["newest_record_first_seen"] for row in entries]
+        self.assertEqual(dates, sorted(dates, reverse=True))
+        self.assertEqual(entries[0]["suggested_seed_item_id"], "raw-0000000000000036")
+
     def test_committed_queue_file_matches_its_schema(self):
         path = REPO_ROOT / "data" / "explainer_queue.json"
         queue = json.loads(path.read_text(encoding="utf-8"))

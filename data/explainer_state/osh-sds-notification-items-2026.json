@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "dossier_id": "osh-sds-notification-items-2026",
+  "kind": "new",
+  "queue_id": "instrument:令和八年厚生労働省令第百五十八号",
+  "seed_item_id": "raw-f8257d01868de285",
+  "hold": null,
+  "next_action": "Publish with the JOGMEC enacted-stage repair in one PR; after merge verify Publish, Pages and LIVE for both dossiers, then recheck before 2030-04-01 commencement.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/347M50002000032",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-10T15:28:03Z",
+      "sha256": "4b5a8239e05d427aadbf13f1d7dab46decae2db412d29be85aa401b902a4e620",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-f8257d01868de285"
+    },
+    {
+      "id": "s2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/347M50002000032_20300401_508M60000100158?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-10T15:28:03Z",
+      "sha256": "d4d5bbd016dfbc97e60a772f3b845c5ef9efb50adc0d44212571e7f5dc2d970a",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-f8257d01868de285"
+    },
+    {
+      "id": "s3",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/347M50002000032_20280401_508M60000100068?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-10T15:28:04Z",
+      "sha256": "104c949c40133d6e9567cb5df8fae0c5fb772528618f712446907af9a70603f5",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-f8257d01868de285"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.mhlw.go.jp/stf/newpage_42999.html",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "attempts": 0,
+      "excerpt": "MHLW release of 2024-08-30 publishing the expert meeting interim summary on improving hazard-information notification for proper risk assessment under the new chemical regulation phased in from April 2023; read 2026-12-11."
+    },
+    {
+      "id": "s5",
+      "url": "https://www.mhlw.go.jp/stf/newpage_45549.html",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "attempts": 0,
+      "excerpt": "167th Safety and Health Subcommittee record read 2026-12-11: covered substances expanding to about 2,900 in April 2026; four mandatory SDS items (identifier such as CAS number, applicable laws/classifications, glove negative list, respirator and canister types) and the rationale for a negative list."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "category": "instrument_form",
+      "status": "confirmed",
+      "statement": "MHLW Ordinance No. 158 of 2026 (令和八年厚生労働省令第百五十八号) amending the Ordinance on Industrial Safety and Health; e-Gov records it as promulgated, not yet in force (promulgated_instrument).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-f8257d01868de285#instrument_form",
+      "value": "promulgated_instrument"
+    },
+    {
+      "id": "f2",
+      "category": "promulgation_date",
+      "status": "confirmed",
+      "statement": "Promulgated 2026-11-24 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-f8257d01868de285#promulgation_date"
+    },
+    {
+      "id": "f3",
+      "category": "effective_date",
+      "status": "confirmed",
+      "statement": "Effective 2030-04-01 (supplementary provision: この省令は、令和十二年四月一日から施行する。).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-f8257d01868de285#effective_date"
+    },
+    {
+      "id": "f4",
+      "category": "partial_effective_date",
+      "status": "not_applicable",
+      "statement": "Single commencement stage.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-f8257d01868de285#partial_effective_date"
+    },
+    {
+      "id": "f5",
+      "category": "amended_provisions",
+      "status": "confirmed",
+      "statement": "Provisions changed (e-Gov old/new text): 第34条の2の4 (substantive expansion from six to ten notification items) and 第42条の5 (reproduced text substantively unchanged).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-f8257d01868de285#amended_provisions"
+    },
+    {
+      "id": "f6",
+      "category": "old_vs_new",
+      "status": "confirmed",
+      "statement": "Article 34-2-4 expands from six to ten items: new item 3 ingredient identifier (exceptions: none exists, alternative-name notification), item 5 appropriate respirator type including canister (only where composition at use is clear), item 6 unsuitable impermeable glove materials (only skin-damaging chemicals, specified chemical substances, tetraalkyl lead; website address may substitute), item 9 ingredient chemical classification with prescribed abbreviations; former items on stability, applicable laws and other reference matters move to items 7, 8 and 10.",
+      "source_ids": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "id": "f7",
+      "category": "scope",
+      "status": "confirmed",
+      "statement": "Persons transferring or providing covered substances (通知対象物) under Industrial Safety and Health Act Article 57-2(1), who must notify the ordinance-specified matters in Article 34-2-4; downstream employers use the information for risk assessment. The Act exclusion for products mainly for general consumer use is not changed by this ordinance.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "id": "f8",
+      "category": "obligation_type",
+      "status": "confirmed",
+      "statement": "Notification obligation: the expanded items form part of the Article 57-2(1) duty to notify on transfer or provision, from commencement on 2030-04-01. No new exposure limit or substance ban is imposed by this ordinance.",
+      "source_ids": [
+        "s2"
+      ],
+      "value": [
+        "obligation"
+      ]
+    },
+    {
+      "id": "f9",
+      "category": "transitional_measures",
+      "status": "not_applicable",
+      "statement": "The supplementary provision contains only the commencement date (2030-04-01); no transitional sentence was found in the evidence pack.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-f8257d01868de285#transitional_measures"
+    },
+    {
+      "id": "f10",
+      "category": "delegation",
+      "status": "confirmed",
+      "statement": "Article 34-2-4 implements the delegation in Industrial Safety and Health Act Article 57-2(1)(7) (matters specified by MHLW ordinance). Item 9 classifications refer to the Enforcement Order appendices and related ministerial ordinances; no further delegation is created by the amendment itself.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "id": "f11",
+      "category": "policy_background",
+      "status": "inference",
+      "statement": "Shift to autonomous chemical management with about 2,900 covered substances from April 2026 made SDS content quality central to risk assessment; the August 2024 expert interim summary proposed the four mandatory items, including a glove negative list because suppliers cannot know each user's work conditions.",
+      "source_ids": [
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "id": "f12",
+      "category": "business_impact",
+      "status": "inference",
+      "statement": "Suppliers must collect ingredient-level identifier, classification, respirator and glove data and revise SDS systems before 2030-04-01; downstream employers gain better risk-assessment and protective-equipment inputs but must update SDS libraries and inventories.",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5"
+      ]
+    }
+  ],
+  "unresolved": [
+    "Public-comment results for the draft are unconfirmed: the e-Gov detail page returned the system-error page on 2026-12-11, so comment count and any draft changes are not stated.",
+    "Practical treatment of identifiers for mixtures and trade-secret alternative names beyond Article 34-2-4 item 3 exceptions awaits MHLW guidance."
+  ],
+  "created_on": "2026-12-11"
+}

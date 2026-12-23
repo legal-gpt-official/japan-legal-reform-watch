@@ -4,9 +4,10 @@ from __future__ import annotations
 import copy
 import json
 import sys
+import tempfile
 import unittest
 from unittest import mock
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -164,6 +165,65 @@ class AmendmentTests(unittest.TestCase):
         c = ev.EgovClient(fetch=FakeFetch(), max_calls=1)
         with self.assertRaises(ev.FetchBudgetExceeded):
             ev.amendment_evidence(c, LAW_ID, NEW, date(2026, 11, 15))
+
+
+class HistoricalCacheTests(unittest.TestCase):
+    def test_only_previous_revision_reused_and_fresh_revisions_always_read(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = ev.HistoricalLawCache(Path(tmp))
+            first = ev.EgovClient(fetch=FakeFetch(), historical_cache=cache)
+            a = ev.amendment_evidence(first, LAW_ID, NEW, date(2026, 11, 15))
+            second = ev.EgovClient(fetch=FakeFetch(), historical_cache=cache)
+            b = ev.amendment_evidence(second, LAW_ID, NEW, date(2026, 11, 15))
+            self.assertEqual((first.calls, second.calls, second.historical_hits), (3, 2, 1))
+            self.assertEqual(a["diff"], b["diff"])
+            self.assertEqual(a["previous_law_data_source"], b["previous_law_data_source"])
+            self.assertIn(f"{ev.API}/law_revisions/{LAW_ID}", second.fetch.calls)
+            self.assertTrue(any(NEW in url for url in second.fetch.calls))
+            self.assertFalse(any(OLD in url for url in second.fetch.calls))
+
+    def test_updated_revision_invalidates_cache_and_forced_run_reads_all(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = ev.HistoricalLawCache(Path(tmp))
+            first = ev.EgovClient(fetch=FakeFetch(), historical_cache=cache)
+            ev.amendment_evidence(first, LAW_ID, NEW, date(2026, 11, 15))
+            revs = json.loads(fixture_bytes("law_revisions.json"))
+            revs["revisions"][1]["updated"] = "2026-11-27T00:00:00+09:00"
+            second = ev.EgovClient(fetch=FakeFetch({f"{ev.API}/law_revisions/{LAW_ID}": json.dumps(revs).encode()}),
+                                   historical_cache=cache)
+            ev.amendment_evidence(second, LAW_ID, NEW, date(2026, 11, 15))
+            self.assertEqual((second.calls, second.historical_hits), (3, 0))
+            forced = ev.EgovClient(fetch=FakeFetch())
+            ev.amendment_evidence(forced, LAW_ID, NEW, date(2026, 11, 15))
+            self.assertEqual(forced.calls, 3)
+
+    def test_expired_tampered_and_wrong_revision_never_reused(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = ev.HistoricalLawCache(Path(tmp))
+            first = ev.EgovClient(fetch=FakeFetch(), historical_cache=cache)
+            ev.amendment_evidence(first, LAW_ID, NEW, date(2026, 11, 15))
+            path = next(Path(tmp).glob("*.json"))
+            item = json.loads(path.read_text())
+            now = datetime.now(timezone.utc)
+            for patch in ({"fetched_at": (now-timedelta(hours=25)).isoformat()},
+                          {"sha256": "0"*64}, {"revision_id": NEW},
+                          {"fetched_at": (now+timedelta(hours=1)).isoformat()}):
+                path.write_text(json.dumps({**item, **patch}))
+                self.assertIsNone(cache.read(item["url"], OLD, item["updated"], now))
+            path.write_text("broken")
+            self.assertIsNone(cache.read(item["url"], OLD, item["updated"], now))
+
+    def test_no_stale_fallback_when_fresh_revision_list_is_unavailable(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = ev.HistoricalLawCache(Path(tmp))
+            first = ev.EgovClient(fetch=FakeFetch(), historical_cache=cache)
+            ev.amendment_evidence(first, LAW_ID, NEW, date(2026, 11, 15))
+            fetch = FakeFetch()
+            del fetch.routes[f"{ev.API}/law_revisions/{LAW_ID}"]
+            second = ev.EgovClient(fetch=fetch, historical_cache=cache)
+            result = ev.amendment_evidence(second, LAW_ID, NEW, date(2026, 11, 15))
+            self.assertEqual(result["status"], "error")
+            self.assertEqual(second.historical_hits, 0)
 
 
 class DraftTests(unittest.TestCase):
@@ -384,6 +444,36 @@ class ConsultationDocumentTests(unittest.TestCase):
             return pages[url], ("application/pdf" if pages[url].startswith(b"%PDF") else "text/html"), url
         return fetch, calls
 
+    def test_one_call_view_per_consultation_and_no_cross_run_reuse(self):
+        pdf = "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000322261"
+        fetch, calls = self.site({self.URL: self.SORRY, self.RESULTS: self.RESULTS_PAGE, pdf: b"%PDF"})
+        stats = {"diagnostic_reuses": 0}
+        with mock.patch("official_source_evidence.fetch_bounded", side_effect=fetch), \
+             mock.patch("official_source_evidence.pdf_text", return_value=self.BODY):
+            for _ in range(2):
+                text, status, used = ev.read_consultation(self.URL, self.TITLE, stats)
+                self.assertTrue(text and status.startswith("ok:"))
+                self.assertEqual(used, self.RESULTS)
+        self.assertEqual(calls, [self.URL, self.RESULTS, pdf] * 2)
+        self.assertEqual(stats["diagnostic_reuses"], 2)
+
+    def test_session_keeps_size_redirect_and_cookie_guards(self):
+        session = mock.MagicMock()
+        response = mock.MagicMock()
+        session.get.return_value.__enter__.return_value = response
+        response.status_code = 200
+        response.iter_content.return_value = [b"abc"]
+        self.assertEqual(ev.http_fetch(self.URL, 3, session=session), (b"abc", self.URL))
+        with self.assertRaises(ValueError):
+            ev.http_fetch(self.URL, 2, session=session)
+        response.status_code = 302
+        response.headers = {"Location": "https://example.org/x"}
+        with self.assertRaises(ValueError):
+            ev.http_fetch(self.URL, 3, session=session)
+        self.assertEqual(session.get.call_count, 3)
+        self.assertEqual(session.cookies.clear.call_count, 3)
+        self.assertFalse(session.get.call_args.kwargs["allow_redirects"])
+
     def test_page_used_directly(self):
         fetch, _ = self.site({})
         text, status, used = ev.consultation_documents(
@@ -442,3 +532,32 @@ class EvidenceWorkflowTests(unittest.TestCase):
         self.assertIn("git add -A -- data/explainer_evidence", text)
         for forbidden in ("pulls.merge", "addLabels", "legal-content-verified", "data/explainers/", "ANTHROPIC", "OPENAI"):
             self.assertNotIn(forbidden, text)
+
+
+class EvidenceSelectionTests(unittest.TestCase):
+    def test_rotation_retains_priority_and_covers_full_window(self):
+        queue = {"entries": [{"kind": "new", "queue_id": str(i),
+                             "suggested_seed_item_id": f"raw-{i:016x}"} for i in range(50)]}
+        ledger = {"dossiers": {"held": {"seed_item_id": "raw-held", "stage": "RESEARCH_REQUIRED"}}}
+        seen = set()
+        for n in range(3):
+            result = ev.wanted_seeds(queue, ledger, 25, True, rotation_day=date(2026, 12, 10) + timedelta(days=n))
+            seeds = {s for s, _ in result}
+            self.assertEqual(len(result), 26)
+            self.assertIn("raw-held", seeds)
+            self.assertTrue({f"raw-{i:016x}" for i in range(10)} <= seeds)
+            seen.update(seeds)
+        self.assertEqual(len(seen), 51)
+        self.assertEqual(len(ev.wanted_seeds(queue, ledger, None, True)), 51)
+        self.assertEqual(len(ev.wanted_seeds(queue, ledger, 0, True)), 1)
+
+    def test_completed_and_overlapping_candidates_not_refetched(self):
+        queue = {"entries": [{"kind": "new", "suggested_seed_item_id": s}
+                             for s in ("raw-a", "raw-b", "raw-c", "raw-d")]}
+        idx = mock.Mock()
+        idx.closure.side_effect = lambda ids: ["raw-a", "raw-b"] if set(ids) & {"raw-a", "raw-b"} else ids
+        canonical = {"done": {"status": "published", "related_item_ids": ["raw-a"]},
+                     "withdrawn": {"status": "withdrawn", "related_item_ids": ["raw-c"]}}
+        ledger = {"dossiers": {"held": {"seed_item_id": "raw-d", "stage": "RESEARCH_REQUIRED"}}}
+        self.assertEqual([s for s, _ in ev.wanted_seeds(queue, ledger, 25, True, index=idx, canonical=canonical)],
+                         ["raw-d", "raw-c"])
