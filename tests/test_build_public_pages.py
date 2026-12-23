@@ -609,6 +609,58 @@ class FreshnessTests(unittest.TestCase):
         self.assertIn("公的記録", bpp.freshness_note(entry, "ja"))
 
 
+class RelatedExplainerTests(unittest.TestCase):
+    def test_rank_published_leads_and_reject_duplicates_stale_and_missing_locales(self):
+        from unittest.mock import patch
+
+        def article(key, number, day, warning=False):
+            report = bpp.ex.Report(key, warnings=["official_records_changed"] if warning else [])
+            data = {"title_en": "高圧ガス<" + key + ">", "verified_at": day,
+                    "instruments": [{"name_ja": "高圧ガス保安法", "number": number}]}
+            return bpp.ex.Published(key, data, report)
+
+        root = article("root", "1", "2026-09-01")
+        entries = {"raw-root": root, "raw-sibling": root,
+                   "raw-dup": article("dup", "1", "2026-12-18"),
+                   "raw-stale": article("stale", "2", "2026-12-18", True)}
+        for i in range(3, 8):
+            entries[f"raw-{i}"] = article(str(i), str(i), f"2026-11-0{i}")
+        entries["raw-z"] = entries["raw-6"]
+        rows = [item(key) for key in entries]
+
+        def translate(entry, bundle, lang):
+            return entry if lang == "ja" and entry.dossier_id != "7" else None
+
+        with patch.object(bpp.el, "localized_entry", side_effect=translate):
+            _, links = bpp.related_explainers(rows, entries, {}, set(entries))
+            _, reverse = bpp.related_explainers(reversed(rows), entries, {}, set(entries))
+        self.assertEqual(links, reverse)
+        self.assertEqual([v[0] for v in links["root", "ja"]], ["u/raw-6/ja/", "u/raw-5/ja/", "u/raw-4/ja/"])
+        self.assertEqual(links["root", "en"][0][0], "u/raw-7/")
+        self.assertNotIn(("root", "zh-Hans"), links)
+        html = bpp.render_item_page(rows[0], explainer=root, locale="ja", related=links["root", "ja"])
+        self.assertIn('href="../../../u/raw-6/ja/">高圧ガス&lt;6&gt;', html)
+        self.assertIn("最終確認日 2026-11-06", html)
+        self.assertIn('../../../' + bpp.JA_DIRECTORY, html)
+        self.assertEqual(bpp.render_related([], "en", "../../"), [])
+
+    def test_shared_instrument_across_areas_and_no_area_only_matches(self):
+        from unittest.mock import patch
+
+        entries = {}
+        for key in ("a", "b", "c"):
+            data = {"title_en": key, "instruments": [{"name_ja": key, "number": key}]}
+            if key != "c":
+                data["instruments"].append({"name_ja": "共通法", "number": "令和八年法律第一号"})
+            entries[key] = bpp.ex.Published(key, data, bpp.ex.Report(key))
+        with patch.object(bpp.el, "localized_entry", side_effect=lambda e, b, lang: e):
+            _, links = bpp.related_explainers([item("a"), item("b", area="Other"), item("c")],
+                                               entries, {}, {"a", "c"})
+        self.assertEqual(links["a", "zh-Hans"], [("u/b/zh/", "b", "")])
+        self.assertEqual(links["a", "en"], [])
+        self.assertEqual(links["c", "ja"], [])
+
+
 class JapaneseDirectoryTests(unittest.TestCase):
     def test_established_landing_page_wins_only_for_equivalent_records(self):
         entry = bpp.ex.Published("same", {"title_en": "共通解説"}, bpp.ex.Report("same"))

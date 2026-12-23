@@ -1370,6 +1370,101 @@ JA_EXPLAINER_SNIPPETS = {
 }
 
 
+# Narrow, non-exclusive topics. A shared dashboard area is too broad to
+# imply relevance. Use the same signals across locales, never a hidden draft.
+RELATED_TOPICS = (
+    r"iDeCo|確定拠出年金|国民年金基金", r"短時間労働者|短時間職員", r"労災",
+    r"国民健康保険|国保組合|国保均等割", r"高額療養費|高額介護合算療養費",
+    r"化学物質|SDS通知|SDS交付|代替化学名|労働安全衛生", r"雇用保険", r"早期事業再生",
+    r"抗菌性物質製剤|人工呼吸器|特定重要物資|重要物資の安定供給",
+    r"経済安全保障推進法|経済施策を一体的に講ずることによる安全保障",
+    r"高圧ガス|高度保安|ガス遮断装置", r"電気事業|卸電力取引所",
+    r"発電所建替|電源計画|大規模電源",
+    r"営農型太陽光|太陽電池廃棄物", r"南極", r"災害廃棄物", r"廃棄物処理法|廃棄物の処理及び清掃",
+    r"PFAS|PFOS|PFOA", r"省エネ|エネルギーの使用の合理化", r"不当廉売関税",
+    r"農業近代化資金", r"協同組織金融|金融機能強化", r"個人情報保護|個人情報の保護",
+    r"地方公共団体情報システム|システム標準化", r"貿易保険|エネルギー輸送保険",
+    r"中小機構|中小企業基盤整備機構", r"外為法|外国為替及び外国貿易法",
+)
+
+
+def related_explainers(items, explained, bundles, indexable):
+    """Build one locale catalog per dossier and rank visible same-language leads."""
+    leads = {}
+    for item in items:
+        entry = explained.get(item_page_id(item))
+        if entry:
+            path = item_page_path(item)
+            if entry.dossier_id not in leads or path < leads[entry.dossier_id][0]:
+                leads[entry.dossier_id] = (path, item_page_id(item), entry)
+
+    locales, signals = {}, {}
+    for key, (_, _, entry) in leads.items():
+        locales[key] = {
+            lang: local for lang in el.LOCALES
+            if (local := el.localized_entry(entry, bundles.get(key, {}), lang)) is not None
+        }
+        instruments = [i for i in entry.data.get("instruments") or [] if isinstance(i, Mapping)]
+        names = [clean_text(i.get("name_ja")) for i in instruments]
+        numbers = [clean_text(i.get("number")) for i in instruments]
+        laws = {(name, num) for name, num in zip(names, numbers) if name and num}
+        title = clean_text(locales[key].get("ja", entry).data.get("title_en"))
+        text = " ".join([title, *names])
+        topics = {pattern for pattern in RELATED_TOPICS if re.search(pattern, text)}
+        signals[key] = (numbers[0] if numbers else "", laws, topics)
+
+    links = {}
+    for key, (primary, laws, topics) in signals.items():
+        candidates = []
+        for other, (number, refs, tags) in signals.items():
+            if other == key or (primary and primary == number):
+                continue
+            score = (len(laws & refs), len(topics & tags))
+            if any(score):
+                target = leads[other][2]
+                candidates.append((score, clean_text(target.data.get("verified_at")), other))
+        ranked = sorted(candidates, reverse=True)
+        for lang in ("en", *locales[key]):
+            rows, seen = [], set()
+            for _, day, other in ranked:
+                path, item_id, original = leads[other]
+                target = original if lang == "en" else locales[other].get(lang)
+                if not target or (lang == "en" and item_id not in indexable) or freshness_note(target, lang):
+                    continue
+                label = clean_text(target.data.get("title_en"))
+                identity = signals[other][0] or other
+                if not label or identity in seen:
+                    continue
+                seen.add(identity)
+                rows.append((path + (el.URL_SLUGS[lang] + "/" if lang != "en" else ""), label, day))
+                if len(rows) == 3:
+                    break
+            links[key, lang] = rows
+    return locales, links
+
+
+def render_related(rows, locale, prefix):
+    if not rows and locale != "ja":
+        return []
+    heading, checked = {
+        "ja": ("関連する法改正解説" if rows else "ほかの法改正を探す", "最終確認日"),
+        "en": ("Related reform explainers", "Last checked"),
+        "zh-Hans": ("相关法律修订解读", "最后核实日期"),
+    }[locale]
+    parts = ['<section class="area-page-section" aria-labelledby="related-title">',
+             f'<h2 id="related-title">{heading}</h2>']
+    if rows:
+        parts.append('<ul class="static-latest-list">')
+        for path, title, day in rows:
+            date_text = f'<br>{checked} {escape(day)}' if day else ""
+            parts.append(f'<li class="static-latest-item"><strong><a href="{prefix}{escape(path)}">'
+                         f'{escape(title)}</a></strong>{date_text}</li>')
+        parts.append('</ul>')
+    if locale == "ja":
+        parts.append(f'<p><a href="{prefix}{JA_DIRECTORY}">分野別に日本語の法改正解説を探す</a></p>')
+    return parts + ['</section>']
+
+
 def render_item_page(
     item: Mapping[str, Any],
     dossier: Dossier | None = None,
@@ -1380,6 +1475,7 @@ def render_item_page(
     available_locales: Sequence[str] = (),
     indexable: bool | None = None,
     record: tuple[str, str, str] | None = None,
+    related: Sequence[tuple[str, str, str]] = (),
 ) -> str:
     """The standalone page for one published item.
 
@@ -1607,6 +1703,7 @@ def render_item_page(
         parts.append("    </section>")
     if explainer is not None:
         parts += render_explainer(explainer, page_status, locale)
+        parts += render_related(related, locale, prefix)
     if dossier is not None:
         parts += render_timeline(item_page_id(item), dossier, page_ids or set(), locale, swap, prefix)
 
@@ -1765,6 +1862,7 @@ def build(
     indexable_ids = select_indexable(with_pages, explained, evidence)
     statuses = {key: index.page_status(key) for key in page_ids if key in explained} if index else {}
     records = explainer_records(with_pages, explained, statuses)
+    translations, related = related_explainers(with_pages, explained, locale_bundles, indexable_ids)
     item_pages_changed = 0
     timeline_pages = 0
     explainer_pages = 0
@@ -1776,19 +1874,14 @@ def build(
         record = records.get(item_page_id(item))
         timeline_pages += dossier is not None
         explainer_pages += explainer is not None
-        bundle = locale_bundles.get(explainer.dossier_id, {}) if explainer else {}
-        local_entries = {
-            lang: translated for lang in el.LOCALES
-            if explainer is not None
-            for translated in [el.localized_entry(explainer, bundle, lang)]
-            if translated is not None
-        }
+        key = explainer.dossier_id if explainer else None
+        local_entries = translations.get(key, {})
         item_pages_changed += write_if_changed(
             site_dir / path / "index.html",
             render_item_page(
                 item, dossier, page_ids, explainer,
                 statuses.get(item_page_id(item)), record=record,
-                available_locales=tuple(local_entries),
+                related=related.get((key, "en"), ()), available_locales=tuple(local_entries),
                 indexable=item_page_id(item) in indexable_ids,
             ),
         )
@@ -1804,7 +1897,7 @@ def build(
                 site_dir / local_path / "index.html",
                 render_item_page(item, dossier, page_ids, translated,
                                  statuses.get(item_page_id(item)), record=record,
-                                 locale=lang, available_locales=tuple(local_entries)),
+                                 related=related[key, lang], locale=lang, available_locales=tuple(local_entries)),
             )
             if lang == "ja":
                 japanese_rows.append((local_path, clean_text(item.get("area")), translated))
