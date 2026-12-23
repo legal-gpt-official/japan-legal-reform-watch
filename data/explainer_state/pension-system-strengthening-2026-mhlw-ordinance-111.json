@@ -1,0 +1,276 @@
+{
+  "created_on": "2026-12-23",
+  "dossier_id": "pension-system-strengthening-2026-mhlw-ordinance-111",
+  "facts": [
+    {
+      "category": "instrument_form",
+      "evidence_ref": "raw-0688c3250939ab49#instrument_form",
+      "id": "f1",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+      "status": "confirmed",
+      "value": "in_force_instrument"
+    },
+    {
+      "category": "promulgation_date",
+      "evidence_ref": "raw-0688c3250939ab49#promulgation_date",
+      "id": "f2",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "statement": "Promulgated 2026-06-30 (e-Gov revision record).",
+      "status": "confirmed"
+    },
+    {
+      "category": "effective_date",
+      "evidence_ref": "raw-0688c3250939ab49#effective_date",
+      "id": "f3",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "statement": "Effective 2026-12-01 (e-Gov revision record).",
+      "status": "confirmed"
+    },
+    {
+      "category": "partial_effective_date",
+      "evidence_ref": "raw-0688c3250939ab49#partial_effective_date",
+      "id": "f4",
+      "source_ids": [
+        "s1"
+      ],
+      "statement": "Single commencement stage.",
+      "status": "not_applicable"
+    },
+    {
+      "category": "amended_provisions",
+      "evidence_ref": "raw-0688c3250939ab49#amended_provisions",
+      "id": "f5",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "statement": "Provisions changed (e-Gov old/new text): 第17条, 第1条, 第38条, 第39条, 第39条の2, 第3条, 第40条, 第45条, 第48条, 第48条の2, 第52条, 第57条, 第68条, 第6条",
+      "status": "confirmed"
+    },
+    {
+      "category": "old_vs_new",
+      "id": "f6",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5",
+        "s6",
+        "s8",
+        "s9"
+      ],
+      "statement": "Old vs new: Enforcement Rules add Arts.39-2 (3-month delegated period) and 48-2 (fifth-category category-change notification), change Arts.3,6,38,39,40,45,48,52,57,68 (fifth-category extensions, Art.38 additional-premium/National Pension Fund exception, citation to Cabinet Order Art.34-2(2)(b), age 65-<70 investment instructors, item removals). Calculation ordinance Art.1 and 2014 transitional ordinance Art.17 citation updates only.",
+      "status": "confirmed"
+    },
+    {
+      "category": "scope",
+      "id": "f7",
+      "source_ids": [
+        "s2",
+        "s8",
+        "s9"
+      ],
+      "statement": "Scope: iDeCo participants (esp. fifth-category under Act Art.62(1)(v), category 2 insured, National Pension Act supplementary Art.5(1) insured), employers issuing Art.39(2) certificates, Association; corporate-type sponsors only via Arts.3/6 citation/form updates; surviving employees' pension funds via read-across update.",
+      "status": "confirmed"
+    },
+    {
+      "category": "obligation_type",
+      "id": "f8",
+      "source_ids": [
+        "s8"
+      ],
+      "statement": "Obligation type: prompt notification duties on participants (Arts.45,48,48-2,57), certificate attachment where paying through employer (electronic alternative), joining-procedure items (Arts.39,52). No new employer contribution/enrolment duty.",
+      "status": "confirmed",
+      "value": [
+        "obligation"
+      ]
+    },
+    {
+      "category": "transitional_measures",
+      "id": "f9",
+      "source_ids": [
+        "s8"
+      ],
+      "statement": "Transitional: supplementary Art.2 - new Form 8 applies to reports for business years ending on/after 2026-12-01, prior practice for earlier years; old-form documents in use deemed new-form; old paper may be corrected and used for the time being.",
+      "status": "confirmed"
+    },
+    {
+      "category": "delegation",
+      "id": "f10",
+      "source_ids": [
+        "s8",
+        "s9"
+      ],
+      "statement": "Delegation: Art.39-2 implements Act Art.62(4)/item 8 period; Art.38 implements Cabinet Order Art.29(iii) cases; Art.68 implements Act Art.111 data; Art.3 implements Act Art.3(4)(iv) documents. Commencement 2026-12-01 per supplementary Art.1.",
+      "status": "confirmed"
+    },
+    {
+      "category": "policy_background",
+      "id": "f11",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7",
+        "s8"
+      ],
+      "statement": "Policy background: pack confirms partial enforcement of the pension-strengthening Act from 2026-12-01 only. Official rationale and Act Art.62(1)(v) definition not in pack.",
+      "status": "unconfirmed"
+    },
+    {
+      "category": "business_impact",
+      "id": "f12",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s8",
+        "s9"
+      ],
+      "statement": "Business impact: participant notification timing (3-month period), employer certificate workflow, Art.38 limit-relief reductions, Form 8 version control; removed items to drop from checklists. Eligibility/limit amounts require Act/Association confirmation.",
+      "status": "confirmed"
+    }
+  ],
+  "hold": null,
+  "kind": "new",
+  "next_action": "Parent to run preflight/validate, then PR. Recheck Act Art.62(1)(v) definition, Art.69 limits and Form 8 contents against official sources if guidance is obtained.",
+  "queue_id": "instrument:令和八年厚生労働省令第百十一号",
+  "schema_version": 1,
+  "seed_item_id": "raw-0688c3250939ab49",
+  "sources": [
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-0688c3250939ab49",
+      "fetched_at": "2026-12-17T01:59:32Z",
+      "id": "s1",
+      "kind": "egov_law",
+      "sha256": "f2f637034bb716e7c0852796f4e06d1a32116734d1ee492d40967e48e2109032",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/426M60000100020"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-0688c3250939ab49",
+      "fetched_at": "2026-12-17T01:59:32Z",
+      "id": "s2",
+      "kind": "egov_law",
+      "sha256": "d932ee6c9d73abfe66086566a746bc703aac6e98f9b286dbdcdac1feeb0897f3",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/426M60000100020_20261201_508M60000100111?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-0688c3250939ab49",
+      "fetched_at": "2026-12-17T01:59:33Z",
+      "id": "s3",
+      "kind": "egov_law",
+      "sha256": "533407cf995af3af7dc6210fcd7e3d209df3160db82c4a26a26d991c867a7749",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/426M60000100020_20260401_508M60000100048?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-0688c3250939ab49",
+      "fetched_at": "2026-12-17T01:59:33Z",
+      "id": "s4",
+      "kind": "egov_law",
+      "sha256": "cb5be6336dd6f54a49ea44d0376a2b9ad2544ee8b0dc51bfb1e8660ebc1b8390",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/503M60000100150"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-0688c3250939ab49",
+      "fetched_at": "2026-12-17T01:59:33Z",
+      "id": "s5",
+      "kind": "egov_law",
+      "sha256": "abbd7b5654c6049498a802f511763820b3d63fbc441607bdb96b3255bde4f3ab",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/503M60000100150_20261201_508M60000100111?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-0688c3250939ab49",
+      "fetched_at": "2026-12-17T01:59:34Z",
+      "id": "s6",
+      "kind": "egov_law",
+      "sha256": "9157b4fd0884ab36d194057fc5b0d3fccab803d80e056860d2b9ce8f8f4a212c",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/503M60000100150_20241201_000000000000000?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-0688c3250939ab49",
+      "fetched_at": "2026-12-17T01:59:34Z",
+      "id": "s7",
+      "kind": "egov_law",
+      "sha256": "5ed14b6b78afe5df42befc81843a88c2507dbe811c5a0518ca0175fa0c27344e",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/413M60000100175"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-0688c3250939ab49",
+      "fetched_at": "2026-12-17T01:59:34Z",
+      "id": "s8",
+      "kind": "egov_law",
+      "sha256": "3b27a417215dce5090367a5fa41f9231a532621b1ddb4b04284a37dc99a25be5",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000100175_20261201_508M60000100111?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-0688c3250939ab49",
+      "fetched_at": "2026-12-17T01:59:34Z",
+      "id": "s9",
+      "kind": "egov_law",
+      "sha256": "c72d17bfed1af35f1a644a49e976e0394c2383ff60c77c4f4108fea176bbf054",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000100175_20260401_508M60000100048?response_format=json&law_full_text_format=json"
+    }
+  ],
+  "unresolved": [
+    "Act Article 62(1)(v) definition of fifth-category participants not quoted in pack; eligibility not confirmed.",
+    "Act Article 69 contribution limit amounts not in pack; not restated.",
+    "Content changes within new Form 8 not shown in diff; not confirmed.",
+    "Official policy rationale beyond partial enforcement of the pension-strengthening Act not in pack."
+  ]
+}
