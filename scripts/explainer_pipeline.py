@@ -918,6 +918,7 @@ def production_lines(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]
 def update_plan(ledger, queue, today, canonical):
     """Read-only JST rotation, separate from new starts. Never claim a dossier."""
     groups = {"records": [], "stage": [], "review": []}
+    urgent = []
     seen = set()
     for row in queue.get("entries") or []:
         key = row.get("explainer_id")
@@ -931,11 +932,17 @@ def update_plan(ledger, queue, today, canonical):
                 or state.get("pr_state") == "open" or (state.get("hold") or {}).get("active")
                 or (state and state.get("stage") != "LIVE_VERIFIED")):
             continue
+        triggers = sorted(set(reasons) & {"stage_overtaken:promulgated",
+                                          "stage_overtaken:effective_date_passed"})
+        if triggers:
+            urgent.append({"dossier_id": key, "reason": "urgent", "triggers": triggers})
+            seen.add(key)
+            continue
         if "official_records_changed" in reasons:
             group = "records"
         elif any(r.startswith("stage_overtaken:") for r in reasons):
             group = "stage"
-        elif "scheduled_recheck" in reasons:
+        elif {"scheduled_recheck", "verification_old"}.intersection(reasons):
             group = "review"
         else:
             continue
@@ -944,22 +951,39 @@ def update_plan(ledger, queue, today, canonical):
     for group, keys in groups.items():
         keys.sort()
         if keys:
-            offset = (today.toordinal() // 7 if group == "review" else today.toordinal()) % len(keys)
+            # Two routine slots a week. Advance on each slot, even with an even pool.
+            week = (today.toordinal() - 1) // 7
+            step = today.toordinal()
+            if group == "review":
+                step = 2 * week + int(today.weekday() >= 3)
+            elif group == "stage" and groups["review"] and groups["records"]:
+                # Skip reserved routine days without stranding a seven-item pool.
+                step = 5 * week + (0, 0, 1, 2, 2, 3, 4)[today.weekday()]
+            offset = step % len(keys)
             groups[group] = keys[offset:] + keys[:offset]
     ranked = []
     for i in range(max(map(len, groups.values()))):
         for group in ("records", "stage", "review"):
             if i < len(groups[group]):
                 ranked.append({"dossier_id": groups[group][i], "reason": group})
-    if today.weekday() == 0 and groups["review"] and ranked[0]["reason"] != "review":
+    if today.weekday() in (0, 3) and groups["review"] and ranked[0]["reason"] != "review":
         ranked.insert(1, ranked.pop(next(i for i, r in enumerate(ranked) if r["reason"] == "review")))
-    return ranked
+    return urgent + ranked
 
 
 def update_lines(ranked):
     lines = ["", "### Existing articles (separate from five new LIVE dossiers)", "",
              f"- Eligible for review: {len(ranked)}. Check main, open PRs, holds and sources before starting."]
-    for i, row in enumerate(ranked[:5]):
+    counts = Counter(row["reason"] for row in ranked)
+    lines.append("- Signals: " + ", ".join(f"{k}={counts[k]}" for k in ("urgent", "records", "stage", "review")))
+    regular = []
+    for row in ranked:
+        if row["reason"] == "urgent":
+            lines.append(f"- Urgent: {row['dossier_id']} ({', '.join(row['triggers'])}). "
+                         "Check today in addition to ordinary reviews. Verify legal effect first.")
+        else:
+            regular.append(row)
+    for i, row in enumerate(regular[:5]):
         role = "Review" if i < 2 else "Reserve"
         lines.append(f"- {role}: {row['dossier_id']} ({row['reason']})")
     return lines
@@ -1015,6 +1039,18 @@ def report_markdown(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]]
     lines += production_lines(ledger, plan, now)
     if updates is not None:
         lines += update_lines(updates)
+    if held:
+        lines += ["", "### Hold review (no automatic clearance)", "",
+                  "See operations/EXPLAINER_OPERATIONS.md for the 2026-12-23 source review."]
+        for entry in sorted(held, key=lambda row: row["dossier_id"]):
+            hold = entry["hold"]
+            evidence = entry.get("evidence") or {}
+            at_hold = hold.get("evidence_digest_at_hold")
+            current = evidence.get("digest")
+            change = ("unknown" if not (at_hold and current)
+                      else "unchanged" if at_hold == current else "changed")
+            lines.append(f"- {entry['dossier_id']}: {hold.get('unblock_condition') or 'check case file'}"
+                         f", pack={evidence.get('status') or 'unknown'}, evidence change={change}")
     lines += capacity_lines(ledger, plan, now)
     lines += ["", "### Unfinished dossiers", "", "| dossier | stage | last success | PR | CI fails | next action |", "|---|---|---|---|---|---|"]
     for e in sorted(dossiers.values(), key=lambda e: (-RANK.get(e.get("stage"), 0), e["dossier_id"])):
