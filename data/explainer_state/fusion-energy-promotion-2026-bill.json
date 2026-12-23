@@ -1,198 +1,213 @@
 {
-  "schema_version": 1,
+  "created_on": "2026-12-01",
   "dossier_id": "fusion-energy-promotion-2026-bill",
-  "kind": "new",
-  "queue_id": "bill:raw-68b09080402081b7",
-  "seed_item_id": "raw-68b09080402081b7",
-  "hold": null,
-  "next_action": "Recheck promulgation (date and Act number) and Basic Plan adoption; update stage from enacted to in_force on promulgation.",
-  "sources": [
-    {
-      "id": "s1",
-      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE3866.htm",
-      "kind": "diet",
-      "status": "fetched",
-      "fetched_at": "2026-12-01T03:32:42Z",
-      "error_class": null,
-      "attempts": 2,
-      "http_status": 200,
-      "excerpt": "衆法 第222回国会 4 フュージョンエネルギーの研究開発及び利用の推進に関する法律案。提出者：経済産業委員長（岩田和親君）。衆議院議案受理：令和8年11月25日。衆議院付託：審査省略。衆議院審議終了：令和8年11月26日／可決。賛成：自由民主党・無所属の会、中道、日本維新の会、国民民主党・無所属クラブ、参政党、チームみらい、志士の会。反対：日本共産党。参議院予備審査受理：令和8年11月26日。参議院議案受理：令和8年11月26日。参議院付託・審査・審議終了・公布年月日／法律番号：（空欄）。",
-      "note": "Original fetch 2026-12-01 (sha256 above). Re-read 2026-12-16 via browser: Councillors referral 2026-12-09, committee approval 2026-12-10, plenary passage/enactment 2026-12-11, promulgation date/Act number blank. Re-read 2026-12-17: promulgation date/Act number still blank.",
-      "sha256": "2f105dce0afb1f3bd875a49e052ee45f6341f34158d97f098db9cab5317b969f"
-    },
-    {
-      "id": "s2",
-      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22205004.htm",
-      "kind": "diet",
-      "status": "fetched",
-      "fetched_at": "2026-12-01T03:33:42Z",
-      "sha256": "530c09d073bd4a4c6a0b1d0dddc03caf40272b8e662681c630444c29619040b6",
-      "error_class": null,
-      "attempts": 1,
-      "http_status": 200,
-      "excerpt": "Bill text (Arts. 1-18, Supplementary Provisions), read in full. Art. 1 purpose: early realisation of fusion energy use, industrial development, decarbonised society. Art. 2 definitions: fusion energy, fusion device. Art. 3 basic principles: retain domestic R&D capability, improve industrial competitiveness, transparency in safety, international cooperation. Art. 4 national government duty. Arts. 5-7 effort duties (local governments, R&D institutions, private businesses). Art. 10 R&D promotion, Art. 11 facilities/equipment/intellectual infrastructure, Art. 13 industrial development, Art. 14 safety (para. 2: Reactor Regulation Act does not apply to fusion devices not using nuclear fuel material), Art. 18 Basic Plan (government formulates; PM seeks Cabinet decision and publishes). Supp. Prov.: in force on promulgation; adds para. 4 to Atomic Energy Basic Act Art. 2; adds Basic Plan duties to Cabinet Office Establishment Act Art. 4.",
-      "note": "Re-read 2026-12-17: Arts. 4-7, 18 and Supplementary Provisions Art. 1 checked verbatim for the Article 7 effort-duty correction."
-    },
-    {
-      "id": "s3",
-      "url": "https://www8.cao.go.jp/cstp/fusion/fusion_senryakugaiyo.pdf",
-      "kind": "ministry",
-      "status": "fetched",
-      "fetched_at": "2026-12-01T04:05:58Z",
-      "sha256": "d9e9fdb563e711e62a704911ff88551a44cab080b9ccceb4f903eb1177a40c23",
-      "error_class": null,
-      "attempts": 1,
-      "http_status": 200,
-      "excerpt": "Fusion Energy Innovation Strategy (overview), revised 4 June 2025 by the Council for the Promotion of Integrated Innovation Strategy (Cabinet Office). Aims at the world's first power-generation demonstration in the 2030s (previous government target: around 2050), with a backcast roadmap to be drafted; QST and other institutions to become innovation hubs; a fusion industry ecosystem to be built. Industry council J-Fusion founded March 2024 (21 founding companies, 92 by April 2025). Safety: for now fusion devices are positioned under the RI Act, with agile regulation as new knowledge emerges. First national strategy April 2023."
-    },
-    {
-      "id": "s4",
-      "url": "https://www8.cao.go.jp/cstp/fusion/fusion_senryaku2506.pdf",
-      "kind": "ministry",
-      "status": "fetched",
-      "fetched_at": "2026-12-01T04:05:56Z",
-      "sha256": "4e23d0d67ec7e01e545f54ab7b635879d02ae50da92d44c365ecbeb3d241613a",
-      "error_class": null,
-      "attempts": 1,
-      "http_status": 200,
-      "excerpt": "Full text of the revised Fusion Energy Innovation Strategy (4 June 2025, Cabinet Office). Headline targets and background verified from its official overview (s3)."
-    },
-    {
-      "id": "s5",
-      "url": "https://www8.cao.go.jp/cstp/fusion/anzenkakuho.pdf",
-      "kind": "ministry",
-      "status": "fetched",
-      "fetched_at": "2026-12-01T04:06:09Z",
-      "sha256": "2567c36ab435d68cb6c7d6b89ee3481b7b8a58a84d95c5259d0a1cecdf7d00e9",
-      "error_class": null,
-      "attempts": 1,
-      "http_status": 200,
-      "excerpt": "'Basic thinking on ensuring safety for the realisation of fusion energy' (25 March 2025, expert council on nuclear fusion strategy, Cabinet Office). Fusion reactions are 'atomic energy' under Atomic Energy Basic Act Art. 3(1), but tritium is not a nuclear fuel material and a fusion device is not a 'reactor', so the Reactor Regulation Act does not apply; the RI Act may apply (JT-60SA and LHD are regulated as plasma generators under the RI Act). Safety approach: graded approach, agile regulation, ALARA, international coordination (G7, IAEA). For now, new devices with comparable risk should remain under the RI Act while a future framework is studied. UK 2023 Energy Act and US ADVANCE Act 2024 noted as comparators."
-    }
-  ],
   "facts": [
     {
-      "id": "f1",
       "category": "instrument_form",
-      "status": "confirmed",
-      "statement": "Committee-drafted bill (House Bill No. 4, 222nd Diet session), submitted 25 Nov 2026, passed the House of Representatives 26 Nov 2026, approved by the House of Councillors Committee on Economy and Industry 10 Dec 2026 and passed by the Councillors plenary 11 Dec 2026; enacted.",
+      "id": "f1",
       "source_ids": [
         "s1",
+        "s2",
+        "s6"
+      ],
+      "statement": "Committee-drafted bill (House Bill No. 4, 222nd Diet session), submitted 25 Nov 2026, passed the House of Representatives 26 Nov 2026, approved by the House of Councillors Committee on Economy and Industry 10 Dec 2026 and passed by the Councillors plenary 11 Dec 2026; enacted. Promulgated 18 Dec 2026 as Act No. 101 of 2026; in force the same day.",
+      "status": "confirmed",
+      "value": "in_force_instrument"
+    },
+    {
+      "category": "promulgation_date",
+      "id": "f2",
+      "source_ids": [
+        "s1",
+        "s6"
+      ],
+      "statement": "Promulgated 18 Dec 2026 as Act No. 101 of 2026 (Official Gazette Extra No. 273, p. 34).",
+      "status": "confirmed"
+    },
+    {
+      "category": "effective_date",
+      "id": "f3",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s6"
+      ],
+      "statement": "In force on the day of promulgation, 18 Dec 2026 (Supplementary Provisions Article 1).",
+      "status": "confirmed"
+    },
+    {
+      "category": "partial_effective_date",
+      "id": "f4",
+      "source_ids": [
         "s2"
       ],
-      "value": "enacted_act"
-    },
-    {
-      "id": "f2",
-      "category": "promulgation_date",
-      "status": "confirmed",
-      "statement": "Enacted 11 Dec 2026; as of 17 Dec 2026 the House progress record leaves promulgation date and Act number blank, so not yet promulgated.",
-      "source_ids": [
-        "s1"
-      ]
-    },
-    {
-      "id": "f3",
-      "category": "effective_date",
-      "status": "confirmed",
-      "statement": "In force on the day of promulgation (Supplementary Provisions Article 1, re-read 17 Dec 2026); promulgation has not yet been recorded as of 17 Dec 2026, so no effective date is yet fixed.",
-      "source_ids": [
-        "s2"
-      ]
-    },
-    {
-      "id": "f4",
-      "category": "partial_effective_date",
-      "status": "not_applicable",
       "statement": "Single commencement stage: the whole act takes effect on promulgation; no partial commencement is provided.",
-      "source_ids": [
-        "s2"
-      ]
+      "status": "not_applicable"
     },
     {
-      "id": "f5",
       "category": "amended_provisions",
-      "status": "confirmed",
-      "statement": "Creates a new framework act (Arts. 1-18) and amends two acts: Atomic Energy Basic Act Art. 2 (new para. 4 on fusion characteristics) and Cabinet Office Establishment Act Art. 4 (adds formulation and promotion of the Basic Plan).",
+      "id": "f5",
       "source_ids": [
         "s2"
-      ]
+      ],
+      "statement": "Creates a new framework act (Arts. 1-18) and amends two acts: Atomic Energy Basic Act Art. 2 (new para. 4 on fusion characteristics) and Cabinet Office Establishment Act Art. 4 (adds formulation and promotion of the Basic Plan).",
+      "status": "confirmed"
     },
     {
-      "id": "f6",
       "category": "old_vs_new",
-      "status": "confirmed",
-      "statement": "No prior fusion statute existed; the bill creates the first statutory framework: a government Basic Plan (Art. 18), clarified regulatory treatment (Art. 14(2) excludes non-nuclear-fuel fusion devices from the Reactor Regulation Act), and coordinated R&D, industrial and human-resource measures. Before the bill, fusion devices sat outside the Reactor Regulation Act and, where applicable, under the RI Act.",
+      "id": "f6",
       "source_ids": [
         "s2",
         "s5"
-      ]
+      ],
+      "statement": "No prior fusion statute existed; the bill creates the first statutory framework: a government Basic Plan (Art. 18), clarified regulatory treatment (Art. 14(2) excludes non-nuclear-fuel fusion devices from the Reactor Regulation Act), and coordinated R&D, industrial and human-resource measures. Before the bill, fusion devices sat outside the Reactor Regulation Act and, where applicable, under the RI Act.",
+      "status": "confirmed"
     },
     {
-      "id": "f7",
       "category": "scope",
-      "status": "confirmed",
-      "statement": "Applies to fusion-energy R&D and use nationwide: the national government (duty to plan and promote), local governments, R&D institutions and private businesses (effort duties), and fusion devices as defined in Art. 2. Art. 14(2) covers devices that do not use nuclear fuel material; devices using it remain under existing nuclear regulation.",
-      "source_ids": [
-        "s2"
-      ]
-    },
-    {
-      "id": "f8",
-      "category": "obligation_type",
-      "status": "confirmed",
-      "statement": "Article 18 requires the government to formulate the Basic Plan. Separately, Article 7 imposes two effort duties on private businesses conducting fusion energy R&D: to endeavor to carry out that R&D, and to endeavor to cooperate with measures taken by the national government under Article 4 and by local governments under Article 5. Article 5 (local governments) and Article 6 (R&D institutions) were checked against the text on 17 Dec 2026. Article 7 does not require a particular research outcome and the Act sets no penalty for breach of the effort duties.",
+      "id": "f7",
       "source_ids": [
         "s2"
       ],
+      "statement": "Applies to fusion-energy R&D and use nationwide: the national government (duty to plan and promote), local governments, R&D institutions and private businesses (effort duties), and fusion devices as defined in Art. 2. Art. 14(2) covers devices that do not use nuclear fuel material; devices using it remain under existing nuclear regulation.",
+      "status": "confirmed"
+    },
+    {
+      "category": "obligation_type",
+      "id": "f8",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "Article 18 requires the government to formulate the Basic Plan. Separately, Article 7 imposes two effort duties on private businesses conducting fusion energy R&D: to endeavor to carry out that R&D, and to endeavor to cooperate with measures taken by the national government under Article 4 and by local governments under Article 5. Article 5 (local governments) and Article 6 (R&D institutions) were checked against the text on 17 Dec 2026. Article 7 does not require a particular research outcome and the Act sets no penalty for breach of the effort duties.",
+      "status": "confirmed",
       "value": [
         "obligation",
         "effort_duty"
       ]
     },
     {
-      "id": "f9",
       "category": "transitional_measures",
-      "status": "not_applicable",
+      "id": "f9",
+      "source_ids": [
+        "s2"
+      ],
       "statement": "The Supplementary Provisions contain no transitional measure; they provide only commencement on promulgation and the two consequential amendments.",
-      "source_ids": [
-        "s2"
-      ]
+      "status": "not_applicable"
     },
     {
-      "id": "f10",
       "category": "delegation",
-      "status": "confirmed",
-      "statement": "The Basic Plan's content (including safety policy and the framework for its implementation) is left to the government (Art. 18); Art. 9 requires legislative and fiscal measures as necessary. No power is delegated to a Cabinet Order or ministerial ordinance within this act.",
+      "id": "f10",
       "source_ids": [
         "s2"
-      ]
+      ],
+      "statement": "The Basic Plan's content (including safety policy and the framework for its implementation) is left to the government (Art. 18); Art. 9 requires legislative and fiscal measures as necessary. No power is delegated to a Cabinet Order or ministerial ordinance within this act.",
+      "status": "confirmed"
     },
     {
-      "id": "f11",
       "category": "policy_background",
-      "status": "inference",
-      "statement": "The 2025 revised national strategy moved the power-generation demonstration target from around 2050 to the 2030s and set out industry, technology and promotion measures; the bill's stated reason is to promote fusion use early, develop industry and realise a decarbonised society by providing a statutory framework.",
+      "id": "f11",
       "source_ids": [
         "s2",
         "s3"
-      ]
+      ],
+      "statement": "The 2025 revised national strategy moved the power-generation demonstration target from around 2050 to the 2030s and set out industry, technology and promotion measures; the bill's stated reason is to promote fusion use early, develop industry and realise a decarbonised society by providing a statutory framework.",
+      "status": "inference"
     },
     {
-      "id": "f12",
       "category": "business_impact",
-      "status": "inference",
-      "statement": "The practical recommendation is for each business to check whether its own fusion R&D activities fall within Article 7 and to track the promulgation date, when the Act takes effect, and the Basic Plan. The Act is enacted but not yet promulgated or in force as of 17 Dec 2026.",
+      "id": "f12",
       "source_ids": [
         "s2",
         "s3"
-      ]
+      ],
+      "statement": "The practical recommendation is for each business to check whether its own fusion R&D activities fall within Article 7 and to track the Basic Plan. The Act was promulgated on 18 Dec 2026 as Act No. 101 of 2026 and is in force.",
+      "status": "inference"
+    }
+  ],
+  "hold": null,
+  "kind": "new",
+  "next_action": "Recheck Basic Plan adoption and content; Act promulgated 2026-12-18 as Act No. 101 of 2026 and in force the same day.",
+  "queue_id": "bill:raw-68b09080402081b7",
+  "schema_version": 1,
+  "seed_item_id": "raw-68b09080402081b7",
+  "sources": [
+    {
+      "attempts": 2,
+      "error_class": null,
+      "excerpt": "衆法 第222回国会 4 フュージョンエネルギーの研究開発及び利用の推進に関する法律案。提出者：経済産業委員長（岩田和親君）。衆議院議案受理：令和8年11月25日。衆議院付託：審査省略。衆議院審議終了：令和8年11月26日／可決。賛成：自由民主党・無所属の会、中道、日本維新の会、国民民主党・無所属クラブ、参政党、チームみらい、志士の会。反対：日本共産党。参議院予備審査受理：令和8年11月26日。参議院議案受理：令和8年11月26日。参議院付託・審査・審議終了・公布年月日／法律番号：（空欄）。",
+      "fetched_at": "2026-12-01T03:32:42Z",
+      "http_status": 200,
+      "id": "s1",
+      "kind": "diet",
+      "note": "Original fetch 2026-12-01 (sha256 above). Re-read 2026-12-16 via browser: Councillors referral 2026-12-09, committee approval 2026-12-10, plenary passage/enactment 2026-12-11, promulgation date/Act number blank. Re-read 2026-12-17: promulgation date/Act number still blank. Re-read 2026-12-23: promulgation date 2026-12-18, Act No. 101.",
+      "sha256": "2f105dce0afb1f3bd875a49e052ee45f6341f34158d97f098db9cab5317b969f",
+      "status": "fetched",
+      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE3866.htm"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "excerpt": "Bill text (Arts. 1-18, Supplementary Provisions), read in full. Art. 1 purpose: early realisation of fusion energy use, industrial development, decarbonised society. Art. 2 definitions: fusion energy, fusion device. Art. 3 basic principles: retain domestic R&D capability, improve industrial competitiveness, transparency in safety, international cooperation. Art. 4 national government duty. Arts. 5-7 effort duties (local governments, R&D institutions, private businesses). Art. 10 R&D promotion, Art. 11 facilities/equipment/intellectual infrastructure, Art. 13 industrial development, Art. 14 safety (para. 2: Reactor Regulation Act does not apply to fusion devices not using nuclear fuel material), Art. 18 Basic Plan (government formulates; PM seeks Cabinet decision and publishes). Supp. Prov.: in force on promulgation; adds para. 4 to Atomic Energy Basic Act Art. 2; adds Basic Plan duties to Cabinet Office Establishment Act Art. 4.",
+      "fetched_at": "2026-12-01T03:33:42Z",
+      "http_status": 200,
+      "id": "s2",
+      "kind": "diet",
+      "note": "Re-read 2026-12-17: Arts. 4-7, 18 and Supplementary Provisions Art. 1 checked verbatim for the Article 7 effort-duty correction.",
+      "sha256": "530c09d073bd4a4c6a0b1d0dddc03caf40272b8e662681c630444c29619040b6",
+      "status": "fetched",
+      "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22205004.htm"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "excerpt": "Fusion Energy Innovation Strategy (overview), revised 4 June 2025 by the Council for the Promotion of Integrated Innovation Strategy (Cabinet Office). Aims at the world's first power-generation demonstration in the 2030s (previous government target: around 2050), with a backcast roadmap to be drafted; QST and other institutions to become innovation hubs; a fusion industry ecosystem to be built. Industry council J-Fusion founded March 2024 (21 founding companies, 92 by April 2025). Safety: for now fusion devices are positioned under the RI Act, with agile regulation as new knowledge emerges. First national strategy April 2023.",
+      "fetched_at": "2026-12-01T04:05:58Z",
+      "http_status": 200,
+      "id": "s3",
+      "kind": "ministry",
+      "sha256": "d9e9fdb563e711e62a704911ff88551a44cab080b9ccceb4f903eb1177a40c23",
+      "status": "fetched",
+      "url": "https://www8.cao.go.jp/cstp/fusion/fusion_senryakugaiyo.pdf"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "excerpt": "Full text of the revised Fusion Energy Innovation Strategy (4 June 2025, Cabinet Office). Headline targets and background verified from its official overview (s3).",
+      "fetched_at": "2026-12-01T04:05:56Z",
+      "http_status": 200,
+      "id": "s4",
+      "kind": "ministry",
+      "sha256": "4e23d0d67ec7e01e545f54ab7b635879d02ae50da92d44c365ecbeb3d241613a",
+      "status": "fetched",
+      "url": "https://www8.cao.go.jp/cstp/fusion/fusion_senryaku2506.pdf"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "excerpt": "'Basic thinking on ensuring safety for the realisation of fusion energy' (25 March 2025, expert council on nuclear fusion strategy, Cabinet Office). Fusion reactions are 'atomic energy' under Atomic Energy Basic Act Art. 3(1), but tritium is not a nuclear fuel material and a fusion device is not a 'reactor', so the Reactor Regulation Act does not apply; the RI Act may apply (JT-60SA and LHD are regulated as plasma generators under the RI Act). Safety approach: graded approach, agile regulation, ALARA, international coordination (G7, IAEA). For now, new devices with comparable risk should remain under the RI Act while a future framework is studied. UK 2023 Energy Act and US ADVANCE Act 2024 noted as comparators.",
+      "fetched_at": "2026-12-01T04:06:09Z",
+      "http_status": 200,
+      "id": "s5",
+      "kind": "ministry",
+      "sha256": "2567c36ab435d68cb6c7d6b89ee3481b7b8a58a84d95c5259d0a1cecdf7d00e9",
+      "status": "fetched",
+      "url": "https://www8.cao.go.jp/cstp/fusion/anzenkakuho.pdf"
+    },
+    {
+      "excerpt": "Official Gazette 18 Dec 2026, Extra No. 273 contents: Fusion Energy Promotion Act (No. 101) p.34; food consumption-tax Act (No. 102) p.35.",
+      "fetched_at": "2026-12-23T00:24:00Z",
+      "http_status": 200,
+      "id": "s6",
+      "kind": "gazette",
+      "note": "Contents page read 2026-12-23; full gazette text pages not separately collated.",
+      "sha256": "e506be4667d32405512e8d8309e4258aefe7fff886e36005b00f62255be4cf68",
+      "status": "fetched",
+      "url": "https://www.kanpo.go.jp/20261218/20261218.fullcontents.html"
     }
   ],
   "unresolved": [
-    "Promulgation date and Act number blank in House record as of 2026-12-17; recheck before treating as in force.",
     "No Councillors supplementary-resolution text or vote breakdown confirmed from a primary source; none stated.",
-    "Basic Plan timing and content not established."
-  ],
-  "created_on": "2026-12-01"
+    "Basic Plan timing and content not established.",
+    "Full Official Gazette text pages not separately collated; promulgation confirmed from gazette contents and House progress record."
+  ]
 }
