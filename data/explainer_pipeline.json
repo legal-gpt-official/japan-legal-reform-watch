@@ -937,34 +937,43 @@
       },
       "pr": 243,
       "branch": "explainer/raw-0e515967ae2d69ca",
-      "head_sha": "bc06e601f435149cf693b175c041eb3544176229",
-      "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-23T00:26:17Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 51208104951,
-        "head_sha": "bc06e601f435149cf693b175c041eb3544176229",
+        "failed_runs": 0,
+        "run_id": 51210351472,
+        "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-23T00:27:18Z",
-        "duration_s": 58
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-23T00:40:48Z",
+        "duration_s": 96
       },
-      "stage": "STAMPED_AND_SYNCED",
-      "last_success_stage": "STAMPED_AND_SYNCED",
+      "merged_at": "2026-12-23T00:43:11Z",
+      "introduced": {
+        "pr": 243,
+        "drafted_at": "2026-12-23T00:26:17Z",
+        "ci_passed_at": "2026-12-23T00:40:48Z",
+        "merged_at": "2026-12-23T00:43:11Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-23T00:26:17Z",
         "RESEARCH_REQUIRED": "2026-12-23T00:26:17Z",
         "SOURCES_VERIFIED": "2026-12-23T00:27:59Z",
         "EN_READY": "2026-12-23T00:27:59Z",
         "JA_ZH_READY": "2026-12-23T00:27:59Z",
-        "STAMPED_AND_SYNCED": "2026-12-23T00:27:59Z"
+        "STAMPED_AND_SYNCED": "2026-12-23T00:27:59Z",
+        "CI_PASSED": "2026-12-23T00:40:48Z",
+        "MERGED": "2026-12-23T00:43:11Z"
       },
       "sources": {
         "fetched": 3,
@@ -980,9 +989,9 @@
         "Event starting the 4-month period in Article 115-2 is in Act Article 34-15(1), not quoted in the pack."
       ],
       "blockers": [],
-      "next_action": "Fix the failed Pull request checks run 51208104951 (Dossier preflight (changed explainers)); run explainer_preflight.py check financial-functions-strengthening-2026-cabinet-office-ordinance-57 before pushing.",
-      "updated_at": "2026-12-23T00:27:59Z",
-      "run_id": "51208277218"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-23T00:43:55Z",
+      "run_id": "51211061515"
     },
     "financial-institutions-early-business-regeneration-subsidiary-2026-ordinance-60": {
       "dossier_id": "financial-institutions-early-business-regeneration-subsidiary-2026-ordinance-60",
@@ -1211,31 +1220,40 @@
       },
       "pr": 243,
       "branch": "explainer/raw-0e515967ae2d69ca",
-      "head_sha": "bc06e601f435149cf693b175c041eb3544176229",
-      "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-23T00:26:17Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 51208104951,
-        "head_sha": "bc06e601f435149cf693b175c041eb3544176229",
+        "failed_runs": 0,
+        "run_id": 51210351472,
+        "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-23T00:27:18Z",
-        "duration_s": 58
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-23T00:40:48Z",
+        "duration_s": 96
       },
-      "stage": "SOURCES_VERIFIED",
-      "last_success_stage": "SOURCES_VERIFIED",
+      "merged_at": "2026-12-23T00:43:11Z",
+      "introduced": {
+        "pr": 243,
+        "drafted_at": "2026-12-23T00:26:17Z",
+        "ci_passed_at": "2026-12-23T00:40:48Z",
+        "merged_at": "2026-12-23T00:43:11Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-23T00:26:17Z",
         "RESEARCH_REQUIRED": "2026-12-23T00:26:17Z",
-        "SOURCES_VERIFIED": "2026-12-23T00:27:59Z"
+        "SOURCES_VERIFIED": "2026-12-23T00:27:59Z",
+        "CI_PASSED": "2026-12-23T00:40:48Z",
+        "MERGED": "2026-12-23T00:43:11Z"
       },
       "sources": {
         "fetched": 12,
@@ -1249,12 +1267,10 @@
         "Exact Cabinet Order renewal period within statutory 5-10 year range not confirmed in materials reviewed.",
         "Site-specific transitional treatment of individual old-certification holders not confirmed."
       ],
-      "blockers": [
-        "evidence: f4: partial_effective_date statement omits the e-Gov date(s) 2022-06-22, 2023-03-20, 2023-12-21, 2026-12-21"
-      ],
-      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check high-pressure-gas-safety-act-amendment-2022-act-74. First: evidence: f4: partial_effective_date statement omits the e-Gov date(s) 2022-06-22, 2023-03-20, 2023-12-21, 2026-12-21",
-      "updated_at": "2026-12-23T00:27:59Z",
-      "run_id": "51208277218"
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-23T00:43:55Z",
+      "run_id": "51211061515"
     },
     "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365": {
       "dossier_id": "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365",
@@ -1993,34 +2009,43 @@
       },
       "pr": 243,
       "branch": "explainer/raw-0e515967ae2d69ca",
-      "head_sha": "bc06e601f435149cf693b175c041eb3544176229",
-      "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-23T00:26:17Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 51208104951,
-        "head_sha": "bc06e601f435149cf693b175c041eb3544176229",
+        "failed_runs": 0,
+        "run_id": 51210351472,
+        "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-23T00:27:18Z",
-        "duration_s": 58
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-23T00:40:48Z",
+        "duration_s": 96
       },
-      "stage": "STAMPED_AND_SYNCED",
-      "last_success_stage": "STAMPED_AND_SYNCED",
+      "merged_at": "2026-12-23T00:43:11Z",
+      "introduced": {
+        "pr": 243,
+        "drafted_at": "2026-12-23T00:26:17Z",
+        "ci_passed_at": "2026-12-23T00:40:48Z",
+        "merged_at": "2026-12-23T00:43:11Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-23T00:26:17Z",
         "RESEARCH_REQUIRED": "2026-12-23T00:26:17Z",
         "SOURCES_VERIFIED": "2026-12-23T00:27:59Z",
         "EN_READY": "2026-12-23T00:27:59Z",
         "JA_ZH_READY": "2026-12-23T00:27:59Z",
-        "STAMPED_AND_SYNCED": "2026-12-23T00:27:59Z"
+        "STAMPED_AND_SYNCED": "2026-12-23T00:27:59Z",
+        "CI_PASSED": "2026-12-23T00:40:48Z",
+        "MERGED": "2026-12-23T00:43:11Z"
       },
       "sources": {
         "fetched": 6,
@@ -2035,9 +2060,9 @@
         "Whether ordinance amends further MHLW ordinances beyond the 2 in the pack not confirmed."
       ],
       "blockers": [],
-      "next_action": "Fix the failed Pull request checks run 51208104951 (Dossier preflight (changed explainers)); run explainer_preflight.py check nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161 before pushing.",
-      "updated_at": "2026-12-23T00:27:59Z",
-      "run_id": "51208277218"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-23T00:43:55Z",
+      "run_id": "51211061515"
     },
     "osh-sds-notification-items-2026": {
       "dossier_id": "osh-sds-notification-items-2026",
@@ -2215,34 +2240,43 @@
       },
       "pr": 243,
       "branch": "explainer/raw-0e515967ae2d69ca",
-      "head_sha": "bc06e601f435149cf693b175c041eb3544176229",
-      "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-23T00:26:17Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 51208104951,
-        "head_sha": "bc06e601f435149cf693b175c041eb3544176229",
+        "failed_runs": 0,
+        "run_id": 51210351472,
+        "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-23T00:27:18Z",
-        "duration_s": 58
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-23T00:40:48Z",
+        "duration_s": 96
       },
-      "stage": "STAMPED_AND_SYNCED",
-      "last_success_stage": "STAMPED_AND_SYNCED",
+      "merged_at": "2026-12-23T00:43:11Z",
+      "introduced": {
+        "pr": 243,
+        "drafted_at": "2026-12-23T00:26:17Z",
+        "ci_passed_at": "2026-12-23T00:40:48Z",
+        "merged_at": "2026-12-23T00:43:11Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-23T00:26:17Z",
         "RESEARCH_REQUIRED": "2026-12-23T00:26:17Z",
         "SOURCES_VERIFIED": "2026-12-23T00:27:59Z",
         "EN_READY": "2026-12-23T00:27:59Z",
         "JA_ZH_READY": "2026-12-23T00:27:59Z",
-        "STAMPED_AND_SYNCED": "2026-12-23T00:27:59Z"
+        "STAMPED_AND_SYNCED": "2026-12-23T00:27:59Z",
+        "CI_PASSED": "2026-12-23T00:40:48Z",
+        "MERGED": "2026-12-23T00:43:11Z"
       },
       "sources": {
         "fetched": 9,
@@ -2258,9 +2292,9 @@
         "Official policy rationale beyond partial enforcement of the pension-strengthening Act not in pack."
       ],
       "blockers": [],
-      "next_action": "Fix the failed Pull request checks run 51208104951 (Dossier preflight (changed explainers)); run explainer_preflight.py check pension-system-strengthening-2026-mhlw-ordinance-111 before pushing.",
-      "updated_at": "2026-12-23T00:27:59Z",
-      "run_id": "51208277218"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-23T00:43:55Z",
+      "run_id": "51211061515"
     },
     "plant-variety-priority-examination-cabinet-order-2026": {
       "dossier_id": "plant-variety-priority-examination-cabinet-order-2026",
@@ -2485,34 +2519,43 @@
       },
       "pr": 243,
       "branch": "explainer/raw-0e515967ae2d69ca",
-      "head_sha": "bc06e601f435149cf693b175c041eb3544176229",
-      "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-23T00:26:17Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 51208104951,
-        "head_sha": "bc06e601f435149cf693b175c041eb3544176229",
+        "failed_runs": 0,
+        "run_id": 51210351472,
+        "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-12-23T00:27:18Z",
-        "duration_s": 58
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-23T00:40:48Z",
+        "duration_s": 96
       },
-      "stage": "STAMPED_AND_SYNCED",
-      "last_success_stage": "STAMPED_AND_SYNCED",
+      "merged_at": "2026-12-23T00:43:11Z",
+      "introduced": {
+        "pr": 243,
+        "drafted_at": "2026-12-23T00:26:17Z",
+        "ci_passed_at": "2026-12-23T00:40:48Z",
+        "merged_at": "2026-12-23T00:43:11Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-23T00:26:17Z",
         "RESEARCH_REQUIRED": "2026-12-23T00:26:17Z",
         "SOURCES_VERIFIED": "2026-12-23T00:27:59Z",
         "EN_READY": "2026-12-23T00:27:59Z",
         "JA_ZH_READY": "2026-12-23T00:27:59Z",
-        "STAMPED_AND_SYNCED": "2026-12-23T00:27:59Z"
+        "STAMPED_AND_SYNCED": "2026-12-23T00:27:59Z",
+        "CI_PASSED": "2026-12-23T00:40:48Z",
+        "MERGED": "2026-12-23T00:43:11Z"
       },
       "sources": {
         "fetched": 6,
@@ -2527,9 +2570,9 @@
         "Official rationale and missed-premium consequences outside pack."
       ],
       "blockers": [],
-      "next_action": "Fix the failed Pull request checks run 51208104951 (Dossier preflight (changed explainers)); run explainer_preflight.py check small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81 before pushing.",
-      "updated_at": "2026-12-23T00:27:59Z",
-      "run_id": "51208277218"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-23T00:43:55Z",
+      "run_id": "51211061515"
     },
     "sme-credit-insurance-rules-2026-meti-ordinance-84": {
       "dossier_id": "sme-credit-insurance-rules-2026-meti-ordinance-84",
@@ -3097,8 +3140,8 @@
     "2026-12-23": {
       "new": {
         "drafted": 5,
-        "ci_passed": 0,
-        "merged": 0,
+        "ci_passed": 5,
+        "merged": 5,
         "pages_deployed": 0,
         "live_verified": 0
       },
@@ -3432,6 +3475,86 @@
     }
   },
   "live_report_index": {
+    "51208269000:1": {
+      "dossiers": [
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
+      ],
+      "dossier_versions": {
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
+      },
+      "checked_started_at": "2026-12-23T00:27:42.878219+00:00",
+      "source_sha": "dad154d7f905c2816e8f46e53fd4803a16018dbb",
+      "publish_run_id": "51207674149",
+      "pages_run_id": "51207945846"
+    },
+    "51204540447:1": {
+      "dossiers": [
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
+      ],
+      "dossier_versions": {
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
+      },
+      "checked_started_at": "2026-12-23T00:06:39.045281+00:00",
+      "source_sha": "368a7f0cec8e49ea950b136da80c54d2b8234b7e",
+      "publish_run_id": "51203782379",
+      "pages_run_id": "51204126148"
+    },
+    "51203524153:1": {
+      "dossiers": [
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
+      ],
+      "dossier_versions": {
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
+      },
+      "checked_started_at": "2026-12-23T00:01:00.082282+00:00",
+      "source_sha": "001c2786a3e0b690001aaa28a0f6789ed4fd94b9",
+      "publish_run_id": "51202836348",
+      "pages_run_id": "51203152696"
+    },
+    "51201594294:1": {
+      "dossiers": [
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
+      ],
+      "dossier_versions": {
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
+      },
+      "checked_started_at": "2026-12-22T23:49:56.028098+00:00",
+      "source_sha": "2b07feb7ae77cd7849c801e80ec904410fe20fb6",
+      "publish_run_id": "51200913079",
+      "pages_run_id": "51201228995"
+    },
     "51183649696:1": {
       "dossiers": [
         "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
@@ -4273,86 +4396,6 @@
       "source_sha": "26c8b8f6fc84719c6b3a6e747b0dd0bdd1eefcf4",
       "publish_run_id": "48450682054",
       "pages_run_id": "48450893200"
-    },
-    "51208269000:1": {
-      "dossiers": [
-        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
-        "dc-pension-administrator-form-7-2026-ordinance-10",
-        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
-        "sme-credit-insurance-rules-2026-meti-ordinance-84",
-        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
-      ],
-      "dossier_versions": {
-        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
-        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
-        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
-        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
-        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
-      },
-      "checked_started_at": "2026-12-23T00:27:42.878219+00:00",
-      "source_sha": "dad154d7f905c2816e8f46e53fd4803a16018dbb",
-      "publish_run_id": "51207674149",
-      "pages_run_id": "51207945846"
-    },
-    "51204540447:1": {
-      "dossiers": [
-        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
-        "dc-pension-administrator-form-7-2026-ordinance-10",
-        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
-        "sme-credit-insurance-rules-2026-meti-ordinance-84",
-        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
-      ],
-      "dossier_versions": {
-        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
-        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
-        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
-        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
-        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
-      },
-      "checked_started_at": "2026-12-23T00:06:39.045281+00:00",
-      "source_sha": "368a7f0cec8e49ea950b136da80c54d2b8234b7e",
-      "publish_run_id": "51203782379",
-      "pages_run_id": "51204126148"
-    },
-    "51203524153:1": {
-      "dossiers": [
-        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
-        "dc-pension-administrator-form-7-2026-ordinance-10",
-        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
-        "sme-credit-insurance-rules-2026-meti-ordinance-84",
-        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
-      ],
-      "dossier_versions": {
-        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
-        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
-        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
-        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
-        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
-      },
-      "checked_started_at": "2026-12-23T00:01:00.082282+00:00",
-      "source_sha": "001c2786a3e0b690001aaa28a0f6789ed4fd94b9",
-      "publish_run_id": "51202836348",
-      "pages_run_id": "51203152696"
-    },
-    "51201594294:1": {
-      "dossiers": [
-        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
-        "dc-pension-administrator-form-7-2026-ordinance-10",
-        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
-        "sme-credit-insurance-rules-2026-meti-ordinance-84",
-        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
-      ],
-      "dossier_versions": {
-        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
-        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
-        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
-        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
-        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
-      },
-      "checked_started_at": "2026-12-22T23:49:56.028098+00:00",
-      "source_sha": "2b07feb7ae77cd7849c801e80ec904410fe20fb6",
-      "publish_run_id": "51200913079",
-      "pages_run_id": "51201228995"
     }
   }
 }
