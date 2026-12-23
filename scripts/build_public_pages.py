@@ -75,6 +75,7 @@ from alert_common import (  # noqa: E402
 )
 import explainers as ex  # noqa: E402
 import explainer_locales as el  # noqa: E402
+from review_updates import correction  # noqa: E402
 import page_l10n as pl  # noqa: E402
 import law_timeline as lt  # noqa: E402
 from law_timeline import Dossier  # noqa: E402
@@ -414,6 +415,8 @@ def item_lastmod(
         dates.append(dossier.latest_detected)
     if explainer is not None:
         dates.append(strict_iso_date(explainer.data.get("verified_at")))
+        if correction(explainer.dossier_id, explainer.data):
+            dates.append(date(2026, 12, 23))
     valid = [d for d in dates if d]
     return max(valid) if valid else None
 
@@ -1083,6 +1086,9 @@ def render_page_status(status: Mapping[str, Any], locale: str = "en") -> str:
 
 def freshness_note(entry: ex.Published, locale: str) -> str:
     """Summarize existing review signals without inferring a new legal stage."""
+    update = correction(entry.dossier_id, entry.data)
+    if update:
+        return update[locale]
     warnings = entry.report.warnings
     if "stage_overtaken:comment_closed" in warnings:
         return {
@@ -1151,8 +1157,23 @@ def render_explainer(entry: "ex.Published", page_status: Mapping[str, Any] | Non
         )
     if page_status:
         parts.append(f'      <p class="explainer-meta">{escape(render_page_status(page_status, locale))}</p>')
-    if note:
+    update = correction(entry.dossier_id, data)
+    if update:
+        label, source_link = {
+            "ja": ("追記（2026年12月23日）｜以下は追記前の解説です。", "公式資料"),
+            "zh-Hans": ("更新（2026年12月23日）｜下文为更新前的解读。", "官方资料"),
+            "en": ("Update (23 December 2026) · The analysis below predates this update.", "Official source"),
+        }[locale]
+        related = ""
+        if update.get("related"):
+            other = {"en": "Separate act", "ja": "別法の審議経過", "zh-Hans": "另一法律的审议记录"}[locale]
+            related = f' · <a href="{escape(safe_http_url(update["related"]))}">{other}</a>'
+        parts.append(f'<p class="explainer-alert" role="note">{label}<br><strong>{escape(note)}</strong> '
+                     f'<a href="{escape(safe_http_url(update["source"]))}">{source_link}</a>{related}</p>')
+    elif note:
         parts.append(f'      <p class="explainer-alert" role="note"><strong>{escape(note)}</strong></p>')
+    if update:
+        parts.append('      <div data-nosnippet>')
     for notice in entry.report.notices:
         parts.append(f'      <p class="explainer-alert" role="note">{escape(notice)}</p>')
     held = [CATEGORY_LABELS[c] for c in ex.CATEGORIES if c not in visible]
@@ -1273,6 +1294,8 @@ def render_explainer(entry: "ex.Published", page_status: Mapping[str, Any] | Non
             _source_refs(impact.get("source_ids"), numbers),
         )
 
+    if update:
+        parts.append("      </div>")
     parts.append(f'      <h3 class="explainer-sources-title">{escape(ui["sources"])}</h3>')
     parts.append('      <ol class="explainer-sources">')
     for n, source in enumerate(sources, start=1):
@@ -1490,6 +1513,14 @@ def render_item_page(
     """
     translated = locale != "en" and explainer is not None
     title_en = clean_text(explainer.data.get("title_en") if translated else item.get("title_en"))
+    update = correction(explainer.dossier_id, explainer.data) if explainer else None
+    if translated and locale == "ja":
+        titles = {
+            ("jogmec-2026-october-bill", "2026-12-18"): "JOGMEC法改正2026年｜石油輸送・CCS・金属再生資源への支援",
+            ("early-business-revitalization-act-2025", "2026-12-12"): "早期事業再生法の施行｜債権者の同意要件と裁判所の認可",
+        }
+        title_en = update["title"] if update else titles.get(
+            (explainer.dossier_id, explainer.data.get("verified_at")), title_en)
     title_ja = clean_text(item.get("title_ja"))
     path = item_page_path(item) + (el.URL_SLUGS[locale] + "/" if translated else "")
     prefix = "../" * len(path.rstrip("/").split("/"))
@@ -1498,7 +1529,7 @@ def render_item_page(
     source = source_display_name(item.get("source_name"))
     area = clean_text(item.get("area"))
     stage = public_stage(item)
-    if (explainer is not None and "stage_overtaken:comment_closed" in explainer.report.warnings
+    if (explainer is not None and (update or "stage_overtaken:comment_closed" in explainer.report.warnings)
             and stage == "Public Comment Open"):
         stage = ""  # The dated explanation and notice below supersede this label.
     ai = summary_is_ai(item)
@@ -1562,7 +1593,7 @@ def render_item_page(
         )
 
     if explainer is not None and (note := freshness_note(explainer, locale)):
-        description = shorten(f"{note} {title_en}", ITEM_DESCRIPTION_MAX_CHARS)
+        description = note if update else shorten(f"{note} {title_en}", ITEM_DESCRIPTION_MAX_CHARS)
 
     parts = []
     canonical_path = None
@@ -1588,9 +1619,17 @@ def render_item_page(
                 if published:
                     label = " · ".join(filter(None, (published.isoformat(), label)))
             if translated and label:
-                title_en = f"{label}｜{title_en}"
-                if not freshness_note(explainer, locale):
+                if locale == "ja":
+                    # A record's stage is historical, not necessarily the stage of the reform.
+                    title_en = f"{title_en}｜関連記録：{label}"
+                else:
+                    title_en = f"{label}｜{title_en}"
+                if locale != "ja" and not freshness_note(explainer, locale):
                     description = shorten(f"{label} — {description}", ITEM_DESCRIPTION_MAX_CHARS)
+    if update and locale == "en":
+        # Lead with the correction before any record-specific historical summary.
+        parts.insert(0, f'<p class="explainer-alert" role="note">{escape(update[locale])} '
+                        '<a href="#explainer-title">See sources and dated analysis</a></p>')
     if explainer is not None and locale == "en":
         parts.append('<p id="explainer-locale-fallback" class="explainer-alert" role="status" hidden></p>')
     if explainer is not None:
@@ -1709,7 +1748,7 @@ def render_item_page(
     if dossier is not None:
         parts += render_timeline(item_page_id(item), dossier, page_ids or set(), locale, swap, prefix)
 
-    search_title = f"{title_en} — Japan Legal Reform Watch"
+    search_title = title_en if locale == "ja" and translated else f"{title_en} — Japan Legal Reform Watch"
     if (locale == "ja" and explainer is not None and indexable and not canonical_path
             and (not record or record[0] == item_page_path(item)) and not freshness_note(explainer, locale)):
         key = (item_page_id(item), explainer.data.get("verified_at"), title_en)
@@ -1802,7 +1841,55 @@ def japanese_directory(rows):
     return sorted(selected.values(), key=lambda row: row[2].data.get("verified_at") or "", reverse=True)
 
 
-def render_japanese_directory(entries):
+# Each guide groups curated reader questions. Keep paths stable and never
+# generate an indexable page from a single article or from stale summaries.
+GUIDES = {
+    "energy-ja": ("エネルギー・再エネ法改正", "計画・建設、運転、廃止のどの段階に関係するかを確認します。", (
+        ("発電所の立地・建替えで何を確認するか", "営農型|環境影響評価|環境アセス"),
+        ("電力投資や設備の保安に関わる制度は何か", "電気事業|電力取引|高圧ガス|ガス遮断|JOGMEC"),
+        ("設備を廃棄するときに何が変わるか", "太陽電池廃棄物|リチウム蓄電池廃棄物"))),
+    "employment-ja": ("労働・社会保険の法改正", "人事・給与担当者向けに、雇用条件、保険手続、給付の見直しを整理します。", (
+        ("雇用条件や職場の安全に関わる変更は何か", "労働安全|安全衛生|労働基準|最低賃金|労働時間|ストレスチェック"),
+        ("社会保険の加入や給付にどう影響するか", "雇用保険|健康保険|労災|短時間労働者|育児休業"),
+        ("年金・退職給付の手続はどう変わるか", "確定拠出年金|国民年金|厚生年金|iDeCo"))),
+    "compliance-ja": ("企業の取引・情報管理と法改正", "新規取引や投資の審査、契約の見直し、個人情報の管理に関係する制度を確認します。", (
+        ("海外投資・輸出の審査対象はどう変わるか", "外為法|対内直接投資|輸出管理|外国為替"),
+        ("契約や取引条件の見直しが必要か", "取適法|下請|独占禁止|事業再生|受託取引|フリーランス"),
+        ("データ利用と安全管理で何に注意するか", "個人情報|個人データ|サイバーセキュリティ"))),
+}
+
+
+def guide_pages(entries):
+    for slug, (name, intro, questions) in GUIDES.items():
+        sections, seen = [], set()
+        for question, pattern in questions:
+            cards = []
+            for path, _, entry in entries:
+                title = clean_text(entry.data.get("title_en"))
+                if entry.dossier_id in seen or not re.search(pattern, title):
+                    continue
+                seen.add(entry.dossier_id)
+                update = correction(entry.dossier_id, entry.data)
+                note = freshness_note(entry, "ja")
+                if not note and "facts" in entry.visible:
+                    note = shorten(clean_text((entry.data.get("quick_take") or {}).get("who_is_affected")), 120)
+                day = escape(clean_text(entry.data.get("verified_at")))
+                cards.append(f'<li class="static-latest-item"><strong><a href="../../{escape(path)}">'
+                             f'{escape(update["title"] if update else title)}</a></strong>'
+                             f'<br>{escape(note)}<br>本文確認日 {day}</li>')
+            if cards:
+                sections.append(f'<section class="area-page-section"><h2>{question}</h2>'
+                                '<ul class="static-latest-list">' + "".join(cards) + '</ul></section>')
+        if len(seen) >= 3 and len(sections) >= 2:
+            body = (f'<p class="area-page-intro">{intro} 法案・公布・施行の区別と経過措置は各解説の一次資料をご確認ください。</p>'
+                    + "".join(sections) + f'<p><a href="../../{JA_DIRECTORY}">日本語の解説一覧へ</a></p>')
+            path = f"areas/{slug}/"
+            yield path, name, render_page(path=path, title=name + "｜企業実務の論点別ガイド",
+                description=name + "の解説一覧。" + intro, heading=name, breadcrumb=name, body=body,
+                current="", area_nav=False, lang="ja", indexable=True)
+
+
+def render_japanese_directory(entries, guides=()):
     groups = {}
     for row in entries:
         groups.setdefault(pl.area_label(row[1] or "Other", "ja"), []).append(row)
@@ -1811,6 +1898,8 @@ def render_japanese_directory(entries):
         '日付は解説の最終確認日です。公布日や施行日は各解説と公式資料でご確認ください。</p>',
         '<nav id="topics" class="area-nav" aria-label="分野別目次"><ul class="area-nav-list">',
     ]
+    for path, name, _ in guides:
+        parts.append(f'<li><a href="../../{path}">{name}｜論点別ガイド</a></li>')
     for i, (area, rows) in enumerate(groups.items()):
         parts.append(f'<li><a href="#topic-{i}">{escape(area)}（{len(rows)}）</a></li>')
     parts.append('</ul></nav>')
@@ -1818,7 +1907,8 @@ def render_japanese_directory(entries):
         parts.append(f'<section class="area-page-section" id="topic-{i}"><h2>{escape(area)}</h2>'
                      '<ul class="static-latest-list">')
         for path, _, entry in rows:
-            title = escape(clean_text(entry.data.get("title_en")))
+            update = correction(entry.dossier_id, entry.data)
+            title = escape(update["title"] if update else clean_text(entry.data.get("title_en")))
             verified = escape(clean_text(entry.data.get("verified_at")))
             note = freshness_note(entry, "ja")
             summary = "" if "facts" not in entry.visible else clean_text(
@@ -1971,13 +2061,23 @@ def build(
     if entries:
         html = html.replace(anchor, link + "\n        " + anchor, 1)
         sitemap_entries.append((SITE_URL + JA_DIRECTORY, None))
+    guides = list(guide_pages(entries))
+    for path, _, content in guides:
+        changed[path] = write_if_changed(site_dir / path / "index.html", content)
+        sitemap_entries.append((SITE_URL + path, None))
+    for slug in GUIDES:
+        path = f"areas/{slug}/"
+        old = site_dir / path / "index.html"
+        if old.exists() and path not in changed:
+            old.unlink()
+            changed[path] = True
     if entries or directory_file.exists():
-        changed[JA_DIRECTORY] = write_if_changed(directory_file, render_japanese_directory(entries))
+        changed[JA_DIRECTORY] = write_if_changed(directory_file, render_japanese_directory(entries, guides))
     changed["index"] = write_if_changed(index_path, html)
     changed["sitemap"] = write_if_changed(sitemap_path, render_sitemap(sitemap_entries))
 
     return {
-        "pages_written": len(AREA_PAGES) + 1 + int(JA_DIRECTORY in changed) + int(UPDATE_ARCHIVE in changed),
+        "pages_written": len(AREA_PAGES) + 1 + len(guides) + int(JA_DIRECTORY in changed) + int(UPDATE_ARCHIVE in changed),
         "japanese_dossiers": len(entries),
         **weekly_summary,
         "item_pages": len(with_pages),
