@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "dossier_id": "industrial-safety-health-sds-notification-2030-amendment",
+  "kind": "new",
+  "queue_id": "draft:raw-aff984222acf65c3",
+  "seed_item_id": "raw-aff984222acf65c3",
+  "hold": null,
+  "next_action": "Watch for MHLW implementation circular/Q&A/model SDSs; recheck before 2030-04-01 commencement and update stage to in_force then.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/347M50002000032",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-09T06:03:39Z",
+      "sha256": "4b5a8239e05d427aadbf13f1d7dab46decae2db412d29be85aa401b902a4e620",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-aff984222acf65c3"
+    },
+    {
+      "id": "s2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/347M50002000032_20300401_508M60000100158?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-10T15:28:03Z",
+      "sha256": "d4d5bbd016dfbc97e60a772f3b845c5ef9efb50adc0d44212571e7f5dc2d970a",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-aff984222acf65c3"
+    },
+    {
+      "id": "s3",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/347M50002000032_20280401_508M60000100068?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-10T15:28:04Z",
+      "sha256": "104c949c40133d6e9567cb5df8fae0c5fb772528618f712446907af9a70603f5",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-aff984222acf65c3"
+    },
+    {
+      "id": "s4",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260154&Mode=0",
+      "kind": "egov_public_comment",
+      "status": "not_fetched",
+      "error_class": null,
+      "attempts": 0,
+      "evidence_pack": "raw-aff984222acf65c3",
+      "excerpt": "74 comments (35 on proposal), 2026-08-24 to 2026-09-23; results 2026-11-24. Ministry: amendment makes SDS transfer more appropriate, secures accurate risk assessment, based on FY2024 expert study group and 2025 Labour Policy Council recommendation; will prepare circular, Q&A, model SDSs.",
+      "note": "Read by the writer on 2026-12-17; not fetched through the official source-fetch tool, so no content hash is recorded."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "category": "instrument_form",
+      "status": "confirmed",
+      "statement": "e-Gov records the amendment as promulgated (promulgated_instrument) as of the evidence date.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-aff984222acf65c3#instrument_form",
+      "value": "promulgated_instrument"
+    },
+    {
+      "id": "f2",
+      "category": "promulgation_date",
+      "status": "confirmed",
+      "statement": "Promulgated 2026-11-24 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-aff984222acf65c3#promulgation_date"
+    },
+    {
+      "id": "f3",
+      "category": "effective_date",
+      "status": "confirmed",
+      "statement": "Effective 2030-04-01 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-aff984222acf65c3#effective_date"
+    },
+    {
+      "id": "f4",
+      "category": "partial_effective_date",
+      "status": "not_applicable",
+      "statement": "Single commencement stage.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-aff984222acf65c3#partial_effective_date"
+    },
+    {
+      "id": "f5",
+      "category": "amended_provisions",
+      "status": "confirmed",
+      "statement": "Provisions changed (e-Gov old/new text): 第34条の2の4, 第42条の5",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-aff984222acf65c3#amended_provisions"
+    },
+    {
+      "id": "f6",
+      "category": "old_vs_new",
+      "status": "confirmed",
+      "statement": "Art 34-2-4 expands 6->10 items: adds (3) widely used identifying number per component, (5) appropriate respirator type incl canister, (6) unsuitable impermeable-glove materials for specified classes, (9) component statutory category table; (4)/(8) carve-outs; stability/reactivity renumbered (7), other matters (10). Art 42-5 abbreviation-only.",
+      "source_ids": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "id": "f7",
+      "category": "scope",
+      "status": "confirmed",
+      "statement": "Applies to transferors/providers of Art 57-2(1) notifiable substances (SDS duty); users benefit via Art 57-3 risk assessment. Item limits: respirator only where composition at use clear; glove only skin-disorder/specified/tetraalkyl lead; category only if in table.",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "id": "f8",
+      "category": "obligation_type",
+      "status": "confirmed",
+      "statement": "Mandatory notification content from 2030-04-01 (not current). Exceptions: no number exists or alternative chemical name (Art 57-2(3)); glove via website/QR allowed; category abbreviations allowed.",
+      "source_ids": [
+        "s2"
+      ],
+      "value": [
+        "obligation"
+      ]
+    },
+    {
+      "id": "f9",
+      "category": "transitional_measures",
+      "status": "not_applicable",
+      "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-aff984222acf65c3#transitional_measures"
+    },
+    {
+      "id": "f10",
+      "category": "delegation",
+      "status": "confirmed",
+      "statement": "Art 34-2-4 implements delegation in Act Art 57-2(1)(vii); Art 42-5 implements Act Art 65-3(1). No further delegation in amended text; MHLW circular/Q&A/model SDS promised (guidance).",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    {
+      "id": "f11",
+      "category": "policy_background",
+      "status": "inference",
+      "statement": "Autonomous chemical management; FY2024 expert study group + 2025 Labour Policy Council recommendation; secure accurate risk assessment and worker protection from exposure (MHLW comment results).",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "id": "f12",
+      "category": "business_impact",
+      "status": "confirmed",
+      "statement": "Suppliers assemble component data/revise SDS by 2030; users feed PPE/category info into risk assessment. No new duty before 2030-04-01; preparation recommendations distinguished from duties.",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  ],
+  "unresolved": [
+    "MHLW circular/Q&A/model SDS content and timing unconfirmed; acceptable identifying-number criteria await guidance (ordinance does not name CAS)."
+  ],
+  "created_on": "2026-12-17"
+}

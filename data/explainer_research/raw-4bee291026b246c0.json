@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "notice": "Repository-derived context ONLY, not independently verified. Reopen and read original government/Diet/e-Gov sources, including later results and enforcement instruments. A truncated raw_summary is never evidence that its omitted portion is unimportant.",
+  "queue_id": "instrument:令和八年政令第三百六十一号",
+  "kind": "new",
+  "priority": 5,
+  "first_queued_on": "2026-12-16",
+  "seed_item_id": "raw-4bee291026b246c0",
+  "related_item_ids": [
+    "raw-4bee291026b246c0",
+    "raw-bb5f736069d7c17b"
+  ],
+  "record_count": 2,
+  "source_fingerprint": "sha256:c2c69edb9325d88ec8a3ba498c92779f",
+  "e_gov_law_api": [
+    "https://laws.e-gov.go.jp/api/2/law_revisions/410CO0000000368",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/415CO0000000507",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/508CO0000000361"
+  ],
+  "records": [
+    {
+      "id": "raw-4bee291026b246c0",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "種苗法施行令及び個人情報の保護に関する法律施行令の一部を改正する政令",
+      "published_at": "2026-11-27",
+      "first_seen_at": "2026-12-16",
+      "stage_hint": "In Force",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=415CO0000000507_20261201_508CO0000000361",
+      "raw_summary": "更新一覧日: 20261214; 対象法令: 個人情報の保護に関する法律施行令; 法令番号: 平成十五年政令第五百七号; 改正法令: 種苗法施行令及び個人情報の保護に関する法律施行令の一部を改正する政令; 改正法令番号: 令和八年政令第三百六十一号; 公布日: 2026-11-27; 施行日: 2026-12-01",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-bb5f736069d7c17b",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "種苗法施行令及び個人情報の保護に関する法律施行令の一部を改正する政令",
+      "published_at": "2026-11-27",
+      "first_seen_at": "2026-12-16",
+      "stage_hint": "In Force",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=410CO0000000368_20261201_508CO0000000361",
+      "raw_summary": "更新一覧日: 20261214; 対象法令: 種苗法施行令; 法令番号: 平成十年政令第三百六十八号; 改正法令: 種苗法施行令及び個人情報の保護に関する法律施行令の一部を改正する政令; 改正法令番号: 令和八年政令第三百六十一号; 公布日: 2026-11-27; 施行日: 2026-12-01",
+      "raw_summary_truncated": false
+    }
+  ]
+}

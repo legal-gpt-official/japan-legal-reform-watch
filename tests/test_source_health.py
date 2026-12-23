@@ -506,9 +506,19 @@ class TestFetchReportingAndWorkflow(unittest.TestCase):
         self.assertIn("id: data_commit", workflow)
         self.assertIn("steps.data_commit.outputs.committed == 'true'", workflow)
         self.assertIn("GH_TOKEN: ${{ github.token }}", workflow)
-        self.assertIn('"repos/${GITHUB_REPOSITORY}/pages/builds"', workflow)
+        self.assertIn("python scripts/request_pages_deployment.py", workflow)
         self.assertIn("data/source_health_state.json", workflow)
 
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestReviewedSupplementGate(unittest.TestCase):
+    def test_supplement_error_visible_even_when_sources_healthy(self):
+        report = make_report()
+        report["supplemental_ingestion"] = {"source_key": "jftc", "status": "error"}
+        self.assertTrue(any("supplement rejected" in problem
+                            for problem in sh.gate_failures(report, sh.initial_state())))
+        report["supplemental_ingestion"]["status"] = "success"
+        self.assertEqual(sh.gate_failures(report, sh.initial_state()), [])

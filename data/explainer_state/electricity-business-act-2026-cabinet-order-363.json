@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "dossier_id": "electricity-business-act-2026-cabinet-order-363",
+  "kind": "new",
+  "queue_id": "instrument:令和八年政令第三百六十三号",
+  "seed_item_id": "raw-309e8f8ac19dfcce",
+  "hold": null,
+  "next_action": "Recheck commencement date for parent Act later-stage provisions (within one year of 2026-07-24) and OCCTO lending standards; update if fixed.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/419CO0000000124",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-16T09:43:21Z",
+      "sha256": "401c0bb446a55e11b63a4890fe5e3e8faa62a84893aa8ccdc880d1a8ea09c2e0",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-309e8f8ac19dfcce"
+    },
+    {
+      "id": "s2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000124_20261202_508CO0000000363?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-16T09:43:21Z",
+      "sha256": "8c443860191b3a7d3c1e6c2318d5529656214228c7fdaf6617a8bedc2a8cf6d9",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-309e8f8ac19dfcce"
+    },
+    {
+      "id": "s3",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000124_20261102_508CO0000000305?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-16T09:43:21Z",
+      "sha256": "a82555d1d33e7b2694db07ef8f89f70a447d93a8ed53e9ae7866684105c14ab8",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-309e8f8ac19dfcce"
+    },
+    {
+      "id": "s4",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/340CO0000000097",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-16T09:43:22Z",
+      "sha256": "b8d8ee937e7a2425e528dfbf0561de1d67b55d982bd137140f76450e4457d7c5",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-309e8f8ac19dfcce"
+    },
+    {
+      "id": "s5",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/340CO0000000097_20261202_508CO0000000363?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-16T09:43:23Z",
+      "sha256": "c9266bc36f48c8cbab9b64623074669e82c24703faf715f6e2712a864d9e0b38",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-309e8f8ac19dfcce"
+    },
+    {
+      "id": "s6",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/340CO0000000097_20261001_507CO0000000121?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-16T09:43:24Z",
+      "sha256": "eacd193fd76c9a5cdbba0f3951ec12f4e3da71fa7309f16cbc4c4a4f93392e49",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-309e8f8ac19dfcce"
+    },
+    {
+      "id": "s7",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/340CO0000000206",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-16T09:43:26Z",
+      "sha256": "acf18f3fdd7009356b93fa92924bab5b23c21c4f8def0544ba6215e9456f7a0d",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-309e8f8ac19dfcce"
+    },
+    {
+      "id": "s8",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/340CO0000000206_20261202_508CO0000000363?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-16T09:43:27Z",
+      "sha256": "54f99f04e5603bc8aa5f6fcf503bda58f0a4a971ead33b942496d89be2d4d6b7",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-309e8f8ac19dfcce"
+    },
+    {
+      "id": "s9",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/340CO0000000206_20260401_507CO0000000384?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-16T09:43:27Z",
+      "sha256": "41397cf1515352e0b36dec58e65f43d49e182ea448c85b1910ff3ded3638c671",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-309e8f8ac19dfcce"
+    },
+    {
+      "id": "s10",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340014&Mode=0",
+      "kind": "egov_public_comment",
+      "status": "not_fetched",
+      "error_class": null,
+      "attempts": 0,
+      "excerpt": "意見募集 2026-10-09〜2026-11-07、結果公表 2026-11-20、意見6件。限度額1兆7,470億円→3兆8,770億円への意見に対し資源エネルギー庁は基幹送変電設備及び大規模電源への貸付業務の資金需要等を踏まえた上限であり原案のとおりと回答。根拠条項として電気事業法第28条の55第3項及び第99条の8、親法は令和8年法律第68号。",
+      "note": "Read by the writer on 2026-12-17; not fetched through the official source-fetch tool, so no content hash is recorded."
+    },
+    {
+      "id": "s11",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260724068.htm",
+      "kind": "diet",
+      "status": "not_fetched",
+      "error_class": null,
+      "attempts": 0,
+      "excerpt": "法律第六十八号（令八・七・二四）。第28条の40第1項第9号・第10号に認定一般送配電/送電事業者・認定大規模発電事業者への貸付けを追加。第28条の56の2政府補助。第99条の8は納付先を推進機関からエネルギー対策特別会計電源開発促進勘定へ変更し政令委任。附則第1条：主要部分は公布から9か月以内の政令日、取引所再編等は1年以内の政令日。附則第11条で特別会計法第85条第5項第1号にニ（第28条の56の2補助）を挿入し旧ニ→ホ、旧ホ→ヘ。",
+      "note": "Read by the writer on 2026-12-17; not fetched through the official source-fetch tool, so no content hash is recorded."
+    },
+    {
+      "id": "s12",
+      "url": "https://www.meti.go.jp/shingikai/sankoshin/hoan_shohi/pdf/015_02_00.pdf",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "error_class": null,
+      "attempts": 0,
+      "excerpt": "METI April 2026 outline: DX/GX demand growth and changed international energy situation; promote large intra/inter-regional transmission and large power sources; OCCTO lending for certified plans; congestion revenue paid to national treasury and used via subsidies for transmission development.",
+      "note": "Read by the writer on 2026-12-17; not fetched through the official source-fetch tool, so no content hash is recorded."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "category": "instrument_form",
+      "status": "confirmed",
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-309e8f8ac19dfcce#instrument_form",
+      "value": "in_force_instrument"
+    },
+    {
+      "id": "f2",
+      "category": "promulgation_date",
+      "status": "confirmed",
+      "statement": "Promulgated 2026-11-27 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "evidence_ref": "raw-309e8f8ac19dfcce#promulgation_date"
+    },
+    {
+      "id": "f3",
+      "category": "effective_date",
+      "status": "confirmed",
+      "statement": "Effective 2026-12-02 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "evidence_ref": "raw-309e8f8ac19dfcce#effective_date"
+    },
+    {
+      "id": "f4",
+      "category": "partial_effective_date",
+      "status": "not_applicable",
+      "statement": "Single commencement stage.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-309e8f8ac19dfcce#partial_effective_date"
+    },
+    {
+      "id": "f5",
+      "category": "amended_provisions",
+      "status": "confirmed",
+      "statement": "Provisions changed (e-Gov old/new text): 第2条, 第44条, 第45条, 第46条, 第47条, 第48条, 第4条, 第51条, 第5条",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "evidence_ref": "raw-309e8f8ac19dfcce#amended_provisions"
+    },
+    {
+      "id": "f6",
+      "category": "old_vs_new",
+      "status": "confirmed",
+      "statement": "Electricity Business Act Enforcement Order Art.4 ceiling: 「一兆七千四百七十億円」->「三兆八千七百七十億円」(1,747.0bn -> 3,877.0bn yen). New Art.44: wholesale exchange pays Art.99-8 profit into Power Development Promotion Account by 31 July of following business year; calculation statement + P&L etc. to METI Minister by 21 July; Minister forwards copies to Finance Minister without delay. Former Arts.44-47 renumbered 45-48 text-identical except article number (verified by diff); Art.2 cross-reference 第四十六条->第四十七条. Corporation Tax Act Enforcement Order Art.5(3)(ri): OCCTO money-lending exclusion extended from Electricity Business Act Art.28-40(1)(v)-3 to add (ix) and (x). Special Accounts Act Enforcement Order Art.51(3): 法第八十五条第五項第一号ニ->ホ; Art.51(4): ホ->ヘ, following insertion of new sub-item ニ (Art.28-56-2 subsidy) into Special Accounts Act by parent Act Supp. Art.11.",
+      "source_ids": [
+        "s5",
+        "s7",
+        "s8",
+        "s9"
+      ]
+    },
+    {
+      "id": "f7",
+      "category": "scope",
+      "status": "confirmed",
+      "statement": "Scope is financing/accounting mechanics only: OCCTO ceiling, exchange payment procedure, OCCTO tax treatment, special-account cross-references. It does not certify plans, set project lending terms, or enact parent Act's other reforms; later-stage provisions (exchange restructuring etc.) commence within one year of 2026-07-24 (parent Act Supp. Art.1(iii)).",
+      "source_ids": [
+        "s8"
+      ]
+    },
+    {
+      "id": "f8",
+      "category": "obligation_type",
+      "status": "confirmed",
+      "statement": "Direct duties: OCCTO subject to 3,877.0bn yen ceiling (Art.4, implementing Art.28-55(3)); wholesale exchange must pay by 31 July and submit documents by 21 July of following business year (new Art.44, 「納付しなければならない」「提出しなければならない」); METI Minister forwards copies 「遅滞なく…送付するものとする」. No direct duty on electricity companies generally; certified operators/generators are indirect beneficiaries. Government subsidy under Art.28-56-2 is permissive (「補助することができる」), not created by this Order.",
+      "source_ids": [
+        "s8"
+      ],
+      "value": [
+        "obligation"
+      ]
+    },
+    {
+      "id": "f9",
+      "category": "transitional_measures",
+      "status": "not_applicable",
+      "statement": "Supplementary provision only: 「この政令は、電気事業法の一部を改正する法律の施行の日（令和八年十二月二日）から施行する。」No transitional provision in this Order. Parent Act transitional measures (Supp. Arts.2-9) concern later-stage provisions, not this Order.",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s8",
+        "s11"
+      ],
+      "evidence_ref": "raw-309e8f8ac19dfcce#transitional_measures"
+    },
+    {
+      "id": "f10",
+      "category": "delegation",
+      "status": "confirmed",
+      "statement": "Delegation chain: Electricity Business Act Art.28-55(3) -> Enforcement Order Art.4 ceiling; Art.99-8 (as amended, 「政令で定めるところにより」) -> new Art.44 procedure; Corporation Tax Act Art.2(xiii) -> Enforcement Order Art.5 revenue-business scope; Special Accounts Act Art.85(4)-(5) -> Enforcement Order Art.51 fiscal measures. Enforcement Order Art.48 (renumbered) delegates METI authority under Art.114; substance unchanged.",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s8"
+      ]
+    },
+    {
+      "id": "f11",
+      "category": "policy_background",
+      "status": "inference",
+      "statement": "Official background (METI outline; agency public-comment response): demand growth from DX/GX, energy-security concerns, promotion of large transmission lines and large power sources; ceiling reflects expected funding needs for new OCCTO lending. Inference, labelled as such: routing congestion revenue through the special account separates market-derived revenue from OCCTO's balance sheet and subjects reuse to budget process.",
+      "source_ids": [
+        "s10",
+        "s12"
+      ]
+    },
+    {
+      "id": "f12",
+      "category": "business_impact",
+      "status": "inference",
+      "statement": "Business impact: direct compliance only for OCCTO (ceiling) and wholesale exchange (21/31 July deadlines). Indirect: certified T&D/transmission operators and large generators gain a funded lending channel; no new duty. Citation updates Arts.44-47 -> 45-48. Tax exclusion is OCCTO-specific. Amounts of lending/subsidies/congestion revenue not determined by this Order.",
+      "source_ids": [
+        "s8",
+        "s11"
+      ]
+    }
+  ],
+  "unresolved": [
+    "Commencement date for parent Act later-stage provisions (within one year of 2026-07-24) not fixed in sources read 2026-12-17.",
+    "OCCTO lending standards under Arts.28-50-2 to 28-50-4 and actual lending/subsidy/congestion amounts not confirmed; not stated in article.",
+    "Public-comment annex on changes from draft (別紙) not read in full; article states only that ceiling was kept as proposed per agency response."
+  ],
+  "created_on": "2026-12-17"
+}

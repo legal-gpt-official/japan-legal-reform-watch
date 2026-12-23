@@ -4,12 +4,8 @@
   "kind": "new",
   "queue_id": "draft:raw-0549bdaf78bfe729",
   "seed_item_id": "raw-0549bdaf78bfe729",
-  "hold": {
-    "state": "BLOCKED",
-    "reason": "2026-11-15: The e-Gov public-comment seed identifies only an August 2026 draft; final promulgated multi-ministerial notice, result publication, final effective date and precise changes to the designation remain unverified. Do not treat draft effective date as enacted. An e-Gov current enforcement-order page alone cannot prove the final ministerial notice. Switch to another candidate until official result/gazette changes.",
-    "unblock_condition": "official_records_change"
-  },
-  "next_action": "On a new official results/gazette record, verify final notice text and effective date against the August draft and current Article 25-17(7); otherwise skip this held dossier and draft a distinct source-verified candidate.",
+  "hold": null,
+  "next_action": "Muse: resume #156 on this branch. Use the final joint notice in the Official Gazette pp. 22–23, not the consultation title. This concerns Article 40 gifts and bequests, not an R&D tax credit. Check overlap before EN and both locales, sync and review. Draft only.",
   "sources": [
     {
       "id": "s1",
@@ -22,100 +18,184 @@
       "id": "s2",
       "url": "https://laws.e-gov.go.jp/law/332CO0000000043",
       "kind": "egov_law",
-      "status": "not_fetched",
-      "attempts": 0
+      "sha256": "dc9bba47b4b4db87a73f9ac4961ea560627350acf709db7c98667b1d8312f1bb",
+      "fetched_at": "2026-12-23T03:05:20Z",
+      "status": "fetched",
+      "attempts": 1,
+      "error_class": null,
+      "hash_scope": "Official text excerpt only, rendered Japanese text normalized to UTF-8 with terminal LF. Not response bytes.",
+      "excerpt": "４２　関係大臣は、第七項第二号イ、ロ（２）、ホ及びヘに規定する業務、事業、事務、方法及び所轄庁を定めたときは、これを告示する。"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.kanpo.go.jp/20261130/20261130g00259/pdf/20261130g00259full00010128.pdf",
+      "kind": "gazette",
+      "sha256": "f01445aeb7349b6c69ed16e533bbda10c32dba50c88595d6d435e0530b71a295",
+      "fetched_at": "2026-12-23T03:05:00Z",
+      "status": "fetched",
+      "attempts": 1,
+      "error_class": null,
+      "excerpt": "令和8年11月30日付官報号外第259号22～23頁。九府省共同告示第5号。23頁別表の改正後欄末尾の除外と左欄の附則を確認。"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260724071.htm",
+      "kind": "diet",
+      "sha256": "ddbb24c208be94d53b22176c8542df186f870bcb9cb0736f81b07552512b4d58",
+      "fetched_at": "2026-12-23T03:09:12.714Z",
+      "status": "fetched",
+      "attempts": 1,
+      "error_class": null,
+      "hash_scope": "Official text excerpt only, rendered Japanese text normalized to UTF-8 with terminal LF. Not response bytes.",
+      "excerpt": "第九条　第六条第三項第三号に定める事項が記載された重要品種育成事業計画について同条第一項の認定があったときは、研究機構は、研究開発設備等を認定重要品種育成事業者が当該認定に係る認定重要品種育成事業計画に従って行う同号に掲げる利用に供する業務を行うことができる。\n２　研究機構は、認定重要品種育成事業者の依頼に応じて、前項に規定する業務の実施に関し専門家の派遣その他必要な協力の業務を行うことができる。"
+    },
+    {
+      "id": "s5",
+      "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&Mode=1&id=550004393",
+      "kind": "egov_public_comment",
+      "sha256": "0941c07413507524b7dc5c833365633831e70b9a2fdce1e73daf132e4a6c90d7",
+      "fetched_at": "2026-12-23T03:09:13.025Z",
+      "status": "fetched",
+      "attempts": 1,
+      "error_class": null,
+      "hash_scope": "Official text excerpt only, rendered Japanese text normalized to UTF-8 with terminal LF. Not response bytes.",
+      "excerpt": "結果の公示日  | 2026年11月30日\n命令等の公布日  | 2026年11月30日\n提出意見数  | 6\n提出意見を踏まえた案の修正の有無  | 無"
     }
   ],
   "facts": [
     {
       "id": "f1",
       "category": "instrument_form",
-      "status": "unconfirmed",
-      "statement": "Official operative text and legal effect not yet verified.",
-      "source_ids": []
+      "status": "confirmed",
+      "statement": "令和8年内閣府・総務省・財務省・文部科学省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省告示第5号。官報号外第259号22–23頁。意見募集案の後に公布・施行済み。自動資料に残るdraft_onlyは募集記録の状態。",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "value": "in_force_instrument"
     },
     {
       "id": "f2",
       "category": "promulgation_date",
-      "status": "unconfirmed",
-      "statement": "Official operative text and legal effect not yet verified.",
-      "source_ids": []
+      "status": "confirmed",
+      "statement": "2026-11-30 公布。結果公示も同日、意見6件、意見を踏まえた修正なし。",
+      "source_ids": [
+        "s3",
+        "s5"
+      ]
     },
     {
       "id": "f3",
       "category": "effective_date",
-      "status": "unconfirmed",
-      "statement": "Official operative text and legal effect not yet verified.",
-      "source_ids": []
+      "status": "confirmed",
+      "statement": "2026-12-01 施行。告示附則は重要品種の育成及びその種苗の生産の振興に関する法律の施行の日を明記。",
+      "source_ids": [
+        "s3"
+      ]
     },
     {
       "id": "f4",
       "category": "partial_effective_date",
-      "status": "unconfirmed",
-      "statement": "Official operative text and legal effect not yet verified.",
-      "source_ids": []
+      "status": "not_applicable",
+      "statement": "告示附則は単一施行日を定める。",
+      "source_ids": [
+        "s3"
+      ]
     },
     {
       "id": "f5",
       "category": "amended_provisions",
-      "status": "unconfirmed",
-      "statement": "Official operative text and legal effect not yet verified.",
-      "source_ids": []
+      "status": "confirmed",
+      "statement": "平成30年九府省告示第1号別表、国立研究開発法人農業・食品産業技術総合研究機構の項の業務、事業又は事務欄。所轄庁欄の変更なし。",
+      "source_ids": [
+        "s3"
+      ]
     },
     {
       "id": "f6",
       "category": "old_vs_new",
-      "status": "unconfirmed",
-      "statement": "Official operative text and legal effect not yet verified.",
-      "source_ids": []
+      "status": "confirmed",
+      "statement": "重要品種振興に係る令和8年法律第71号9条1項・2項の業務を、農研機構法14条4項関係の既存の除外列挙に追加。対象への追加ではない。",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
     },
     {
       "id": "f7",
       "category": "scope",
-      "status": "unconfirmed",
-      "statement": "Official operative text and legal effect not yet verified.",
-      "source_ids": []
+      "status": "confirmed",
+      "statement": "本告示の農研機構の行に限る。認定計画に基づく研究開発設備等の利用提供、依頼に応じた専門家派遣等の協力業務。農研機構への全寄附やすべての研究開発を除外するものではない。",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ]
     },
     {
       "id": "f8",
       "category": "obligation_type",
-      "status": "unconfirmed",
-      "statement": "Official operative text and legal effect not yet verified.",
-      "source_ids": []
+      "status": "confirmed",
+      "statement": "本改正は特定の業務の指定範囲を変更するもので、一般企業への新たな一律の届出義務を創設しない。既存の承認申請・管理・確認要件は別途検討する。",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "value": [
+        "none"
+      ]
     },
     {
       "id": "f9",
       "category": "transitional_measures",
-      "status": "unconfirmed",
-      "statement": "Official operative text and legal effect not yet verified.",
-      "source_ids": []
+      "status": "not_applicable",
+      "statement": "本告示附則には施行日以外の個別経過措置なし。従前の承認や既存財産の取扱いをこの事実のみで断定しない。",
+      "source_ids": [
+        "s3"
+      ]
     },
     {
       "id": "f10",
       "category": "delegation",
-      "status": "unconfirmed",
-      "statement": "Official operative text and legal effect not yet verified.",
-      "source_ids": []
+      "status": "confirmed",
+      "statement": "租税特別措置法40条1項後段の贈与・遺贈に関する同法施行令25条の17第7項2号イ・ロ(2)・ホ・ヘ、同条42項。今回の農研機構はイ。関係大臣と財務大臣の協議による指定。重要品種法9条は除外業務の定義であり、租税特例の委任根拠とは区別する。",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ]
     },
     {
       "id": "f11",
       "category": "policy_background",
-      "status": "unconfirmed",
-      "statement": "Official operative text and legal effect not yet verified.",
-      "source_ids": []
+      "status": "confirmed",
+      "statement": "令和8年法律第71号の施行に伴う告示別表の整備。官報の改正理由と同法の業務規定を参照。",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
     },
     {
       "id": "f12",
       "category": "business_impact",
-      "status": "unconfirmed",
-      "statement": "Official operative text and legal effect not yet verified.",
-      "source_ids": []
+      "status": "inference",
+      "statement": "寄附財産の使途と所轄庁の確認資料を照合する。別の承認経路や個別案件の課税を一律に結論づけない。",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ]
     }
   ],
-  "unresolved": [
-    "Whether the draft notice was finalized and published, and its final legal text and effective date are not yet verified.",
-    "The relationship to the current version of Article 25-17(7) of the Enforcement Order of the Act on Special Measures Concerning Taxation requires source verification.",
-    "As of 2026-11-15, a public web search and repository research packet did not establish the promulgated final notice; the existing draft cannot be represented as enacted."
+  "unresolved": [],
+  "created_on": "2026-11-14",
+  "source_fingerprint": "sha256:3f51bc7f7e99fdcda9bc2d2059ed7c02",
+  "related_item_ids": [
+    "raw-0549bdaf78bfe729"
   ],
-  "created_on": "2026-11-14"
+  "previous_hold": {
+    "state": "BLOCKED",
+    "reason": "2026-11-15: The e-Gov public-comment seed identifies only an August 2026 draft; final promulgated multi-ministerial notice, result publication, final effective date and precise changes to the designation remain unverified. Do not treat draft effective date as enacted. An e-Gov current enforcement-order page alone cannot prove the final ministerial notice. Switch to another candidate until official result/gazette changes.",
+    "unblock_condition": "official_records_change"
+  }
 }

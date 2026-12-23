@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "dossier_id": "bank-insurance-subsidiary-leasing-2026-ordinance-55",
+  "kind": "new",
+  "queue_id": "instrument:令和八年内閣府令第五十五号",
+  "seed_item_id": "raw-26c22564e9530751",
+  "hold": null,
+  "next_action": "Monitor 2027-04-01 leasing commencement; verify companion notices/guidelines (M&A intermediation, regional revitalisation) separately if a follow-up dossier is planned.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/357M50000040010",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-17T07:23:23Z",
+      "sha256": "53de9de7c0d92e47ef5a4c98c658e05c515dfc0dd5bfde970f9ac15cc0640ba3",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/357M50000040010_20260615_508M60000002055?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-15T20:26:10Z",
+      "sha256": "3f5647c1a015bf0b1cabc02909e23ae263cbcb306addee2bcdcf82d4b8f7fbc8",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s3",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/357M50000040010_20260601_508M60000002051?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-15T20:26:10Z",
+      "sha256": "f0363e2e05d53c4369978ee4efd6e029c1030ea801f6d87ae7d1c08604e30095",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s4",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/357M50000040010_20270401_508M60000002055?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-18T16:51:15Z",
+      "sha256": "c976783cdb3bf96fd22ca2d32bd8d7b6aa2716e86e7a5a064f51e792f3ce06c6",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s5",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/357M50000040010_20261211_508M60000002060?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-18T16:51:16Z",
+      "sha256": "726e8fe4f9a9b04e4c0521ad8183592e7c4ad6a2dfc57b0eedf1573cc93505c0",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s6",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/408M50000040005",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-14T09:37:42Z",
+      "sha256": "a8578a9bc4ffaca376614a0afca8a0af1ebf86fb4d845b244cce48ec32216437",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s7",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/408M50000040005_20260615_508M60000002055?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-14T09:37:53Z",
+      "sha256": "33903731c4d85ebf98e0e623ea61bafc5bd8bdd556e03566d6082b498a353ed7",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s8",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/408M50000040005_20260601_508M60000002051?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-14T09:37:54Z",
+      "sha256": "e207cdb5ebab337b2484e18d2a5f4ba188174e4b086e899f29fa730651d19c63",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s9",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/408M50000040005_20270401_508M60000002055?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-14T09:37:56Z",
+      "sha256": "cca6de7cfd8083e84d5b670a015f3defbf3874cbcef58158e269d55cb3837fd7",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s10",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/408M50000040005_20261211_508M60000002060?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-14T09:37:57Z",
+      "sha256": "c9364d7274eccccc40032295cf6db75590ea5d47d077b85aa78bb507fac0ae86",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s11",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/405M50000040010",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-14T09:37:58Z",
+      "sha256": "dae4c5bc63eee92ff378ccc338659e015a748bc153527ce90cef0386f12b5f43",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s12",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/405M50000040010_20270401_508M60000002055?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-14T09:37:58Z",
+      "sha256": "aabd0c27c46cfb53d972d7827fd6498b41221089ca0be6188d28aacf590cf5b2",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s13",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/405M50000040010_20261211_508M60000002060?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-14T09:37:58Z",
+      "sha256": "c076252ac251dac72ca79b40be3b3d67a4c8957aa7520d4674e0387a36fdfd32",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s14",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/357M50000040015",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-14T09:37:59Z",
+      "sha256": "b5a435656b0c1e39e177b08da013afc34567570484fc0aee922910aef4bbf937",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s15",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/357M50000040015_20270401_508M60000002055?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-14T09:37:59Z",
+      "sha256": "8341acc94b9aaef0cd4e3926ca27ac62eaa4235e84cbe79f515c22b49226f6b5",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s16",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/357M50000040015_20261211_508M60000002060?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-14T09:38:00Z",
+      "sha256": "95487106580bf18c0474224f08f80db62f0c6835f1dd64ec255da65f97bd4689",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-26c22564e9530751"
+    },
+    {
+      "id": "s17",
+      "url": "https://www.fsa.go.jp/news/r7/ginkou/20260612/20260612.html",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "error_class": null,
+      "attempts": 0,
+      "excerpt": "FSA 2026-06-12: public comment 2026-03-13 to 04-12, 27 comments; outline: investment targets (non-stock, crossover, listed succession), M&A intermediation, leasing income-dependence abolition, loan trading as specified transaction, regional revitalisation; promulgated that day, effective 2026-06-15, leasing abolition 2027-04-01; annexes 2-20.",
+      "note": "Read by writer 2026-12-19; not fetched via official source-fetch tool, no hash."
+    },
+    {
+      "id": "s18",
+      "url": "https://www.fsa.go.jp/news/r7/ginkou/20260313/20260313.html",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "error_class": null,
+      "attempts": 0,
+      "excerpt": "FSA 2026-03-13 draft: based on Regional Financial Strengthening Plan, industry deregulation requests, new lease accounting standards; same five items; comment to 2026-04-12.",
+      "note": "Read by writer 2026-12-19; not fetched via official source-fetch tool, no hash."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "category": "instrument_form",
+      "status": "confirmed",
+      "statement": "e-Gov records the amendment as partially_in_force (in_force_instrument) as of the evidence date.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-26c22564e9530751#instrument_form",
+      "value": "in_force_instrument"
+    },
+    {
+      "id": "f2",
+      "category": "promulgation_date",
+      "status": "confirmed",
+      "statement": "Promulgated 2026-06-12 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "evidence_ref": "raw-26c22564e9530751#promulgation_date"
+    },
+    {
+      "id": "f3",
+      "category": "effective_date",
+      "status": "confirmed",
+      "statement": "Effective ['2026-06-15', '2027-04-01'] (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s10",
+        "s11",
+        "s12",
+        "s13",
+        "s14",
+        "s15",
+        "s16",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "evidence_ref": "raw-26c22564e9530751#effective_date"
+    },
+    {
+      "id": "f4",
+      "category": "partial_effective_date",
+      "status": "confirmed",
+      "statement": "Several commencement stages: 2026-06-15, 2027-04-01",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-26c22564e9530751#partial_effective_date"
+    },
+    {
+      "id": "f5",
+      "category": "amended_provisions",
+      "status": "confirmed",
+      "statement": "Ordinance No.55 Arts.1-4 amend four rulebooks: Banking Rules Arts.1,10-2,13-6-3,17-2,17-3,34-16; Insurance Rules Arts.1,1-2-2,46,53-6-2,56,56-2,210-7; Shinkin Rules Art.64(3)(xi) and Cooperative Financial Business Rules Art.4(3)(xi) (2027 leasing item only).",
+      "source_ids": [
+        "s2",
+        "s7",
+        "s12",
+        "s15"
+      ]
+    },
+    {
+      "id": "f6",
+      "category": "old_vs_new",
+      "status": "confirmed",
+      "statement": "2026-06-15: fund-supply recipient domestic stock company -> domestic company or other organisation, trust beneficiary rights added (Bank 17-3(2)(xii), Insurance 56-2(2)(xxiv)); listed-company exceptions category-specific (crossover venture deeming 17-2(9)/34-16(7)/56(11)/210-7(8); succession includes listed 17-2(6)(x) etc.); loan claims incl. foreign-traded added to specific-trading-account monetary claims (13-6-3, 53-6-2), thresholds 100bn yen/10% unchanged. 2027-04-01: leasing item 'mainly under FSA standards' limit removed, excluded only where statutory leasing business not conducted. Definition scoping otherwise.",
+      "source_ids": [
+        "s2",
+        "s7"
+      ]
+    },
+    {
+      "id": "f7",
+      "category": "scope",
+      "status": "confirmed",
+      "statement": "Banks/bank holding companies, insurers/insurance holding companies (investment/leasing subsidiaries); shinkin/cooperatives only 2027 leasing. Investees, borrowers, lessees: no new duty.",
+      "source_ids": [
+        "s2",
+        "s7"
+      ]
+    },
+    {
+      "id": "f8",
+      "category": "obligation_type",
+      "status": "confirmed",
+      "statement": "Permission expansion under parent-Act subsidiary limits (Banking Act 16-2, 52-23; Insurance Business Act 106, 271-22); no new obligation. Listed relaxation is not general: venture base remains unlisted SME within 20 years.",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "value": [
+        "none"
+      ]
+    },
+    {
+      "id": "f9",
+      "category": "transitional_measures",
+      "status": "not_applicable",
+      "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-26c22564e9530751#transitional_measures"
+    },
+    {
+      "id": "f10",
+      "category": "delegation",
+      "status": "confirmed",
+      "statement": "Parent Acts delegate subsidiary categories/business to Cabinet Office Ordinance; ordinance implements. M&A intermediation and regional-revitalisation simplification in FSA package are in companion notices/guidelines (annexes 2-20), not in ordinance text.",
+      "source_ids": [
+        "s2",
+        "s7"
+      ]
+    },
+    {
+      "id": "f11",
+      "category": "policy_background",
+      "status": "inference",
+      "statement": "Official: Regional Financial Strengthening Plan, industry deregulation requests, new lease accounting standards (FSA 2026-03-13); 27 comments; promulgated 2026-06-12.",
+      "source_ids": [
+        "s17",
+        "s18"
+      ]
+    },
+    {
+      "id": "f12",
+      "category": "business_impact",
+      "status": "inference",
+      "statement": "Category-by-category check for listed/non-stock recipients; loan-trading account treatment; leasing criteria update for 2027-04-01 retaining statutory-business evidence. Practical inference, not ordinance duty on counterparties.",
+      "source_ids": [
+        "s17"
+      ]
+    }
+  ],
+  "unresolved": [
+    "M&A intermediation / regional-revitalisation companion notices and guidelines: outside Ordinance No.55, provision detail not verified.",
+    "Former FSA income-dependence ratio: not stated in sources read; no percentage given.",
+    "Actual take-up of wider investment perimeter: not confirmed."
+  ],
+  "created_on": "2026-12-19"
+}
