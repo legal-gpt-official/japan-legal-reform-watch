@@ -565,6 +565,27 @@ class TestItemPages(unittest.TestCase):
 
 
 class FreshnessTests(unittest.TestCase):
+    def test_japanese_search_copy_is_record_and_version_specific(self):
+        for (key, verified, title), (headline, description) in bpp.JA_EXPLAINER_SNIPPETS.items():
+            def render(day=verified, lang="ja", warnings=(), row=key, original=title):
+                entry = bpp.ex.Published("sample", {"title_en": original, "verified_at": day},
+                                         bpp.ex.Report("sample", warnings=list(warnings)))
+                return bpp.render_item_page(item(row), explainer=entry, locale=lang)
+
+            html = render()
+            self.assertIn(f"<title>{headline}</title>", html)
+            self.assertIn(f">{headline}</h1>", html)
+            self.assertIn(f'<h2 id="explainer-title">{title}</h2>', html)
+            self.assertIn(f'content="{description}"', html)
+            self.assertIn(f'rel="canonical" href="{ac.SITE_URL}u/{key}/ja/"', html)
+            for other in (render(day="2027-01-01"), render(lang="zh-Hans"), render(lang="en"),
+                          render(row="raw-other"), render(original="更新後")):
+                self.assertNotIn(headline, other)
+            stale = render(warnings=["official_records_changed"])
+            self.assertNotIn(headline, stale)
+            self.assertIn("最新の状況は公式資料", stale.split("</head>")[0])
+
+
     def test_closed_deadline_in_explainer_and_metadata(self):
         report = bpp.ex.Report("example", warnings=["stage_overtaken:comment_closed"])
         entry = bpp.ex.Published("example", {"current_stage": "public_comment_open",
