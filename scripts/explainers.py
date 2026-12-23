@@ -54,7 +54,7 @@ from dataclasses import dataclass, field
 from datetime import date, datetime
 from pathlib import Path
 from typing import Any, Iterable, Mapping, Sequence
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
@@ -215,7 +215,9 @@ MOVING_STAGE_VERIFICATION_DAYS = 14
 SETTLED_STAGES = frozenset({"in_force", "in_effect", "lapsed", "withdrawn", "not_adopted"})
 _MARKUP_RE = re.compile(r"<\s*[A-Za-z/!]|```|\]\(")
 
-QUEUE_NEW_LIMIT = 50
+QUEUE_NEW_LIMIT = 50  # general ranking, including bills and consultations
+QUEUE_REVISION_TARGET = 40  # allow for holds, incomplete texts and daily consumption
+QUEUE_EXTRA_LIMIT = 25
 QUEUE_ITEM_IDS_SHOWN = 12  # the full list comes from ``context``; this keeps the queue file small
 PRIORITY_AREAS = (
     "Economic Security / FDI",
@@ -414,6 +416,18 @@ def bill_key(raw: Mapping[str, Any]) -> tuple[str, str, str] | None:
     fields = lt.diet_fields(raw.get("raw_summary"))
     key = (fields.get("種別", ""), fields.get("提出回次", ""), fields.get("番号", ""))
     return key if all(key) else None
+
+
+def lawid_parts(url: Any) -> tuple[str, str] | None:
+    """('335M50000100012', '335M50000100012_20261001_508M60000100121') from an e-Gov record URL."""
+    if not isinstance(url, str):
+        return None
+    query = parse_qs(urlsplit(url).query)
+    rid = (query.get("lawid") or [""])[0]
+    match = re.fullmatch(r"([0-9A-Za-z]+)_(\d{8})_([0-9A-Za-z]+)", rid)
+    if match:
+        return match.group(1), rid
+    return None
 
 
 def _lawid_date(url: Any) -> date | None:
@@ -983,6 +997,25 @@ def _published_items(path: Path) -> dict[str, Mapping[str, Any]]:
     return {i["id"]: i for i in data if isinstance(i, Mapping) and isinstance(i.get("id"), str)}
 
 
+def has_revision(index: OfficialIndex, seed: str) -> bool:
+    """A fetch opportunity only. A revision URL never certifies evidence."""
+    return any(lawid_parts((index.raw_by_id.get(key) or {}).get("source_url"))
+               for key in index.closure([seed]) or [seed])
+
+
+def candidate_window(ranked, index):
+    """Keep the original ranking and supplement only with direct revision records."""
+    window = ranked[:QUEUE_NEW_LIMIT]
+    count = sum(has_revision(index, row["suggested_seed_item_id"]) for row in window)
+    for row in ranked[QUEUE_NEW_LIMIT:]:
+        if count >= QUEUE_REVISION_TARGET or len(window) >= QUEUE_NEW_LIMIT + QUEUE_EXTRA_LIMIT:
+            break
+        if has_revision(index, row["suggested_seed_item_id"]):
+            window.append(row)
+            count += 1
+    return window
+
+
 def build_queue(
     index: OfficialIndex,
     published: Mapping[str, Mapping[str, Any]],
@@ -1127,7 +1160,7 @@ def build_queue(
     candidates.sort(key=lambda c: c[2])  # stable tie-break, then newest first, then priority
     candidates.sort(key=lambda c: c[1], reverse=True)
     candidates.sort(key=lambda c: c[0], reverse=True)
-    entries += [c[3] for c in candidates[:QUEUE_NEW_LIMIT]]
+    entries += candidate_window([c[3] for c in candidates], index)
 
     for entry in entries:
         entry["first_queued_on"] = previous_first.get(entry["queue_id"]) or today.isoformat()

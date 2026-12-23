@@ -556,16 +556,7 @@ def http_fetch(url: str, limit: int, *, session=None) -> tuple[bytes, str]:
 # ------------------------------------------------------------------ instruments
 
 
-def lawid_parts(url: Any) -> tuple[str, str] | None:
-    """('335M50000100012', '335M50000100012_20261001_508M60000100121') from an e-Gov record URL."""
-    if not isinstance(url, str):
-        return None
-    query = parse_qs(urlsplit(url).query)
-    rid = (query.get("lawid") or [""])[0]
-    match = re.fullmatch(r"([0-9A-Za-z]+)_(\d{8})_([0-9A-Za-z]+)", rid)
-    if match:
-        return match.group(1), rid
-    return None
+lawid_parts = ex.lawid_parts
 
 
 def _source(fetched: Fetched, sid: str, kind: str = "egov_law") -> dict[str, Any]:
@@ -1294,7 +1285,8 @@ def load_pack(seed: str, directory: Path = EVIDENCE_DIR) -> dict[str, Any] | Non
 
 
 def refill_order(candidates, day, index, directory, limit):
-    """Select up to one writing day within the existing fetch quota."""
+    """Front-load missing revision texts within the existing fetch quota."""
+    direct = []
     ready = 0
     gaps = []
     partial = []
@@ -1304,16 +1296,21 @@ def refill_order(candidates, day, index, directory, limit):
             continue
         pack = load_pack(seed, directory)
         if not pack or pack.get("source_fingerprint") != index.fingerprint([seed]):
-            gaps.append(item)
+            (direct if ex.has_revision(index, seed) else gaps).append(item)
         elif pack.get("status") == "ready":
             ready += 1
         elif pack.get("status") == "partial":
             partial.append(item)
-    # One daily batch plus the three-day reserve. Never promote drafts
-    # or change the stored readiness verdict as a side effect of planning.
-    slots = min(limit, 5, max(0, 20 - ready))
+    # First restore three days plus today's starts. Beyond 20, promote
+    # only fresh retrieval opportunities with a direct revision, up to 25.
+    if ready >= 20:
+        slots = min(limit, max(0, 25 - ready))
+        pools = (direct,)
+    else:
+        slots = min(limit, 20 - ready)
+        pools = (direct, gaps, partial)
     chosen = []
-    for pool in (gaps, partial):
+    for pool in pools:
         if pool and len(chosen) < slots:
             start = day.toordinal() % len(pool)
             chosen.extend((pool[start:] + pool[:start])[:slots - len(chosen)])
@@ -1330,7 +1327,7 @@ def wanted_seeds(queue: Mapping[str, Any], ledger: Mapping[str, Any] | None,
 
     The first ten eligible new candidates remain high priority; the rest of
     the same per-run quota rotates by JST date. Low stock promotes up to
-    five evidence gaps within this quota. No new timer or API allowance.
+    ten evidence gaps within this quota. No new timer or API allowance.
     top=None returns the retention set, not an additional fetch request.
     """
     out: list[tuple[str, dict]] = []
@@ -1372,17 +1369,20 @@ def wanted_seeds(queue: Mapping[str, Any], ledger: Mapping[str, Any] | None,
         return out
     priority = []
     if pack_dir is not None and index is not None and rotation_day is not None:
-        priority = refill_order(candidates, rotation_day, index, pack_dir, top // 4)
+        priority = refill_order(candidates, rotation_day, index, pack_dir, min(10, top * 2 // 5))
     if not priority and (rotation_day is None or len(candidates) <= top or top <= 1):
         return out + candidates[:top]
     core_size = min(10, max(1, top // 2))
     core, tail = candidates[:core_size], candidates[core_size:]
     count = top - core_size
-    offset = rotation_day.toordinal() * count % max(1, len(tail))
     first = {seed for seed, _ in priority}
-    rotating = [row for row in tail[offset:] + tail[:offset] if row[0] not in first]
-    selected_tail = [row for row in priority if row in tail]
-    rotating = selected_tail + rotating[:count - len(selected_tail)]
+    selected_tail = [row for row in tail if row[0] in first]
+    remaining = [row for row in tail if row[0] not in first]
+    # Advance by the actual free slots, so a fixed refill group cannot
+    # leave permanent gaps in the rest of the rotation.
+    width = count - len(selected_tail)
+    offset = rotation_day.toordinal() * width % max(1, len(remaining))
+    rotating = selected_tail + (remaining[offset:] + remaining[:offset])[:width]
     # Interleave so a tight API budget does not always starve the rotation.
     selected = []
     for i in range(max(len(core), len(rotating))):
