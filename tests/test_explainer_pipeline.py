@@ -687,6 +687,29 @@ new AsyncFunction('github', 'context', 'core', 'require', SOURCE)(github, contex
 
 
 class ProductionPlanTests(unittest.TestCase):
+    def test_editorial_mix_applies_only_to_ready_unclaimed_pool(self):
+        rows = [dict(seed_item_id=str(i), title_ja=title, priority=5, evidence_status="ready")
+                for i, title in enumerate(["農業", "個人情報", "給付", "株式", "年金", "その他", "免状"])]
+        rows[-1]["evidence_status"] = "stale"
+        original = copy.deepcopy(rows)
+        ranked = ep.editorial_order(rows, 5, ["6", "5", "absent"])
+        self.assertEqual([r["seed_item_id"] for r in ranked], list("5213046"))
+        self.assertEqual([r["selection_basis"] for r in ranked[:5]],
+                         ["matched search demand", "reader hypothesis", "business", "business", "specialist"])
+        self.assertEqual(rows, original)
+        self.assertEqual(ep.editorial_order(rows, 0), rows)
+        self.assertEqual(ep.editorial_order(rows, 2)[0]["seed_item_id"], "1")
+        rows[0]["priority"] = 35
+        self.assertEqual(ep.editorial_order(rows, 5, ["5"])[0]["seed_item_id"], "0")
+
+    def test_no_claim_of_demand_without_data_and_no_promotion_beyond_twenty(self):
+        rows = [dict(seed_item_id=str(i), evidence_status="ready") for i in range(21)]
+        rows[-1]["title_ja"] = "国民年金"
+        ranked = ep.editorial_order(rows, 5, ["20"])
+        self.assertEqual([row["seed_item_id"] for row in ranked], [str(i) for i in range(21)])
+        self.assertTrue(all(row["selection_basis"] == "queue priority" for row in ranked[:5]))
+
+
     def test_ready_only_and_distinct_reserve(self):
         plan = [{"tier": "new", "seed_item_id": seed, "evidence_status": status}
                 for seed, status in [("skip", "stale"), ("skip2", "partial"), ("a", "ready"),

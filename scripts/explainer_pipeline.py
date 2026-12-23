@@ -689,6 +689,57 @@ def new_candidate_action(seed: str, queue_id: Any, evidence: Mapping[str, Any]) 
                     f"--queue-id {queue_id}) and confirm the sources.")
 
 
+# Editorial suggestions only. Titles indicate possible reader questions,
+# never measured search volume, legal effect or evidence sufficiency.
+EDITORIAL_TOPICS = {
+    "reader hypothesis": ("年金", "健康保険", "社会保険", "雇用保険", "給付", "育児", "子育て", "介護",
+                          "免状", "資格", "賃金", "所得税", "消費税", "掛金", "マイナンバー"),
+    "business": ("金融商品取引", "資金決済", "個人情報", "労働安全", "労働基準", "会社法", "課徴金",
+                 "電気通信事業", "本人確認", "中小企業", "外為", "外国為替", "取引適正化", "情報開示",
+                 "下請", "株式", "独占禁止", "サイバー", "経済安全保障"),
+    "specialist": ("不当廉売", "廃棄物", "水質", "化学物質", "ガス消費機器", "電気事業", "電気通信番号",
+                   "発電", "浄化槽", "種苗", "信用保証", "農業", "放射性", "エネルギー", "技術基準"),
+}
+
+
+def editorial_order(news, room, demand_seeds=()):
+    """Reorder only the first twenty unclaimed ready entries. Never fill a gap with a draft."""
+    pool = [row for row in news if row.get("evidence_status") == "ready"][:20]
+    selected = []
+    slots = ("reader hypothesis", "reader hypothesis", "business", "business", "specialist")
+    if not room or not pool:
+        return news
+    for slot in slots[max(0, len(slots) - room):]:
+        if not pool:
+            break
+        # Preserve leading high-priority statutory work and the queue's tie order.
+        row, reason = pool[0], "queue priority"
+        if (row.get("priority") or 0) < 30:
+            matches = [r for r in pool if any(term in (r.get("title_ja") or "")
+                                               for term in EDITORIAL_TOPICS[slot])]
+            measured = [r for r in pool if r["seed_item_id"] in demand_seeds]
+            if slot == "reader hypothesis" and measured:
+                row, reason = measured[0], "matched search demand"
+            elif matches:
+                row, reason = matches[0], slot
+        pool.remove(row)
+        selected.append({**row, "selection_basis": reason})
+    chosen = {row["seed_item_id"] for row in selected}
+    return selected + [row for row in news if row["seed_item_id"] not in chosen]
+
+
+def open_new_dossiers(ledger):
+    return [entry for entry in (ledger.get("dossiers") or {}).values()
+            if entry.get("kind") == "new" and entry.get("pr_state") == "open"
+            and entry.get("stage") in WORK_ORDER and not (entry.get("hold") or {}).get("active")]
+
+
+def remaining_starts(ledger, today):
+    counts = ((ledger.get("daily") or {}).get(today.isoformat()) or {}).get("new") or {}
+    used = max(counts.get("merged", 0), counts.get("live_verified", 0)) + len(open_new_dossiers(ledger))
+    return max(0, DAILY_TARGET - used)
+
+
 def slot_plan(
     ledger: Mapping[str, Any],
     queue: Mapping[str, Any],
@@ -697,6 +748,7 @@ def slot_plan(
     research_dir: Path,
     today: date,
     top: int = 8,
+    demand_seeds: Sequence[str] = (),
     main_explainers: Mapping[str, Mapping[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     """Prioritize repairs, resume unfinished work, then unclaimed candidates."""
@@ -786,6 +838,7 @@ def slot_plan(
     # them without any network access. Queue order breaks ties.
     news = [p for p in plan if p["tier"] == "new"]
     news.sort(key=lambda p: EVIDENCE_RANK.get(p.get("evidence_status"), 3))
+    news = editorial_order(news, remaining_starts(ledger, today), demand_seeds)
     plan = [p for p in plan if p["tier"] != "new"] + news
     for q in queue.get("entries") or []:
         reasons = q.get("reasons") or []
@@ -828,10 +881,8 @@ def production_lines(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]
     counts = ((ledger.get("daily") or {}).get(today) or {}).get("new") or {}
     live, merged = counts.get("live_verified", 0), counts.get("merged", 0)
     pending = max(0, merged - live)
-    open_new = [entry for entry in (ledger.get("dossiers") or {}).values()
-                if entry.get("kind") == "new" and entry.get("pr_state") == "open"
-                and entry.get("stage") in WORK_ORDER and not (entry.get("hold") or {}).get("active")]
-    room = max(0, DAILY_TARGET - max(merged, live) - len(open_new))
+    open_new = open_new_dossiers(ledger)
+    room = remaining_starts(ledger, now.astimezone(JST).date())
     ready = list(dict.fromkeys(step["seed_item_id"] for step in plan
                               if step.get("tier") == "new" and step.get("evidence_status") == "ready"
                               and step.get("seed_item_id")))
@@ -850,6 +901,10 @@ def production_lines(ledger: Mapping[str, Any], plan: Sequence[Mapping[str, Any]
                      "Review missing or stale evidence at the next regular refresh; do not count drafts.")
     if primary:
         lines.append("- New work in order (2 + 2 + 1, stop at target): " + ", ".join(primary))
+        basis = {step.get("seed_item_id"): step["selection_basis"] for step in plan if step.get("selection_basis")}
+        if basis:
+            lines.append("- Editorial basis in order: " + ", ".join(basis.get(seed, "queue priority") for seed in primary)
+                         + ". Check actual demand and legal urgency before choosing. Topic matches are provisional.")
     if reserve:
         lines.append("- Replacements only if blocked: " + ", ".join(reserve))
     if len(primary) < room:
@@ -1031,6 +1086,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     n = sub.add_parser("next")
     n.add_argument("--top", type=int, default=8)
     n.add_argument("--json", action="store_true")
+    n.add_argument("--demand-seed", action="append", default=[], help="Ready seed matched to current search data (repeatable, local only)")
     sub.add_parser("updates").add_argument("--json", action="store_true")
     sub.add_parser("report")
     args = parser.parse_args(argv)
@@ -1074,7 +1130,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     if previous is None:
         raise SystemExit(f"{args.ledger} does not exist yet; it is written by the explainer-pipeline workflow")
     plan = slot_plan(previous, queue, index=index, research_dir=es.RESEARCH_DIR, today=now.astimezone(JST).date(),
-                     top=getattr(args, "top", 8))
+                     top=getattr(args, "top", 8), demand_seeds=getattr(args, "demand_seed", ()))
     if args.command == "next":
         if args.json:
             print(json.dumps(plan, ensure_ascii=False, indent=2))
