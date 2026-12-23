@@ -113,6 +113,7 @@ ITEM_DESCRIPTION_MAX_CHARS = 155
 
 # Both legal notices are noindex. Keep their footer links, but omit them from the sitemap.
 JA_DIRECTORY = "areas/explainers-ja/"
+UPDATE_ARCHIVE = "areas/archive/"
 
 
 @dataclass(frozen=True)
@@ -525,7 +526,8 @@ def render_area_links(prefix: str, current: str = "") -> str:
     return "\n".join("          " + link for link in links)
 
 
-def render_area_nav(entries=()) -> str:
+def render_area_nav(entries=(), *, archive=False) -> str:
+    archive_link = f'          <li><a href="./{UPDATE_ARCHIVE}">Browse the updates archive</a></li>\n' if archive else ""
     featured = ""
     if entries:
         links = "".join(f'<li class="static-latest-item"><a href="./{escape(path)}">'
@@ -539,7 +541,7 @@ def render_area_nav(entries=()) -> str:
         '    <nav class="area-nav" aria-labelledby="area-nav-title">\n'
         '      <h2 id="area-nav-title" class="area-nav-title">Browse Japan legal updates by area</h2>\n'
         '        <ul class="area-nav-list">\n'
-        f"{render_area_links('./')}\n"
+        f"{render_area_links('./')}\n{archive_link}"
         "        </ul>\n"
         "    </nav>\n"
         f"    {AREA_NAV_END}"
@@ -1745,6 +1747,53 @@ def render_item_page(
     )
 
 
+def render_update_archive(items, listed_paths):
+    """Use only item URLs selected for the sitemap, including canonical translations."""
+    groups = {}
+    for item in items:
+        path = item_page_path(item)
+        if not path or path not in listed_paths:
+            continue
+        page = AREA_PAGE_BY_AREA.get(clean_text(item.get("area")))
+        slug = page.slug if page else "other"
+        published = strict_iso_date(item.get("published_at"))
+        title = escape(clean_text(item.get("title_en")))
+        links = [f'<a href="../../{path}">{title}</a>']
+        for lang, label in (("ja", "日本語"), ("zh-Hans", "中文")):
+            local = path + el.URL_SLUGS[lang] + "/"
+            if local in listed_paths:
+                links.append(f'<a href="../../{local}" lang="{lang}">{label}</a>')
+        stamp = published.isoformat() if published else "Undated"
+        row = f'<li class="static-latest-item">{stamp} · {" · ".join(links)}</li>'
+        groups.setdefault(slug, []).append((-(published or date.min).toordinal(), path, row))
+
+    labels = {page.slug: CHANNEL_BY_VALUE[page.channel].label for page in AREA_PAGES}
+    labels["other"] = "Other updates"
+    parts = [
+        '<p class="area-page-intro">Browse selected official updates by area and publication date, '
+        'newest first. Dates refer to publication, not entry into force. Language links open full '
+        'reform explainers where available. Check the original source for the current position.</p>',
+        f'<p class="static-latest-note">{escape(AREA_LABEL_NOTICE)}</p>',
+        '<nav class="area-nav" id="archive-top" aria-label="Jump to area"><ul class="area-nav-list">',
+    ]
+    for slug, label in labels.items():
+        if slug in groups:
+            parts.append(f'<li><a href="#{slug}">{escape(label)} ({len(groups[slug])})</a></li>')
+    parts.append('</ul></nav>')
+    for slug, label in labels.items():
+        if slug in groups:
+            parts.append(f'<section class="area-page-section" id="{slug}"><h2>{escape(label)}</h2><ul class="static-latest-list">')
+            parts.extend(row for _, _, row in sorted(groups[slug]))
+            parts.append('</ul><a href="#archive-top">Back to areas</a></section>')
+    return render_page(
+        path=UPDATE_ARCHIVE, title="Japan Legal Updates Archive by Area — Japan Legal Reform Watch",
+        heading="Japan legal updates archive", breadcrumb="Updates archive",
+        description="Browse Japanese regulatory announcements, legislation and consultations by topic and date "
+                    "with links to English records and Japanese and Chinese explainers.",
+        body="\n".join(parts), current="", indexable=bool(groups),
+    )
+
+
 def japanese_directory(rows):
     """Choose one stable link per dossier from the Japanese pages actually built."""
     selected = {}
@@ -1908,7 +1957,13 @@ def build(
             sitemap_entries.append((SITE_URL + path, item_lastmod(item, dossier, explainer)))
     removed = prune_item_pages(site_dir / ITEM_DIR_NAME, {item_page_id(item) for item in with_pages})
     entries = japanese_directory(japanese_rows)
-    html = replace_block(html, AREA_NAV_START, AREA_NAV_END, render_area_nav(entries))
+    listed_paths = {url[len(SITE_URL):] for url, _ in sitemap_entries if url.startswith(SITE_URL + "u/")}
+    archive_file = site_dir / UPDATE_ARCHIVE / "index.html"
+    if indexable_ids or archive_file.exists():
+        changed[UPDATE_ARCHIVE] = write_if_changed(archive_file, render_update_archive(with_pages, listed_paths))
+    if indexable_ids:
+        sitemap_entries.append((SITE_URL + UPDATE_ARCHIVE, None))
+    html = replace_block(html, AREA_NAV_START, AREA_NAV_END, render_area_nav(entries, archive=bool(indexable_ids)))
     link = f'<a class="follow-strip-link" lang="ja" href="./{JA_DIRECTORY}">日本語の法改正解説一覧</a>'
     anchor = '<a class="follow-strip-link" href="./weekly/"'
     html = html.replace(link + "\n        ", "")
@@ -1922,7 +1977,7 @@ def build(
     changed["sitemap"] = write_if_changed(sitemap_path, render_sitemap(sitemap_entries))
 
     return {
-        "pages_written": len(AREA_PAGES) + 1 + int(JA_DIRECTORY in changed),
+        "pages_written": len(AREA_PAGES) + 1 + int(JA_DIRECTORY in changed) + int(UPDATE_ARCHIVE in changed),
         "japanese_dossiers": len(entries),
         **weekly_summary,
         "item_pages": len(with_pages),

@@ -186,6 +186,22 @@ class TestLocalizedOrdinaryDetail(unittest.TestCase):
 
 
 class TestBuild(unittest.TestCase):
+    def test_archive_uses_listed_paths_and_keeps_undated_and_other_records(self):
+        items = [item("raw-old", published_at="2025-01-01"), item("raw-new", title_en="<new>"),
+                 item("raw-undated", area="Other", published_at=""), item("raw-thin")]
+        paths = {"u/raw-old/", "u/raw-new/", "u/raw-undated/", "u/raw-new/ja/", "u/raw-old/zh/"}
+        html = bpp.render_update_archive(items, paths)
+        self.assertEqual(html, bpp.render_update_archive(reversed(items), paths))
+        self.assertLess(html.index("&lt;new&gt;"), html.index("Title raw-old"))
+        self.assertIn("Undated", html)
+        self.assertIn('href="#other"', html)
+        self.assertNotIn("raw-thin", html)
+        self.assertNotIn("raw-new/zh/", html)
+        for path in paths:
+            self.assertEqual(html.count(f'href="../../{path}"'), 1)
+        self.assertIn('name="robots" content="noindex', bpp.render_update_archive([], set()))
+
+
     def test_build_writes_every_page_and_is_idempotent(self):
         with tempfile.TemporaryDirectory() as tmp:
             tmp_path = Path(tmp)
@@ -728,6 +744,12 @@ class JapaneseDirectoryTests(unittest.TestCase):
             self.assertTrue((root / bpp.JA_DIRECTORY / "index.html").is_file())
             xml = sitemap.read_text(encoding="utf-8")
             self.assertIn(bpp.JA_DIRECTORY, xml)
+            archive = (root / bpp.UPDATE_ARCHIVE / "index.html").read_text(encoding="utf-8")
+            self.assertIn(bpp.UPDATE_ARCHIVE, xml)
+            self.assertIn(f'href="./{bpp.UPDATE_ARCHIVE}"', index.read_text(encoding="utf-8"))
+            self.assertIn('href="../../u/raw-example/ja/"', archive)
+            self.assertNotIn("raw-other/ja/", archive)
+            self.assertIn('href="../../u/raw-other/"', archive)
             self.assertIn("/u/raw-example/ja/", xml)
             self.assertNotIn("/u/raw-other/ja/", xml)
             self.assertIn("/u/raw-other/</loc>", xml)
