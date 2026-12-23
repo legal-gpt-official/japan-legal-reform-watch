@@ -715,7 +715,8 @@ class JapaneseDirectoryTests(unittest.TestCase):
             html = render(rows[2])
             self.assertIn(f'rel="canonical" href="{ac.SITE_URL}u/raw-c/{slug}/"', html)
             self.assertIn(f'href="../../../u/raw-a/{slug}/"', html)
-            self.assertIn("別の&lt;規則&gt;｜共通解説", html)
+            expected = "共通解説｜関連記録：2026-10-01 · 別の&lt;規則&gt;" if lang == "ja" else "別の&lt;規則&gt;｜共通解説"
+            self.assertIn(expected, html.split("</title>")[0])
             self.assertIn('<h2 id="explainer-title">共通解説</h2>', html)
             self.assertIn('hreflang="ja"', html)
         english = bpp.render_item_page(rows[1], explainer=entry, record=records["raw-b"])

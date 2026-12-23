@@ -48,6 +48,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from review_updates import correction  # noqa: E402
 import explainer_locales as el  # noqa: E402
 import explainer_state as es  # noqa: E402
 import explainers as ex  # noqa: E402
@@ -693,13 +694,33 @@ def new_candidate_action(seed: str, queue_id: Any, evidence: Mapping[str, Any]) 
 # never measured search volume, legal effect or evidence sufficiency.
 EDITORIAL_TOPICS = {
     "reader hypothesis": ("年金", "健康保険", "社会保険", "雇用保険", "給付", "育児", "子育て", "介護",
-                          "免状", "資格", "賃金", "所得税", "消費税", "掛金", "マイナンバー"),
+                          "免状", "資格", "賃金", "所得税", "消費税", "掛金", "マイナンバー", "就業者負担軽減支援金"),
     "business": ("金融商品取引", "資金決済", "個人情報", "労働安全", "労働基準", "会社法", "課徴金",
                  "電気通信事業", "本人確認", "中小企業", "外為", "外国為替", "取引適正化", "情報開示",
                  "下請", "株式", "独占禁止", "サイバー", "経済安全保障"),
     "specialist": ("不当廉売", "廃棄物", "水質", "化学物質", "ガス消費機器", "電気事業", "電気通信番号",
                    "発電", "浄化槽", "種苗", "信用保証", "農業", "放射性", "エネルギー", "技術基準"),
 }
+
+
+def demand_priority(report, today):
+    """Local aggregates for human-matched questions. Do not log query or performance data."""
+    end = date.fromisoformat(report["end"])
+    start = date.fromisoformat(report["start"])
+    if (report.get("site") != "https://updates.legal-gpt.com/" or report.get("final") is not True
+            or (end - start).days != 27 or not 0 <= (today - end).days <= 14):
+        raise ValueError("Expected final site data for 28 days ending within 14 days")
+    scores = {}
+    for row in report["matches"]:
+        if row.get("new_topic") is not True or row.get("matched") is not True:
+            continue
+        impressions, clicks = row["impressions"], row["clicks"]
+        if not (type(clicks) is int and type(impressions) is int and 0 <= clicks <= impressions):
+            raise ValueError("Invalid click or impression count")
+        seed = row["seed"]
+        if impressions:
+            scores[seed] = max(scores.get(seed, (0, 0)), (impressions - clicks, impressions))
+    return sorted(scores, key=scores.get, reverse=True)
 
 
 def editorial_order(news, room, demand_seeds=()):
@@ -719,7 +740,8 @@ def editorial_order(news, room, demand_seeds=()):
                                                for term in EDITORIAL_TOPICS[slot])]
             measured = [r for r in pool if r["seed_item_id"] in demand_seeds]
             if slot == "reader hypothesis" and measured:
-                row, reason = measured[0], "matched search demand"
+                row = min(measured, key=lambda r: demand_seeds.index(r["seed_item_id"]))
+                reason = "matched search demand"
             elif matches:
                 row, reason = matches[0], slot
         pool.remove(row)
@@ -934,6 +956,8 @@ def update_plan(ledger, queue, today, canonical):
             continue
         triggers = sorted(set(reasons) & {"stage_overtaken:promulgated",
                                           "stage_overtaken:effective_date_passed"})
+        if correction(key, article):
+            triggers.append("dated_correction:2026-12-23")
         if triggers:
             urgent.append({"dossier_id": key, "reason": "urgent", "triggers": triggers})
             seen.add(key)
@@ -1123,6 +1147,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     n.add_argument("--top", type=int, default=8)
     n.add_argument("--json", action="store_true")
     n.add_argument("--demand-seed", action="append", default=[], help="Ready seed matched to current search data (repeatable, local only)")
+    n.add_argument("--demand-report", type=Path, help="Private matched 28-day aggregate JSON; never commit")
     sub.add_parser("updates").add_argument("--json", action="store_true")
     sub.add_parser("report")
     args = parser.parse_args(argv)
@@ -1138,6 +1163,13 @@ def main(argv: Sequence[str] | None = None) -> int:
         ranked = update_plan(previous, queue, day, ex.load_explainers())
         print(json.dumps(ranked, ensure_ascii=False, indent=2) if args.json else "\n".join(update_lines(ranked)))
         return 0
+    if args.command == "next" and args.demand_report:
+        if args.demand_seed:
+            parser.error("Choose either --demand-report or --demand-seed")
+        try:
+            args.demand_seed = demand_priority(ex.load_json(args.demand_report), day)
+        except (OSError, KeyError, TypeError, AttributeError, ValueError):
+            parser.error("Invalid or stale private demand report. Check EXPLAINER_OPERATIONS.md.")
     index, explainers, bundles, states = _load_repo(args.raw)
     if args.command == "reconcile":
         snapshot = ex.load_json(args.snapshot)
