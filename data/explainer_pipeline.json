@@ -20,41 +20,45 @@
       },
       "pr": 168,
       "branch": "explainer/raw-a774a90138a1dcf2",
-      "head_sha": "375826a7f385c21ff3ea0c3e3316cea227289028",
+      "head_sha": "f7ce9c511241add5e398f5098cf95d42388a62a0",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
       "pr_created_at": "2026-11-20T02:04:05Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 2,
-        "run_id": 44671148020,
-        "head_sha": "375826a7f385c21ff3ea0c3e3316cea227289028",
+        "failed_runs": 0,
+        "run_id": 51234640722,
+        "head_sha": "f7ce9c511241add5e398f5098cf95d42388a62a0",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-11-20T03:58:33Z",
-        "duration_s": 72
+        "completed_at": "2026-12-23T03:09:30Z",
+        "duration_s": 103
       },
-      "stage": "RESEARCH_REQUIRED",
-      "last_success_stage": "RESEARCH_REQUIRED",
+      "stage": "EN_READY",
+      "last_success_stage": "EN_READY",
       "stage_history": {
         "DRAFTED": "2026-11-20T02:04:05Z",
-        "RESEARCH_REQUIRED": "2026-11-20T02:04:05Z"
+        "RESEARCH_REQUIRED": "2026-11-20T02:04:05Z",
+        "SOURCES_VERIFIED": "2026-12-23T03:39:41Z",
+        "EN_READY": "2026-12-23T03:39:41Z"
       },
-      "hold": {
-        "state": "BLOCKED",
-        "reason": "The current parent Act Article 10(2) and the added regulation's reference to 繰入金 have not been independently reconciled. Do not release this dossier until the authoritative parent statute and MAFF consultation response are fully checked.",
-        "unblock_condition": "manual",
-        "fingerprint_at_hold": "sha256:dfbb377f039bc0fc7879866b99d2375f",
-        "active": true,
-        "evidence_digest_at_hold": "sha256:97fed17b6296f0597226761416ee49e4"
+      "sources": {
+        "fetched": 7,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
       },
-      "blockers": [],
-      "next_action": "ON HOLD (BLOCKED): The current parent Act Article 10(2) and the added regulation's reference to 繰入金 have not been independently reconciled. Do not release this dossier until the authoritative parent statute and MAFF consultation response are fully checked. Skip until someone releases it; work on another candidate.",
-      "updated_at": "2026-12-04T13:45:14Z",
-      "run_id": "47346680302"
+      "unconfirmed": [],
+      "blockers": [
+        "English status is not 'published'",
+        "add data/explainer_locales/agricultural-credit-guarantee-loss-accounting-2026.json (ja and zh-Hans)"
+      ],
+      "next_action": "Complete the ja and zh-Hans translations (every section, same counts). First: English status is not 'published'",
+      "updated_at": "2026-12-23T03:39:41Z",
+      "run_id": "51239602254"
     },
     "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": {
       "dossier_id": "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
@@ -1830,40 +1834,43 @@
       },
       "pr": 157,
       "branch": "explainer/national-pension-childcare-exemption-2026",
-      "head_sha": "d88e2aa6120c3466e9bdd962fb3ec4a09339c0d6",
+      "head_sha": "e6d2edfb444ed1a57044308137301a3965a5d2f6",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
       "pr_created_at": "2026-11-15T05:05:45Z",
       "automerge_eligible_files": false,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 43683225244,
-        "head_sha": "d88e2aa6120c3466e9bdd962fb3ec4a09339c0d6",
+        "failed_runs": 0,
+        "run_id": 51233098088,
+        "head_sha": "e6d2edfb444ed1a57044308137301a3965a5d2f6",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-11-15T05:57:59Z",
-        "duration_s": 73
+        "completed_at": "2026-12-23T03:00:09Z",
+        "duration_s": 116
       },
-      "stage": "RESEARCH_REQUIRED",
-      "last_success_stage": "RESEARCH_REQUIRED",
+      "stage": "SOURCES_VERIFIED",
+      "last_success_stage": "SOURCES_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-11-15T05:05:45Z",
-        "RESEARCH_REQUIRED": "2026-11-15T05:05:45Z"
+        "RESEARCH_REQUIRED": "2026-11-15T05:05:45Z",
+        "SOURCES_VERIFIED": "2026-12-23T03:39:41Z"
       },
-      "hold": {
-        "state": "BLOCKED",
-        "reason": "Promulgated operative text of MHLW Ordinance 121, amended provisions, precise eligibility and transitional measures have not been independently compared. Policy analysis is draft only; publication prohibited.",
-        "unblock_condition": "official_records_change",
-        "fingerprint_at_hold": "sha256:b10a860da8d3cb299e595643549a85ad",
-        "active": true
+      "sources": {
+        "fetched": 8,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
       },
-      "blockers": [],
-      "next_action": "ON HOLD (BLOCKED): Promulgated operative text of MHLW Ordinance 121, amended provisions, precise eligibility and transitional measures have not been independently compared. Policy analysis is draft only; publication prohibited. Skip until its official records change; work on another candidate.",
-      "updated_at": "2026-11-29T19:34:31Z",
-      "run_id": "46301583491"
+      "unconfirmed": [],
+      "blockers": [
+        "write the English explainer data/explainers/national-pension-childcare-exemption-procedure-2026.json"
+      ],
+      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check national-pension-childcare-exemption-procedure-2026. First: write the English explainer data/explainers/national-pension-childcare-exemption-procedure-2026.json",
+      "updated_at": "2026-12-23T03:39:41Z",
+      "run_id": "51239602254"
     },
     "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": {
       "dossier_id": "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
@@ -2504,26 +2511,24 @@
       },
       "pr": 167,
       "branch": "explainer/raw-b116141db6cb37a4",
-      "head_sha": "ed74a4757a18f92535ccb72ac6d9a8224cb19262",
+      "head_sha": "d2f444959a8c62885662867b3a7cfb948036c762",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
       "pr_created_at": "2026-11-17T01:56:53Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
-        "run_id": 44520342120,
-        "head_sha": "ed74a4757a18f92535ccb72ac6d9a8224cb19262",
+        "failed_runs": 0,
+        "run_id": 51234772481,
+        "head_sha": "d2f444959a8c62885662867b3a7cfb948036c762",
         "status": "completed",
-        "conclusion": "failure",
-        "tests_ok": false,
-        "failed_steps": [
-          "Dossier preflight (changed explainers)"
-        ],
-        "completed_at": "2026-11-19T12:03:58Z",
-        "duration_s": 26
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-23T03:10:27Z",
+        "duration_s": 109
       },
-      "stage": "RESEARCH_REQUIRED",
+      "stage": "JA_ZH_READY",
       "last_success_stage": "JA_ZH_READY",
       "stage_history": {
         "DRAFTED": "2026-11-17T01:56:53Z",
@@ -2532,17 +2537,19 @@
         "EN_READY": "2026-11-17T03:57:24Z",
         "JA_ZH_READY": "2026-11-17T05:06:02Z"
       },
-      "hold": {
-        "state": "BLOCKED",
-        "reason": "Promulgated Forms 2–5 have not been independently checked against the full official final forms. Article 15/18 and supplementary clauses are supported by e-Gov, but public-comment summaries alone do not establish every final form field. Substantive EN/JA/zh-Hans review is incomplete.",
-        "fingerprint_at_hold": "sha256:15adc261cc591f137c3830d862659707",
-        "active": true,
-        "evidence_digest_at_hold": "sha256:6c270534a7fa3eb0f5ba7305e40ed8ef"
+      "sources": {
+        "fetched": 7,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
       },
-      "blockers": [],
-      "next_action": "ON HOLD (BLOCKED): Promulgated Forms 2–5 have not been independently checked against the full official final forms. Article 15/18 and supplementary clauses are supported by e-Gov, but public-comment summaries alone do not establish every final form field. Substantive EN/JA/zh-Hans review is incomplete. Skip until released; work on another candidate.",
-      "updated_at": "2026-12-03T13:52:06Z",
-      "run_id": "47120064295"
+      "unconfirmed": [],
+      "blockers": [
+        "English status is not 'published'"
+      ],
+      "next_action": "Stamp English (explainers.py stamp septic-tank-manager-license-nationality-2026 --verified-on <date>), check each language against it, then explainer_preflight.py sync-stamps septic-tank-manager-license-nationality-2026 --lang ja --lang zh-Hans. First: English status is not 'published'",
+      "updated_at": "2026-12-23T03:39:41Z",
+      "run_id": "51239602254"
     },
     "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81": {
       "dossier_id": "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
@@ -2863,7 +2870,7 @@
       },
       "pr": 156,
       "branch": "explainer/raw-0549bdaf78bfe729",
-      "head_sha": "5ff75a93a9447c224e8152e0d119b504fab8ff7a",
+      "head_sha": "d5746b8d65b5cd47dda0c8228922f0a3e8d1a6b5",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
@@ -2871,32 +2878,35 @@
       "automerge_eligible_files": false,
       "ci": {
         "failed_runs": 0,
-        "run_id": 43674622895,
-        "head_sha": "5ff75a93a9447c224e8152e0d119b504fab8ff7a",
+        "run_id": 51234907119,
+        "head_sha": "d5746b8d65b5cd47dda0c8228922f0a3e8d1a6b5",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-11-15T03:58:25Z",
-        "duration_s": 57
+        "completed_at": "2026-12-23T03:11:37Z",
+        "duration_s": 127
       },
-      "stage": "RESEARCH_REQUIRED",
-      "last_success_stage": "RESEARCH_REQUIRED",
+      "stage": "SOURCES_VERIFIED",
+      "last_success_stage": "SOURCES_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-11-14T05:04:48Z",
-        "RESEARCH_REQUIRED": "2026-11-14T05:04:48Z"
+        "RESEARCH_REQUIRED": "2026-11-14T05:04:48Z",
+        "SOURCES_VERIFIED": "2026-12-23T03:39:41Z"
       },
-      "hold": {
-        "state": "BLOCKED",
-        "reason": "2026-11-15: The e-Gov public-comment seed identifies only an August 2026 draft; final promulgated multi-ministerial notice, result publication, final effective date and precise changes to the designation remain unverified. Do not treat draft effective date as enacted. An e-Gov current enforcement-order page alone cannot prove the final ministerial notice. Switch to another candidate until official result/gazette changes.",
-        "unblock_condition": "official_records_change",
-        "fingerprint_at_hold": "sha256:3f51bc7f7e99fdcda9bc2d2059ed7c02",
-        "active": true
+      "sources": {
+        "fetched": 4,
+        "failed": 0,
+        "not_fetched": 1,
+        "failed_by_error": {}
       },
-      "blockers": [],
-      "next_action": "ON HOLD (BLOCKED): 2026-11-15: The e-Gov public-comment seed identifies only an August 2026 draft; final promulgated multi-ministerial notice, result publication, final effective date and precise changes to the designation remain unverified. Do not treat draft effective date as enacted. An e-Gov current enforcement-order page alone cannot prove the final ministerial notice. Switch to another candidate until official result/gazette changes. Skip until its official records change; work on another candidate.",
-      "updated_at": "2026-11-29T08:53:19Z",
-      "run_id": "46244651122"
+      "unconfirmed": [],
+      "blockers": [
+        "write the English explainer data/explainers/tax-special-measures-research-designation-notice-2026.json"
+      ],
+      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check tax-special-measures-research-designation-notice-2026. First: write the English explainer data/explainers/tax-special-measures-research-designation-notice-2026.json",
+      "updated_at": "2026-12-23T03:39:41Z",
+      "run_id": "51239602254"
     },
     "waste-management-act-2026-ministerial-ordinance-25": {
       "dossier_id": "waste-management-act-2026-ministerial-ordinance-25",
@@ -3519,6 +3529,40 @@
     }
   },
   "live_report_index": {
+    "51230457391:1": {
+      "dossiers": [
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57",
+        "food-consumption-tax-temporary-cut-2026-bill",
+        "fusion-energy-promotion-2026-bill",
+        "high-pressure-gas-safety-act-amendment-2022-act-74",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161",
+        "pension-system-strengthening-2026-mhlw-ordinance-111",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
+      ],
+      "dossier_versions": {
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57": "0ec431de7e4a3671425132162ec8fe84abdac22e4115bf5b1ea6b524b927ffb7",
+        "food-consumption-tax-temporary-cut-2026-bill": "bb1ab6e5e12e2de950f07974f86e5bb087c167bfd18e5e0e77c310aa5957a5fc",
+        "fusion-energy-promotion-2026-bill": "afafa451af6448d2ab8bb3079784dce3e6c2ec4c35436b4769e14fabe31086de",
+        "high-pressure-gas-safety-act-amendment-2022-act-74": "21a2dcc424ab9fbd512bf80cda4fa824eaf1ae71204996fc0367aaeda5b59bc7",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161": "82480e039dbc908b310164404e8650a3b95abc41a0450ef47e344c48d11aa067",
+        "pension-system-strengthening-2026-mhlw-ordinance-111": "53059d471fdd3d679fae676f74a3db1c0b905f3e03eeab3133e35f4fba2e01a8",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81": "6a9631ee671ae01fb8091f89c026d72e343358792266eb4c92268c8556ed19ce",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
+      },
+      "checked_started_at": "2026-12-23T02:41:42.214418+00:00",
+      "source_sha": "55a3a1cc31f13f2dd1ea593ae42620adeeac90ca",
+      "publish_run_id": "51230229170",
+      "pages_run_id": "51223037034"
+    },
     "51223331052:1": {
       "dossiers": [
         "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
@@ -4598,40 +4642,6 @@
       "source_sha": "26c8b8f6fc84719c6b3a6e747b0dd0bdd1eefcf4",
       "publish_run_id": "48450682054",
       "pages_run_id": "48450893200"
-    },
-    "51230457391:1": {
-      "dossiers": [
-        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
-        "dc-pension-administrator-form-7-2026-ordinance-10",
-        "financial-functions-strengthening-2026-cabinet-office-ordinance-57",
-        "food-consumption-tax-temporary-cut-2026-bill",
-        "fusion-energy-promotion-2026-bill",
-        "high-pressure-gas-safety-act-amendment-2022-act-74",
-        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
-        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161",
-        "pension-system-strengthening-2026-mhlw-ordinance-111",
-        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
-        "sme-credit-insurance-rules-2026-meti-ordinance-84",
-        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
-      ],
-      "dossier_versions": {
-        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
-        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
-        "financial-functions-strengthening-2026-cabinet-office-ordinance-57": "0ec431de7e4a3671425132162ec8fe84abdac22e4115bf5b1ea6b524b927ffb7",
-        "food-consumption-tax-temporary-cut-2026-bill": "bb1ab6e5e12e2de950f07974f86e5bb087c167bfd18e5e0e77c310aa5957a5fc",
-        "fusion-energy-promotion-2026-bill": "afafa451af6448d2ab8bb3079784dce3e6c2ec4c35436b4769e14fabe31086de",
-        "high-pressure-gas-safety-act-amendment-2022-act-74": "21a2dcc424ab9fbd512bf80cda4fa824eaf1ae71204996fc0367aaeda5b59bc7",
-        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
-        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161": "82480e039dbc908b310164404e8650a3b95abc41a0450ef47e344c48d11aa067",
-        "pension-system-strengthening-2026-mhlw-ordinance-111": "53059d471fdd3d679fae676f74a3db1c0b905f3e03eeab3133e35f4fba2e01a8",
-        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81": "6a9631ee671ae01fb8091f89c026d72e343358792266eb4c92268c8556ed19ce",
-        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
-        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
-      },
-      "checked_started_at": "2026-12-23T02:41:42.214418+00:00",
-      "source_sha": "55a3a1cc31f13f2dd1ea593ae42620adeeac90ca",
-      "publish_run_id": "51230229170",
-      "pages_run_id": "51223037034"
     }
   }
 }
