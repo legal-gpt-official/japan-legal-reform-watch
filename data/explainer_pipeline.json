@@ -3067,16 +3067,6 @@
     }
   },
   "daily": {
-    "2026-12-10": {
-      "new": {
-        "drafted": 0,
-        "ci_passed": 1,
-        "merged": 1,
-        "pages_deployed": 1,
-        "live_verified": 1
-      },
-      "updates_merged": 1
-    },
     "2026-12-11": {
       "new": {
         "drafted": 1,
@@ -3206,6 +3196,16 @@
         "live_verified": 5
       },
       "updates_merged": 2
+    },
+    "2026-12-24": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
+      },
+      "updates_merged": 0
     }
   },
   "research_notes": {
@@ -4648,6 +4648,142 @@
       "source_sha": "26c8b8f6fc84719c6b3a6e747b0dd0bdd1eefcf4",
       "publish_run_id": "48450682054",
       "pages_run_id": "48450893200"
+    },
+    "51404298853:1": {
+      "dossiers": [
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57",
+        "food-consumption-tax-temporary-cut-2026-bill",
+        "fusion-energy-promotion-2026-bill",
+        "high-pressure-gas-safety-act-amendment-2022-act-74",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161",
+        "pension-system-strengthening-2026-mhlw-ordinance-111",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
+      ],
+      "dossier_versions": {
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57": "0ec431de7e4a3671425132162ec8fe84abdac22e4115bf5b1ea6b524b927ffb7",
+        "food-consumption-tax-temporary-cut-2026-bill": "bb1ab6e5e12e2de950f07974f86e5bb087c167bfd18e5e0e77c310aa5957a5fc",
+        "fusion-energy-promotion-2026-bill": "afafa451af6448d2ab8bb3079784dce3e6c2ec4c35436b4769e14fabe31086de",
+        "high-pressure-gas-safety-act-amendment-2022-act-74": "21a2dcc424ab9fbd512bf80cda4fa824eaf1ae71204996fc0367aaeda5b59bc7",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161": "82480e039dbc908b310164404e8650a3b95abc41a0450ef47e344c48d11aa067",
+        "pension-system-strengthening-2026-mhlw-ordinance-111": "53059d471fdd3d679fae676f74a3db1c0b905f3e03eeab3133e35f4fba2e01a8",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81": "6a9631ee671ae01fb8091f89c026d72e343358792266eb4c92268c8556ed19ce",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
+      },
+      "checked_started_at": "2026-12-23T18:15:57.965412+00:00",
+      "source_sha": "3ea82b10b18ca4ecd3e3f0a1c6c44b9e454123be",
+      "publish_run_id": "51403472183",
+      "pages_run_id": "51403848609"
+    },
+    "51404293928:1": {
+      "dossiers": [
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57",
+        "food-consumption-tax-temporary-cut-2026-bill",
+        "fusion-energy-promotion-2026-bill",
+        "high-pressure-gas-safety-act-amendment-2022-act-74",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161",
+        "pension-system-strengthening-2026-mhlw-ordinance-111",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
+      ],
+      "dossier_versions": {
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57": "0ec431de7e4a3671425132162ec8fe84abdac22e4115bf5b1ea6b524b927ffb7",
+        "food-consumption-tax-temporary-cut-2026-bill": "bb1ab6e5e12e2de950f07974f86e5bb087c167bfd18e5e0e77c310aa5957a5fc",
+        "fusion-energy-promotion-2026-bill": "afafa451af6448d2ab8bb3079784dce3e6c2ec4c35436b4769e14fabe31086de",
+        "high-pressure-gas-safety-act-amendment-2022-act-74": "21a2dcc424ab9fbd512bf80cda4fa824eaf1ae71204996fc0367aaeda5b59bc7",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161": "82480e039dbc908b310164404e8650a3b95abc41a0450ef47e344c48d11aa067",
+        "pension-system-strengthening-2026-mhlw-ordinance-111": "53059d471fdd3d679fae676f74a3db1c0b905f3e03eeab3133e35f4fba2e01a8",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81": "6a9631ee671ae01fb8091f89c026d72e343358792266eb4c92268c8556ed19ce",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
+      },
+      "checked_started_at": "2026-12-23T18:15:49.206269+00:00",
+      "source_sha": "3ea82b10b18ca4ecd3e3f0a1c6c44b9e454123be",
+      "publish_run_id": null,
+      "pages_run_id": null
+    },
+    "51282241392:1": {
+      "dossiers": [
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57",
+        "food-consumption-tax-temporary-cut-2026-bill",
+        "fusion-energy-promotion-2026-bill",
+        "high-pressure-gas-safety-act-amendment-2022-act-74",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161",
+        "pension-system-strengthening-2026-mhlw-ordinance-111",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
+      ],
+      "dossier_versions": {
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57": "0ec431de7e4a3671425132162ec8fe84abdac22e4115bf5b1ea6b524b927ffb7",
+        "food-consumption-tax-temporary-cut-2026-bill": "bb1ab6e5e12e2de950f07974f86e5bb087c167bfd18e5e0e77c310aa5957a5fc",
+        "fusion-energy-promotion-2026-bill": "afafa451af6448d2ab8bb3079784dce3e6c2ec4c35436b4769e14fabe31086de",
+        "high-pressure-gas-safety-act-amendment-2022-act-74": "21a2dcc424ab9fbd512bf80cda4fa824eaf1ae71204996fc0367aaeda5b59bc7",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161": "82480e039dbc908b310164404e8650a3b95abc41a0450ef47e344c48d11aa067",
+        "pension-system-strengthening-2026-mhlw-ordinance-111": "53059d471fdd3d679fae676f74a3db1c0b905f3e03eeab3133e35f4fba2e01a8",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81": "6a9631ee671ae01fb8091f89c026d72e343358792266eb4c92268c8556ed19ce",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
+      },
+      "checked_started_at": "2026-12-23T08:03:51.367680+00:00",
+      "source_sha": "bcb22f38c24972f30ec226cc90bb6ac4e0fc157e",
+      "publish_run_id": "51281549027",
+      "pages_run_id": "51281868553"
+    },
+    "51280709122:1": {
+      "dossiers": [
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57",
+        "food-consumption-tax-temporary-cut-2026-bill",
+        "fusion-energy-promotion-2026-bill",
+        "high-pressure-gas-safety-act-amendment-2022-act-74",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161",
+        "pension-system-strengthening-2026-mhlw-ordinance-111",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3"
+      ],
+      "dossier_versions": {
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57": "0ec431de7e4a3671425132162ec8fe84abdac22e4115bf5b1ea6b524b927ffb7",
+        "food-consumption-tax-temporary-cut-2026-bill": "bb1ab6e5e12e2de950f07974f86e5bb087c167bfd18e5e0e77c310aa5957a5fc",
+        "fusion-energy-promotion-2026-bill": "afafa451af6448d2ab8bb3079784dce3e6c2ec4c35436b4769e14fabe31086de",
+        "high-pressure-gas-safety-act-amendment-2022-act-74": "21a2dcc424ab9fbd512bf80cda4fa824eaf1ae71204996fc0367aaeda5b59bc7",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161": "82480e039dbc908b310164404e8650a3b95abc41a0450ef47e344c48d11aa067",
+        "pension-system-strengthening-2026-mhlw-ordinance-111": "53059d471fdd3d679fae676f74a3db1c0b905f3e03eeab3133e35f4fba2e01a8",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81": "6a9631ee671ae01fb8091f89c026d72e343358792266eb4c92268c8556ed19ce",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e"
+      },
+      "checked_started_at": "2026-12-23T07:55:04.666230+00:00",
+      "source_sha": "8644852e3aa50298925840d7471639d5adc5cd2e",
+      "publish_run_id": "51280013587",
+      "pages_run_id": "51280351305"
     }
   }
 }
