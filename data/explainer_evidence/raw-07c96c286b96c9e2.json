@@ -7,7 +7,9 @@
     "raw-07c96c286b96c9e2",
     "raw-0eb5d35a0fa2bbdf",
     "raw-189fa7ff41c09767",
+    "raw-230e1f2c204d89b7",
     "raw-251f7a99085cd525",
+    "raw-29c6cc19124979e1",
     "raw-2a7feb94caf0ba8d",
     "raw-2c9319871b2979b5",
     "raw-30c6acf061ccaf92",
@@ -50,7 +52,7 @@
     "raw-f230999f0935c89d",
     "raw-f5fcc6b137ea485c"
   ],
-  "source_fingerprint": "sha256:5d6753648e739b0a5e0b83f7802b02de",
+  "source_fingerprint": "sha256:a7d2bd41385ea5f641d68d36c6eeffb5",
   "status": "partial",
   "instruments": [
     {
@@ -2569,6 +2571,76 @@
     },
     {
       "status": "ok",
+      "law_id": "343AC1000000089",
+      "law_title": "社会保険労務士法",
+      "law_num": "昭和四十三年法律第八十九号",
+      "revision_id": "343AC1000000089_20250620_507AC0000000074",
+      "previous_revision_id": "343AC1000000089_20250601_504AC0000000068",
+      "amendment_law_id": "507AC0000000074",
+      "amendment_law_num": "令和七年法律第七十四号",
+      "amendment_law_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+      "promulgation_date": "2025-06-20",
+      "effective_stages": [
+        {
+          "revision_id": "343AC1000000089_20300619_507AC0000000074",
+          "effective_date": null,
+          "delegated": true,
+          "enforcement_comment": "公布の日から起算して五年を超えない範囲内において政令で定める日",
+          "outer_limit": "2030-06-19",
+          "status": "UnEnforced"
+        },
+        {
+          "revision_id": "343AC1000000089_20250620_507AC0000000074",
+          "effective_date": "2025-06-20",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "PreviousEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "partially_in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/343AC1000000089",
+        "sha256": "cb6a8ebeb3f6bfb3b6f4ed4f6ac20483e2c49331d956ed6b402bcad54d47a092",
+        "fetched_at": "2026-12-23T01:37:08Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/343AC1000000089_20250620_507AC0000000074?response_format=json&law_full_text_format=json",
+        "sha256": "871ac3f4d98c73b97286614fc5f73f1c9ac70c3dd929e3502988de0cfb59b43c",
+        "fetched_at": "2026-12-23T01:37:09Z"
+      },
+      "supplementary_provisions": "附 則（施行期日等） 第一条 この法律は、令和八年四月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。一 第一条中国民年金法第二十八条第五項第二号、第三十七条及び第百二条第二項並びに附則第九条第一項及び第九条の三第三項の改正規定、第二条中厚生年金保険法第四十四条の三第五項第二号、第五十八条第一項第四号、第八十四条の六第三項第二号、第百条の二及び第百条の四第一項第三十七号並びに附則第十四条第一項、第二十三条第一項及び第二十八条の三第三項の改正規定、第六条、第十一条、第十三条及び第十六条の規定、第十八条中社会保障協定の実施に伴う厚生年金保険法等の特例等に関する法律（以下「協定実施特例法」という。）第十六条第二項第一号イ、第十八条第一項、第二十条第一項第四号及び第三十一条第三項から第五項までの改正規定、第二十八条中確定給付企業年金法第八十二条の四（見出しを含む。）の改正規定、第三十三条中健康保険法第百九十九条第一項及び第二百四条第一項第二十号の改正規定並びに第三十四条の規定並びに次項及び第三項並びに次条第二項から第四項まで、附則第三条、第三条の二、第四十条及び第四十一条の規定、附則第四十二条中雇用保険法等の一部を改正する法律（平成十九年法律第三十号）附則第百三十九条第二項の改正規定、附則第四十四条中社会保険審査官及び社会保険審査会法（昭和二十八年法律第二百六号）附則第十四項の改正規定（「附則第二十九条第五項」を「附則第二十九条第六項」に改める部分に限る。）並びに附則第五十五条の規定公布の日\n二から十四まで 略\n十五 第二十八条中確定給付企業年金法第百条の前の見出し及び同条の改正規定、第二十九条中確定拠出年金法第五十条（見出しを含む。）及び第百二十三条第五号の改正規定並びに第三十一条の規定並びに附則第三十六条及び第四十三条の規定、附則第四十四条の規定（第一号に掲げる改正規定を除く。）並びに附則第四十五条から第五十四条までの規定公布の日から起算して五年を超えない範囲内において政令で定める日\n（政令への委任） 第五十五条 この附則に定めるもののほか、この法律の施行に伴い必要な経過措置（罰則に関する経過措置を含む。）は、政令で定める。",
+      "effective_sentences": [
+        "附 則（施行期日等） 第一条 この法律は、令和八年四月一日から施行する。",
+        "ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+      ],
+      "transitional_sentences": [
+        "（政令への委任） 第五十五条 この附則に定めるもののほか、この法律の施行に伴い必要な経過措置（罰則に関する経過措置を含む。）は、政令で定める。"
+      ],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/343AC1000000089_20250601_504AC0000000068?response_format=json&law_full_text_format=json",
+        "sha256": "96886d14d817d7878301a07cb50346458beab3ba4146c085df7fcd5f105b77a5",
+        "fetched_at": "2026-12-23T01:37:14Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 0,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [],
+      "modality_sentences": [],
+      "raw_id": "raw-230e1f2c204d89b7"
+    },
+    {
+      "status": "ok",
       "law_id": "337AC0000000152",
       "law_title": "地方公務員等共済組合法",
       "law_num": "昭和三十七年法律第百五十二号",
@@ -2707,6 +2779,99 @@
         }
       ],
       "raw_id": "raw-251f7a99085cd525"
+    },
+    {
+      "status": "ok",
+      "law_id": "343AC1000000089",
+      "law_title": "社会保険労務士法",
+      "law_num": "昭和四十三年法律第八十九号",
+      "revision_id": "343AC1000000089_20300619_507AC0000000074",
+      "previous_revision_id": "343AC1000000089_20280613_505AC0000000053",
+      "amendment_law_id": "507AC0000000074",
+      "amendment_law_num": "令和七年法律第七十四号",
+      "amendment_law_title": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+      "promulgation_date": "2025-06-20",
+      "effective_stages": [
+        {
+          "revision_id": "343AC1000000089_20300619_507AC0000000074",
+          "effective_date": null,
+          "delegated": true,
+          "enforcement_comment": "公布の日から起算して五年を超えない範囲内において政令で定める日",
+          "outer_limit": "2030-06-19",
+          "status": "UnEnforced"
+        },
+        {
+          "revision_id": "343AC1000000089_20250620_507AC0000000074",
+          "effective_date": "2025-06-20",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "PreviousEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "partially_in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/343AC1000000089",
+        "sha256": "cb6a8ebeb3f6bfb3b6f4ed4f6ac20483e2c49331d956ed6b402bcad54d47a092",
+        "fetched_at": "2026-12-23T01:37:08Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/343AC1000000089_20300619_507AC0000000074?response_format=json&law_full_text_format=json",
+        "sha256": "ead6916139b04ed6d6ce72eef023f4402cadf69adb55b86ff7426ed6ffe88e0a",
+        "fetched_at": "2026-12-23T01:37:15Z"
+      },
+      "supplementary_provisions": "附 則（施行期日等） 第一条 この法律は、令和八年四月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。一 第一条中国民年金法第二十八条第五項第二号、第三十七条及び第百二条第二項並びに附則第九条第一項及び第九条の三第三項の改正規定、第二条中厚生年金保険法第四十四条の三第五項第二号、第五十八条第一項第四号、第八十四条の六第三項第二号、第百条の二及び第百条の四第一項第三十七号並びに附則第十四条第一項、第二十三条第一項及び第二十八条の三第三項の改正規定、第六条、第十一条、第十三条及び第十六条の規定、第十八条中社会保障協定の実施に伴う厚生年金保険法等の特例等に関する法律（以下「協定実施特例法」という。）第十六条第二項第一号イ、第十八条第一項、第二十条第一項第四号及び第三十一条第三項から第五項までの改正規定、第二十八条中確定給付企業年金法第八十二条の四（見出しを含む。）の改正規定、第三十三条中健康保険法第百九十九条第一項及び第二百四条第一項第二十号の改正規定並びに第三十四条の規定並びに次項及び第三項並びに次条第二項から第四項まで、附則第三条、第三条の二、第四十条及び第四十一条の規定、附則第四十二条中雇用保険法等の一部を改正する法律（平成十九年法律第三十号）附則第百三十九条第二項の改正規定、附則第四十四条中社会保険審査官及び社会保険審査会法（昭和二十八年法律第二百六号）附則第十四項の改正規定（「附則第二十九条第五項」を「附則第二十九条第六項」に改める部分に限る。）並びに附則第五十五条の規定公布の日\n二から十四まで 略\n十五 第二十八条中確定給付企業年金法第百条の前の見出し及び同条の改正規定、第二十九条中確定拠出年金法第五十条（見出しを含む。）及び第百二十三条第五号の改正規定並びに第三十一条の規定並びに附則第三十六条及び第四十三条の規定、附則第四十四条の規定（第一号に掲げる改正規定を除く。）並びに附則第四十五条から第五十四条までの規定公布の日から起算して五年を超えない範囲内において政令で定める日\n（地方税法等の一部改正に伴う経過措置） 第五十四条 旧石炭鉱業年金基金については、附則第四十三条の規定、附則第四十四条の規定（附則第一条第一項第十五号に掲げる改正規定に限る。）及び附則第四十五条から前条までの規定による改正前の次に掲げる法律の規定は、第十五号施行日から当該旧石炭鉱業年金基金の清算結了の登記の時までの間は、なおその効力を有する。一から六まで 略\n七 社会保険労務士法別表第一第二十八号\n（政令への委任） 第五十五条 この附則に定めるもののほか、この法律の施行に伴い必要な経過措置（罰則に関する経過措置を含む。）は、政令で定める。",
+      "effective_sentences": [
+        "附 則（施行期日等） 第一条 この法律は、令和八年四月一日から施行する。",
+        "ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+      ],
+      "transitional_sentences": [
+        "（地方税法等の一部改正に伴う経過措置） 第五十四条 旧石炭鉱業年金基金については、附則第四十三条の規定、附則第四十四条の規定（附則第一条第一項第十五号に掲げる改正規定に限る。）及び附則第四十五条から前条までの規定による改正前の次に掲げる法律の規定は、第十五号施行日から当該旧石炭鉱業年金基金の清算結了の登記の時までの間は、なおその効力を有する。",
+        "（政令への委任） 第五十五条 この附則に定めるもののほか、この法律の施行に伴い必要な経過措置（罰則に関する経過措置を含む。）は、政令で定める。"
+      ],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/343AC1000000089_20280613_505AC0000000053?response_format=json&law_full_text_format=json",
+        "sha256": "2250fd01c1f5d954355b8adaa9ca31b397eae73d484cff12d68cd33c7f6b60e7",
+        "fetched_at": "2026-12-23T01:37:16Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "別表等[別表第一]",
+            "label": "別表等[別表第一]",
+            "old": "別表第一 （第二条関係） 一 労働基準法（昭和二十二年法律第四十九号）\n二 労働者災害補償保険法（昭和二十二年法律第五十号）\n三 職業安定法（昭和二十二年法律第百四十一号）\n四 雇用保険法（昭和四十九年法律第百十六号）\n五 労働保険審査官及び労働保険審査会法（昭和三十一年法律第百二十六号）\n六 削除\n七 職業能力開発促進法（昭和四十四年法律第六十四号）\n八 駐留軍関係離職者等臨時措置法（昭和三十三年法律第百五十八号。第十条の二の規定に限る。）\n九 最低賃金法（昭和三十四年法律第百三十七号）\n十 …[truncated; see the e-Gov source]",
+            "new": "別表第一 （第二条関係） 一 労働基準法（昭和二十二年法律第四十九号）\n二 労働者災害補償保険法（昭和二十二年法律第五十号）\n三 職業安定法（昭和二十二年法律第百四十一号）\n四 雇用保険法（昭和四十九年法律第百十六号）\n五 労働保険審査官及び労働保険審査会法（昭和三十一年法律第百二十六号）\n六 削除\n七 職業能力開発促進法（昭和四十四年法律第六十四号）\n八 駐留軍関係離職者等臨時措置法（昭和三十三年法律第百五十八号。第十条の二の規定に限る。）\n九 最低賃金法（昭和三十四年法律第百三十七号）\n十 …[truncated; see the e-Gov source]",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "replace",
+                "before": "年金保険法\n二十五 国民健康保険法\n二十六 国民年金法\n二十六の二 年金生活者支援給付金の支給に関する法律（平成二十四年法律第百二号）\n二十七 独立行政法人福祉医療機構法（平成十四年法律第百六十六号。附則第五条の二の規定に限る。）\n二十八 ",
+                "old": "石炭鉱業年金基金法（昭和四十二年法律第百三十五号）",
+                "new": "削除",
+                "after": "\n二十九 児童手当法（昭和四十六年法律第七十三号）\n二十九の二 平成二十二年度等における子ども手当の支給に関する法律（平成二十二年法律第十九号）\n二十九の三 平成二十三年度における子ども手当の支給等に関する特別措置法（平成二十三年法律第百七",
+                "sentence": "二十八 削除"
+              }
+            ],
+            "full_length": {
+              "old": 2221,
+              "new": 2198
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [],
+      "modality_sentences": [],
+      "raw_id": "raw-29c6cc19124979e1"
     },
     {
       "status": "ok",
@@ -10558,7 +10723,9 @@
         "329AC0000000115_20280401_507AC0000000074",
         "211AC0000000070_20261001_507AC0000000074",
         "329AC0000000115_20270901_507AC0000000074",
+        "343AC1000000089_20250620_507AC0000000074",
         "337AC0000000152_20280901_507AC0000000074",
+        "343AC1000000089_20300619_507AC0000000074",
         "413AC0000000088_20261201_507AC0000000074",
         "328AC0000000245_20271001_507AC0000000074",
         "328AC0000000245_20290901_507AC0000000074",
@@ -10626,6 +10793,14 @@
         {
           "enforcement_comment": "公布の日から起算して四年を超えない範囲内において政令で定める日",
           "outer_limit": "2029-06-19"
+        },
+        {
+          "enforcement_comment": "公布の日から起算して五年を超えない範囲内において政令で定める日",
+          "outer_limit": "2030-06-19"
+        },
+        {
+          "enforcement_comment": "公布の日から起算して五年を超えない範囲内において政令で定める日",
+          "outer_limit": "2030-06-19"
         },
         {
           "enforcement_comment": "公布の日から起算して五年を超えない範囲内において政令で定める日",
@@ -10766,6 +10941,8 @@
         "342AC0000000035_20300619_507AC0000000074",
         "342AC0000000081_20250620_507AC0000000074",
         "342AC0000000081_20300619_507AC0000000074",
+        "343AC1000000089_20250620_507AC0000000074",
+        "343AC1000000089_20300619_507AC0000000074",
         "363AC0000000108_20250620_507AC0000000074",
         "363AC0000000108_20300619_507AC0000000074",
         "413AC0000000050_20250620_507AC0000000074",
@@ -10812,9 +10989,12 @@
         "７ 第一項の規定は、同項の申出があった日の属する月から通算して三十六月間の各月の短時間被保険者に係る健康保険料について適用する。",
         "２ 第一条の規定（国民年金法附則第九条第一項の改正規定（「及び第四号」を削る部分を除く。）に限る。）による改正後の同項の規定、第二条の規定による改正後の厚生年金保険法附則第十四条第一項の規定及び第十八条の規定による改正後の協定実施特例法第十六条第二項第一号イの規定は、平成二十九年八月一日から適用する。",
         "（厚生年金保険法における標準報酬月額に関する経過措置） 第九条 附則第一条第一項第六号に掲げる規定の施行の日（以下「第六号施行日」という。）前に厚生年金保険の被保険者の資格を取得して、第六号施行日まで引き続きその資格を有する者のうち、令和九年九月の標準報酬月額が六十五万円である者（当該標準報酬月額の基礎となった報酬月額が六十六万五千円未満である者を除く。）の当該標準報酬月額については、当該基礎となった報酬月額を第二条の規定（同号に掲げる改正規定に限る。）による改正後の厚生年金保険法第二十条第一項に規定する標準報酬月額の基礎となる報酬月額とみなして、第六号施行日において実施機関（厚生年金保険法第二条の五第一項に規定する実施機関をいう。以下同じ。）が改定するものとし、当該改定した標準報酬月額は、同月から令和十年八月までの各月の標準報酬月額とする。",
+        "（政令への委任） 第五十五条 この附則に定めるもののほか、この法律の施行に伴い必要な経過措置（罰則に関する経過措置を含む。）は、政令で定める。",
         "（地方公務員等共済組合法における標準報酬に関する経過措置） 第三十条 第六号施行日前に地方公務員共済組合の組合員の資格を取得して、第六号施行日まで引き続きその資格を有する者（地方公務員等共済組合法第百四十四条の二第二項に規定する任意継続組合員を除く。）のうち、令和九年九月の標準報酬の月額が六十五万円である者（当該標準報酬の月額の基礎となった報酬月額が六十六万五千円未満である者を除く。）の標準報酬については、当該基礎となった報酬月額を第二十二条の規定（附則第一条第一項第六号に掲げる改正規定に限る。）による改正後の地方公務員等共済組合法第四十三条第一項に規定する標準報酬の基礎となる報酬月額とみなして、第六号施行日において改定するものとし、当該改定した標準報酬は、同月から令和十年八月までの各月の標準報酬とする。",
         "２ 第十号施行日前に地方公務員共済組合の組合員の資格を取得して、第十号施行日まで引き続きその資格を有する者（地方公務員等共済組合法第百四十四条の二第二項に規定する任意継続組合員を除く。）のうち、第十号施行日において現に第二十三条の規定による改正前の地方公務員等共済組合法第四十三条第一項の規定により定められている標準報酬の月額が六十八万円である者（当該標準報酬の月額の基礎となった報酬月額が六十九万五千円未満である者を除く。）の標準報酬については、当該基礎となった報酬月額を第二十三条の規定による改正後の同項に規定する標準報酬の基礎となる報酬月額とみなして、第十号施行日において改定するものとし、当該改定した標準報酬は、令和十年九月から令和十一年八月までの各月の標準報酬とする。",
         "（罰則の適用に関する経過措置） 第四十一条 この法律（附則第一条第一項第十五号に掲げる規定については、当該規定）の施行前にした行為及び附則第三十六条第一項の規定によりなおその効力を有することとされる場合における第十五号施行日以後にした行為に対する罰則の適用については、なお従前の例による。",
+        "（政令への委任） 第五十五条 この附則に定めるもののほか、この法律の施行に伴い必要な経過措置（罰則に関する経過措置を含む。）は、政令で定める。",
+        "（地方税法等の一部改正に伴う経過措置） 第五十四条 旧石炭鉱業年金基金については、附則第四十三条の規定、附則第四十四条の規定（附則第一条第一項第十五号に掲げる改正規定に限る。）及び附則第四十五条から前条までの規定による改正前の次に掲げる法律の規定は、第十五号施行日から当該旧石炭鉱業年金基金の清算結了の登記の時までの間は、なおその効力を有する。",
         "（政令への委任） 第五十五条 この附則に定めるもののほか、この法律の施行に伴い必要な経過措置（罰則に関する経過措置を含む。）は、政令で定める。",
         "（簡易企業型年金に関する経過措置） 第三十二条 この法律の施行の際現に第二十九条の規定による改正前の確定拠出年金法（以下この条において「旧確定拠出年金法」という。）第三条第一項の承認を受けている同条第五項に規定する簡易企業型年金については、旧確定拠出年金法第十九条第二項及び第二十三条第一項の規定は、なおその効力を有する。",
         "（個人型年金加入者に関する経過措置） 第三十三条 第九号施行日から起算して三年を経過する日までの間は、次の各号のいずれかに該当する者であって、申出の時点で日本国内に住所を有する六十歳以上七十歳未満のもの（第二十九条の規定（附則第一条第一項第九号に掲げる改正規定に限る。）による改正後の確定拠出年金法（以下この条において「第九号改正後確定拠出年金法」という。）第六十二条第一項第二号に規定する企業型掛金拠出者等を除く。）は、厚生労働省令で定めるところにより、第九号改正後確定拠出年金法第六十二条第一項の規定にかかわらず、連合会（確定拠出年金法第二条第五項に規定する連合会をいう。）に申し出て、個人型年金加入者（確定拠出年金法第二条第十項に規定する個人型年金加入者をいう。以下この条において同じ。）となることができる。",
@@ -11806,6 +11986,39 @@
       },
       {
         "id": "s9",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/343AC1000000089",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-23T01:37:08Z",
+        "sha256": "cb6a8ebeb3f6bfb3b6f4ed4f6ac20483e2c49331d956ed6b402bcad54d47a092",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-07c96c286b96c9e2"
+      },
+      {
+        "id": "s10",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/343AC1000000089_20250620_507AC0000000074?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-23T01:37:09Z",
+        "sha256": "871ac3f4d98c73b97286614fc5f73f1c9ac70c3dd929e3502988de0cfb59b43c",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-07c96c286b96c9e2"
+      },
+      {
+        "id": "s11",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/343AC1000000089_20250601_504AC0000000068?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-23T01:37:14Z",
+        "sha256": "96886d14d817d7878301a07cb50346458beab3ba4146c085df7fcd5f105b77a5",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-07c96c286b96c9e2"
+      },
+      {
+        "id": "s12",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/337AC0000000152",
         "kind": "egov_law",
         "status": "fetched",
@@ -11816,7 +12029,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s10",
+        "id": "s13",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000152_20280901_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -11827,7 +12040,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s11",
+        "id": "s14",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000152_20280604_508AC0000000031?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -11838,7 +12051,29 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s12",
+        "id": "s15",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/343AC1000000089_20300619_507AC0000000074?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-23T01:37:15Z",
+        "sha256": "ead6916139b04ed6d6ce72eef023f4402cadf69adb55b86ff7426ed6ffe88e0a",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-07c96c286b96c9e2"
+      },
+      {
+        "id": "s16",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/343AC1000000089_20280613_505AC0000000053?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-23T01:37:16Z",
+        "sha256": "2250fd01c1f5d954355b8adaa9ca31b397eae73d484cff12d68cd33c7f6b60e7",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-07c96c286b96c9e2"
+      },
+      {
+        "id": "s17",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/413AC0000000088",
         "kind": "egov_law",
         "status": "fetched",
@@ -11849,7 +12084,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s13",
+        "id": "s18",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20261201_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -11860,7 +12095,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s14",
+        "id": "s19",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000088_20260401_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -11871,7 +12106,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s15",
+        "id": "s20",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/328AC0000000245",
         "kind": "egov_law",
         "status": "fetched",
@@ -11882,7 +12117,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s16",
+        "id": "s21",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC0000000245_20271001_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -11893,7 +12128,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s17",
+        "id": "s22",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC0000000245_20270901_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -11904,7 +12139,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s18",
+        "id": "s23",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC0000000245_20290901_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -11915,7 +12150,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s19",
+        "id": "s24",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC0000000245_20281211_507AC0000000087?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -11926,7 +12161,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s20",
+        "id": "s25",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/363AC0000000108",
         "kind": "egov_law",
         "status": "fetched",
@@ -11937,7 +12172,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s21",
+        "id": "s26",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/363AC0000000108_20300619_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -11948,7 +12183,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s22",
+        "id": "s27",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/363AC0000000108_20280401_508AC0000000012?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -11959,7 +12194,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s23",
+        "id": "s28",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/419AC0000000104",
         "kind": "egov_law",
         "status": "fetched",
@@ -11970,7 +12205,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s24",
+        "id": "s29",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20261001_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -11981,7 +12216,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s25",
+        "id": "s30",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20260401_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -11992,7 +12227,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s26",
+        "id": "s31",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20261001_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12003,7 +12238,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s27",
+        "id": "s32",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/333AC0000000099",
         "kind": "egov_law",
         "status": "fetched",
@@ -12014,7 +12249,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s28",
+        "id": "s33",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000099_20260401_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12025,7 +12260,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s29",
+        "id": "s34",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000099_20250620_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12036,7 +12271,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s30",
+        "id": "s35",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070_20291001_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12047,7 +12282,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s31",
+        "id": "s36",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070_20290624_508AC0000000051?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12058,7 +12293,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s32",
+        "id": "s37",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/325AC0000000226",
         "kind": "egov_law",
         "status": "fetched",
@@ -12069,7 +12304,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s33",
+        "id": "s38",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/342AC0000000035",
         "kind": "egov_law",
         "status": "fetched",
@@ -12080,7 +12315,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s34",
+        "id": "s39",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000035_20300619_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12091,7 +12326,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s35",
+        "id": "s40",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000035_20290624_508AC0000000051?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12102,7 +12337,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s36",
+        "id": "s41",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000152_20290901_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12113,7 +12348,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s37",
+        "id": "s42",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000152_20290624_508AC0000000051?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12124,7 +12359,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s38",
+        "id": "s43",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/333AC0000000128",
         "kind": "egov_law",
         "status": "fetched",
@@ -12135,7 +12370,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s39",
+        "id": "s44",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000128_20280401_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12146,7 +12381,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s40",
+        "id": "s45",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000128_20270901_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12157,7 +12392,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s41",
+        "id": "s46",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000152_20280401_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12168,7 +12403,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s42",
+        "id": "s47",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000152_20270901_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12179,7 +12414,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s43",
+        "id": "s48",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC0000000245_20280401_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12190,7 +12425,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s44",
+        "id": "s49",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000128_20270527_507AC0000000046?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12201,7 +12436,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s45",
+        "id": "s50",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/342AC0000000081",
         "kind": "egov_law",
         "status": "fetched",
@@ -12212,7 +12447,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s46",
+        "id": "s51",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20300619_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12223,7 +12458,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s47",
+        "id": "s52",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20291211_507AC0000000087?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12234,7 +12469,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s48",
+        "id": "s53",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20290619_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12245,7 +12480,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s49",
+        "id": "s54",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20290401_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12256,7 +12491,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s50",
+        "id": "s55",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000099_20280401_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12267,7 +12502,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s51",
+        "id": "s56",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000099_20260525_506AC0000000052?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12278,7 +12513,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s52",
+        "id": "s57",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20280901_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12289,7 +12524,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s53",
+        "id": "s58",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20280613_505AC0000000053?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12300,7 +12535,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s54",
+        "id": "s59",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/334AC0000000141",
         "kind": "egov_law",
         "status": "fetched",
@@ -12311,7 +12546,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s55",
+        "id": "s60",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/334AC0000000141_20261001_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12322,7 +12557,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s56",
+        "id": "s61",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/334AC0000000141_20261001_506AC0000000047?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12333,7 +12568,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s57",
+        "id": "s62",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000152_20270401_508AC0000000086?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12344,7 +12579,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s58",
+        "id": "s63",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000128_20280901_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12355,7 +12590,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s59",
+        "id": "s64",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000128_20280617_508AC0000000098?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12366,7 +12601,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s60",
+        "id": "s65",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070_20271001_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12377,7 +12612,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s61",
+        "id": "s66",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070_20270520_507AC0000000037?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12388,7 +12623,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s62",
+        "id": "s67",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20291001_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12399,7 +12634,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s63",
+        "id": "s68",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20290901_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12410,7 +12645,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s64",
+        "id": "s69",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/419AC0000000104_20280401_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12421,7 +12656,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s65",
+        "id": "s70",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC0000000245_20270401_508AC0000000031?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12432,7 +12667,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s66",
+        "id": "s71",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/413AC0000000050",
         "kind": "egov_law",
         "status": "fetched",
@@ -12443,7 +12678,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s67",
+        "id": "s72",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000050_20261201_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12454,7 +12689,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s68",
+        "id": "s73",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000050_20260401_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12465,7 +12700,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s69",
+        "id": "s74",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC0000000245_20280901_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12476,7 +12711,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s70",
+        "id": "s75",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC0000000245_20280604_508AC0000000031?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12487,7 +12722,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s71",
+        "id": "s76",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/425AC0000000027",
         "kind": "egov_law",
         "status": "fetched",
@@ -12498,7 +12733,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s72",
+        "id": "s77",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000027_20300619_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12509,7 +12744,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s73",
+        "id": "s78",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000027_20290606_506AC0000000046?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12520,7 +12755,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s74",
+        "id": "s79",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000099_20240614_506AC0000000052?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12531,7 +12766,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s75",
+        "id": "s80",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/314AC0000000073",
         "kind": "egov_law",
         "status": "fetched",
@@ -12542,7 +12777,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s76",
+        "id": "s81",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073_20280401_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12553,7 +12788,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s77",
+        "id": "s82",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073_20270401_508AC0000000060?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12564,7 +12799,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s78",
+        "id": "s83",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000128_20290901_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12575,7 +12810,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s79",
+        "id": "s84",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000128_20290624_508AC0000000051?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12586,7 +12821,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s80",
+        "id": "s85",
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/340AC0000000033",
         "kind": "egov_law",
         "status": "fetched",
@@ -12597,7 +12832,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s81",
+        "id": "s86",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/329AC0000000115_20260525_506AC0000000052?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12608,7 +12843,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s82",
+        "id": "s87",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC0000000245_20261001_507AC0000000074?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12619,7 +12854,7 @@
         "evidence_pack": "raw-07c96c286b96c9e2"
       },
       {
-        "id": "s83",
+        "id": "s88",
         "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC0000000245_20260605_508AC0000000031?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
@@ -12732,6 +12967,11 @@
           "s81",
           "s82",
           "s83",
+          "s84",
+          "s85",
+          "s86",
+          "s87",
+          "s88",
           "s9"
         ],
         "evidence_ref": "raw-07c96c286b96c9e2#promulgation_date"
@@ -12740,7 +12980,7 @@
         "id": "f3",
         "category": "effective_date",
         "status": "confirmed",
-        "statement": "Effective ['2025-06-20', '2025-12-01', '2026-04-01', '2026-10-01', '2026-12-01', '2027-09-01', '2027-10-01', '2028-04-01', '2028-09-01', '2029-04-01', '2029-09-01', '2029-10-01']; a stage is left to a Cabinet Order (outer limit 2029-06-19, 2029-06-19, 2030-06-19, 2030-06-19, 2029-06-19, 2030-06-19, 2030-06-19, 2030-06-19, 2029-06-19, 2029-06-19, 2029-06-19, 2029-06-19, 2029-06-19, 2030-06-19, 2030-06-19, 2029-06-19, 2029-06-19, 2030-06-19, 2029-06-19, 2029-06-19, 2029-06-19, not a fixed date) (e-Gov revision record).",
+        "statement": "Effective ['2025-06-20', '2025-12-01', '2026-04-01', '2026-10-01', '2026-12-01', '2027-09-01', '2027-10-01', '2028-04-01', '2028-09-01', '2029-04-01', '2029-09-01', '2029-10-01']; a stage is left to a Cabinet Order (outer limit 2029-06-19, 2029-06-19, 2030-06-19, 2030-06-19, 2030-06-19, 2030-06-19, 2029-06-19, 2030-06-19, 2030-06-19, 2030-06-19, 2029-06-19, 2029-06-19, 2029-06-19, 2029-06-19, 2029-06-19, 2030-06-19, 2030-06-19, 2029-06-19, 2029-06-19, 2030-06-19, 2029-06-19, 2029-06-19, 2029-06-19, not a fixed date) (e-Gov revision record).",
         "source_ids": [
           "s1",
           "s10",
@@ -12824,6 +13064,11 @@
           "s81",
           "s82",
           "s83",
+          "s84",
+          "s85",
+          "s86",
+          "s87",
+          "s88",
           "s9"
         ],
         "evidence_ref": "raw-07c96c286b96c9e2#effective_date"
