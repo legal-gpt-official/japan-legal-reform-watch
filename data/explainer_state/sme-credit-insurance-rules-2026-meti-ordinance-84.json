@@ -1,0 +1,190 @@
+{
+  "created_on": "2026-12-22",
+  "dossier_id": "sme-credit-insurance-rules-2026-meti-ordinance-84",
+  "facts": [
+    {
+      "category": "instrument_form",
+      "evidence_ref": "raw-f07acb3b9f2bd2d3#instrument_form",
+      "id": "f1",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+      "status": "confirmed",
+      "value": "in_force_instrument"
+    },
+    {
+      "category": "promulgation_date",
+      "evidence_ref": "raw-f07acb3b9f2bd2d3#promulgation_date",
+      "id": "f2",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Promulgated 2026-11-20 (e-Gov revision record).",
+      "status": "confirmed"
+    },
+    {
+      "category": "effective_date",
+      "evidence_ref": "raw-f07acb3b9f2bd2d3#effective_date",
+      "id": "f3",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Effective 2026-11-20 (e-Gov revision record).",
+      "status": "confirmed"
+    },
+    {
+      "category": "partial_effective_date",
+      "evidence_ref": "raw-f07acb3b9f2bd2d3#partial_effective_date",
+      "id": "f4",
+      "source_ids": [
+        "s1"
+      ],
+      "statement": "Single commencement stage.",
+      "status": "not_applicable"
+    },
+    {
+      "category": "amended_provisions",
+      "evidence_ref": "raw-f07acb3b9f2bd2d3#amended_provisions",
+      "id": "f5",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Provisions changed (e-Gov old/new text): 第10条, 第11条, 第8条, 第9条",
+      "status": "confirmed"
+    },
+    {
+      "category": "old_vs_new",
+      "evidence_ref": "raw-f07acb3b9f2bd2d3#old_vs_new",
+      "id": "f6",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "statement": "Old vs new: Articles 8, 9, 10 and 11 each insert the Industrial Competitiveness Enhancement Act Article 140-6(1) guarantee (seikatsu-iji buppin ekimu juyo-gen to jigyo tekio kanren hosho) into the parenthetical exclusion list after Articles 52(1) and 53(1) guarantees, changing the preceding conjunction to a comma. No article added/removed; no cost item, threshold or rate changed in the diff.",
+      "status": "confirmed"
+    },
+    {
+      "category": "scope",
+      "evidence_ref": "raw-f07acb3b9f2bd2d3#scope",
+      "id": "f7",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "statement": "Scope: definitions of costs/funds under parent Act Articles 3-5(1) (pollution prevention, Rules Art.8), 3-6(1) (energy measures, Art.9), 3-7(1) (overseas direct investment, Art.10) and 3-8(1) (new-business development, Art.11). Borrowings under listed guarantees, now including Article 140-6(1), are excluded from those definitions. Direct obligors: none stated; indirect effect on SMEs, lenders and guarantee bodies classifying borrowings.",
+      "status": "confirmed"
+    },
+    {
+      "category": "obligation_type",
+      "evidence_ref": "raw-f07acb3b9f2bd2d3#obligation_type",
+      "id": "f8",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "Obligation type: definitional only. Amended Articles 8-11 impose no duty, effort obligation, prohibition or filing requirement; practical action is a classification check, distinguished from a legal duty in the explainer.",
+      "status": "confirmed",
+      "value": [
+        "none"
+      ]
+    },
+    {
+      "category": "transitional_measures",
+      "evidence_ref": "raw-f07acb3b9f2bd2d3#transitional_measures",
+      "id": "f9",
+      "source_ids": [
+        "s1"
+      ],
+      "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+      "status": "not_applicable"
+    },
+    {
+      "category": "delegation",
+      "evidence_ref": "raw-f07acb3b9f2bd2d3#delegation",
+      "id": "f10",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "statement": "Delegation: Rules Articles 8-11 implement parent Act Articles 3-5(1), 3-6(1), 3-7(1) and 3-8(1) respectively, each of which refers to costs/funds prescribed by METI ordinance. Commencement is linked by the supplementary provision to Act No. 29 of 2026 supplementary Article 1 item 2. Article 11 item 4 and Article 10 also refer to matters prescribed by the Minister, unchanged by this amendment.",
+      "status": "confirmed"
+    },
+    {
+      "category": "policy_background",
+      "evidence_ref": "raw-f07acb3b9f2bd2d3#policy_background",
+      "id": "f11",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "statement": "Policy background: pack confirms only the linkage to Act No. 29 of 2026 (supplementary provision). Rationale for the Article 140-6(1) guarantee and for this ordinance beyond that linkage is not in the pack; explainer labels the anti-overlap reading as structural inference.",
+      "status": "unconfirmed"
+    },
+    {
+      "category": "business_impact",
+      "evidence_ref": "raw-f07acb3b9f2bd2d3#business_impact",
+      "id": "f12",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Business impact: from 2026-11-20 a borrowing under the Article 140-6(1) guarantee cannot also be counted within Articles 8-11 definitions; SMEs/lenders must choose which guarantee supports which borrowing at application stage. No new filing/payment duty. Pending-application treatment unconfirmed (no transitional provision).",
+      "status": "confirmed"
+    }
+  ],
+  "hold": null,
+  "kind": "new",
+  "next_action": "Parent to run preflight/validate, then PR. Recheck treatment of pending applications and Article 140-6(1) guarantee conditions if official guidance is published.",
+  "queue_id": "instrument:令和八年経済産業省令第八十四号",
+  "schema_version": 1,
+  "seed_item_id": "raw-f07acb3b9f2bd2d3",
+  "sources": [
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-f07acb3b9f2bd2d3",
+      "fetched_at": "2026-12-11T16:30:55Z",
+      "id": "s1",
+      "kind": "egov_law",
+      "sha256": "9445d58a8bd8c6ba2e832e0375cfa4a22a65968e996b24865bba50db9cc13be3",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/337M50000400014"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-f07acb3b9f2bd2d3",
+      "fetched_at": "2026-12-11T16:30:55Z",
+      "id": "s2",
+      "kind": "egov_law",
+      "sha256": "e87e293179453dff1de002c7b0990d2c5de26de3aad6bd3ff2213b81378ff673",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/337M50000400014_20261120_508M60000400084?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-f07acb3b9f2bd2d3",
+      "fetched_at": "2026-12-11T16:30:55Z",
+      "id": "s3",
+      "kind": "egov_law",
+      "sha256": "16748e296f5cef76e29adf6bbac9e16dea608c7731176d3eef64ca34c9bbd295",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/337M50000400014_20260101_507M60000400082?response_format=json&law_full_text_format=json"
+    }
+  ],
+  "unresolved": [
+    "Treatment of borrowings/applications in progress on 2026-11-20 not confirmed; supplementary provision states no transitional measure.",
+    "Substantive conditions and policy rationale of the Article 140-6(1) guarantee under Act No. 29 of 2026 are outside the evidence pack and not confirmed.",
+    "Official purpose of the exclusion beyond parent-act linkage not confirmed in pack; anti-overlap reading is labelled inference."
+  ]
+}

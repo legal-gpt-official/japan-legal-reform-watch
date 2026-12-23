@@ -75,8 +75,25 @@ class LiveExplainerTests(unittest.TestCase):
                 phrases = live.content_fragments(en, None if lang == "en" else tr["ja" if lang == "ja" else "zh-Hans"])
                 path.write_text("<html>" + " ".join(phrases) + "</html>", encoding="utf-8")
             with mock.patch.object(live, "LOCALE_DIR", locales), mock.patch.object(live, "DOCS_DIR", docs):
+                # The renderer collapses whitespace in JSON before escaping.
+                # Keep generated HTML fixed and alter only canonical whitespace.
+                en["title_en"] = "  English law  & rule "
+                en["quick_take"]["what_changed"] = "Change\t in legal scope."
+                en["background"]["paragraphs"][0] = "Evidence-based policy  background & limits.\n"
+                en["business_impact"]["paragraphs"][0] = "Contracts may\u00a0change."
+                tr["ja"]["history"][0] = " 審議会の検討 "
+                (locales / f"{dossier}.json").write_text(
+                    json.dumps({"translations": tr}, ensure_ascii=False), encoding="utf-8"
+                )
                 targets, errors = live.page_checks([en])
                 self.assertEqual((len(targets), errors), (3, []))
+                # A real English word change is still rejected, even when whitespace differs.
+                en["background"]["paragraphs"][0] = "Evidence-based policy  background & exceptions."
+                bad_targets, bad_errors = live.page_checks([en])
+                self.assertEqual(len(bad_targets), 2)
+                self.assertEqual(len(bad_errors), 1)
+                self.assertIn("stale", bad_errors[0])
+                en["background"]["paragraphs"][0] = "Evidence-based policy  background & limits.\n"
                 self.assertGreater(len(targets[0][1]), 10)
                 # A stale history paragraph must fail despite unchanged title and quick take.
                 ja_path = docs / item_id / "ja" / "index.html"
@@ -117,6 +134,30 @@ class LiveExplainerTests(unittest.TestCase):
         self.assertIn("full canonical explainer prose", error)
 
 
+    def test_version_digest_covers_both_translations(self):
+        self.assertEqual(live.dossier_version({"a": 1, "b": 2}, {"ja": "a", "zh": "b"}),
+                         live.dossier_version({"b": 2, "a": 1}, {"zh": "b", "ja": "a"}))
+        self.assertNotEqual(live.dossier_version({"a": 1}, {"ja": "a", "zh": "b"}),
+                            live.dossier_version({"a": 1}, {"ja": "a", "zh": "c"}))
+
+    def test_no_work_is_success_but_verifies_no_dossiers(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            report = Path(tmp) / "report.json"
+            with mock.patch.object(live, "EN_DIR", Path(tmp)):
+                self.assertEqual(live.main(["--report", str(report)]), 1)
+                self.assertEqual(json.loads(report.read_text())["outcome"], "FAILED")
+                self.assertEqual(live.main(["--allow-no-work", "--report", str(report)]), 0)
+                data = json.loads(report.read_text())
+                self.assertEqual(data["outcome"], "NO_WORK")
+                self.assertEqual(data["dossiers_verified"], [])
+                with self.assertRaises(ValueError):
+                    live.main(["--dossiers", "missing", "--report", str(report)])
+
+    def test_existing_dossier_without_targets_is_failure(self):
+        with mock.patch.object(live, "recent_dossiers", return_value=[{"dossier_id": "a"}]), \
+                mock.patch.object(live, "page_checks", return_value=([], ["a: no generated pages"])):
+            self.assertEqual(live.main([]), 1)
+
     def test_recent_dossier_selection_uses_jst_verification_and_status(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp)
@@ -141,6 +182,18 @@ class DossierResultTests(unittest.TestCase):
         self.assertEqual(live.dossier_results(dossiers, targets, errors, []),
                          {"dossiers_verified": ["a"], "dossiers_failed": ["b"]})
         self.assertEqual(live.dossier_results(dossiers, targets, {}, ["a: missing locale bundle"])["dossiers_failed"], ["a"])
+        self.assertEqual(live.dossier_results(dossiers, targets[:-1], {}, [])["dossiers_verified"], ["a"])
+        duplicate = [{"dossier_id": "a", "related_item_ids": ["raw-0000000000000001"]},
+                     {"dossier_id": "b", "related_item_ids": ["raw-0000000000000001"]}]
+        self.assertEqual(live.dossier_results(duplicate, targets, {}, [])["dossiers_verified"], [])
+
+    def test_main_fails_when_a_language_target_is_absent(self):
+        dossier = {"dossier_id": "a", "related_item_ids": ["raw-0000000000000001"]}
+        targets = [(f"{live.HOST}/u/raw-0000000000000001/{suffix}", ()) for suffix in ("", "ja/")]
+        with mock.patch.object(live, "recent_dossiers", return_value=[dossier]), \
+                mock.patch.object(live, "page_checks", return_value=(targets, [])), \
+                mock.patch.object(live, "verify", return_value={}):
+            self.assertEqual(live.main(["--allow-no-work"]), 1)
 
 
 if __name__ == "__main__":

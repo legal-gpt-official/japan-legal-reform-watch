@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "dossier_id": "high-cost-combined-benefit-application-2026",
+  "kind": "new",
+  "queue_id": "instrument:令和八年厚生労働省令第百五十三号",
+  "seed_item_id": "raw-2d71845be9e54563",
+  "hold": null,
+  "next_action": "Write the English explainer, then JA/ZH translations; validate locally; push; PR; CI; undraft + label; merge; publish/LIVE verify.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/333M50000100053",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-26T03:26:40Z",
+      "sha256": "7f517f9d746681931de0722ac27802db0f53257ec72cafbcf56e8e592a54924c",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2d71845be9e54563"
+    },
+    {
+      "id": "s2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/333M50000100053_20261112_508M60000100153?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-26T20:14:41Z",
+      "sha256": "cdc458be3b9f7255db1604989a9842da9aabff1fba33cc6519d833788c4ddf22",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2d71845be9e54563"
+    },
+    {
+      "id": "s3",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/333M50000100053_20261001_508M60000100144?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-26T20:15:09Z",
+      "sha256": "870af724caf73d7774747a41573e0668fe9dabe45a21ce4c78de3fd4b0db0f5e",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2d71845be9e54563"
+    },
+    {
+      "id": "s4",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/411M50000100036",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-27T02:59:55Z",
+      "sha256": "150ba4c391088b2b6ab5fccdc9bee3012446201217866bc83ce77453ddb88c75",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2d71845be9e54563"
+    },
+    {
+      "id": "s5",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411M50000100036_20261112_508M60000100153?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-27T02:59:55Z",
+      "sha256": "01fdbbe594c7d79efe4c86f4401a017993ce6ac736a1ef95a9e9e7512ade2c8c",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2d71845be9e54563"
+    },
+    {
+      "id": "s6",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411M50000100036_20261001_508M60000100144?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-27T02:59:55Z",
+      "sha256": "20dd462ce690bab4a20cc31a94eae01e4b9118cd1a135334f57e18cd4163a284",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2d71845be9e54563"
+    },
+    {
+      "id": "s7",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/419M60000100129",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-27T02:59:56Z",
+      "sha256": "b27d45162f6d654cbe5d1d9baa1fe50987edb43c6bdb3fbe8611405d8b2083b5",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2d71845be9e54563"
+    },
+    {
+      "id": "s8",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419M60000100129_20261112_508M60000100153?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-27T02:59:56Z",
+      "sha256": "bcc7cfd82257c9e7261530906b730d63cba1e6fb1ae06ea142ecf3a5cf82cc85",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2d71845be9e54563"
+    },
+    {
+      "id": "s9",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419M60000100129_20261001_508M60000100144?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-27T02:59:56Z",
+      "sha256": "7421f7e97d69892dbdfdc5c9e6b95410f1ed93ab6ebdbc6bde3a426e8165998d",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2d71845be9e54563"
+    },
+    {
+      "id": "s10",
+      "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&id=495260179&Mode=1",
+      "kind": "egov_public_comment",
+      "status": "not_fetched",
+      "fetched_at": null,
+      "sha256": null,
+      "error_class": null,
+      "attempts": 0,
+      "evidence_pack": null,
+      "excerpt": "e-Gov public comment results page for case 495260179, read in the browser 2026-11-28: draft published 2026-09-05, comments closed 2026-10-04, results published 2026-11-12, 9 comments received, no revision to the draft (修正無). Legal bases: NHI Order Art. 29-4-4(3), Elderly Order Arts. 16(8) and 16-4(2), LTCI Order Art. 22-3(10)."
+    },
+    {
+      "id": "s11",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000320357",
+      "kind": "egov_public_comment",
+      "status": "not_fetched",
+      "fetched_at": null,
+      "sha256": null,
+      "error_class": null,
+      "attempts": 0,
+      "evidence_pack": null,
+      "excerpt": "Consultation outline PDF (2 pages, MHLW Insurance Bureau, elderly medical care division), read in the browser 2026-11-28: purpose (Cabinet 2022 policy on local-government proposals; first application to cover later years; similar benefits already omissible in part), outline of the new special provisions in the NHI and Elderly regulations and the LTCI Reg. Art. 83-4-4 amendment, legal bases, planned promulgation mid-October 2026 (actual: 2026-11-12)."
+    },
+    {
+      "id": "s12",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000323974",
+      "kind": "egov_public_comment",
+      "status": "not_fetched",
+      "fetched_at": null,
+      "sha256": null,
+      "error_class": null,
+      "attempts": 0,
+      "evidence_pack": null,
+      "excerpt": "Consultation results PDF (21 pages, MHLW Insurance Bureau, 2026-11-12), read in the browser 2026-11-28: 9 comments received 2026-09-05 to 2026-10-04; MHLW replies (e.g. only copayment-amount information is shared with medical insurers; implementation notices were sent to municipalities during preparation)."
+    },
+    {
+      "id": "s13",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc9547&dataType=1&pageNo=1",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "fetched_at": null,
+      "sha256": null,
+      "error_class": null,
+      "attempts": 0,
+      "evidence_pack": null,
+      "excerpt": "MHLW notice '市町村が行う国民健康保険の高額介護合算療養費の支給申請の手続の簡素化等について' (保国発1031第1号, 2025-10-31, NHI Division director), read in the browser 2026-11-28: cites the 2024 Cabinet policy on local-government proposals; municipalities may set alternative rules by ordinance etc. so that in substance only the first application is needed; warns municipalities to weigh downsides (fewer contacts with residents in arrears, slower detection of a household head's death causing erroneous payments) and to take the necessary ordinance measures during FY2026."
+    },
+    {
+      "id": "s14",
+      "url": "https://www.mhlw.go.jp/bunya/shakaihosho/iryouseido01/info02d-29.html",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "fetched_at": null,
+      "sha256": null,
+      "error_class": null,
+      "attempts": 0,
+      "evidence_pack": null,
+      "excerpt": "MHLW '高額介護合算療養費制度' information page (FY2008 medical reform materials), read in the browser 2026-11-28: where one year's combined medical and long-term-care copayments are very high, the combined benefit reduces the burden; the system began with the 2008 reform. No statement on application omission."
+    },
+    {
+      "id": "s15",
+      "url": "https://laws.e-gov.go.jp/law/411M50000100036",
+      "kind": "egov_law",
+      "status": "not_fetched",
+      "fetched_at": null,
+      "sha256": null,
+      "error_class": null,
+      "attempts": 0,
+      "evidence_pack": null,
+      "excerpt": "e-Gov law search, LTCI Enforcement Regulation current text (revision 20261112_508M60000100153) compared with the 20261001_508M60000100144 text, read in the browser 2026-11-28: only Art. 83-4-4 changed (paras 6-8 as amended); Art. 140-72-9 identical in both versions (no change by Ordinance No. 153)."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "category": "instrument_form",
+      "status": "confirmed",
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-2d71845be9e54563#instrument_form",
+      "value": "in_force_instrument"
+    },
+    {
+      "id": "f2",
+      "category": "promulgation_date",
+      "status": "confirmed",
+      "statement": "Promulgated 2026-11-12 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "evidence_ref": "raw-2d71845be9e54563#promulgation_date"
+    },
+    {
+      "id": "f3",
+      "category": "effective_date",
+      "status": "confirmed",
+      "statement": "Effective 2026-11-12 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "evidence_ref": "raw-2d71845be9e54563#effective_date"
+    },
+    {
+      "id": "f4",
+      "category": "partial_effective_date",
+      "status": "not_applicable",
+      "statement": "Single commencement stage.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-2d71845be9e54563#partial_effective_date"
+    },
+    {
+      "id": "f5",
+      "category": "amended_provisions",
+      "status": "confirmed",
+      "statement": "Provisions changed (e-Gov old/new text): 第27条の26, 第27条の28, 第27条の29, 第70条の7, 第71条の11, 第71条の12, 第71条の9, 第83条の4の4",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "evidence_ref": "raw-2d71845be9e54563#amended_provisions"
+    },
+    {
+      "id": "f6",
+      "category": "old_vs_new",
+      "status": "confirmed",
+      "statement": "New special provisions let the insurer set alternative application procedures. NHI Reg. adds Art. 27-28 (municipality may set alternative rules for high-cost combined benefit applications, notwithstanding Art. 27-26) and Art. 27-29 (where procedures are omitted under those rules, the municipality must notify the applicant's or household member's long-term care insurer); Art. 27-26 changes only by a cross-reference to Art. 27-29. Elderly Reg. adds Art. 70-7 (wide-area union may set alternative rules for high-cost medical expense applications, notwithstanding Arts. 70, 70-2, 70-4 and 70-5), Art. 71-11 (same for high-cost combined benefit applications, notwithstanding Art. 71-9) and Art. 71-12 (omission notice duty); Art. 71-9 changes only by cross-references. LTCI Reg. Art. 83-4-4 para 6 adds a deeming rule: where the medical insurer carried out the procedure under NHI Reg. Art. 27-28 or Elderly Reg. Art. 71-11, the LTCI application is deemed submitted via the medical insurer; the information-provision sentence becomes para 7 (with 'first paragraph item 3' corrected) and the mutatis-mutandis rule moves from para 7 to para 8. Paras 1-5 unchanged.",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5",
+        "s6",
+        "s8",
+        "s9"
+      ],
+      "quote": "（高額介護合算療養費の支給申請に係る特例） 第二十七条の二十八 市町村は、世帯主による高額介護合算療養費の支給申請に関する手続について、第二十七条の二十六の規定にかかわらず、別段の定めをすることができる。",
+      "evidence_ref": "raw-2d71845be9e54563#old_vs_new"
+    },
+    {
+      "id": "f7",
+      "category": "scope",
+      "status": "confirmed",
+      "statement": "The ordinance amends the enforcement regulations of three schemes: National Health Insurance (municipalities and associations as insurers), long-term care insurance (municipalities), and late-stage elderly medical care (wide-area unions). It covers applications for the high-cost combined medical/long-term-care benefit (NHI and late-stage elderly) and the high-cost medical combined long-term-care service benefit (LTCI), plus late-stage elderly high-cost medical expense applications. It does not change benefit amounts, caps, eligibility or the underlying duty to apply where no alternative rule is set.",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s8"
+      ],
+      "evidence_ref": "raw-2d71845be9e54563#scope"
+    },
+    {
+      "id": "f8",
+      "category": "obligation_type",
+      "status": "confirmed",
+      "statement": "The ordinance imposes no new duty on insured persons and no duty on municipalities or unions to adopt alternative rules — setting them is permissive ('may'). Where a municipality or wide-area union omits application procedures under its alternative rules, it must notify the relevant long-term care insurer (NHI Reg. Art. 27-29; Elderly Reg. Art. 71-12). A long-term care municipality that receives an application via a medical insurer must provide that insurer with the specified information (LTCI Reg. Art. 83-4-4(7)), including where the application is deemed submitted.",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s8"
+      ],
+      "value": [
+        "obligation"
+      ],
+      "evidence_ref": "raw-2d71845be9e54563#obligation_type"
+    },
+    {
+      "id": "f9",
+      "category": "transitional_measures",
+      "status": "not_applicable",
+      "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-2d71845be9e54563#transitional_measures"
+    },
+    {
+      "id": "f10",
+      "category": "delegation",
+      "status": "confirmed",
+      "statement": "The three amended regulations are MHLW ordinances setting the application procedures for statutory benefits: NHI Act Article 57-3 (high-cost combined benefit, cited in NHI Reg. Art. 27-26), Long-Term Care Insurance Act Article 51-2 (high-cost medical combined long-term-care service benefit, cited in LTCI Reg. Art. 83-4-4), and Act on Securing Medical Care for the Elderly Article 85 (high-cost combined benefit, cited in Elderly Reg. Art. 71-9). The new alternative-procedure rules operate within those ordinance-level procedure-setting powers. The consultation results record the enabling Cabinet Order provisions as NHI Order Art. 29-4-4(3), Elderly Order Arts. 16(8) and 16-4(2), and LTCI Order Art. 22-3(10) (see explainer official sources s10-s11).",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s8"
+      ],
+      "evidence_ref": "raw-2d71845be9e54563#delegation"
+    },
+    {
+      "id": "f11",
+      "category": "policy_background",
+      "status": "inference",
+      "statement": "MHLW's consultation outline traces the change to the Cabinet's 2022 policy on proposals from local governments, which called for considering, by FY2023, letting a first application cover later years to reduce burdens on municipalities and insured persons; a 2025 MHLW notice cites the 2024 policy to the same effect. Households had to apply every year for the combined benefit, while similar benefits (high-cost medical expense and high-cost long-term-care service benefits) could already be paid without an application in some cases. The ordinance lets each municipality or wide-area union decide whether to simplify, rather than imposing a single national procedure.",
+      "source_ids": [
+        "s10",
+        "s11",
+        "s12",
+        "s13"
+      ],
+      "evidence_ref": "raw-2d71845be9e54563#policy_background"
+    },
+    {
+      "id": "f12",
+      "category": "business_impact",
+      "status": "inference",
+      "statement": "Municipalities and wide-area unions that adopt alternative rules can stop collecting annual applications and instead pay on the basis of data they hold; long-term care insurers must be notified when procedures are omitted, and LTCI municipalities must pass the required information to the medical insurer, including in deemed-submission cases. System vendors face configuration work where municipalities change their application flows (the 2025 notice refers to phased system renovation from FY2024). MHLW's notice warns municipalities to weigh downsides — fewer contacts with residents in arrears and slower detection of a household head's death, which can cause erroneous payments — before simplifying.",
+      "source_ids": [
+        "s10",
+        "s11",
+        "s13"
+      ],
+      "evidence_ref": "raw-2d71845be9e54563#business_impact"
+    }
+  ],
+  "unresolved": [
+    "The evidence pack's diff flagged LTCI Reg. Art. 140-72-9 as changed, but the browser comparison of the e-Gov pre- and post-amendment texts showed it identical; treated as unchanged (the pack truncates article texts at 1500 characters, which can produce false diff flags).",
+    "The long-term-care side implementation notice (MHLW Long-Term Care Insurance Planning Division, 13 February 2026, on simplifying LTCI high-cost combined service benefit applications) was located only as a table-of-contents entry in the March 2026 national LTCI meeting materials; its body was not read, so its content is not cited.",
+    "The consultation outline cites the 2022 Cabinet policy on local-government proposals; the MHLW notice of 31 October 2025 cites the 2024 policy. Both are recorded as stated; whether the 2024 policy restates or supersedes the 2022 wording was not verified.",
+    "Whether any municipality or wide-area union has adopted alternative rules since 12 November 2026, and when the first omitted-application payments will occur, was not verified."
+  ]
+}

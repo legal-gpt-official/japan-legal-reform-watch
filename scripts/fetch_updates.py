@@ -246,7 +246,8 @@ SOURCES = [
     {
         "name": "公正取引委員会 (JFTC) 報道発表",
         "key": "jftc",
-        "url": "https://www.jftc.go.jp/houdou/pressrelease/shuyohodoR8.html",
+        "url": "https://www.jftc.go.jp/houdou/pressrelease/index.html",
+        "entry_fetcher": "jftc_current_year",
         "source_type": "regulator_html",
         "source_language": "ja",
         "html_parser": "jftc_pressrelease",
@@ -617,6 +618,103 @@ def _egov_update_dates(lookback_days: int, today: str | None = None) -> list[str
     return [(base - timedelta(days=offset)).strftime("%Y%m%d") for offset in range(1, lookback_days + 1)]
 
 
+def _fetch_jftc_current_year(source: dict, timeout: int) -> tuple[list[dict], str]:
+    """Use official annual major releases; fall back to official monthly listings.
+
+    Monthly fallback is bounded to current and previous month. It is a broader
+    listing than the primary one; existing downstream filtering/deduplication
+    still applies. Never report a partially fetched fallback as healthy.
+    """
+    today = datetime.strptime(current_jst_date(), "%Y-%m-%d").date()
+    root = source["url"].rsplit("/", 1)[0] + "/"
+    months = ("jan", "feb", "mar", "apr", "may", "jun",
+              "jul", "aug", "sep", "oct", "nov", "dec")
+    previous = today.replace(day=1) - timedelta(days=1)
+
+    def read(url: str) -> list[dict]:
+        content = http_get(
+            url, int(source.get("timeout", timeout)),
+            prefer_urllib=bool(source.get("prefer_urllib")),
+            accept_html=True, user_agent=str(source.get("user_agent") or USER_AGENT),
+        )
+        if is_maintenance_page(content):
+            raise SourceMaintenanceError("JFTC listing under maintenance")
+        parse_source = dict(source, url=url)
+        rows = parse_source_entries(content, parse_source)
+        # The primary parser can match unrelated undated navigation links.
+        # Monthly pages also have date-prefixed release anchors.
+        rows = [row for row in rows if row.get("published_iso")]
+        if not rows:
+            text = content.decode(str(source.get("encoding") or "utf-8"), errors="replace")
+            rows = _parse_jftc_dated_links(text, url)
+        if not rows:
+            raise ValueError("JFTC listing contains no dated release entries")
+        canonical = []
+        for row in rows:
+            link = _jftc_canonical_release_url(row.get("link") or "")
+            if link:
+                canonical.append(dict(row, link=link))
+        if not canonical:
+            raise ValueError("JFTC listing contains no dated official release links")
+        return canonical
+
+    def read_route(route_root: str) -> tuple[list[dict], str]:
+        primary = urllib.parse.urljoin(route_root, f"shuyohodoR{today.year - 2018}.html")
+        try:
+            rows = read(primary)
+            if today.month == 1 and today.day <= 14:
+                prior = urllib.parse.urljoin(route_root, f"{previous.year}/dec/index.html")
+                rows.extend(read(prior))
+            return rows, primary
+        except Exception as exc:
+            logger.warning("JFTC annual route failed (%s); checking official monthly listings.",
+                           _fetch_error_label(exc))
+        urls = [urllib.parse.urljoin(route_root, f"{d.year}/{months[d.month - 1]}/index.html")
+                for d in (today, previous)]
+        rows = []
+        for url in urls:
+            rows.extend(read(url))
+        return rows, urls[0]
+
+    try:
+        return read_route(root)
+    except Exception as exc:
+        # Public alternate official JFTC host; no proxy, credentials, changed
+        # user agent or repeated unbounded attempts. Keep canonical article URLs.
+        logger.warning("JFTC standard host unavailable (%s); checking alternate public official listing.",
+                       _fetch_error_label(exc))
+    return read_route("https://cms03.jftc.go.jp/houdou/pressrelease/")
+
+
+def _jftc_canonical_release_url(url: str) -> str:
+    target = urllib.parse.urlsplit(url)
+    if (target.scheme != "https"
+            or target.netloc not in {"www.jftc.go.jp", "cms03.jftc.go.jp"}
+            or not target.path.startswith("/houdou/pressrelease/")):
+        return ""
+    # make_id uses the URL: alternate host must not create new IDs or cache keys.
+    return urllib.parse.urlunsplit(target._replace(netloc="www.jftc.go.jp"))
+
+
+def _parse_jftc_dated_links(text: str, base_url: str) -> list[dict]:
+    """Only dated anchors pointing to an official JFTC release, never navigation."""
+    rows = []
+    for match in re.finditer(r"<a\b[^>]*\bhref=[\"'](?P<href>[^\"']+)[\"'][^>]*>(?P<body>.*?)</a>",
+                             text, re.IGNORECASE | re.DOTALL):
+        title = clean_text(match.group("body"))
+        dated = _JFTC_DATE_TITLE_RE.match(title)
+        if not dated:
+            continue
+        published = _normalize_japanese_date(dated.group("date"))
+        url = urllib.parse.urljoin(base_url, html.unescape(match.group("href")).strip())
+        canonical_url = _jftc_canonical_release_url(url)
+        if not published or not canonical_url:
+            continue
+        rows.append({"title": dated.group("title").strip(), "link": canonical_url,
+                     "summary": "報道発表", "published_iso": published})
+    return rows
+
+
 def fetch_source_entries(source: dict, timeout: int) -> tuple[list[dict], str]:
     """Fetch and parse a configured source, including allow-listed adapters."""
     fetcher = source.get("entry_fetcher")
@@ -639,6 +737,8 @@ def fetch_source_entries(source: dict, timeout: int) -> tuple[list[dict], str]:
                 raise
             entries.extend(_parse_egov_updated_laws_xml(content, compact_date, today))
         return entries, source["url"]
+    if fetcher == "jftc_current_year":
+        return _fetch_jftc_current_year(source, timeout)
     if fetcher == "sesc_current_year":
         index_content = http_get(
             source["url"],
@@ -1385,6 +1485,22 @@ _NTA_REIWA_DATE_RE = re.compile(
 )
 
 
+NTA_HOME = "https://www.nta.go.jp/"
+
+
+def nta_home_updates(timeout: int) -> list[dict]:
+    """Recent official announcements only. The homepage cannot prove full coverage."""
+    content = _http_get_once(NTA_HOME, min(timeout, 15), accept_html=True)
+    try:
+        text = content.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        text = content.decode("cp932", errors="replace")
+    entries = _parse_nta_updates_html(text, NTA_HOME, history_days=30, today=current_jst_date())
+    return [entry for entry in entries
+            if urllib.parse.urlsplit(entry["link"]).netloc == "www.nta.go.jp"
+            and entry["link"].startswith(NTA_HOME)][:40]
+
+
 def _parse_nta_updates_html(
     text: str,
     base_url: str,
@@ -1809,12 +1925,78 @@ def source_report_row(
 # Main
 # --------------------------------------------------------------------------- #
 
-def run(timeout: int, dry_run: bool, first_seen_date: str | None = None) -> int:
+def load_jftc_supplement(path: Path, today: str) -> list[dict]:
+    """Read bounded, PR-reviewed official-release metadata; no external fetch.
+    
+    A supplement is not proof that the automatic JFTC route is healthy.
+    Reuse normal build_item and URL/id deduplication. Never accept arbitrary
+    URLs, source labels, HTML, dates in the future, or overwrite raw records.
+    """
+    if path.stat().st_size > 200_000:
+        raise ValueError("JFTC supplement exceeds size limit")
+    document = json.loads(path.read_text(encoding="utf-8"))
+    if (not isinstance(document, dict) or set(document) != {"schema_version", "entries"}
+            or type(document["schema_version"]) is not int or document["schema_version"] != 1):
+        raise ValueError("Invalid JFTC supplement schema")
+    entries = document["entries"]
+    if not isinstance(entries, list) or len(entries) > 100:
+        raise ValueError("Invalid JFTC supplement count")
+    seen = set()
+    result = []
+    for entry in entries:
+        if not isinstance(entry, dict) or set(entry) != {"title", "link", "summary", "published_iso", "verified_on"}:
+            raise ValueError("Invalid JFTC supplement entry")
+        if any(not isinstance(v, str) or not v.strip() or v != v.strip() for v in entry.values()):
+            raise ValueError("Invalid JFTC supplement field")
+        url, published, verified = entry["link"], entry["published_iso"], entry["verified_on"]
+        if not re.fullmatch(r"https://www\.jftc\.go\.jp/houdou/pressrelease/20[0-9]{2}/[A-Za-z]{3}/[A-Za-z0-9_-]+\.html", url):
+            raise ValueError("JFTC supplement URL is not an official release")
+        for value in (published, verified):
+            if not re.fullmatch(r"20[0-9]{2}-[0-9]{2}-[0-9]{2}", value):
+                raise ValueError("Invalid JFTC supplement date")
+            datetime.strptime(value, "%Y-%m-%d")
+        if not published <= verified <= today:
+            raise ValueError("JFTC supplement chronology mismatch")
+        if (len(entry["title"]) > 500 or len(entry["summary"]) > 2000
+                or any(c in entry["title"] + entry["summary"] for c in "<>\n\r")
+                or url in seen):
+            raise ValueError("Invalid or duplicate JFTC supplement metadata")
+        seen.add(url)
+        result.append({k: entry[k] for k in ("title", "link", "summary", "published_iso")})
+    return result
+
+
+def append_jftc_supplement(entries, source, existing_ids, existing_urls, fetched_at, detected_date):
+    """Normal identity rules; preserve the existing raw item even on a conflict."""
+    added = []
+    for entry in entries:
+        item = build_item(entry, source, fetched_at)
+        if item is None or item["id"] in existing_ids or item["source_url"] in existing_urls:
+            continue
+        item["first_seen_at"] = detected_date
+        existing_ids.add(item["id"])
+        existing_urls.add(item["source_url"])
+        added.append(item)
+    return added
+
+
+def run(timeout: int, dry_run: bool, first_seen_date: str | None = None,
+        jftc_supplement: Path | None = None) -> int:
     started_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     fetched_at = started_at
     detected_date = first_seen_date or current_jst_date()
     logger.info("=== fetch_updates run start (fetched_at=%s, dry_run=%s) ===", fetched_at, dry_run)
 
+    supplement_entries = []
+    supplement_error = None
+    if jftc_supplement is not None:
+        try:
+            supplement_entries = load_jftc_supplement(jftc_supplement, current_jst_date())
+        except (OSError, ValueError, UnicodeError) as exc:
+            # Reject the entire supplemental batch but preserve the ordinary
+            # collection. Independent source gate reports this separate error.
+            supplement_error = type(exc).__name__
+            logger.error("JFTC supplement rejected (%s); ordinary collection continues", supplement_error)
     existing = load_existing(RAW_ITEMS_PATH)
     seen_ids = {it["id"] for it in existing if it.get("id")}
     seen_urls = {it["source_url"] for it in existing if it.get("source_url")}
@@ -1830,11 +2012,29 @@ def run(timeout: int, dry_run: bool, first_seen_date: str | None = None) -> int:
         name, url = source["name"], source["url"]
         source_started = time.monotonic()
         try:
-            entries, effective_url = fetch_source_entries(source, timeout)
+            partial_error = None
+            try:
+                entries, effective_url = fetch_source_entries(source, timeout)
+            except Exception as primary:
+                if source.get("key") != "nta" or _http_status_from_exception(primary) != 403:
+                    raise
+                # One separate, public listing. Do not retry a denied request or
+                # turn a partial result into recovery of the main listing.
+                try:
+                    entries = nta_home_updates(timeout)
+                except Exception as secondary:
+                    logger.warning("NTA home unavailable: %s", sanitize_error_message(secondary))
+                    raise primary from secondary
+                if not entries:
+                    raise
+                effective_url = NTA_HOME
+                partial_error = "HTTP 403 on NTA news list; partial homepage coverage only"
+                failed_sources.append({"name": name, "url": url, "reason": partial_error})
+                logger.warning("%s", partial_error)
             max_items = max(1, min(int(source.get("max_items", MAX_ITEMS_PER_SOURCE)), 500))
             entries = entries[:max_items]
             fetched_items += len(entries)
-            logger.info("OK   %s — %d entries from %s", name, len(entries), effective_url)
+            logger.info("%s %s — %d entries from %s", "PARTIAL" if partial_error else "OK", name, len(entries), effective_url)
             if not entries:
                 logger.warning("No entries parsed from %s (%s).", name, effective_url)
 
@@ -1860,8 +2060,10 @@ def run(timeout: int, dry_run: bool, first_seen_date: str | None = None) -> int:
             source_reports.append(
                 source_report_row(
                     source,
-                    "success",
+                    "error" if partial_error else "success",
                     duration_ms,
+                    error_type="PartialCoverage" if partial_error else None,
+                    error_message=partial_error,
                     fetched_count=len(source_items_by_id),
                     new_count=source_new_count,
                     latest_published_at=latest_published_date(list(source_items_by_id.values())),
@@ -1883,6 +2085,17 @@ def run(timeout: int, dry_run: bool, first_seen_date: str | None = None) -> int:
                 )
             )
 
+    # Supplement only after normal collection so the normal record wins.
+    # Do not alter source_reports or failed_sources: automatic health remains
+    # independently observable. The supplement is additive, not a recovery claim.
+    supplement_added = []
+    if supplement_entries:
+        jftc = next(source for source in SOURCES if source["key"] == "jftc")
+        supplement_added = append_jftc_supplement(supplement_entries, jftc, seen_ids, seen_urls,
+                                                 fetched_at, detected_date)
+        new_items.extend(supplement_added)
+        logger.info("JFTC reviewed supplement: %d new of %d entries",
+                    len(supplement_added), len(supplement_entries))
     combined = existing + new_items
     if dry_run:
         logger.info("DRY-RUN: not writing %s (%d new, %d total).", RAW_ITEMS_PATH.name, len(new_items), len(combined))
@@ -1898,6 +2111,11 @@ def run(timeout: int, dry_run: bool, first_seen_date: str | None = None) -> int:
         "configured_source_count": len(SOURCES),
         "sources": source_reports,
     }
+    if jftc_supplement is not None:
+        report["supplemental_ingestion"] = {"source_key": "jftc", "status": "error" if supplement_error else "success",
+                                            "error_type": supplement_error, "reviewed_count": len(supplement_entries),
+                                            "new_count": len(supplement_added),
+                                            "new_ids": [item["id"] for item in supplement_added]}
     save_json_document(SOURCE_FETCH_REPORT_PATH, report)
     logger.info("Wrote %s (%d source rows).", SOURCE_FETCH_REPORT_PATH.name, len(source_reports))
 
@@ -1935,11 +2153,12 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Fetch raw Japanese legal/regulatory feed items.")
     parser.add_argument("--timeout", type=int, default=DEFAULT_TIMEOUT_SECONDS, help="Per-request timeout (seconds).")
     parser.add_argument("--dry-run", action="store_true", help="Fetch and report, but do not write raw_items.json.")
+    parser.add_argument("--jftc-supplement", type=Path, help="PR-reviewed JFTC supplement JSON")
     args = parser.parse_args(argv)
 
     setup_logging()
     try:
-        return run(timeout=args.timeout, dry_run=args.dry_run)
+        return run(timeout=args.timeout, dry_run=args.dry_run, jftc_supplement=args.jftc_supplement)
     except Exception as exc:  # noqa: BLE001 — last-resort guard so we always log
         logger.exception("Unexpected fatal error: %s", exc)
         print(f"FATAL: {exc}", file=sys.stderr)

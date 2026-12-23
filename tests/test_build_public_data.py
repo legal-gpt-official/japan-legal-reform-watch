@@ -798,6 +798,82 @@ class TestPublicCommentDeadlinePropagation(unittest.TestCase):
                 self.assertIn(field, item)
 
 
+class TestObservedClassificationRegressions(unittest.TestCase):
+    def test_prospective_cutover_preserves_legacy_inputs(self):
+        title = "マーレジャパン株式会社に対する下請法に基づく勧告が行われました"
+        raw = {"id": "test", "title_ja": title, "source_name": JFTC,
+               "source_type": "regulator_html", "source_url": "https://www.jftc.go.jp/test"}
+        with mock.patch.object(bpd, "current_jst_date", return_value="2026-12-03"):
+            for first_seen in (None, "", "2026-12-02", "2026-12-04", "invalid"):
+                with self.subTest(first_seen=first_seen):
+                    old = dict(raw, first_seen_at=first_seen)
+                    self.assertFalse(bpd.uses_precise_classification(old))
+                    item = bpd.build_public_item(old, "2026-12-03", 10)
+                    self.assertEqual(item["stage"], "Government Announcement")
+                    self.assertEqual(item["title_en"], bpd.generate_title_en(title, JFTC, "Government Announcement", item["area"]))
+            new = dict(raw, first_seen_at="2026-12-03")
+            self.assertTrue(bpd.uses_precise_classification(new))
+            self.assertEqual(bpd.build_public_item(new, "2026-12-03", 10)["stage"], "Enforcement Action")
+        self.assertFalse(bpd.is_hard_excluded("消費者物価指数 東京都区部", precise=False))
+        self.assertEqual(bpd.classify_area("ベースロード市場ガイドライン案", EGOV, precise=False), "Other")
+        self.assertEqual(bpd.classify_area("ベースロード市場ガイドライン案", EGOV), "Energy / Environment")
+
+    def test_precise_subjects_precede_ambiguous_keywords(self):
+        cases = (
+            ("電気事業法第５２条に基づく火力設備に対する溶接自主検査ガイドの改正案", EGOV, "Energy / Environment"),
+            ("ベースロード市場ガイドライン（案）に対する意見募集", EGOV, "Energy / Environment"),
+            ("労働者災害補償保険法等の改正に伴う省令案", EGOV, "Labor / Employment"),
+            ("労働政策審議会雇用環境・均等分科会の資料", MHLW, "Labor / Employment"),
+            ("金融商品取引業者等向けの総合的な監督指針の一部改正について公表しました", FSA, "Finance / AML"),
+            ("植物防疫法施行規則の一部改正案", EGOV, "Food / Agriculture"),
+            ("介護保険事業に係る保険給付の基本的な指針", EGOV, "Healthcare / Pharmaceuticals"),
+            ("港則法施行規則に基づく告示案", EGOV, "Transport / Infrastructure"),
+            ("無人航空機の登録講習機関に関する省令案", EGOV, "Transport / Infrastructure"),
+            ("自動車特定整備事業者に関する告示案", EGOV, "Transport / Infrastructure"),
+            ("都市再生緊急整備地域に関する意見募集", EGOV, "Real Estate / Land Use"),
+            ("電波法施行規則の一部改正案", EGOV, "Data / Privacy / AI"),
+        )
+        for title, source, expected in cases:
+            with self.subTest(title=title):
+                self.assertEqual(bpd.classify_area(title, source), expected)
+
+    def test_concrete_enforcement_and_conservative_negative_cases(self):
+        for title in (
+            "マーレジャパン株式会社に対する下請法に基づく勧告が行われました",
+            "株式会社プレナスに対する行政処分について公表しました。",
+        ):
+            with self.subTest(title=title):
+                self.assertEqual(bpd.classify_stage(title, "regulator_rss"), "Enforcement Action")
+                self.assertEqual(bpd.classify_impact(title, "regulator_rss"), "Medium")
+        for title in (
+            "事業者に対する行政処分の基準について",
+            "事業者に対する行政処分の実施状況",
+            "事業者に対する行政処分の取消訴訟",
+            "政令の閣議決定について",
+        ):
+            with self.subTest(title=title):
+                self.assertEqual(bpd.classify_stage(title, "regulator_rss"), "Government Announcement")
+        self.assertEqual(bpd.classify_stage("事業者に対する行政処分の基準案に関する意見募集", "public_comment_rss"), "Public Comment Open")
+
+    def test_clear_noise_and_legal_signal_rescue(self):
+        for title in (
+            "臨時事務補助員(表示対策課)の募集について",
+            "消費者物価指数 東京都区部",
+            "美術展／デジタル写真展の開催",
+            "マイナチャレンジ動画を公開しました",
+            "日経健康経営・ロンジェビティEXPO 2026に出展及び登壇します",
+        ):
+            with self.subTest(title=title):
+                self.assertTrue(bpd.is_hard_excluded(title))
+        for title in (
+            "臨時事務補助員の採用規則の改正について",
+            "太陽電池廃棄物の再資源化等の推進に関する法律の下位法令の策定に係る検討会",
+            "医薬品の回収について",
+        ):
+            with self.subTest(title=title):
+                self.assertFalse(bpd.is_hard_excluded(title))
+
+
 class TestAreaClassification(unittest.TestCase):
     CASES = [
         # (expected_area, title_ja, source_name)

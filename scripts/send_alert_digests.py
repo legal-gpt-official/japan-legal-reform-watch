@@ -13,18 +13,17 @@ Self-serve by design: nobody activates, reviews, or reconciles a subscription.
   deadline is 7 days, 3 days, or 0 days away. No new AI output is generated and
   no record is changed.
 * Mail goes out through the Resend API, one recipient per request, with an
-  Idempotency-Key per subscription per JST day so a same-day rerun cannot send
-  twice.
+  Idempotency-Key per subscription per JST day; identical retries within
+  the provider retention window are deduplicated.
 
 Privacy: subscriber email addresses are read from Stripe at run time and exist
 only in memory. They are never written to the repository, the state file, the
 preview files, or the logs -- this repository and its Actions logs are public.
 
 State: ``data/alert_digest_state.json`` records only published item ids that
-have already been considered, so an item is announced once even though the
-lookback window spans several days. It is written only after Stripe was read
-successfully, so a Stripe outage defers items to the next run instead of
-dropping them.
+have already been considered. Failed-channel items remain eligible within
+the ordinary lookback; previously successful subscribers in overlapping
+channels may see an item again. No recipient-specific data is stored.
 
 Exit status is 0 for every external condition (not configured, Stripe or Resend
 unavailable, individual send failures) so the daily data commit is never blocked
@@ -34,6 +33,7 @@ by mail delivery; problems surface as ``::warning::`` annotations.
 from __future__ import annotations
 
 import argparse
+import base64
 import html
 import json
 import os
@@ -53,6 +53,7 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from alert_common import (  # noqa: E402
+    public_stage,
     ALL_AREAS,
     CHANNELS,
     CHANNELS_BY_VALUE,
@@ -73,8 +74,13 @@ from alert_common import (  # noqa: E402
     write_text_atomic,
 )
 
+from regulatory_milestones import Monitor, Notice, NOTE as MILESTONE_NOTE, PROGRESS_NOTE, STATUS_NOTE, build_monitor
+from localized_briefing import session_language, render_localized
+from alert_explainers import Feature, for_channel as features_for_channel, select_features
+
 REPO_ROOT = SCRIPTS_DIR.parent
 DATA_PATH = REPO_ROOT / "docs" / "data" / "legal_updates.json"
+RAW_PATH = REPO_ROOT / "data" / "raw_items.json"
 STATE_PATH = REPO_ROOT / "data" / "alert_digest_state.json"
 STATE_SCHEMA_VERSION = 1
 
@@ -199,6 +205,7 @@ class Subscriber:
     email: str
     channel: Channel
     channel_recognized: bool
+    language: str = "en"
 
 
 def _stripe_get(http: HttpFunc, api_key: str, path: str, params: Sequence[tuple[str, str]]) -> Mapping[str, Any]:
@@ -220,23 +227,30 @@ def _stripe_list(
     http: HttpFunc, api_key: str, path: str, params: Sequence[tuple[str, str]]
 ) -> Iterable[Mapping[str, Any]]:
     starting_after = ""
+    cursors: set[str] = set()
     for _ in range(1000):  # hard stop: 100k objects
         page_params = list(params) + [("limit", "100")]
         if starting_after:
             page_params.append(("starting_after", starting_after))
         payload = _stripe_get(http, api_key, path, page_params)
         data = payload.get("data")
-        if not isinstance(data, list):
+        has_more = payload.get("has_more")
+        if not isinstance(data, list) or type(has_more) is not bool:
             raise StripeUnavailable("unexpected_list_shape")
-        for obj in data:
-            if isinstance(obj, dict):
-                yield obj
-        if not payload.get("has_more") or not data:
+        if any(not isinstance(obj, dict) or not isinstance(obj.get("id"), str)
+               or not obj["id"] for obj in data):
+            raise StripeUnavailable("unexpected_list_shape")
+        if has_more and not data:
+            raise StripeUnavailable("unexpected_list_shape")
+        if has_more:
+            next_cursor = data[-1]["id"]
+            if next_cursor in cursors:
+                raise StripeUnavailable("pagination_cycle")
+            cursors.add(next_cursor)
+        yield from data
+        if not has_more:
             return
-        last = data[-1]
-        starting_after = last.get("id", "") if isinstance(last, dict) else ""
-        if not starting_after:
-            raise StripeUnavailable("unexpected_list_shape")
+        starting_after = next_cursor
     raise StripeUnavailable("pagination_limit")
 
 
@@ -271,14 +285,13 @@ def channel_from_session(session: Mapping[str, Any] | None) -> tuple[Channel, bo
 
 
 def _customer_email(subscription: Mapping[str, Any], session: Mapping[str, Any] | None) -> str:
+    # Only the current expanded Stripe Customer is authoritative for delivery.
+    # Checkout customer_details is historical and may contain a former address.
     customer = subscription.get("customer")
-    if isinstance(customer, dict) and not customer.get("deleted"):
-        email = clean_text(customer.get("email"))
-        if EMAIL_RE.match(email):
-            return email
-    details = session.get("customer_details") if isinstance(session, dict) else None
-    email = clean_text(details.get("email")) if isinstance(details, dict) else ""
-    return email if EMAIL_RE.match(email) else ""
+    if not isinstance(customer, dict) or customer.get("deleted"):
+        return ""
+    email = clean_text(customer.get("email"))
+    return email if EMAIL_RE.fullmatch(email) else ""
 
 
 def list_subscribers(http: HttpFunc, config: Config) -> tuple[list[Subscriber], int]:
@@ -311,7 +324,7 @@ def list_subscribers(http: HttpFunc, config: Config) -> tuple[list[Subscriber], 
                 no_email += 1
                 continue
             channel, recognized = channel_from_session(session)
-            subscribers.append(Subscriber(sub_id, email, channel, recognized))
+            subscribers.append(Subscriber(sub_id, email, channel, recognized, session_language(session)))
     return subscribers, no_email
 
 
@@ -393,10 +406,12 @@ class Digest:
     channel: Channel
     new_items: list[Mapping[str, Any]] = field(default_factory=list)
     deadlines: list[tuple[Mapping[str, Any], date, int]] = field(default_factory=list)
+    milestones: tuple[Notice, ...] = ()
+    features: tuple[tuple[Feature, str], ...] = ()
 
     @property
     def should_send(self) -> bool:
-        return bool(self.new_items) or any(days in REMINDER_DAYS for _, _, days in self.deadlines)
+        return bool(self.new_items or self.milestones or self.features) or any(days in REMINDER_DAYS for _, _, days in self.deadlines)
 
 
 def build_digest(
@@ -424,24 +439,67 @@ def _days_label(days: int) -> str:
     return f"{days} days left"
 
 
+# Editorial screening, not a determination of legal applicability.
+IMPACT_BUCKETS = ("High", "Medium", "Low", "Unclassified")
+IMPACT_NOTE = (
+    "Preliminary impact categories are screening aids, not determinations of legal "
+    "obligations or applicability to your business. Check the stage and official source."
+)
+
+
+def impact_bucket(item: Mapping[str, Any]) -> str:
+    value = item.get("impact_level")
+    return value if isinstance(value, str) and value in IMPACT_BUCKETS[:3] else "Unclassified"
+
+
+def impact_overview(items: Sequence[Mapping[str, Any]]) -> str:
+    counts = {label: 0 for label in IMPACT_BUCKETS}
+    for item in items:
+        counts[impact_bucket(item)] += 1
+    return " | ".join(f"{label}: {counts[label]}" for label in IMPACT_BUCKETS)
+
+
+def prioritized_items(items: Sequence[Mapping[str, Any]]) -> list[Mapping[str, Any]]:
+    # Python sorting is stable: preserve the build's ranking within each category.
+    return sorted(items, key=lambda item: IMPACT_BUCKETS.index(impact_bucket(item)))
+
+
+def practical_fields(item: Mapping[str, Any]) -> list[tuple[str, str]]:
+    # Do not market rule-based placeholder text as substantive AI analysis.
+    if not summary_is_ai(item):
+        return []
+    fields = (
+        ("AI business impact", "business_impact_en"),
+        ("AI suggested review / action", "recommended_action_en"),
+    )
+    return [(label, value) for label, key in fields if (value := clean_text(item.get(key)))]
+
+
 def render_subject(digest: Digest, today: date) -> str:
-    return f"Japan Legal Reform Watch — {digest.channel.label} — {today.strftime('%d %b %Y')}"
+    return f"Japan Legal Reform Watch — Regulatory briefing — {digest.channel.label} — {today.strftime('%d %b %Y')}"
 
 
 def render_text(digest: Digest, today: date, manage_url: str) -> str:
     lines = [
-        "Japan Legal Reform Watch by LegalOS — daily digest",
+        "Japan Legal Reform Watch by LegalOS — daily regulatory briefing",
         f"Channel: {digest.channel.label}",
         f"Date: {today.isoformat()} (JST)",
         "",
     ]
-    shown = digest.new_items[:MAX_NEW_ITEMS_PER_EMAIL]
+    shown = prioritized_items(digest.new_items)[:MAX_NEW_ITEMS_PER_EMAIL]
     lines.append(f"NEWLY DETECTED ({len(digest.new_items)})")
     lines.append(NEWLY_DETECTED_NOTE)
+    lines.append("Preliminary impact — " + impact_overview(digest.new_items))
+    lines.append(IMPACT_NOTE)
     lines.append("")
     if not shown:
         lines.extend(("No newly detected updates in this channel since the last digest.", ""))
+    previous_bucket = None
     for item in shown:
+        bucket = impact_bucket(item)
+        if bucket != previous_bucket:
+            lines.append(f"--- {bucket.upper()} PRELIMINARY IMPACT ---")
+            previous_bucket = bucket
         lines.append(f"- {clean_text(item.get('title_en')) or 'Untitled update'}")
         title_ja = clean_text(item.get("title_ja"))
         if title_ja:
@@ -449,7 +507,7 @@ def render_text(digest: Digest, today: date, manage_url: str) -> str:
         meta = " | ".join(
             part
             for part in (
-                clean_text(item.get("stage")),
+                public_stage(item),
                 source_display_name(item.get("source_name")),
                 f"Published {clean_text(item.get('published_at'))}" if strict_iso_date(item.get("published_at")) else "",
             )
@@ -459,6 +517,10 @@ def render_text(digest: Digest, today: date, manage_url: str) -> str:
             lines.append(f"  {meta}")
         if summary_is_ai(item):
             lines.append(f"  AI summary: {clean_text(item.get('summary_en'))}")
+            for label, value in practical_fields(item):
+                lines.append(f"  {label}: {value}")
+        else:
+            lines.append("  Rule-based preview only — review the original Japanese source.")
         source_url = safe_http_url(item.get("source_url"))
         lines.append(f"  Official source: {source_url or 'URL unavailable'}")
         lines.append("")
@@ -474,11 +536,33 @@ def render_text(digest: Digest, today: date, manage_url: str) -> str:
         lines.append(f"  Closes {comment_deadline_display(item.get('comment_deadline'))} — {_days_label(days)}")
         source_url = safe_http_url(item.get("source_url"))
         lines.append(f"  Official source: {source_url or 'URL unavailable'}")
+    if digest.milestones:
+        lines.extend(("", "REGULATORY MILESTONES", MILESTONE_NOTE, PROGRESS_NOTE))
+        if any(n.kind == "diet_status" for n in digest.milestones):
+            lines.append(STATUS_NOTE)
+        for notice in digest.milestones[:20]:
+            label = milestone_label(notice)
+            lines.extend((f"- {label}: {notice.day} | {notice.title}",
+                          f"  Instrument: {notice.instrument} | Target: {notice.target}",
+                          f"  Official source: {notice.url}"))
+            if notice.kind == "diet_status":
+                lines.append(f"  Earlier observed {notice.previous_observed}: {notice.previous_status}")
+                lines.append(f"  Newly observed {notice.day}: {notice.current_status}")
+            if notice.related_url:
+                lines.append(f"  Earlier official record: {notice.related_url}")
+        if len(digest.milestones) > 20:
+            lines.append(f"{len(digest.milestones) - 20} additional milestones; review official sources via dashboard.")
+    if digest.features:
+        lines.extend(("", "DETAILED LEGAL ANALYSIS — verified live on the previous JST day",
+                      "AI-assisted analysis; review the cited official sources and applicability."))
+        for feature, rid in digest.features:
+            lines.append(f"- {feature.title('en')} | Live verification: {feature.verified_on}")
+            lines.append(f"  {feature.url('en', rid)}")
     lines.extend(
         (
             "",
             f"Dashboard: {dashboard_channel_url(digest.channel)}",
-            f"Manage or cancel your subscription: {manage_url}",
+            *([f"Manage or cancel your subscription: {manage_url}"] if valid_manage_url(manage_url) else []),
             "",
             DISCLAIMER_TEXT,
             "",
@@ -497,16 +581,64 @@ def _link(url: str, label: str) -> str:
     return f'<a href="{_E(safe, quote=True)}" style="color:#174f78;">{_E(label)}</a>'
 
 
+def milestone_label(notice: Notice) -> str:
+    return {"effective": "Recorded effective date",
+            "progress": "Newly linked promulgation record",
+            "diet_status": "Diet status observation changed (detection date)"}[notice.kind]
+
+
+def render_milestones_html(digest: Digest) -> str:
+    if not digest.milestones:
+        return ""
+    parts = ['<h2 style="color:#0a2540;font-size:17px;">Regulatory milestones</h2>',
+             f'<p>{_E(MILESTONE_NOTE)}</p><p>{_E(PROGRESS_NOTE)}</p>']
+    if any(n.kind == "diet_status" for n in digest.milestones):
+        parts.append(f"<p>{_E(STATUS_NOTE)}</p>")
+    for notice in digest.milestones[:20]:
+        label = milestone_label(notice)
+        status_details = ""
+        if notice.kind == "diet_status":
+            status_details = (f"Earlier observed {_E(str(notice.previous_observed))}: {_E(notice.previous_status)}<br>"
+                              f"Newly observed {_E(str(notice.day))}: {_E(notice.current_status)}<br>")
+        parts.append(f'<p><strong>{_E(label)}: {_E(str(notice.day))} | {_E(notice.title)}</strong><br>'
+                     f'{_E(notice.instrument)} | {_E(notice.target)}<br>'
+                     + status_details + _link(notice.url, "Official source")
+                     + (" &middot; " + _link(notice.related_url, "Earlier official record")
+                        if notice.related_url else "") + "</p>")
+    if len(digest.milestones) > 20:
+        parts.append(f"<p>{len(digest.milestones) - 20} additional milestones; review official sources via dashboard.</p>")
+    return "".join(parts)
+
+
+def render_features_html(digest: Digest) -> str:
+    if not digest.features:
+        return ""
+    parts = ['<h2 style="color:#0a2540;font-size:17px;">Detailed legal analysis</h2>',
+             '<p>Verified live on the previous JST day. AI-assisted analysis; review official sources and applicability.</p>']
+    for feature, rid in digest.features:
+        parts.append("<p>" + _link(feature.url("en", rid), feature.title("en"))
+                     + f" | Live verification: {_E(str(feature.verified_on))}</p>")
+    return "".join(parts)
+
+
 def render_html(digest: Digest, today: date, manage_url: str) -> str:
-    shown = digest.new_items[:MAX_NEW_ITEMS_PER_EMAIL]
+    shown = prioritized_items(digest.new_items)[:MAX_NEW_ITEMS_PER_EMAIL]
     blocks = []
+    previous_bucket = None
     for item in shown:
+        bucket = impact_bucket(item)
+        if bucket != previous_bucket:
+            blocks.append(
+                f'<h3 style="margin:18px 0 4px;color:#174f78;font-size:15px;">'
+                f'{_E(bucket)} preliminary impact</h3>'
+            )
+            previous_bucket = bucket
         title = _E(clean_text(item.get("title_en")) or "Untitled update")
         title_ja = clean_text(item.get("title_ja"))
         meta = " &middot; ".join(
             _E(part)
             for part in (
-                clean_text(item.get("stage")),
+                public_stage(item),
                 source_display_name(item.get("source_name")),
                 f"Published {clean_text(item.get('published_at'))}" if strict_iso_date(item.get("published_at")) else "",
             )
@@ -523,6 +655,10 @@ def render_html(digest: Digest, today: date, manage_url: str) -> str:
             + (f'<p style="margin:0 0 4px;color:#5e6b76;font-size:13px;">{_E(title_ja)}</p>' if title_ja else "")
             + (f'<p style="margin:0 0 4px;color:#5e6b76;font-size:12px;">{meta}</p>' if meta else "")
             + summary
+            + "".join(
+                f'<p style="margin:6px 0;"><strong>{_E(label)}:</strong> {_E(value)}</p>'
+                for label, value in practical_fields(item)
+            )
             + f'<p style="margin:6px 0 0;font-size:13px;">{_link(item.get("source_url"), "Open original Japanese official source")}</p>'
             "</div>"
         )
@@ -552,18 +688,22 @@ def render_html(digest: Digest, today: date, manage_url: str) -> str:
         f"<title>{_E(render_subject(digest, today))}</title></head>"
         '<body style="margin:0;background:#f1f3f5;color:#243241;font-family:Arial,sans-serif;line-height:1.5;">'
         '<div style="max-width:680px;margin:0 auto;padding:24px;background:#ffffff;border-top:4px solid #b08a3e;">'
-        '<p style="margin:0;color:#8a6a2f;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;">Daily digest</p>'
+        '<p style="margin:0;color:#8a6a2f;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;">Daily regulatory briefing</p>'
         '<h1 style="margin:4px 0 4px;color:#0a2540;font-family:Georgia,serif;font-size:22px;">Japan Legal Reform Watch</h1>'
         f'<p style="margin:0 0 16px;color:#5e6b76;font-size:13px;">{_E(digest.channel.label)} &middot; {_E(today.isoformat())} (JST)</p>'
         f'<h2 style="margin:18px 0 4px;color:#0a2540;font-size:17px;">Newly detected ({len(digest.new_items)})</h2>'
         f'<p style="margin:0 0 8px;color:#5e6b76;font-size:12px;">{_E(NEWLY_DETECTED_NOTE)}</p>'
+        f'<p style="margin:8px 0;font-weight:700;">Preliminary impact &mdash; {_E(impact_overview(digest.new_items))}</p>'
+        f'<p style="margin:0 0 8px;color:#5e6b76;font-size:12px;">{_E(IMPACT_NOTE)}</p>'
         + "".join(blocks)
         + f'<h2 style="margin:24px 0 4px;color:#0a2540;font-size:17px;">Public comment deadlines &mdash; next {DEADLINE_HORIZON_DAYS} days ({len(digest.deadlines)})</h2>'
         + "".join(deadline_rows)
+        + render_milestones_html(digest)
+        + render_features_html(digest)
         + '<p style="margin:24px 0 6px;font-size:13px;">'
         + _link(dashboard_channel_url(digest.channel), "Open this channel on the dashboard")
-        + " &middot; "
-        + _link(manage_url, "Manage or cancel your subscription")
+        + (" &middot; " + _link(manage_url, "Manage or cancel your subscription")
+           if valid_manage_url(manage_url) else "")
         + "</p>"
         f'<p style="margin:16px 0 0;padding-top:12px;border-top:1px solid #d8dee4;color:#5e6b76;font-size:11px;">{_E(DISCLAIMER_TEXT)}</p>'
         "</div></body></html>\n"
@@ -586,8 +726,9 @@ def send_email(
     idempotency_key: str,
     channel: Channel,
     sleep: Callable[[float], None],
+    attachments: tuple[tuple[str, bytes], ...] = (),
 ) -> str:
-    """Return 'sent', 'duplicate', or 'failed'. Never raises for HTTP problems."""
+    """Send one email; a provider conflict is never proof of acceptance."""
     payload: dict[str, Any] = {
         "from": config.from_email,
         "to": [to],  # exactly one recipient: subscribers never see each other
@@ -598,6 +739,12 @@ def send_email(
     }
     if config.reply_to:
         payload["reply_to"] = config.reply_to
+    if attachments:
+        payload["attachments"] = [
+            {"filename": name, "content": base64.b64encode(content).decode("ascii")}
+            for name, content in attachments
+        ]
+        payload["tags"].append({"name": "kind", "value": "monthly"})
     body = json.dumps(payload).encode("utf-8")
     headers = {
         "Authorization": f"Bearer {config.resend_api_key}",
@@ -607,15 +754,19 @@ def send_email(
     }
     for attempt in range(1, MAX_SEND_ATTEMPTS + 1):
         try:
-            status, _ = http("POST", f"{RESEND_API}/emails", headers=headers, body=body)
+            status, response = http("POST", f"{RESEND_API}/emails", headers=headers, body=body)
         except (OSError, ValueError):
-            status = 0
+            status, response = 0, None
         if 200 <= status < 300:
             return "sent"
+        concurrent = False
         if status == 409:
-            # Same key already used today: the recipient already has a digest.
-            return "duplicate"
-        if status in (0, 429) or status >= 500:
+            concurrent = (isinstance(response, dict) and
+                          response.get("name") == "concurrent_idempotent_requests")
+            # A different payload or unknown conflict does not prove acceptance.
+            if not concurrent:
+                return "failed"
+        if concurrent or status in (0, 429) or status >= 500:
             if attempt < MAX_SEND_ATTEMPTS:
                 sleep(2.0 * attempt)
                 continue
@@ -645,6 +796,78 @@ def write_previews(
     return written
 
 
+def make_monthly_attachments(items: Sequence[Mapping[str, Any]], today: date,
+                             channel: Channel, *, raw_items: Sequence[Mapping[str, Any]] | None = None) -> tuple[tuple[str, bytes], ...]:
+    # No import/render when there is no eligible recipient or delivery is disabled.
+    from monthly_regulatory_report import build_report, render_attachments
+    return render_attachments(build_report(items, today, channel, raw_items=raw_items))
+
+
+def deliver_monthly(
+    *, config: Config, items: Sequence[Mapping[str, Any]], subscribers: Sequence[Subscriber],
+    today: date, http: HttpFunc, sleep: Callable[[float], None], dry_run: bool,
+    enabled: bool,
+    raw_items: Sequence[Mapping[str, Any]] | None = None,
+) -> dict[str, Any]:
+    result: dict[str, Any] = {
+        "monthly_status": "disabled", "monthly_channels_rendered": 0,
+        "monthly_emails_sent": 0, "monthly_emails_failed": 0,
+        "monthly_emails_skipped": 0,
+    }
+    if not enabled:
+        return result
+    # Resend retains idempotency keys for 24h only. Do not blindly retry on
+    # later calendar days or persist subscriber identifiers in a public repo.
+    if today.day != 1:
+        result["monthly_status"] = "not_due"
+        return result
+    if not subscribers:
+        result["monthly_status"] = "no_subscribers"
+        return result
+    if dry_run:
+        result["monthly_status"] = "dry_run"
+        return result
+    month = (today - timedelta(days=1)).strftime("%Y-%m")
+    cache: dict[str, tuple[tuple[str, bytes], ...] | None] = {}
+    for subscriber in subscribers:
+        channel = subscriber.channel
+        if channel.value not in cache:
+            try:
+                cache[channel.value] = make_monthly_attachments(items, today, channel, raw_items=raw_items)
+                result["monthly_channels_rendered"] += 1
+            except Exception:
+                # No exception details: renderer errors may contain record text
+                # or filesystem paths. A failed report must not block daily mail.
+                cache[channel.value] = None
+        attachments = cache[channel.value]
+        if not attachments:
+            result["monthly_emails_skipped"] += 1
+            continue
+        subject = f"Japan Legal Reform Watch — Monthly report — {month} — {channel.label}"
+        message = (
+            f"Your {month} monthly regulatory intelligence report and Excel action "
+            f"register are attached. Scope: {channel.label}. Snapshot: {today} (JST). "
+            "The report covers records first detected in the previous calendar month; "
+            "current stages and open consultation dates reflect the snapshot. "
+            "Confirm legal applicability against official sources."
+        )
+        text_body = f"{message}\n\nManage or cancel: {config.manage_url}\n\n{DISCLAIMER_TEXT}"
+        html_body = (f"<p>{html.escape(message)}</p><p>"
+                     + _link(config.manage_url, "Manage or cancel your subscription")
+                     + f"</p><p>{html.escape(DISCLAIMER_TEXT)}</p>")
+        sleep(SEND_INTERVAL_SECONDS)
+        outcome = send_email(
+            http, config, to=subscriber.email, subject=subject, html_body=html_body,
+            text_body=text_body, idempotency_key=f"jlrw-monthly-{month}-{subscriber.subscription_id}",
+            channel=channel, sleep=sleep, attachments=attachments,
+        )
+        result["monthly_emails_sent" if outcome == "sent" else "monthly_emails_failed"] += 1
+    result["monthly_status"] = (
+        "needs_review" if result["monthly_emails_failed"] or result["monthly_emails_skipped"] else "accepted"
+    )
+    return result
+
+
 def run(
     *,
     config: Config,
@@ -655,6 +878,10 @@ def run(
     sleep: Callable[[float], None] = time.sleep,
     dry_run: bool = False,
     state_writer: Callable[[list[str]], None] | None = None,
+    monthly_enabled: bool = False,
+    milestone_loader: Callable[[], Sequence[Mapping[str, Any]]] | None = None,
+    localized_enabled: bool = False,
+    explainer_enabled: bool = False,
 ) -> dict[str, Any]:
     today = now.astimezone(JST).date()
     new_items = select_new_items(items, processed, today)
@@ -690,24 +917,71 @@ def run(
     summary["subscribers_without_email"] = no_email
     summary["subscribers_unrecognized_channel"] = sum(1 for sub in subscribers if not sub.channel_recognized)
 
+    monitor = Monitor()
+    milestone_raw = None
+    published_index = {}
+    summary["milestone_status"] = "disabled" if milestone_loader is None else "no_subscribers"
+    if milestone_loader is not None and subscribers and not dry_run:
+        try:
+            milestone_raw = milestone_loader()
+            monitor = build_monitor(milestone_raw, items, new_items, today)
+            published_index = {item["id"]: item for item in items if isinstance(item.get("id"), str)}
+            summary["milestone_status"] = "ok"
+            summary["milestone_notices"] = len(monitor.notices)
+            summary["milestone_ambiguous_targets"] = monitor.ambiguous_targets
+        except Exception:
+            # Do not expose source data or subscriber details in public logs.
+            milestone_raw = None
+            summary["milestone_status"] = "needs_review"
+    elif milestone_loader is not None and dry_run:
+        summary["milestone_status"] = "dry_run"
+
+    features = ()
+    summary["explainer_status"] = "disabled" if not explainer_enabled else "no_subscribers"
+    if explainer_enabled and subscribers and not dry_run:
+        try:
+            features = select_features(items, today, raw_items=milestone_raw)
+            if not published_index:
+                published_index = {r["id"]: r for r in items if isinstance(r.get("id"), str)}
+            summary["explainer_status"] = "ok"
+            summary["explainer_features"] = len(features)
+        except Exception:
+            summary["explainer_status"] = "needs_review"
+    elif explainer_enabled and dry_run:
+        summary["explainer_status"] = "dry_run"
+
     digests: dict[str, Digest] = {}
-    rendered: dict[str, tuple[str, str, str]] = {}
+    rendered: dict[tuple[str, str], tuple[str, str, str]] = {}
+    failed_channels: dict[str, Channel] = {}
     for index, subscriber in enumerate(subscribers):
         channel = subscriber.channel
         if channel.value not in digests:
             digests[channel.value] = build_digest(channel, new_items, deadlines)
             digest = digests[channel.value]
-            rendered[channel.value] = (
-                render_subject(digest, today),
-                render_html(digest, today, config.manage_url),
-                render_text(digest, today, config.manage_url),
-            )
-        if not digests[channel.value].should_send:
+            digest.milestones = monitor.for_channel(channel, published_index)
+            digest.features = features_for_channel(features, channel, published_index)
+        digest = digests[channel.value]
+        language = subscriber.language if localized_enabled else "en"
+        key = (channel.value, language)
+        if not digest.should_send:
             summary["emails_skipped_nothing_to_report"] += 1
             continue
         if dry_run:
             continue
-        subject, html_body, text_body = rendered[channel.value]
+        if key not in rendered:
+            if language in {"ja", "zh-Hans"}:
+                rendered[key] = render_localized(
+                    digest, today, config.manage_url, language, prioritized_items,
+                    impact_bucket, IMPACT_BUCKETS, MAX_NEW_ITEMS_PER_EMAIL,
+                    MAX_DEADLINES_PER_EMAIL,
+                )
+            else:
+                rendered[key] = (
+                    render_subject(digest, today),
+                    render_html(digest, today, config.manage_url),
+                    render_text(digest, today, config.manage_url),
+                )
+        subject, html_body, text_body = rendered[key]
         if index:
             sleep(SEND_INTERVAL_SECONDS)
         outcome = send_email(
@@ -722,20 +996,40 @@ def run(
             sleep=sleep,
         )
         summary[f"emails_{outcome}"] += 1
+        if outcome == "failed":
+            failed_channels[channel.value] = channel
 
+    # Reuse the subscriber lookup; monthly delivery is independent of whether
+    # there were any daily news items or the daily delivery succeeded.
+    summary.update(deliver_monthly(
+        config=config, items=items, subscribers=subscribers, today=today,
+        http=http, sleep=sleep, dry_run=dry_run, enabled=monthly_enabled, raw_items=milestone_raw,
+    ))
     if dry_run:
         summary["status"] = "dry_run"
         return summary
+    if no_email and monthly_enabled and today.day == 1:
+        summary["monthly_emails_skipped"] += no_email
+        summary["monthly_status"] = "needs_review"
     if summary["emails_failed"] and not (summary["emails_sent"] or summary["emails_duplicate"]):
         # Every attempt failed (e.g. a revoked Resend key or an unverified
         # sending domain). Keep the items queued so the next run can deliver
         # them instead of recording them as announced.
         summary["status"] = "resend_unavailable"
         return summary
+    # A successful message in another channel does not prove that a failed
+    # channel's recipients received its records. Keep such items eligible.
+    # This is a public-record queue, NOT a per-recipient delivery ledger.
+    # Unknown current recipient: retain the public-record queue within its
+    # normal lookback instead of claiming complete delivery for that record.
+    completed = [] if no_email else [item["id"] for item in new_items
+                 if not any(item_in_channel(item, channel) for channel in failed_channels.values())]
+    summary["daily_records_deferred"] = len(new_items) - len(completed)
     if state_writer is not None:
-        state_writer(next_state(items, processed, (item["id"] for item in new_items), today))
+        state_writer(next_state(items, processed, completed, today))
         summary["state_updated"] = True
-    summary["status"] = "ok"
+    summary["status"] = ("resend_partial_failure" if failed_channels else
+                         "recipient_needs_review" if no_email else "ok")
     return summary
 
 
@@ -790,6 +1084,11 @@ def main(argv: Sequence[str] | None = None) -> int:
         http=default_http,
         dry_run=args.dry_run,
         state_writer=lambda ids: write_state(ids, STATE_PATH),
+        monthly_enabled=os.environ.get("ALERT_MONTHLY_REPORTS_ENABLED", "").strip() == "true",
+        milestone_loader=(lambda: load_items(RAW_PATH))
+        if os.environ.get("ALERT_MILESTONES_ENABLED", "").strip() == "true" else None,
+        localized_enabled=os.environ.get("ALERT_LOCALIZED_DAILY_ENABLED", "").strip() == "true",
+        explainer_enabled=os.environ.get("ALERT_EXPLAINERS_ENABLED", "").strip() == "true",
     )
     _print_summary(summary)
     if summary["status"] == "not_configured":
@@ -799,7 +1098,19 @@ def main(argv: Sequence[str] | None = None) -> int:
     elif summary["status"] == "resend_unavailable":
         print("::warning::Email alerts could not be sent (every Resend request failed). Items stay queued for the next run.")
     if summary.get("emails_failed"):
-        print(f"::warning::{summary['emails_failed']} alert email(s) could not be delivered this run.")
+        print(f"::warning::{summary['emails_failed']} alert email(s) were not confirmed accepted. "
+              "Affected records remain eligible within the normal lookback; "
+              "review private delivery records before any manual replay.")
+    if summary.get("explainer_status") == "needs_review":
+        print("::warning::Detailed analysis selection unavailable; daily digest continued.")
+    if summary.get("milestone_status") == "needs_review":
+        print("::warning::Regulatory milestones unavailable; inspect local source data. Daily digest continued.")
+    if summary.get("monthly_status") == "needs_review":
+        print("::warning::Monthly reports incomplete; inspect private Resend delivery records. "
+              "Do not blindly resend outside the original JST day.")
+    if summary.get("subscribers_without_email"):
+        print(f"::warning::{summary['subscribers_without_email']} subscription(s) have no verified current delivery address. "
+              "No historical checkout address was used. Review privately; records stay eligible within the normal lookback.")
     if summary.get("subscribers_unrecognized_channel"):
         print(
             f"::warning::{summary['subscribers_unrecognized_channel']} subscription(s) had no recognizable area choice and received the All areas digest."

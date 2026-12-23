@@ -1,0 +1,217 @@
+{
+ "created_on": "2026-12-20",
+ "dossier_id": "smrj-non-industrial-business-method-2026-meti-ordinance-82",
+ "facts": [
+  {
+   "category": "instrument_form",
+   "evidence_ref": "raw-93670851098ebe73#instrument_form",
+   "id": "f1",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+   "status": "confirmed",
+   "value": "in_force_instrument"
+  },
+  {
+   "category": "promulgation_date",
+   "evidence_ref": "raw-93670851098ebe73#promulgation_date",
+   "id": "f2",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Promulgated 2026-11-19 (e-Gov revision record).",
+   "status": "confirmed"
+  },
+  {
+   "category": "effective_date",
+   "evidence_ref": "raw-93670851098ebe73#effective_date",
+   "id": "f3",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Effective 2026-11-20 (e-Gov revision record).",
+   "status": "confirmed"
+  },
+  {
+   "category": "partial_effective_date",
+   "evidence_ref": "raw-93670851098ebe73#partial_effective_date",
+   "id": "f4",
+   "source_ids": [
+    "s1"
+   ],
+   "statement": "Single commencement stage.",
+   "status": "not_applicable"
+  },
+  {
+   "category": "amended_provisions",
+   "evidence_ref": "raw-93670851098ebe73#amended_provisions",
+   "id": "f5",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Provisions changed (e-Gov old/new text): 第1条の2",
+   "status": "confirmed"
+  },
+  {
+   "category": "old_vs_new",
+   "id": "f6",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Old vs new: METI Ordinance No.74 of 2004 Art.1-2 item14 adds Industrial Competitiveness Enhancement Act Arts.140-27 and 140-34 to Arts.65-6, 78, 131(1), 140; item21 adds regional growth Act Art.12-5 to Arts.30 and 35. No other provision changed (diff counts: changed 1 article, added 0, removed 0).",
+   "status": "confirmed"
+  },
+  {
+   "category": "scope",
+   "id": "f7",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Scope: matters to be stated in SMRJ business method statement for non-industrial-infrastructure operations only (SMRJ Act Art.15(1)(xiv) and (xxii) operations). Separate same-day industrial-infrastructure-side ordinance (Finance/METI Ordinance No.3) not covered; debt-guarantee tasks e.g. Art.140-9 not added by this Ordinance.",
+   "status": "confirmed"
+  },
+  {
+   "category": "obligation_type",
+   "id": "f8",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Obligation type: no direct duty, filing, fee or endeavour obligation on companies. Duty on SMRJ to cover added operations in its business method statement from 2026-11-20. Underlying advice/cooperation/lending are on-request / may-lend under parent Acts (Arts.140-27, 140-34, 12-5).",
+   "status": "confirmed",
+   "value": [
+    "obligation"
+   ]
+  },
+  {
+   "category": "transitional_measures",
+   "id": "f9",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Transitional: supplementary provision only sets commencement 2026-11-20 (Act No.29 supplementary Art.1 item2 date); no transitional provision in this Ordinance.",
+   "status": "not_applicable"
+  },
+  {
+   "category": "delegation",
+   "id": "f10",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Delegation: Act on General Rules for Incorporated Administrative Agencies Art.28(2) -> competent ministerial ordinance (METI Ordinance No.74 of 2004) Art.1-2 listing business-method-statement matters keyed to SMRJ Act Art.15(1). Parent Acts create the underlying tasks; this Ordinance does not delegate further.",
+   "status": "confirmed"
+  },
+  {
+   "category": "policy_background",
+   "id": "f11",
+   "source_ids": [],
+   "statement": "Policy background: METI official rationale for Act No.29 of 2026 (international economic change, continued price rises, population decline/ageing; domestic investment, supply-chain resilience, industrial land, living infrastructure). Housekeeping character of this Ordinance is writer analysis, distinguished in article.",
+   "status": "inference"
+  },
+  {
+   "category": "business_impact",
+   "id": "f12",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Business impact: indirect only. Certified daily-life adaptation operators (Art.140-27(1) excl. SME operators), certified support organisations (140-34), financial institutions (140-27(2)), and municipalities/prefectures/land development public corporations (12-5(2) lending, part of funds) are parent-Act counterparties; no direct company duty or claim under this Ordinance.",
+   "status": "confirmed"
+  }
+ ],
+ "hold": null,
+ "kind": "new",
+ "next_action": "Parent to finalize english_file_sha in locales after English master fixed, run preflight/validate, then PR.",
+ "queue_id": "instrument:令和八年経済産業省令第八十二号",
+ "schema_version": 1,
+ "seed_item_id": "raw-93670851098ebe73",
+ "sources": [
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-93670851098ebe73",
+   "fetched_at": "2026-12-10T15:28:37Z",
+   "id": "s1",
+   "kind": "egov_law",
+   "sha256": "682b398822d9d725b73fbb24ca325f702585bd68b7315e5806d50e978115be60",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/416M60000400074"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-93670851098ebe73",
+   "fetched_at": "2026-12-10T15:28:38Z",
+   "id": "s2",
+   "kind": "egov_law",
+   "sha256": "e24e34a4c7f629c686dbd997a8fb47c1b21bffa22151e93f586782b84a3de3c4",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/416M60000400074_20261120_508M60000400082?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-93670851098ebe73",
+   "fetched_at": "2026-12-10T15:28:38Z",
+   "id": "s3",
+   "kind": "egov_law",
+   "sha256": "70a4ad67ba0c7791102e98d9b11b8647b91a82a305611857b898253a6e0e9db5",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/416M60000400074_20261101_508M60000400077?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 0,
+   "error_class": null,
+   "excerpt": "METI press release: Act No.29 of 2026 enacted in 221st Diet, promulgated 2026-06-05; cabinet order sets partial commencement 2026-11-20 under supplementary Art.1 item2 (within 6 months); official rationale (international conditions, price rises, population decline/ageing, domestic investment, supply chains, industrial land, living infrastructure); accompanying cabinet-order matters on supported operators and credit guarantee premium rates.",
+   "id": "s4",
+   "kind": "ministry",
+   "note": "Read in full by the writer on 2026-12-20 via browser; not fetched through the official source-fetch tool, so no content hash is recorded.",
+   "status": "not_fetched",
+   "url": "https://www.meti.go.jp/press/2026/11/20261113003.html"
+  },
+  {
+   "attempts": 0,
+   "error_class": null,
+   "excerpt": "House of Representatives text of Act No.29 of 2026 (promulgated 2026-06-05): Industrial Competitiveness Enhancement Act Arts.140-27 (advice to specified operators excl. SME operators and workers cooperatives; information/cooperation to financial institutions re special guarantees) and 140-34 (cooperation with certified support organisations); regional growth Act Art.12-5 (advice; lending part of funds to municipalities/prefectures/land development public corporations); SMRJ Act Art.15(1)(xiv)/(xxii) amendments; supplementary Art.1 staged commencement.",
+   "id": "s5",
+   "kind": "ministry",
+   "note": "Read by the writer on 2026-12-20 via browser (relevant provisions); not fetched through the official source-fetch tool, so no content hash is recorded.",
+   "status": "not_fetched",
+   "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260605029.htm"
+  },
+  {
+   "attempts": 0,
+   "error_class": null,
+   "excerpt": "SMRJ press release page title and date 2026-11-20 announcing start of new operations including business adaptation debt guarantees and industrial land development support. Body text was not extracted on the page read; article relies only on title/date from this source.",
+   "id": "s6",
+   "kind": "ministry",
+   "note": "Read by the writer on 2026-12-20 via browser; not fetched through the official source-fetch tool, so no content hash is recorded.",
+   "status": "not_fetched",
+   "url": "https://www.smrj.go.jp/press/2026/qsktgp000000jwn2.html"
+  }
+ ],
+ "unresolved": [
+  "Text of SMRJ updated business method statement and internal criteria for advice / Art.12-5(2) lending beyond parent Acts not confirmed 2026-12-20.",
+  "Public-comment history of this Ordinance not confirmed; article makes no claim about it.",
+  "SMRJ press release body not extracted; only title/date relied on."
+ ]
+}

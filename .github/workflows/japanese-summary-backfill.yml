@@ -38,11 +38,14 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  actions: write
 
 # Serialize every workflow that can commit pipeline data.
 concurrency:
   group: japan-legal-reform-data-writer
   cancel-in-progress: false
+  queue: max
 
 jobs:
   backfill:
@@ -52,6 +55,8 @@ jobs:
     steps:
       - name: Check out requested branch
         uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: Set up Python
         uses: actions/setup-python@v6
@@ -70,11 +75,14 @@ jobs:
 
       - name: Backfill and checkpoint Japanese summaries
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          ANTHROPIC_SUMMARY_MODEL: claude-sonnet-5-5
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          AI_SUMMARY_MODEL: gpt-6.1-sol
+          OPENAI_SERVICE_TIER: flex
+          OPENAI_REASONING_EFFORT: low
           BATCH_SIZE: ${{ inputs.batch_size }}
           PARALLELISM: ${{ inputs.parallelism }}
           MAX_COST_USD: ${{ inputs.max_cost_usd }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -129,6 +137,9 @@ jobs:
           git add data/summary_cache.json docs/data/legal_updates.json docs/data/legal_updates_manifest.json docs/data/archive
           git commit -m "Backfill Japanese summaries (${after}/${total})"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+          if [ "$GITHUB_REF_NAME" = "main" ]; then
+            python scripts/request_pages_deployment.py
+          fi
           if [ "$after" -ne "$total" ]; then
             echo "Checkpoint complete: ${after}/${total}. Rerun only after reviewing measured cost." | tee -a "$GITHUB_STEP_SUMMARY"
             exit 1

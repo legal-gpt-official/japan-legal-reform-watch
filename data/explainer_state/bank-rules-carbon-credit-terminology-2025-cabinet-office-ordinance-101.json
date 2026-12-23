@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "dossier_id": "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101",
+  "kind": "new",
+  "queue_id": "instrument:令和七年内閣府令第百一号",
+  "seed_item_id": "raw-440ca9fb86c3fae9",
+  "hold": null,
+  "next_action": "Recheck legacy assigned-amount holdings under parent Act transitional preservation and companion orders (labour banks/agricultural cooperatives/Shoko Chukin) if a follow-up dossier is planned; otherwise monitor FSA carbon-credit Q&A for changes to 'similar' scope.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/408M50000040005",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-14T09:37:42Z",
+      "sha256": "a8578a9bc4ffaca376614a0afca8a0af1ebf86fb4d845b244cce48ec32216437",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-440ca9fb86c3fae9"
+    },
+    {
+      "id": "s2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/408M50000040005_20260101_507M60000002101?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-14T09:37:42Z",
+      "sha256": "92f9a040bcf5266cbdb5ce7f2fff0f40e89178e3a87ccd46c01cdfafca95e140",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-440ca9fb86c3fae9"
+    },
+    {
+      "id": "s3",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/408M50000040005_20250930_507M60000002085?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-14T09:37:43Z",
+      "sha256": "d9b730d67789edfe61aacdecb7c416bd3960806bf7745648c40b5a75b36cf8f8",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-440ca9fb86c3fae9"
+    },
+    {
+      "id": "s4",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/357M50000040010",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-15T15:31:32Z",
+      "sha256": "f9641fda662e69454f594f3a1d5446b7678a73566464d4018083057b468597db",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-440ca9fb86c3fae9"
+    },
+    {
+      "id": "s5",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/357M50000040010_20260101_507M60000002101?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-15T20:26:02Z",
+      "sha256": "f625e91e35f001e5934577285352419246dd424b7a5758ee53d7ceb4d69838e5",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-440ca9fb86c3fae9"
+    },
+    {
+      "id": "s6",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/357M50000040010_20250930_507M60000002085?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-15T20:26:03Z",
+      "sha256": "f6e982438fe4ed65405e98294894d4ce3144e9b3752b161223035d9e66fd28c7",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-440ca9fb86c3fae9"
+    },
+    {
+      "id": "s7",
+      "url": "https://www.fsa.go.jp/news/r7/sonota/20251215/20251215.html",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "error_class": null,
+      "attempts": 0,
+      "excerpt": "FSA 2025-12-15: Ordinance No.101 etc. made on partial commencement of Act No.56 of 2024; no public comment (Administrative Procedure Act Art.39(4)(viii) necessarily-required arrangement); promulgated that day, effective 2026-01-01. Annexes 2-4 are separate orders (labour banks, agricultural cooperatives, Shoko Chukin).",
+      "note": "Read by the writer on 2026-12-19; not fetched through the official source-fetch tool, so no content hash is recorded."
+    },
+    {
+      "id": "s8",
+      "url": "https://www.fsa.go.jp/news/r7/sonota/20251215/01.pdf",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "error_class": null,
+      "attempts": 0,
+      "excerpt": "Ordinance No.101 text: Arts.1-7 amend Banking Rules, Shinkin Rules (Arts.17,50,51-2,53-2,107), Credit Cooperative Ordinance (Arts.1-3,2-2), Insurance Rules, FIEA Business Ordinance Art.68(16)-(17), Exchanges Ordinance Art.9-2(3), Financial Service Intermediaries Ordinance (derivatives definition). Every change: 算定割当量/第二条第七項 -> 国際協力排出削減量/第二条第八項. Supplementary: effective 2026-01-01 only.",
+      "note": "Read by the writer on 2026-12-19; not fetched through the official source-fetch tool, so no content hash is recorded."
+    },
+    {
+      "id": "s9",
+      "url": "https://www.env.go.jp/press/press_00724.html",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "error_class": null,
+      "attempts": 0,
+      "excerpt": "MOE 2025-09-12: Act No.56 of 2024 promulgated 2024-06-19; its Art.2 stage effective 2026-01-01 deletes assigned-amount (Kyoto credit) provisions; Enforcement Order amended likewise with transitional preservation.",
+      "note": "Read by the writer on 2026-12-19; not fetched through the official source-fetch tool, so no content hash is recorded."
+    },
+    {
+      "id": "s10",
+      "url": "https://www.fsa.go.jp/news/r4/sonota/20221226.html",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "error_class": null,
+      "attempts": 0,
+      "excerpt": "FSA carbon-credit Q&A, updated 2024-06-26: 'similar' judged case-by-case (review rigour, clear attribution); Q&A remains valid after assigned amount replaced by international cooperation emission reduction amount (JCM credit).",
+      "note": "Read by the writer on 2026-12-19; not fetched through the official source-fetch tool, so no content hash is recorded."
+    },
+    {
+      "id": "s11",
+      "url": "https://laws.e-gov.go.jp/law/410AC0000000117?occasion_date=20261025",
+      "kind": "egov_law",
+      "status": "not_fetched",
+      "error_class": null,
+      "attempts": 0,
+      "excerpt": "Current Act on Promotion of Global Warming Countermeasures Art.2(8): international cooperation emission reduction amount = JCM amount under bilateral arrangement/Paris Agreement Art.6, recorded in registry account, unit representing 1 tonne CO2.",
+      "note": "Read by the writer on 2026-12-19; not fetched through the official source-fetch tool, so no content hash is recorded."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "category": "instrument_form",
+      "status": "confirmed",
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-440ca9fb86c3fae9#instrument_form",
+      "value": "in_force_instrument"
+    },
+    {
+      "id": "f2",
+      "category": "promulgation_date",
+      "status": "confirmed",
+      "statement": "Promulgated 2025-12-15 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "evidence_ref": "raw-440ca9fb86c3fae9#promulgation_date"
+    },
+    {
+      "id": "f3",
+      "category": "effective_date",
+      "status": "confirmed",
+      "statement": "Effective 2026-01-01 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "evidence_ref": "raw-440ca9fb86c3fae9#effective_date"
+    },
+    {
+      "id": "f4",
+      "category": "partial_effective_date",
+      "status": "not_applicable",
+      "statement": "Single commencement stage.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-440ca9fb86c3fae9#partial_effective_date"
+    },
+    {
+      "id": "f5",
+      "category": "amended_provisions",
+      "status": "confirmed",
+      "statement": "Provisions changed: Banking Rules Arts.13-2-3, 13-2-6, 13-6-3 and Insurance Rules Arts.52-3, 52-4-2, 53-6-2, 142-5 (e-Gov evidence pack); PLUS, per FSA ordinance text, Shinkin Rules Arts.17, 50, 51-2, 53-2, 107; Credit Cooperative Ordinance Arts.1-3, 2-2; FIEA Business Ordinance Art.68 items 16-17; Exchanges Ordinance Art.9-2(3); Financial Service Intermediaries Ordinance derivatives definition. Evidence pack alone under-covers the ordinance (2 of 7 rulebooks).",
+      "source_ids": [
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "id": "f6",
+      "category": "old_vs_new",
+      "status": "confirmed",
+      "statement": "Every change is the same substitution: 算定割当量 (Act on Promotion of Global Warming Countermeasures former Art.2(7)) -> 国際協力排出削減量 (Art.2(8) as renumbered), including headings and 'or other similar things' retained. No threshold, settlement condition or business category changed; specific-trading-account thresholds (100 billion yen and 10% of total assets, bank/insurance rules) unchanged. Supplementary provision: effective 2026-01-01 only, no transitional provision.",
+      "source_ids": [
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "id": "f7",
+      "category": "scope",
+      "status": "confirmed",
+      "statement": "Scope: banks, shinkin banks, credit cooperatives/federation, insurance companies (incl. Art.199 mutatis mutandis cases via Insurance Rules Art.142-5), financial instruments business operators (notified business), financial instruments exchanges (ordinance-specified business), financial service intermediaries (definition only). Credit purchasers generally acquire no duty.",
+      "source_ids": [
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "id": "f8",
+      "category": "obligation_type",
+      "status": "confirmed",
+      "statement": "No new obligation and no new permission: existing ancillary/notified business permissions are re-anchored from Kyoto assigned amount to JCM credit. Business-scope limits are in parent Acts (Banking Act Art.10(2)(xiv), Art.11(iv); Insurance Business Act Art.98(1)(viii), Art.99(2)(iv); FIEA Art.35(2)(vii), Art.87-2(1) proviso); ordinance implements 'as specified by Cabinet Office Ordinance' delegations. Non-JCM credits enter only via 'or other similar things', assessed case-by-case per FSA Q&A.",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "value": [
+        "none"
+      ]
+    },
+    {
+      "id": "f9",
+      "category": "transitional_measures",
+      "status": "not_applicable",
+      "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-440ca9fb86c3fae9#transitional_measures"
+    },
+    {
+      "id": "f10",
+      "category": "delegation",
+      "status": "confirmed",
+      "statement": "Delegation: parent Acts delegate specification to Cabinet Office Ordinance (e.g. Banking Act Art.10(2)(xiv)/Art.11(iv) -> Banking Rules Arts.13-2-3/13-2-6; Insurance Business Act Art.98(1)(viii)/Art.99(2)(iv) -> Insurance Rules Arts.52-3/52-4-2/142-5; FIEA Art.35(2)(vii) -> Business Ordinance Art.68(16)-(17); FIEA Art.87-2(1) proviso -> Exchanges Ordinance Art.9-2(3)). Terminology anchor is Act on Promotion of Global Warming Countermeasures Art.2(8) as amended by Act No.56 of 2024 (main stage 2025-04-01, deletion stage 2026-01-01). No public comment: Administrative Procedure Act Art.39(4)(viii).",
+      "source_ids": [
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "id": "f11",
+      "category": "policy_background",
+      "status": "inference",
+      "statement": "Official background: FSA 2025-12-15 (consequential arrangement on Act No.56 of 2024 partial commencement); MOE 2025-09-12 (Kyoto assigned-amount provisions deleted 2026-01-01, transitional preservation in Enforcement Order). Inference, labelled: ordinance preserves rather than redraws carbon-credit business perimeter, per FSA Q&A 2024-06-26 continuity statement.",
+      "source_ids": [
+        "s7",
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "id": "f12",
+      "category": "business_impact",
+      "status": "inference",
+      "statement": "Business impact: citation updates (Art.2(7)->(8), term swap) in manuals/documents/filings; no new duty/permission. Practical inference: sellers of non-JCM credits should expect institutions to test 'similar' status under FSA Q&A criteria; ordinance is not blanket approval.",
+      "source_ids": [
+        "s8",
+        "s10"
+      ]
+    }
+  ],
+  "unresolved": [
+    "Legacy Kyoto assigned-amount holdings under parent Act transitional preservation and supervisory treatment: not confirmed in sources read 2026-12-19; ordinance has no transitional rule.",
+    "Companion orders of 2025-12-15 (labour banks, agricultural cooperatives, Shoko Chukin Bank) are separate instruments outside this dossier; provision-level detail not verified.",
+    "Financial Service Intermediaries Ordinance amended article number not legibly confirmed from FSA PDF text extraction; article describes it functionally (derivatives definition in deposit-mediation rules) without an article number."
+  ],
+  "created_on": "2026-12-19"
+}

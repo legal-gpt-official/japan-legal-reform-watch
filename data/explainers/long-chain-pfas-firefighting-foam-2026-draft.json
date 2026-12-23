@@ -3,22 +3,28 @@
   "dossier_id": "long-chain-pfas-firefighting-foam-2026-draft",
   "status": "published",
   "review_state": "ai_checked",
-  "title_en": "Japan proposes extending firefighting-foam handling rules to additional long-chain PFAS",
+  "title_en": "Japan extends firefighting-foam handling rules to additional long-chain PFAS",
   "quick_take": {
-    "what_changed": "A multi-ministry draft would extend technical handling standards for firefighting foam and extinguishers to products containing newly listed long-chain perfluoroalkanoic acids and related substances. It remains a proposal.",
-    "who_is_affected": "Industrial facilities, fire-protection contractors, foam stockholders and professional handlers of affected extinguishing agents may be concerned.",
-    "what_to_do_now": "Identify foam inventories and chemical content; follow existing PFOS rules while checking whether the proposed expansion is formally promulgated."
+    "what_changed": "A joint ministerial ordinance promulgated on 20 November 2026 and in force from 22 November 2026 extends the technical handling standards for firefighting foam and extinguishers to products containing newly listed long-chain perfluoroalkanoic acids and related substances.",
+    "who_is_affected": "Industrial facilities, fire-protection contractors, foam stockholders and professional handlers of affected extinguishing agents must now apply the standards to foam containing the newly listed substances.",
+    "what_to_do_now": "Check foam inventories against the newly listed long-chain PFAS categories and confirm storage, inspection, transfer labelling and disposal arrangements meet the extended standards now in force."
   },
   "instrument_type": "ministerial_ordinance",
-  "current_stage": "public_comment_closed",
+  "current_stage": "in_force",
   "related_item_ids": [
-    "raw-9ae05cd3f553ee1c"
+    "raw-9ae05cd3f553ee1c",
+    "raw-cec428fbe81eb8b7"
   ],
   "instruments": [
     {
       "number": "平成二十二年総務省・厚生労働省・経済産業省・国土交通省・環境省・防衛省令第一号",
       "name_ja": "化学物質の審査及び製造等の規制に関する法律施行令附則第四項の表ＰＦＯＳ又はその塩の項等に規定する消火器、消火器用消火薬剤及び泡消火薬剤に関する技術上の基準を定める省令",
-      "name_en": "Technical Standards Ordinance for Fire Extinguishers and Foam Containing Listed PFAS (proposed amendment)"
+      "name_en": "Technical Standards Ordinance for Fire Extinguishers and Foam Containing Listed PFAS"
+    },
+    {
+      "number": "令和八年総務省・厚生労働省・経済産業省・国土交通省・環境省・防衛省令第二号",
+      "name_ja": "化学物質の審査及び製造等の規制に関する法律施行令附則第四項の表ＰＦＯＳ又はその塩の項等に規定する消火器、消火器用消火薬剤及び泡消火薬剤に関する技術上の基準を定める省令の一部を改正する省令",
+      "name_en": "Order Partially Amending the Technical Standards Ordinance for Fire Extinguishers and Foam Containing Listed PFAS"
     }
   ],
   "watch_pages": [
@@ -34,7 +40,7 @@
   "background": {
     "paragraphs": [
       "Persistent fluorinated chemicals have been used in firefighting foams because of their performance, but their environmental persistence creates contamination concerns. Japan already regulates handling and disposal of foam containing listed PFOS-related substances, including storage, inspections and information on transfer.",
-      "The 2026 draft responds to a Cabinet Order adding long-chain perfluoroalkanoic acids, their salts and related substances to the controlled category. Without corresponding technical standards for extinguishing products, the expanded chemical designation would not be fully reflected in day-to-day professional handling requirements."
+      "The 2026 amendment responds to a Cabinet Order adding long-chain perfluoroalkanoic acids, their salts and related substances to the controlled category. Without corresponding technical standards for extinguishing products, the expanded chemical designation would not be fully reflected in day-to-day professional handling requirements. Promulgated on 20 November 2026 and in force from 22 November 2026, the amendment adds the new substances to the regulated-substance list in Article 1 of the ordinance, so the existing storage, labelling, inspection and disposal standards now cover foam containing them."
     ],
     "source_ids": [
       "s1",
@@ -46,7 +52,7 @@
   "history": {
     "paragraphs": [
       "The existing firefighting-foam ordinance has been revised as new PFAS categories were regulated. In September 2026 the relevant ministries opened consultation on another amendment, relying on the 2026 Cabinet Order that designates additional long-chain substances.",
-      "The consultation closed on 1 October 2026. The official outline envisaged promulgation in early November and commencement on 22 November 2026, but the materials reviewed do not establish that this draft ordinance has actually been promulgated."
+      "The consultation closed on 1 October 2026, drawing 8 comments. The results were published on 20 November 2026, the same day the ordinance was promulgated; the consultation did not change the draft. The amendment took effect on 22 November 2026, the commencement date the official outline had envisaged."
     ],
     "source_ids": [
       "s1",
@@ -62,23 +68,35 @@
         "source_ids": [
           "s1"
         ]
+      },
+      {
+        "text": "The amending ordinance was promulgated on 20 November 2026 and took effect on 22 November 2026, the commencement date the draft outline had envisaged.",
+        "source_ids": [
+          "s4"
+        ]
+      },
+      {
+        "text": "The consultation results were published on 20 November 2026: 8 comments were received and the draft was not changed.",
+        "source_ids": [
+          "s5"
+        ]
       }
     ],
     "expected": [
-      "The ministries may publish the final ordinance and accompanying implementation guidance after considering submissions."
+      "Further amendments to the technical standards ordinance as additional PFAS categories are designated under the Chemical Substances Control Law."
     ],
     "uncertainties": [
-      "The final promulgation date, exact amended wording and whether the proposed 22 November 2026 commencement is retained remain unconfirmed."
+      "Whether the ministries will issue further implementation guidance for handlers of foam containing the newly listed substances is not confirmed in the sources read."
     ]
   },
   "business_impact": {
     "paragraphs": [
-      "Fire-protection service companies and industrial operators may need to classify foam stocks by chemical composition, update handling procedures and plan substitution or disposal. The proposed addition does not mean that every fluorinated foam is automatically within the same legal category.",
-      "Existing chemical-control obligations remain applicable independently of this pending amendment. Businesses should separate current duties from future product coverage, particularly when outsourcing inspection, transfer or disposal of extinguishing agents."
+      "Fire-protection service companies and industrial operators must now classify foam stocks by chemical composition, update handling procedures and plan substitution or disposal, because the standards apply to foam containing the newly listed long-chain substances. The addition does not mean that every fluorinated foam is automatically within the same legal category.",
+      "Existing chemical-control obligations remain applicable alongside the extended standards. Businesses should separate the duties that already applied from the newly covered product categories, particularly when outsourcing inspection, transfer or disposal of extinguishing agents."
     ],
     "checklist": [
       "Request product composition information for stored foams and compare it with the listed long-chain PFAS categories.",
-      "Review storage, inspection, transfer labeling and waste disposal arrangements under the current rules before updating them for any final amendment."
+      "Review storage, inspection, transfer labeling and waste disposal arrangements so they meet the extended standards now in force for foam containing the newly listed substances."
     ],
     "source_ids": [
       "s1",
@@ -102,6 +120,22 @@
       "label": "Public-comment period closed",
       "source_ids": [
         "s1"
+      ]
+    },
+    {
+      "kind": "promulgated",
+      "date": "2026-11-20",
+      "label": "Amendment promulgated (Joint Ministerial Ordinance No. 2 of 2026)",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "kind": "effective",
+      "date": "2026-11-22",
+      "label": "Amendment in force",
+      "source_ids": [
+        "s4"
       ]
     }
   ],
@@ -134,13 +168,21 @@
       "id": "s4",
       "kind": "primary",
       "publisher": "e-Gov Law Search",
-      "title": "Existing technical standards ordinance for PFAS firefighting foam",
-      "url": "https://laws.e-gov.go.jp/law/422M60003D08001",
-      "accessed_at": "2026-11-02"
+      "title": "Technical standards ordinance for PFAS firefighting foam — revision history (amendment promulgated 20 November 2026, effective 22 November 2026)",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/422M60003D08001",
+      "accessed_at": "2026-12-10"
+    },
+    {
+      "id": "s5",
+      "kind": "primary",
+      "publisher": "e-Gov Public Comment",
+      "title": "Results of the public consultation on the draft amendment (case 195260054; results published 20 November 2026; 8 comments; no change to the draft)",
+      "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&id=195260054&Mode=1",
+      "accessed_at": "2026-12-10"
     }
   ],
-  "verified_at": "2026-11-02",
-  "source_fingerprint": "sha256:8740b38dc30e9101b652dc0c2009f901",
+  "verified_at": "2026-12-10",
+  "source_fingerprint": "sha256:9ae4215813115f90c380d87f8733a4ae",
   "author": "chatgpt",
-  "review_notes": "Verified 2026-11-02 against current government/e-Gov sources, official outlines and statutory stages. All translated sections reviewed for semantic and numeric alignment."
+  "review_notes": "Re-verified 2026-12-10: the draft amendment was promulgated as Joint Ministerial Ordinance No. 2 of 2026 on 20 November 2026 and took effect on 22 November 2026 (e-Gov Law Search revision history and update record raw-cec428fbe81eb8b7, first seen 2026-12-09). The current ordinance text (revision 20261122) adds long-chain perfluoroalkanoic acids and their salts and related substances to the regulated-substance list in Article 1, confirming the consulted substance scope. Consultation results (case 195260054) were published on 20 November 2026: 8 comments, no change to the draft. Stage updated from public_comment_closed to in_force; title, quick_take, history, next_steps and business impact updated from proposal to in-force wording. The earlier uncertainty about promulgation and commencement is resolved; a new uncertainty records that further implementation guidance is unconfirmed."
 }

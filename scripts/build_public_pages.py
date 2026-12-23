@@ -58,6 +58,7 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from alert_common import (  # noqa: E402
+    public_stage,
     CHANNELS,
     JST,
     SITE_URL,
@@ -110,9 +111,9 @@ ITEM_DIR_NAME = "u"
 ITEM_ID_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,79}$")
 ITEM_DESCRIPTION_MAX_CHARS = 155
 
-# Pages a search engine should index, relative to SITE_URL. The thank-you
-# page is noindex and the feeds are not pages, so neither is listed.
-STATIC_SITEMAP_PATHS = ("legal/disclaimer_en.html", "legal/disclaimer_ja.html")
+# Both legal notices are noindex. Keep their footer links, but omit them from the sitemap.
+JA_DIRECTORY = "areas/explainers-ja/"
+UPDATE_ARCHIVE = "areas/archive/"
 
 
 @dataclass(frozen=True)
@@ -128,13 +129,16 @@ class AreaPage:
     slug: str
     heading: str
     topics: str
+    search_description: str = ""
 
 
 AREA_PAGES: tuple[AreaPage, ...] = (
     AreaPage(
-        "dataprivacyai", "data-privacy-ai", "Japan Data Privacy & AI Regulation Updates",
+        "dataprivacyai", "data-privacy-ai", "Japan Data Privacy & AI Rules — Updates and Consultations",
         "personal information protection, AI governance, cybersecurity, telecommunications, "
         "broadcasting, and digital administration",
+        "Track Japanese proposals on personal data, AI governance and cybersecurity. "
+        "Check consultation deadlines and follow links to official sources.",
     ),
     AreaPage(
         "financeaml", "finance-aml", "Japan Financial Regulation & AML Updates",
@@ -146,8 +150,10 @@ AREA_PAGES: tuple[AreaPage, ...] = (
         "competition law enforcement, merger review, fair-trade guidelines, and subcontracting rules",
     ),
     AreaPage(
-        "consumeradvertising", "consumer-advertising", "Japan Consumer Protection & Advertising Regulation Updates",
+        "consumeradvertising", "consumer-advertising", "Japan Consumer Protection — Advertising and Labelling Rules",
         "consumer contracts, labelling and advertising rules, product safety, and consumer administration",
+        "Follow Japan’s advertising, product labelling and consumer contract updates in English. "
+        "Check agency notices, proposals and links to official sources.",
     ),
     AreaPage(
         "laboremployment", "labor-employment", "Japan Employment & Labor Law Updates",
@@ -441,7 +447,7 @@ def render_static_item(
         clean_text(item.get("published_at")),
         source_display_name(item.get("source_name")),
         clean_text(item.get("area")) if show_area else "",
-        clean_text(item.get("stage")),
+        public_stage(item),
     ]
     meta_html = " · ".join(escape(part) for part in meta if part)
     lines = ['        <li class="static-latest-item">']
@@ -520,13 +526,22 @@ def render_area_links(prefix: str, current: str = "") -> str:
     return "\n".join("          " + link for link in links)
 
 
-def render_area_nav() -> str:
+def render_area_nav(entries=(), *, archive=False) -> str:
+    archive_link = f'          <li><a href="./{UPDATE_ARCHIVE}">Browse the updates archive</a></li>\n' if archive else ""
+    featured = ""
+    if entries:
+        links = "".join(f'<li class="static-latest-item"><a href="./{escape(path)}">'
+                        f'{escape(clean_text(entry.data.get("title_en")))}</a></li>'
+                        for path, _, entry in entries[:5])
+        featured = ('    <section class="area-nav" lang="ja"><h2 class="area-nav-title">最近確認した法改正解説</h2>'
+                    f'<ul class="static-latest-list">{links}</ul>'
+                    f'<a href="./{JA_DIRECTORY}">分野別にすべての解説を見る</a></section>\n')
     return (
-        f"{AREA_NAV_START}\n"
+        f"{AREA_NAV_START}\n{featured}"
         '    <nav class="area-nav" aria-labelledby="area-nav-title">\n'
         '      <h2 id="area-nav-title" class="area-nav-title">Browse Japan legal updates by area</h2>\n'
         '        <ul class="area-nav-list">\n'
-        f"{render_area_links('./')}\n"
+        f"{render_area_links('./')}\n{archive_link}"
         "        </ul>\n"
         "    </nav>\n"
         f"    {AREA_NAV_END}"
@@ -608,6 +623,7 @@ def render_page(
     lang: str = "en",
     alternates: Mapping[str, str] | None = None,
     swap: bool = False,
+    canonical_path: str | None = None,
     heading_l10n: Mapping[str, str] | None = None,
     breadcrumb_l10n: Mapping[str, str] | None = None,
     parent_l10n: Mapping[str, str] | None = None,
@@ -692,7 +708,7 @@ def render_page(
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{escape(title)}</title>
   <meta name="description" content="{escape(description)}" />
-  <link rel="canonical" href="{escape(url)}" />{alternate_links}{robots}
+  <link rel="canonical" href="{escape(SITE_URL + canonical_path if canonical_path else url)}" />{alternate_links}{robots}
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Japan Legal Reform Watch by LegalOS" />
   <meta property="og:title" content="{escape(heading)}" />
@@ -771,7 +787,7 @@ def render_area_page(page: AreaPage, items: Sequence[Mapping[str, Any]], today: 
     open_items = open_comments(in_area, today)
     latest = latest_items(in_area, today, AREA_LATEST_COUNT)
     ai_count = sum(1 for item in in_area if summary_is_ai(item))
-    description = (
+    description = page.search_description or (
         f"English monitoring of Japanese {page.topics}: the latest official updates, open public "
         "comments and deadlines, and their original Japanese sources. Updated daily; not legal advice."
     )
@@ -820,7 +836,7 @@ def render_area_page(page: AreaPage, items: Sequence[Mapping[str, Any]], today: 
         ]
     return render_page(
         path=area_page_path(page),
-        title=f"{page.heading} — Japan Legal Reform Watch",
+        title=page.heading if page.search_description else f"{page.heading} — Japan Legal Reform Watch",
         description=description,
         heading=page.heading,
         breadcrumb=channel.label,
@@ -854,10 +870,10 @@ def render_public_comments_page(items: Sequence[Mapping[str, Any]], today: date)
     ]
     return render_page(
         path=f"{PUBLIC_COMMENTS_DIR_NAME}/",
-        title="Open Japan Public Comments and Deadlines — Japan Legal Reform Watch",
+        title="Japan Public Consultations — Open Calls and Deadlines",
         description=(
-            "Japanese public comment consultations still accepting comments, with deadlines, English titles, "
-            "and links to the official e-Gov, JPX, and JSDA sources. Updated daily; not legal advice."
+            "Find open public comment periods in Japan by closing date. Check deadlines in JST "
+            "and follow links to e-Gov, JPX and JSDA for submission details."
         ),
         heading=PUBLIC_COMMENTS_HEADING,
         breadcrumb="Open public comments",
@@ -1065,6 +1081,27 @@ def render_page_status(status: Mapping[str, Any], locale: str = "en") -> str:
     return "This page's record: " + ", ".join(pieces) + (" — " + "; ".join(facts) if facts else "") + "."
 
 
+def freshness_note(entry: ex.Published, locale: str) -> str:
+    """Summarize existing review signals without inferring a new legal stage."""
+    warnings = entry.report.warnings
+    if "stage_overtaken:comment_closed" in warnings:
+        return {
+            "ja": "この解説に記載した意見募集期限は過ぎています。最新の募集状況や結果は公式資料をご確認ください。",
+            "zh-Hans": "本解读所列的意见征集截止日期已过。请查阅官方资料，确认最新进展及结果。",
+        }.get(locale, "The stated public comment deadline has passed. Check the official source for updates and results.")
+    if "official_records_changed" in warnings:
+        return {
+            "ja": "解説の確認後に関連する公的記録の追加または変更がありました。最新の状況は公式資料をご確認ください。",
+            "zh-Hans": "本解读核实后，相关官方记录有新增或变更。请查阅官方资料确认最新情况。",
+        }.get(locale, "Related official records have changed since verification. Check the official sources for updates.")
+    if any(w.startswith("stage_overtaken:") for w in warnings):
+        return {
+            "ja": "解説の確認後に関連する公的記録が更新されたか、記載の期日が到来しました。最新の状況は公式資料をご確認ください。",
+            "zh-Hans": "核实本解读后，相关官方记录有更新或所列日期已到。请查阅官方资料确认最新情况。",
+        }.get(locale, "Official records have changed or a listed date has arrived. Check the official source for the latest status.")
+    return ""
+
+
 def render_explainer(entry: "ex.Published", page_status: Mapping[str, Any] | None = None, locale: str = "en") -> list[str]:
     """The explainer sections the review policy allows. Every value is escaped; links pass ``safe_http_url``.
 
@@ -1080,10 +1117,16 @@ def render_explainer(entry: "ex.Published", page_status: Mapping[str, Any] | Non
     stage = ex.STAGE_LABELS.get(str(data.get("current_stage")), "")
     instrument = INSTRUMENT_TYPE_LABELS.get(str(data.get("instrument_type")), "")
     verified = clean_text(data.get("verified_at"))
+    note = freshness_note(entry, locale)
+    stage_label = ui["current_stage"]
+    if note:
+        stage_label = {"ja": "解説確認時点の段階", "zh-Hans": "核实时的阶段"}.get(locale, "Stage when verified")
+        if data.get("current_stage") == "public_comment_open":
+            stage = {"ja": "意見募集中", "zh-Hans": "征求意见中"}.get(locale, stage)
     meta = " · ".join(
         part
         for part in (
-            f"{ui['current_stage']}: {stage}" if stage else "",
+            f"{stage_label}: {stage}" if stage else "",
             f"{ui['instrument']}: {instrument}" if instrument else "",
             f"{ui['verified']}: {verified}" if verified else "",
         )
@@ -1108,6 +1151,8 @@ def render_explainer(entry: "ex.Published", page_status: Mapping[str, Any] | Non
         )
     if page_status:
         parts.append(f'      <p class="explainer-meta">{escape(render_page_status(page_status, locale))}</p>')
+    if note:
+        parts.append(f'      <p class="explainer-alert" role="note"><strong>{escape(note)}</strong></p>')
     for notice in entry.report.notices:
         parts.append(f'      <p class="explainer-alert" role="note">{escape(notice)}</p>')
     held = [CATEGORY_LABELS[c] for c in ex.CATEGORIES if c not in visible]
@@ -1243,6 +1288,185 @@ def render_explainer(entry: "ex.Published", page_status: Mapping[str, Any] | Non
     return parts
 
 
+def explainer_records(items, explained, statuses):
+    """Map each page to its dossier lead, equivalent translated record and search label."""
+    groups = {}
+    for item in items:
+        entry = explained.get(item_page_id(item))
+        if entry:
+            groups.setdefault(entry.dossier_id, []).append(item)
+    result = {}
+    for records in groups.values():
+        if len(records) < 2:
+            continue
+        records.sort(key=item_page_path)  # same stable lead as japanese_directory
+        equivalents = {}
+        # Preserve the established JOGMEC search landing URL within its
+        # equivalent lower-house records. Never override the directory lead.
+        preferred = "raw-d3ccd54b53c6b9d3"
+        for item in sorted(records, key=lambda r: (r is not records[0], item_page_id(r) != preferred)):
+            key = item_page_id(item)
+            status = statuses.get(key) or {}
+            source = safe_http_url(item.get("source_url"))
+            title = clean_text(item.get("title_ja"))
+            # Translations share the full article. Never merge different sources,
+            # instruments, targets, deadlines, or stages on title similarity alone.
+            identity = (source, title, tuple(clean_text(item.get(k)) for k in (
+                "source_name", "published_at", "stage", "comment_deadline", "area", "impact_level"
+            )), render_page_status(status, "ja") if status else "")
+            representative = equivalents.setdefault(identity, item) if source and title else item
+            label = clean_text(status.get("target") or status.get("instrument"))
+            if label and status.get("number") and not status.get("target"):
+                label += " · " + clean_text(status["number"])
+            result[key] = (item_page_path(records[0]), item_page_path(representative), label)
+    return result
+
+
+# Only use reviewed snippets for the matching English announcement and title.
+# Translations, changed titles and future full explainers use normal metadata.
+ANNOUNCEMENT_SNIPPETS = {
+    ("raw-fe710836d1069b01",
+     "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo17_hh_000001_00091.html",
+     "MLIT announcement: Real Estate Information Library adds special monitoring area data"): (
+        "Japan’s MLIT adds special monitoring area maps and API data",
+        "Japan’s Real Estate Information Library now shows special monitoring area boundaries "
+        "on maps and offers API access. Read the MLIT update in English.",
+    ),
+    ("raw-d6aabe52626231f5",
+     "https://www.fsa.go.jp/inter/fsf/20261124/20261124.html",
+     "FSB publishes list of 24 insurers subject to resolution-planning standards"): (
+        "FSB 2026 list — 24 insurers subject to resolution planning",
+        "Japan’s FSA explains the 2026 FSB list of 24 insurers. Inclusion reflects resolution "
+        "planning and does not imply systemic importance.",
+    ),
+}
+
+
+# Japanese search copy is specific to one record and verified article.
+# Leave the canonical explainer, its locale bundle and sibling records alone.
+JA_EXPLAINER_SNIPPETS = {
+    ("raw-22524fb54e7ce1d5", "2026-11-02",
+     "高圧ガス資格免状のカード化と技術基準の見直し（2026年）"): (
+        "高圧ガス製造保安責任者免状のカード化｜受験時の写真と交付手続",
+        "高圧ガス免状のプラスチックカード化に伴う変更点を解説します。"
+        "受験時の写真の利用や氏名変更時の再交付について、申請前に交付機関に確認したい点をまとめました。",
+    ),
+    ("raw-b89b90af15734114", "2026-11-11",
+     "2026年経済安全保障・抗菌性物質製剤の供給確保計画省令改正：協力申出手続"): (
+        "抗菌性物質製剤の供給確保計画｜協力を求める申出の手続と様式",
+        "認定供給確保事業者が、関係者に協力を求めるよう厚生労働大臣に申し出る際の手続を解説します。"
+        "経済安全保障推進法に基づく厚労省令第8条の2と様式第12の2がポイントです。",
+    ),
+    ("raw-9fd50fb384946b39", "2026-11-11",
+     "2026年環境影響評価法施行令改正：発電所建替えの300メートル・出力比要件"): (
+        "発電所の建替えと環境アセスメント｜300メートルの範囲と出力比の要件",
+        "環境影響評価法施行令の改正で、火力・地熱・風力発電所の建替えにはどのような要件が設けられたのか。"
+        "近接区域の範囲と電源別の出力比を解説します。",
+    ),
+    ("raw-2f0cae05538055e0", "2026-12-03",
+     "中小企業共済の掛金：現金納付は2026年12月31日で終了、2027年1月1日から口座振替へ"): (
+        "小規模企業共済・経営セーフティ共済の掛金｜現金納付の終了と口座振替",
+        "2027年1月から掛金の納付方法はどう変わるのか。"
+        "小規模企業共済と中小企業倒産防止共済の違い、新規加入時の扱い、口座振替が難しい場合の手続を解説します。",
+    ),
+}
+
+
+# Narrow, non-exclusive topics. A shared dashboard area is too broad to
+# imply relevance. Use the same signals across locales, never a hidden draft.
+RELATED_TOPICS = (
+    r"iDeCo|確定拠出年金|国民年金基金", r"短時間労働者|短時間職員", r"労災",
+    r"国民健康保険|国保組合|国保均等割", r"高額療養費|高額介護合算療養費",
+    r"化学物質|SDS通知|SDS交付|代替化学名|労働安全衛生", r"雇用保険", r"早期事業再生",
+    r"抗菌性物質製剤|人工呼吸器|特定重要物資|重要物資の安定供給",
+    r"経済安全保障推進法|経済施策を一体的に講ずることによる安全保障",
+    r"高圧ガス|高度保安|ガス遮断装置", r"電気事業|卸電力取引所",
+    r"発電所建替|電源計画|大規模電源",
+    r"営農型太陽光|太陽電池廃棄物", r"南極", r"災害廃棄物", r"廃棄物処理法|廃棄物の処理及び清掃",
+    r"PFAS|PFOS|PFOA", r"省エネ|エネルギーの使用の合理化", r"不当廉売関税",
+    r"農業近代化資金", r"協同組織金融|金融機能強化", r"個人情報保護|個人情報の保護",
+    r"地方公共団体情報システム|システム標準化", r"貿易保険|エネルギー輸送保険",
+    r"中小機構|中小企業基盤整備機構", r"外為法|外国為替及び外国貿易法",
+)
+
+
+def related_explainers(items, explained, bundles, indexable):
+    """Build one locale catalog per dossier and rank visible same-language leads."""
+    leads = {}
+    for item in items:
+        entry = explained.get(item_page_id(item))
+        if entry:
+            path = item_page_path(item)
+            if entry.dossier_id not in leads or path < leads[entry.dossier_id][0]:
+                leads[entry.dossier_id] = (path, item_page_id(item), entry)
+
+    locales, signals = {}, {}
+    for key, (_, _, entry) in leads.items():
+        locales[key] = {
+            lang: local for lang in el.LOCALES
+            if (local := el.localized_entry(entry, bundles.get(key, {}), lang)) is not None
+        }
+        instruments = [i for i in entry.data.get("instruments") or [] if isinstance(i, Mapping)]
+        names = [clean_text(i.get("name_ja")) for i in instruments]
+        numbers = [clean_text(i.get("number")) for i in instruments]
+        laws = {(name, num) for name, num in zip(names, numbers) if name and num}
+        title = clean_text(locales[key].get("ja", entry).data.get("title_en"))
+        text = " ".join([title, *names])
+        topics = {pattern for pattern in RELATED_TOPICS if re.search(pattern, text)}
+        signals[key] = (numbers[0] if numbers else "", laws, topics)
+
+    links = {}
+    for key, (primary, laws, topics) in signals.items():
+        candidates = []
+        for other, (number, refs, tags) in signals.items():
+            if other == key or (primary and primary == number):
+                continue
+            score = (len(laws & refs), len(topics & tags))
+            if any(score):
+                target = leads[other][2]
+                candidates.append((score, clean_text(target.data.get("verified_at")), other))
+        ranked = sorted(candidates, reverse=True)
+        for lang in ("en", *locales[key]):
+            rows, seen = [], set()
+            for _, day, other in ranked:
+                path, item_id, original = leads[other]
+                target = original if lang == "en" else locales[other].get(lang)
+                if not target or (lang == "en" and item_id not in indexable) or freshness_note(target, lang):
+                    continue
+                label = clean_text(target.data.get("title_en"))
+                identity = signals[other][0] or other
+                if not label or identity in seen:
+                    continue
+                seen.add(identity)
+                rows.append((path + (el.URL_SLUGS[lang] + "/" if lang != "en" else ""), label, day))
+                if len(rows) == 3:
+                    break
+            links[key, lang] = rows
+    return locales, links
+
+
+def render_related(rows, locale, prefix):
+    if not rows and locale != "ja":
+        return []
+    heading, checked = {
+        "ja": ("関連する法改正解説" if rows else "ほかの法改正を探す", "最終確認日"),
+        "en": ("Related reform explainers", "Last checked"),
+        "zh-Hans": ("相关法律修订解读", "最后核实日期"),
+    }[locale]
+    parts = ['<section class="area-page-section" aria-labelledby="related-title">',
+             f'<h2 id="related-title">{heading}</h2>']
+    if rows:
+        parts.append('<ul class="static-latest-list">')
+        for path, title, day in rows:
+            date_text = f'<br>{checked} {escape(day)}' if day else ""
+            parts.append(f'<li class="static-latest-item"><strong><a href="{prefix}{escape(path)}">'
+                         f'{escape(title)}</a></strong>{date_text}</li>')
+        parts.append('</ul>')
+    if locale == "ja":
+        parts.append(f'<p><a href="{prefix}{JA_DIRECTORY}">分野別に日本語の法改正解説を探す</a></p>')
+    return parts + ['</section>']
+
+
 def render_item_page(
     item: Mapping[str, Any],
     dossier: Dossier | None = None,
@@ -1252,6 +1476,8 @@ def render_item_page(
     locale: str = "en",
     available_locales: Sequence[str] = (),
     indexable: bool | None = None,
+    record: tuple[str, str, str] | None = None,
+    related: Sequence[tuple[str, str, str]] = (),
 ) -> str:
     """The standalone page for one published item.
 
@@ -1271,7 +1497,10 @@ def render_item_page(
     alternates.update({k: item_page_path(item) + el.URL_SLUGS[k] + "/" for k in available_locales})
     source = source_display_name(item.get("source_name"))
     area = clean_text(item.get("area"))
-    stage = clean_text(item.get("stage"))
+    stage = public_stage(item)
+    if (explainer is not None and "stage_overtaken:comment_closed" in explainer.report.warnings
+            and stage == "Public Comment Open"):
+        stage = ""  # The dated explanation and notice below supersede this label.
     ai = summary_is_ai(item)
     # ``build`` decides with ``select_indexable``; a direct call without a decision
     # is indexable only with a published explainer.
@@ -1332,7 +1561,36 @@ def render_item_page(
             f"{' from ' + source if source else ''}, with a link to the original Japanese source."
         )
 
+    if explainer is not None and (note := freshness_note(explainer, locale)):
+        description = shorten(f"{note} {title_en}", ITEM_DESCRIPTION_MAX_CHARS)
+
     parts = []
+    canonical_path = None
+    if record and explainer is not None:
+        lead, representative, label = record
+        suffix = el.URL_SLUGS[locale] + "/" if translated else ""
+        if representative != item_page_path(item):
+            # English has its own source-specific summary. Only consolidate
+            # translations, and keep the visible language switcher record-specific.
+            if translated:
+                canonical_path = representative + suffix
+            alternates = {}
+        if lead != item_page_path(item):
+            link = {"en": "Reform overview", "ja": "改正全体の解説", "zh-Hans": "改革综述"}[locale]
+            parts.append(f'<p class="area-page-intro"><a href="{prefix}{lead}{suffix}">'
+                         f'{link} — {escape(clean_text(explainer.data.get("title_en")))}</a></p>')
+            if translated:
+                if not label:
+                    label = " · ".join(filter(None, (
+                        pl.source_label(clean_text(item.get("source_name")), source, locale) if source else "",
+                        pl.stage_label(stage, locale) if stage else "",
+                    )))
+                if published:
+                    label = " · ".join(filter(None, (published.isoformat(), label)))
+            if translated and label:
+                title_en = f"{label}｜{title_en}"
+                if not freshness_note(explainer, locale):
+                    description = shorten(f"{label} — {description}", ITEM_DESCRIPTION_MAX_CHARS)
     if explainer is not None and locale == "en":
         parts.append('<p id="explainer-locale-fallback" class="explainer-alert" role="status" hidden></p>')
     if explainer is not None:
@@ -1447,12 +1705,25 @@ def render_item_page(
         parts.append("    </section>")
     if explainer is not None:
         parts += render_explainer(explainer, page_status, locale)
+        parts += render_related(related, locale, prefix)
     if dossier is not None:
         parts += render_timeline(item_page_id(item), dossier, page_ids or set(), locale, swap, prefix)
 
+    search_title = f"{title_en} — Japan Legal Reform Watch"
+    if (locale == "ja" and explainer is not None and indexable and not canonical_path
+            and (not record or record[0] == item_page_path(item)) and not freshness_note(explainer, locale)):
+        key = (item_page_id(item), explainer.data.get("verified_at"), title_en)
+        if key in JA_EXPLAINER_SNIPPETS:
+            search_title, description = JA_EXPLAINER_SNIPPETS[key]
+            title_en = search_title
+    if locale == "en" and explainer is None and ai and indexable:
+        search_title, description = ANNOUNCEMENT_SNIPPETS.get(
+            (item_page_id(item), url, title_en), (search_title, description)
+        )
     return render_page(
         path=path,
-        title=f"{title_en} — Japan Legal Reform Watch",
+        canonical_path=canonical_path,
+        title=search_title,
         description=description,
         heading=title_en,
         breadcrumb=shorten(title_en, 60),
@@ -1474,6 +1745,92 @@ def render_item_page(
         ),
         parent_l10n=per_locale(lambda code: pl.area_label(area, code)) if area_page else None,
     )
+
+
+def render_update_archive(items, listed_paths):
+    """Use only item URLs selected for the sitemap, including canonical translations."""
+    groups = {}
+    for item in items:
+        path = item_page_path(item)
+        if not path or path not in listed_paths:
+            continue
+        page = AREA_PAGE_BY_AREA.get(clean_text(item.get("area")))
+        slug = page.slug if page else "other"
+        published = strict_iso_date(item.get("published_at"))
+        title = escape(clean_text(item.get("title_en")))
+        links = [f'<a href="../../{path}">{title}</a>']
+        for lang, label in (("ja", "日本語"), ("zh-Hans", "中文")):
+            local = path + el.URL_SLUGS[lang] + "/"
+            if local in listed_paths:
+                links.append(f'<a href="../../{local}" lang="{lang}">{label}</a>')
+        stamp = published.isoformat() if published else "Undated"
+        row = f'<li class="static-latest-item">{stamp} · {" · ".join(links)}</li>'
+        groups.setdefault(slug, []).append((-(published or date.min).toordinal(), path, row))
+
+    labels = {page.slug: CHANNEL_BY_VALUE[page.channel].label for page in AREA_PAGES}
+    labels["other"] = "Other updates"
+    parts = [
+        '<p class="area-page-intro">Browse selected official updates by area and publication date, '
+        'newest first. Dates refer to publication, not entry into force. Language links open full '
+        'reform explainers where available. Check the original source for the current position.</p>',
+        f'<p class="static-latest-note">{escape(AREA_LABEL_NOTICE)}</p>',
+        '<nav class="area-nav" id="archive-top" aria-label="Jump to area"><ul class="area-nav-list">',
+    ]
+    for slug, label in labels.items():
+        if slug in groups:
+            parts.append(f'<li><a href="#{slug}">{escape(label)} ({len(groups[slug])})</a></li>')
+    parts.append('</ul></nav>')
+    for slug, label in labels.items():
+        if slug in groups:
+            parts.append(f'<section class="area-page-section" id="{slug}"><h2>{escape(label)}</h2><ul class="static-latest-list">')
+            parts.extend(row for _, _, row in sorted(groups[slug]))
+            parts.append('</ul><a href="#archive-top">Back to areas</a></section>')
+    return render_page(
+        path=UPDATE_ARCHIVE, title="Japan Legal Updates Archive by Area — Japan Legal Reform Watch",
+        heading="Japan legal updates archive", breadcrumb="Updates archive",
+        description="Browse Japanese regulatory announcements, legislation and consultations by topic and date "
+                    "with links to English records and Japanese and Chinese explainers.",
+        body="\n".join(parts), current="", indexable=bool(groups),
+    )
+
+
+def japanese_directory(rows):
+    """Choose one stable link per dossier from the Japanese pages actually built."""
+    selected = {}
+    for path, area, entry in sorted(rows, key=lambda row: row[0]):
+        selected.setdefault(entry.dossier_id, (path, area, entry))
+    return sorted(selected.values(), key=lambda row: row[2].data.get("verified_at") or "", reverse=True)
+
+
+def render_japanese_directory(entries):
+    groups = {}
+    for row in entries:
+        groups.setdefault(pl.area_label(row[1] or "Other", "ja"), []).append(row)
+    parts = [
+        f'<p class="area-page-intro">日本の法改正・法案・意見募集を制度ごとにまとめた日本語解説、全{len(entries)}件です。'
+        '日付は解説の最終確認日です。公布日や施行日は各解説と公式資料でご確認ください。</p>',
+        '<nav id="topics" class="area-nav" aria-label="分野別目次"><ul class="area-nav-list">',
+    ]
+    for i, (area, rows) in enumerate(groups.items()):
+        parts.append(f'<li><a href="#topic-{i}">{escape(area)}（{len(rows)}）</a></li>')
+    parts.append('</ul></nav>')
+    for i, (area, rows) in enumerate(groups.items()):
+        parts.append(f'<section class="area-page-section" id="topic-{i}"><h2>{escape(area)}</h2>'
+                     '<ul class="static-latest-list">')
+        for path, _, entry in rows:
+            title = escape(clean_text(entry.data.get("title_en")))
+            verified = escape(clean_text(entry.data.get("verified_at")))
+            note = freshness_note(entry, "ja")
+            summary = "" if "facts" not in entry.visible else clean_text(
+                (entry.data.get("quick_take") or {}).get("what_changed"))
+            detail = note or shorten(summary, 115)
+            parts.append(f'<li class="static-latest-item"><strong><a href="../../{escape(path)}">{title}</a></strong>'
+                         f'<br>確認日 {verified}　{escape(detail)}</li>')
+        parts.append('</ul><a href="#topics">分野別目次に戻る</a></section>')
+    return render_page(path=JA_DIRECTORY, title="日本の法改正解説一覧｜分野別・企業の実務対応 — Japan Legal Reform Watch",
+                       description="日本の法改正や法案、意見募集の背景、企業への影響と実務対応を分野別に解説。最終確認日とともに、各制度の解説から法令や所管省庁の一次資料を確認できます。",
+                       heading="日本の法改正解説一覧", breadcrumb="法改正解説一覧", body="\n".join(parts),
+                       current="", area_nav=False, lang="ja", indexable=bool(entries))
 
 
 def render_sitemap(entries: Sequence[tuple[str, date | None]]) -> str:
@@ -1526,8 +1883,7 @@ def build(
 
     html = index_path.read_text(encoding="utf-8")
     html = replace_static_block(html, render_static_latest(latest_items(items, today, STATIC_LATEST_COUNT), updated))
-    html = replace_block(html, AREA_NAV_START, AREA_NAV_END, render_area_nav())
-    changed = {"index": write_if_changed(index_path, html)}
+    changed = {}
 
     sitemap_entries: list[tuple[str, date | None]] = [(SITE_URL, updated)]
     for page in AREA_PAGES:
@@ -1537,7 +1893,7 @@ def build(
     path = f"{PUBLIC_COMMENTS_DIR_NAME}/"
     changed[path] = write_if_changed(site_dir / path / "index.html", render_public_comments_page(items, today))
     sitemap_entries.append((SITE_URL + path, updated))
-    sitemap_entries += [(SITE_URL + path, None) for path in STATIC_SITEMAP_PATHS]
+    japanese_rows = []
     import weekly_roundups  # noqa: PLC0415 -- it imports this module's renderers
 
     weekly_summary, weekly_entries = weekly_roundups.build(items, site_dir, today)
@@ -1553,6 +1909,9 @@ def build(
         if item_page_id(item) in raw_by_id
     }
     indexable_ids = select_indexable(with_pages, explained, evidence)
+    statuses = {key: index.page_status(key) for key in page_ids if key in explained} if index else {}
+    records = explainer_records(with_pages, explained, statuses)
+    translations, related = related_explainers(with_pages, explained, locale_bundles, indexable_ids)
     item_pages_changed = 0
     timeline_pages = 0
     explainer_pages = 0
@@ -1561,21 +1920,17 @@ def build(
         path = item_page_path(item)
         dossier = dossiers.get(item_page_id(item))
         explainer = explained.get(item_page_id(item))
+        record = records.get(item_page_id(item))
         timeline_pages += dossier is not None
         explainer_pages += explainer is not None
-        bundle = locale_bundles.get(explainer.dossier_id, {}) if explainer else {}
-        local_entries = {
-            lang: translated for lang in el.LOCALES
-            if explainer is not None
-            for translated in [el.localized_entry(explainer, bundle, lang)]
-            if translated is not None
-        }
+        key = explainer.dossier_id if explainer else None
+        local_entries = translations.get(key, {})
         item_pages_changed += write_if_changed(
             site_dir / path / "index.html",
             render_item_page(
                 item, dossier, page_ids, explainer,
-                index.page_status(item_page_id(item)) if explainer is not None and index else None,
-                available_locales=tuple(local_entries),
+                statuses.get(item_page_id(item)), record=record,
+                related=related.get((key, "en"), ()), available_locales=tuple(local_entries),
                 indexable=item_page_id(item) in indexable_ids,
             ),
         )
@@ -1590,18 +1945,40 @@ def build(
             item_pages_changed += write_if_changed(
                 site_dir / local_path / "index.html",
                 render_item_page(item, dossier, page_ids, translated,
-                                 index.page_status(item_page_id(item)) if index else None,
-                                 locale=lang, available_locales=tuple(local_entries)),
+                                 statuses.get(item_page_id(item)), record=record,
+                                 related=related[key, lang], locale=lang, available_locales=tuple(local_entries)),
             )
+            if lang == "ja":
+                japanese_rows.append((local_path, clean_text(item.get("area")), translated))
             localized_pages += 1
-            sitemap_entries.append((SITE_URL + local_path, item_lastmod(item, dossier, explainer)))
+            if not record or record[1] == path:
+                sitemap_entries.append((SITE_URL + local_path, item_lastmod(item, dossier, explainer)))
         if item_page_id(item) in indexable_ids:
             sitemap_entries.append((SITE_URL + path, item_lastmod(item, dossier, explainer)))
     removed = prune_item_pages(site_dir / ITEM_DIR_NAME, {item_page_id(item) for item in with_pages})
+    entries = japanese_directory(japanese_rows)
+    listed_paths = {url[len(SITE_URL):] for url, _ in sitemap_entries if url.startswith(SITE_URL + "u/")}
+    archive_file = site_dir / UPDATE_ARCHIVE / "index.html"
+    if indexable_ids or archive_file.exists():
+        changed[UPDATE_ARCHIVE] = write_if_changed(archive_file, render_update_archive(with_pages, listed_paths))
+    if indexable_ids:
+        sitemap_entries.append((SITE_URL + UPDATE_ARCHIVE, None))
+    html = replace_block(html, AREA_NAV_START, AREA_NAV_END, render_area_nav(entries, archive=bool(indexable_ids)))
+    link = f'<a class="follow-strip-link" lang="ja" href="./{JA_DIRECTORY}">日本語の法改正解説一覧</a>'
+    anchor = '<a class="follow-strip-link" href="./weekly/"'
+    html = html.replace(link + "\n        ", "")
+    directory_file = site_dir / JA_DIRECTORY / "index.html"
+    if entries:
+        html = html.replace(anchor, link + "\n        " + anchor, 1)
+        sitemap_entries.append((SITE_URL + JA_DIRECTORY, None))
+    if entries or directory_file.exists():
+        changed[JA_DIRECTORY] = write_if_changed(directory_file, render_japanese_directory(entries))
+    changed["index"] = write_if_changed(index_path, html)
     changed["sitemap"] = write_if_changed(sitemap_path, render_sitemap(sitemap_entries))
 
     return {
-        "pages_written": len(AREA_PAGES) + 1,
+        "pages_written": len(AREA_PAGES) + 1 + int(JA_DIRECTORY in changed) + int(UPDATE_ARCHIVE in changed),
+        "japanese_dossiers": len(entries),
         **weekly_summary,
         "item_pages": len(with_pages),
         "item_pages_indexable": len(indexable_ids),

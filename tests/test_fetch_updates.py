@@ -986,5 +986,81 @@ class TestHttpFetchRobustness(unittest.TestCase):
         self.assertGreater(row["fetched_count"], 0)
 
 
+class TestJftcAnnualRecovery(unittest.TestCase):
+    def setUp(self):
+        self.source = next(s for s in fu.SOURCES if s["key"] == "jftc")
+        self.root = "https://www.jftc.go.jp/houdou/pressrelease/"
+
+    def test_next_year_primary(self):
+        body = '<ul class="norcor"><li><a href="/houdou/pressrelease/2027/feb/a.html">(令和9年2月2日) 発表</a></li></ul>'.encode()
+        with mock.patch.object(fu, "current_jst_date", return_value="2027-02-03"), mock.patch.object(fu, "http_get", return_value=body) as get:
+            rows, url = fu.fetch_source_entries(self.source, 1)
+        self.assertEqual(url, self.root + "shuyohodoR9.html")
+        self.assertEqual(rows[0]["published_iso"], "2027-02-02")
+        self.assertEqual(get.call_count, 1)
+
+    def test_monthly_fallback_crosses_year(self):
+        import urllib.error
+        jan = '<a href="a.html">(令和9年1月2日) 新年発表</a>'.encode()
+        dec = '<a href="b.html">(令和8年12月28日) 前年発表</a>'.encode()
+        blocked = urllib.error.HTTPError(self.root, 403, "Forbidden", {}, None)
+        with mock.patch.object(fu, "current_jst_date", return_value="2027-01-03"), mock.patch.object(fu, "http_get", side_effect=[blocked, jan, dec]) as get:
+            rows, url = fu.fetch_source_entries(self.source, 1)
+        self.assertEqual(url, self.root + "2027/jan/index.html")
+        self.assertEqual([row["published_iso"] for row in rows], ["2027-01-02", "2026-12-28"])
+        self.assertEqual(get.call_args_list[-1].args[0], self.root + "2026/dec/index.html")
+
+    def test_incomplete_fallback_is_not_success(self):
+        import urllib.error
+        jan = '<a href="a.html">(令和9年1月2日) 発表</a>'.encode()
+        blocked = urllib.error.HTTPError(self.root, 403, "Forbidden", {}, None)
+        with mock.patch.object(fu, "current_jst_date", return_value="2027-01-03"), mock.patch.object(fu, "http_get", side_effect=[blocked, jan, blocked, blocked, blocked]):
+            with self.assertRaises(urllib.error.HTTPError):
+                fu.fetch_source_entries(self.source, 1)
+
+    def test_alternate_official_annual_route_preserves_article_id(self):
+        import urllib.error
+        blocked = urllib.error.HTTPError(self.root, 403, "Forbidden", {}, None)
+        alternate = "https://cms03.jftc.go.jp/houdou/pressrelease/"
+        body = ('<ul class="norcor">'
+                '<li><a href="2026/dec/a.html">(令和8年12月2日) 勧告</a></li>'
+                '<li><a href="https://example.com/houdou/pressrelease/a.html">(令和8年12月2日) 外部</a></li>'
+                '</ul>').encode()
+        with mock.patch.object(fu, "current_jst_date", return_value="2026-12-03"), mock.patch.object(fu, "http_get", side_effect=[blocked, blocked, body]) as get:
+            rows, url = fu.fetch_source_entries(self.source, 1)
+        self.assertEqual(url, alternate + "shuyohodoR8.html")
+        self.assertEqual(get.call_count, 3)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["link"], self.root + "2026/dec/a.html")
+        self.assertEqual(rows[0]["published_iso"], "2026-12-02")
+
+    def test_alternate_monthly_route_canonicalizes_relative_and_absolute_links(self):
+        import urllib.error
+        blocked = urllib.error.HTTPError(self.root, 403, "Forbidden", {}, None)
+        alternate = "https://cms03.jftc.go.jp/houdou/pressrelease/"
+        dec = '<a href="a.html">(令和8年12月2日) 勧告</a>'.encode()
+        nov = f'<a href="{alternate}2026/nov/b.html">(令和8年11月30日) 発表</a>'.encode()
+        with mock.patch.object(fu, "current_jst_date", return_value="2026-12-03"), mock.patch.object(fu, "http_get", side_effect=[blocked, blocked, blocked, dec, nov]) as get:
+            rows, url = fu.fetch_source_entries(self.source, 1)
+        self.assertEqual(url, alternate + "2026/dec/index.html")
+        self.assertEqual(get.call_count, 5)
+        self.assertEqual([row["link"] for row in rows],
+                         [self.root + "2026/dec/a.html", self.root + "2026/nov/b.html"])
+
+    def test_alternate_partial_monthly_route_is_not_success(self):
+        import urllib.error
+        blocked = urllib.error.HTTPError(self.root, 403, "Forbidden", {}, None)
+        dec = '<a href="a.html">(令和8年12月2日) 勧告</a>'.encode()
+        with mock.patch.object(fu, "current_jst_date", return_value="2026-12-03"), mock.patch.object(fu, "http_get", side_effect=[blocked, blocked, blocked, dec, blocked]):
+            with self.assertRaises(urllib.error.HTTPError):
+                fu.fetch_source_entries(self.source, 1)
+
+    def test_dated_link_parser_rejects_official_navigation_and_external_links(self):
+        body = '<a href="https://example.com/x">(令和8年12月1日) 外部</a><a href="../index.html">一覧</a><a href="a.html">(令和8年12月1日) 勧告</a>'
+        rows = fu._parse_jftc_dated_links(body, self.root + "2026/dec/index.html")
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["title"], "勧告")
+
+
 if __name__ == "__main__":
     unittest.main()
