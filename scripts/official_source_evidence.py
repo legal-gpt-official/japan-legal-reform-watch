@@ -291,9 +291,11 @@ def related_to_title(title: str, documents: list[dict]) -> bool:
     return sum(gram in combined for gram in ngrams) >= min(3, len(ngrams))
 
 
-def gather(url: str) -> list[dict]:
+def gather(url: str, *, fetch=None) -> list[dict]:
     """Return only bounded, substantive extracted excerpts with their exact URLs."""
-    data, mime, final_url = fetch_bounded(
+    if fetch is None:
+        fetch = fetch_bounded
+    data, mime, final_url = fetch(
         url, pdf_fetch_limit(url) if is_pdf_attachment_url(url) else MAX_HTML_BYTES
     )
     documents: list[dict] = []
@@ -310,7 +312,7 @@ def gather(url: str) -> list[dict]:
         if sum(len(d["excerpt"]) for d in documents) >= MAX_TOTAL_CHARS:
             break
         try:
-            pdf, _, pdf_final_url = fetch_bounded(pdf_url, pdf_fetch_limit(pdf_url))
+            pdf, _, pdf_final_url = fetch(pdf_url, pdf_fetch_limit(pdf_url))
             excerpt = pdf_text(pdf)
             if len(excerpt) >= MIN_DOCUMENT_CHARS:
                 documents.append({"url": pdf_final_url, "format": "pdf", "excerpt": excerpt})

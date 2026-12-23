@@ -43,10 +43,11 @@ import unicodedata
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
+from functools import lru_cache
 from typing import Any, Iterable, Mapping, Sequence
 
 from alert_common import comment_deadline_display
-from public_comment_deadlines import extract_egov_comment_deadline, normalize_comment_deadline
+from public_comment_deadlines import record_deadline
 
 EGOV_LAW_PREFIX = "e-Gov Law"
 EGOV_PUBLIC_COMMENT_PREFIX = "e-Gov Public"
@@ -113,8 +114,13 @@ def egov_law_fields(raw_summary: Any) -> dict[str, str]:
 def parse_date(value: Any) -> date | None:
     if not isinstance(value, str) or len(value.strip()) < 10:
         return None
+    return _parse_day(value.strip()[:10])
+
+
+@lru_cache(maxsize=2048)
+def _parse_day(day: str) -> date | None:
     try:
-        return datetime.strptime(value.strip()[:10], "%Y-%m-%d").date()
+        return datetime.strptime(day, "%Y-%m-%d").date()
     except ValueError:
         return None
 
@@ -414,9 +420,7 @@ def _comment_events(comment: Mapping[str, Any]) -> list[Event]:
             source_url=comment.get("source_url") or "",
         )
     ]
-    deadline = normalize_comment_deadline(comment.get("comment_deadline")) or extract_egov_comment_deadline(
-        comment.get("raw_summary"), comment.get("source_type")
-    )
+    deadline = record_deadline(comment)
     if deadline:
         shown = comment_deadline_display(deadline)
         shown_ja = shown.replace(" (end of day, JST)", "・日本時間当日中")

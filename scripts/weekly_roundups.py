@@ -48,6 +48,7 @@ from xml.sax.saxutils import escape as xml_escape
 
 import build_public_pages as bpp
 from alert_common import (
+    public_stage,
     FEEDS_URL,
     JST,
     SITE_URL,
@@ -271,7 +272,7 @@ def render_entry(item: Mapping[str, Any], prefix: str, *, deadline: bool = False
         clean_text(item.get("published_at")),
         source_display_name(item.get("source_name")),
         clean_text(item.get("area")) if deadline else "",
-        clean_text(item.get("stage")),
+        public_stage(item),
     ]
     meta_html = " · ".join(escape(part) for part in meta if part)
     own_page = bpp.item_page_path(item)

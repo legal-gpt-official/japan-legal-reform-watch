@@ -5,8 +5,8 @@
   "review_state": "ai_checked",
   "title_en": "Japan clarifies nationality evidence for septic-tank manager certificate applications in 2026",
   "quick_take": {
-    "what_changed": "Environment Ministry Ordinance No. 23 of 2026 amended Articles 15 and 18 of the Enforcement Regulation under the Septic Tank Act to expressly recognize resident-record entries showing nationality or equivalent particulars for people without Japanese nationality. It took effect on 31 August 2026.",
-    "who_is_affected": "Applicants for septic-tank manager certificates and holders seeking a replacement certificate after a change in recorded particulars, especially applicants without Japanese nationality.",
+    "what_changed": "Environment Ministry Ordinance No. 23 of 2026 amended Articles 15 and 18 and Forms 2–5 of the Enforcement Regulation under the Septic Tank Act to expressly recognize resident-record entries showing nationality or equivalent particulars for people without Japanese nationality. It took effect on 31 August 2026.",
+    "who_is_affected": "Applicants for septic-tank manager certificates and holders seeking an amended certificate after a change in recorded particulars, especially applicants without Japanese nationality.",
     "what_to_do_now": "Check the documentary evidence required by the applicable application form. For a non-Japanese national, the revised provisions expressly refer to a resident record stating nationality or equivalent particulars. Existing forms are subject to transitional rules."
   },
   "instrument_type": "ministerial_ordinance",
@@ -48,15 +48,20 @@
   "history": {
     "paragraphs": [
       "The historical baseline is important: the Environment Ministry's 28 September 2001 circular explained that substitute identity documents could already be used for issuance and replacement applications under Articles 15 and 18, including the then-existing alien-registration certificate. That circular concerns the 2001 regime and does not itself state the purpose of the 2026 amendment.",
-      "A draft was opened for public comment in July 2026. The e-Gov results record identifies the final instrument as Environment Ministry Ordinance No. 23 of 2026, promulgated on 31 August 2026 and effective the same day. The amendment changes Article 15 on certificate issuance and Article 18 on certificate replacement. The ministry received eight comments; its published responses confirm that a drafting-parenthesis defect in Article 15 was corrected and that underlining was added to the amended form provisions. The results also identify the new nationality and specified-region entries alongside registered domicile; these are procedural documentation changes, not new professional qualification criteria.",
-      "Article 15 continues to require the prescribed application and supporting documents. Article 18 continues to permit, rather than compel, a certificate holder to seek replacement after recorded particulars change."
+      "A draft was opened for public comment in July 2026. The e-Gov results record identifies the final instrument as Environment Ministry Ordinance No. 23 of 2026, promulgated on 31 August 2026 and effective the same day. The amendment changes Article 15 on certificate issuance and Article 18 on amending certificate entries. The ministry received eight comments; its published responses confirm that a drafting-parenthesis defect in Article 15 was corrected and that underlining was added to the amended form provisions. The results also identify the new nationality and specified-region entries alongside registered domicile; these are procedural documentation changes, not new professional qualification criteria.",
+      "Article 15 continues to require the prescribed application and supporting documents. Article 18 continues to permit, rather than compel, a certificate holder to apply to amend the certificate after recorded particulars change.",
+      "Form 2 is the initial application, Form 4 requests reissue and Form 5 requests a change to the recorded particulars. Note 2 on each directs applicants to enter the prefecture of their registered domicile or, for those without Japanese nationality, their nationality or equivalent particulars. Form 3 is the certificate itself. Its registered domicile field specifies the prefecture name or nationality or equivalent particulars."
     ],
     "source_ids": [
       "s1",
       "s2",
       "s3",
       "s5",
-      "s6"
+      "s6",
+      "s7",
+      "s8",
+      "s9",
+      "s10"
     ]
   },
   "next_steps": {
@@ -84,10 +89,10 @@
   "business_impact": {
     "paragraphs": [
       "Applicants without Japanese nationality and employers assisting with applications should update their documentation checklist to reflect the express nationality-entry alternative, while confirming the current form and any guidance from the competent authority.",
-      "Training organizations and administrative staff should distinguish the mandatory supporting-document submission for initial issuance from the optional replacement application when certificate particulars change. The transitional provisions reduce disruption for existing documents and old printed forms."
+      "Training organizations and administrative staff should distinguish the mandatory supporting-document submission for initial issuance from the optional application to amend the certificate when certificate particulars change. The transitional provisions reduce disruption for existing documents and old printed forms."
     ],
     "checklist": [
-      "Identify whether the filing concerns initial issuance under Article 15 or replacement under Article 18.",
+      "Identify whether the filing concerns initial issuance under Article 15 or amendment of recorded particulars under Article 18.",
       "Check whether a resident record with nationality or equivalent particulars is appropriate for an applicant without Japanese nationality.",
       "Verify the currently prescribed form and required examination or course-completion evidence; do not infer any relaxation of qualification requirements.",
       "Apply the supplementary provisions correctly when handling pre-amendment forms and existing paperwork."
@@ -176,10 +181,42 @@
       "title": "2026 public consultation responses (Annex), including corrections to Article 15 and amended forms",
       "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000320181",
       "accessed_at": "2026-11-18"
+    },
+    {
+      "id": "s7",
+      "url": "https://laws.e-gov.go.jp/data/MinisterialOrdinance/359M50000100017/641860_1/pict/2FH00000087360.pdf",
+      "kind": "primary",
+      "publisher": "e-Gov Laws",
+      "title": "Form 2 under Article 15 — initial application",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s8",
+      "url": "https://laws.e-gov.go.jp/data/MinisterialOrdinance/359M50000100017/641860_1/pict/2FH00000087198.pdf",
+      "kind": "primary",
+      "publisher": "e-Gov Laws",
+      "title": "Form 3 under Article 16 — certificate",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s9",
+      "url": "https://laws.e-gov.go.jp/data/MinisterialOrdinance/359M50000100017/641860_1/pict/2FH00000087205.pdf",
+      "kind": "primary",
+      "publisher": "e-Gov Laws",
+      "title": "Form 4 under Article 17 — reissue",
+      "accessed_at": "2026-12-23"
+    },
+    {
+      "id": "s10",
+      "url": "https://laws.e-gov.go.jp/data/MinisterialOrdinance/359M50000100017/641860_1/pict/2FH00000087202.pdf",
+      "kind": "primary",
+      "publisher": "e-Gov Laws",
+      "title": "Form 5 under Article 18 — amendment of entries",
+      "accessed_at": "2026-12-23"
     }
   ],
-  "verified_at": "2026-11-18",
+  "verified_at": "2026-12-23",
   "source_fingerprint": "sha256:15adc261cc591f137c3830d862659707",
   "author": "chatgpt",
-  "review_notes": "Draft updated using the Environment Ministry's 2001 circular to distinguish pre-existing alternative documentation from the 2026 express resident-record wording. Independent full promulgated 2026 ordinance and complete substantive three-language review remain outstanding; not approved for publication. On 2026-11-18, reviewed ministry's published consultation annex: 8 comments, corrected Article 15 parenthesis and added underlines to forms; policy rationale remains partially unverified."
+  "review_notes": "Final Forms 2–5 checked individually on 2026-12-23. Draft only. Independent full trilingual review remains outstanding."
 }

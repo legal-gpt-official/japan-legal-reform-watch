@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "dossier_id": "sme-mutual-aid-cash-payment-abolition-2026",
+  "kind": "new",
+  "queue_id": "draft:raw-2f0cae05538055e0",
+  "seed_item_id": "raw-2f0cae05538055e0",
+  "hold": null,
+  "next_action": "Write the English explainer, then ja/zh-Hans locales; validate, preflight, push, PR, CI, merge, Publish, LIVE.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/353M50000400006",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-02T17:06:19Z",
+      "sha256": "301419a500cf0b0ce20e38bee93cf371d5dcababfe53913b2a4a8aa9a8e4799f",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2f0cae05538055e0"
+    },
+    {
+      "id": "s2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/353M50000400006_20270101_508M60000400081?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-02T22:49:51Z",
+      "sha256": "a1a781270a25cd64b9776d3c7e283b5ab10b40bef82985ad42fe8a982bd0d709",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2f0cae05538055e0"
+    },
+    {
+      "id": "s3",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/353M50000400006_20221101_504M60000400064?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-02T22:49:52Z",
+      "sha256": "23bc340ef8ba0045194fbf35b8df1e53b8f2bcb4aaa77e91c40d57d4116ea6d1",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2f0cae05538055e0"
+    },
+    {
+      "id": "s4",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/340M50000400050",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-02T17:06:20Z",
+      "sha256": "61231c75746ad210b8e7f707dc607a77a18545a499f3fb38536b0dd8209f32fa",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2f0cae05538055e0"
+    },
+    {
+      "id": "s5",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000400050_20270101_508M60000400081?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-02T22:49:52Z",
+      "sha256": "5836a2aff5d2f93585c926de8d19428be7db59374fbf40ade538a9596c21a01c",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2f0cae05538055e0"
+    },
+    {
+      "id": "s6",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000400050_20190306_431M60000400018?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-02T22:49:53Z",
+      "sha256": "23ccbf4ec0d5334b384d5d7283fc4e631c9992c2ac4d0f2563234e07963088a3",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2f0cae05538055e0"
+    },
+    {
+      "id": "s7",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=640230000&Mode=1",
+      "kind": "egov_public_comment",
+      "status": "fetched",
+      "fetched_at": "2026-12-03T00:30:00Z",
+      "sha256": "e6f56b70ca443265c743b84a02c6c56cf188c57353d5d80702454ce7cbd471d2",
+      "error_class": null,
+      "attempts": 1,
+      "note": "Results-view page read via browser 2026-12-03; its structured fields (0 submissions; 'will not establish the order') contradict the linked results PDF and the promulgation record - see unresolved. Fetched via curl 2026-12-03 (browser UA); SHA-256 of fetched bytes."
+    },
+    {
+      "id": "s8",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000322295",
+      "kind": "egov_public_comment",
+      "status": "fetched",
+      "fetched_at": "2026-12-03T00:30:00Z",
+      "sha256": "90860dbf22572e61a0a7498037e66fc91ed708dfdaf8489dd2be6c533cdfc7ae",
+      "error_class": null,
+      "attempts": 1,
+      "note": "Official consultation-results PDF dated 2026-10-13 (SMEA): 8 submissions, amendment adopted as drafted; quotes draft Art. 19, deletion of 2011 Suppl. Prov. Art. 3, effective 2027-01-01. Fetched via curl 2026-12-03 (browser UA); SHA-256 of fetched bytes."
+    },
+    {
+      "id": "s9",
+      "url": "https://www.smrj.go.jp/kyosai/skyosai/news/2026/qsktgp00000064we.html",
+      "kind": "other_official",
+      "status": "fetched",
+      "fetched_at": "2026-12-03T00:30:00Z",
+      "sha256": "1c2963a333b6d1f2a7952b88333e6d292010f8541b1dcabab24caff8199eea96",
+      "error_class": null,
+      "attempts": 1,
+      "note": "SMRJ notice on the small-business mutual aid contract-terms amendment (published 2026-09-10, updated 2026-11-25): cash payment ends end-Dec 2026; transfer as the rule from Jan 2027. Fetched via curl 2026-12-03 (browser UA); SHA-256 of fetched bytes."
+    },
+    {
+      "id": "s10",
+      "url": "https://www.smrj.go.jp/kyosai/tkyosai/news/2026/qsktgp00000065v6.html",
+      "kind": "other_official",
+      "status": "fetched",
+      "fetched_at": "2026-12-03T00:30:00Z",
+      "sha256": "5989cdb4930f21289ea84f8a77fa26d291cca533dab2498335e904fdbe4380de",
+      "error_class": null,
+      "attempts": 1,
+      "note": "SMRJ notice on the bankruptcy-prevention mutual aid contract-terms amendment (published 2026-09-10, updated 2026-11-25): same cash abolition; transfer as the rule except new enrolment. Fetched via curl 2026-12-03 (browser UA); SHA-256 of fetched bytes."
+    },
+    {
+      "id": "s11",
+      "url": "https://www.smrj.go.jp/kyosai/tkyosai/news/2026/qsktgp00000065v6-att/t_yakkan_faq_v1.pdf",
+      "kind": "other_official",
+      "status": "fetched",
+      "fetched_at": "2026-12-03T00:30:00Z",
+      "sha256": "01866037cc92d7f312037f5646601fd0f1b424799c071a752c990dbafbef981c",
+      "error_class": null,
+      "attempts": 1,
+      "note": "SMRJ FAQ: bankruptcy-prevention payment methods are account transfer and entrusted-organization payment; the amendment abolishes entrusted-organization payment and unifies on transfer. Fetched via curl 2026-12-03 (browser UA); SHA-256 of fetched bytes."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "category": "instrument_form",
+      "status": "confirmed",
+      "statement": "e-Gov records the amendment as promulgated (promulgated_instrument) as of the evidence date.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-2f0cae05538055e0#instrument_form",
+      "value": "promulgated_instrument"
+    },
+    {
+      "id": "f2",
+      "category": "promulgation_date",
+      "status": "confirmed",
+      "statement": "Promulgated 2026-11-17 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "evidence_ref": "raw-2f0cae05538055e0#promulgation_date"
+    },
+    {
+      "id": "f3",
+      "category": "effective_date",
+      "status": "confirmed",
+      "statement": "Effective 2027-01-01 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "evidence_ref": "raw-2f0cae05538055e0#effective_date"
+    },
+    {
+      "id": "f4",
+      "category": "partial_effective_date",
+      "status": "not_applicable",
+      "statement": "Single commencement stage.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-2f0cae05538055e0#partial_effective_date"
+    },
+    {
+      "id": "f5",
+      "category": "amended_provisions",
+      "status": "confirmed",
+      "statement": "Provisions changed (e-Gov old/new text): 第19条",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "evidence_ref": "raw-2f0cae05538055e0#amended_provisions"
+    },
+    {
+      "id": "f6",
+      "category": "old_vs_new",
+      "status": "confirmed",
+      "statement": "Art. 19, Small Business Mutual Aid Enforcement Regulations (old): premiums by cash to an entrusted financial institution or business association, or by account transfer. (new): premiums must be paid by account transfer; exception: bank transfer with SMRJ approval where unavoidable circumstances prevent transfer; SMRJ must send a payment-status document on receipt. Bankruptcy-prevention Art. 36 already reads as the new Art. 19; the amendment deletes Suppl. Prov. Art. 3 of METI Ordinance No. 43 of 2011, which had let certain existing bankruptcy-prevention contractors keep paying cash - after 2027-01-01 they fall under Art. 36.",
+      "source_ids": [
+        "s5",
+        "s6",
+        "s8"
+      ]
+    },
+    {
+      "id": "f7",
+      "category": "scope",
+      "status": "confirmed",
+      "statement": "Contractors of the two mutual-aid schemes operated by SMRJ: small-business owners saving for retirement (small-business mutual aid) and SMEs insuring against chain bankruptcy (bankruptcy-prevention mutual aid). Entrusted financial institutions and business associations lose the cash-collection role; SMRJ operates both schemes and must send payment-status documents on receipt.",
+      "source_ids": [
+        "s5",
+        "s8",
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "id": "f8",
+      "category": "obligation_type",
+      "status": "confirmed",
+      "statement": "Obligation: contractors must pay premiums by account transfer (しなければならない). Exception (a permission, not an obligation): bank transfer with SMRJ approval where unavoidable circumstances prevent transfer (ことができる). Obligation: SMRJ must send a payment-status document when it receives premiums. No change to premium or benefit amounts.",
+      "source_ids": [
+        "s5",
+        "s8"
+      ],
+      "value": [
+        "obligation"
+      ]
+    },
+    {
+      "id": "f9",
+      "category": "transitional_measures",
+      "status": "confirmed",
+      "statement": "No. 81's own supplementary provisions contain no transitional sentence (machine fact). Its operative transitional effect is the deletion of Suppl. Prov. Art. 3 of METI Ordinance No. 43 of 2011, which had allowed certain existing bankruptcy-prevention contractors to keep paying cash; SMRJ says it is individually guiding existing cash payers to switch (mail, phone, visits) so payments do not break.",
+      "source_ids": [
+        "s1",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "evidence_ref": "raw-2f0cae05538055e0#transitional_measures"
+    },
+    {
+      "id": "f10",
+      "category": "delegation",
+      "status": "confirmed",
+      "statement": "No delegation to a lower instrument in the amended provisions. The 'unavoidable circumstances' exception operates through SMRJ approval; its criteria and application method are not spelled out in the ordinance, and SMEA says SMRJ will publish guidance on its website.",
+      "source_ids": [
+        "s5",
+        "s8"
+      ]
+    },
+    {
+      "id": "f11",
+      "category": "policy_background",
+      "status": "confirmed",
+      "statement": "SMEA states the purpose as contractor convenience and operational efficiency/rationalisation in connection with a large-scale overhaul of SMRJ's core system and a review of workflows. Most contractors in both schemes already pay by account transfer, so SMEA describes the practical change as limited; the amendment removes cash handling, entrusted cash collection and the associated costs and risks.",
+      "source_ids": [
+        "s8",
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "id": "f12",
+      "category": "business_impact",
+      "status": "confirmed",
+      "statement": "Cash payers must switch to account transfer by 31 Dec 2026; cash payment for premium increases at entrusted counters is possible until the last business day of Dec 2026. From 1 Jan 2027 transfer is the rule (new enrolment and increases included for small-business mutual aid; new enrolment excepted for bankruptcy-prevention). No change to premium or benefit amounts. Contractors already on transfer need no action. Where transfer is unavailable for unavoidable reasons, bank transfer with SMRJ approval is the fallback; new joiners in that position are to be promptly told the transfer account so they do not lose the year's income-deduction opportunity.",
+      "source_ids": [
+        "s8",
+        "s9",
+        "s10"
+      ]
+    }
+  ],
+  "unresolved": [
+    "The e-Gov results-view page for case 640230000 states 0 submissions and 'will not establish the order', contradicting the linked official results PDF (8 submissions; 'amendment as drafted', dated 13 Oct 2026) and the promulgation record (METI Ordinance No. 81, 17 Nov 2026). Treated as a metadata inconsistency on the results-view page; the explainer relies on the PDF and the e-Gov promulgation record.",
+    "The earlier amendment ordinance named inside Ordinance No. 81's title was not independently identified from an official source; the explainer describes No. 81's operative effects (Art. 19 rewrite; deletion of the 2011 transitional provision) without asserting that identity.",
+    "'Unavoidable circumstances' for the bank-transfer exception are not enumerated in the ordinance. SMEA says enumeration is difficult and envisages urgent cases where transfer is difficult; approval criteria and method are to be published by SMRJ."
+  ]
+}

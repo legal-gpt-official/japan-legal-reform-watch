@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "dossier_id": "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
+  "kind": "new",
+  "queue_id": "instrument:令和八年政令第三百十号",
+  "seed_item_id": "raw-2c967ad9dce42ad4",
+  "hold": null,
+  "next_action": "After 2027-10-01 confirm second stage in force and update stage to in_force; watch for end date of Suppl.3-2 opt-in.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/333CO0000000207_20261001_508CO0000000310?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-17T00:13:00Z",
+      "sha256": "beef8549fc4d7d0410cb08beae73240a25a22b5d1b06c671352dc49fbd639732",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2c967ad9dce42ad4"
+    },
+    {
+      "id": "s2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/333CO0000000207_20271001_508CO0000000310?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-17T00:13:00Z",
+      "sha256": "44235c6f1a9cf7c82970b608a4dfd6facfbf79dd844c74bc886283441d9b8a80",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2c967ad9dce42ad4"
+    },
+    {
+      "id": "s3",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/333CO0000000207_20261001_508CO0000000308?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-12-17T00:13:00Z",
+      "sha256": "228cc8f58c6beb65464ca975eac8c901c980c427d5bbc207af6ea8d33af4d0e4",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-2c967ad9dce42ad4"
+    },
+    {
+      "id": "s4",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=395081961&Mode=1",
+      "kind": "egov_public_comment",
+      "status": "not_fetched",
+      "sha256": null,
+      "error_class": null,
+      "attempts": 0,
+      "evidence_pack": "raw-c57c1263218b1927",
+      "note": "Read by the writer on 2026-12-17; not fetched through the official source-fetch tool, so no content hash is recorded."
+    },
+    {
+      "id": "s5",
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000147284_00021.html",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "sha256": null,
+      "error_class": null,
+      "attempts": 0,
+      "note": "Read by the writer on 2026-12-17; not fetched through the official source-fetch tool, so no content hash is recorded."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "category": "instrument_form",
+      "status": "confirmed",
+      "statement": "Cabinet order partially in force as of 2026-12-17: promulgated 2026-09-30, main part effective 2026-10-01, remainder of Article 2 effective 2027-10-01 (supplementary provision quoted in evidence pack).",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "value": "in_force_instrument"
+    },
+    {
+      "id": "f2",
+      "category": "promulgation_date",
+      "status": "confirmed",
+      "statement": "Promulgated 2026-09-30 as Cabinet Order No. 310 of Reiwa 8 (e-Gov revision record).",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "id": "f3",
+      "category": "effective_date",
+      "status": "confirmed",
+      "statement": "Effective 2026-10-01 and, for the remainder of Article 2, 2027-10-01.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "f4",
+      "category": "partial_effective_date",
+      "status": "confirmed",
+      "statement": "Two stages: 2026-10-01 (incl. specified wording alignments in transitional supplementary Art.2(1), 3(1), 3(2), 3(8)) and 2027-10-01 (rest of Article 2).",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "f5",
+      "category": "amended_provisions",
+      "status": "confirmed",
+      "statement": "Enforcement Order Art.2(1)(ix); new Supplementary Arts.3-2, 3-3, 7-3-4 to 7-3-7 and supplementary table; citation change Act Suppl.14-2 to 14-2-2; transitional order (Reiwa 4 No.265) Suppl. Arts.2-4. Evidence-pack diff listed only Art.2; supplementary changes confirmed by full e-Gov old/new sentence comparison 2026-12-17.",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "id": "f6",
+      "category": "old_vs_new",
+      "status": "confirmed",
+      "statement": "Old Art.2(1)(ix)(b): monthly remuneration calculated under Act Art.40(8) and Order Art.11-2-2 at least ¥88,000 (八万八千円以上). Deleted; student exclusion renumbered (c)->(b). Remaining: >=20 scheduled hours/week and non-student. New Suppl.3-2 opt-in for specified reduction-exception persons (<¥88,000 + Minimum Wage Act Art.7 permission); Suppl.7-3-5 optional 36-month added employer burden 25/20/14/9/5/2% by grade 1-9, halved in year 3.",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "id": "f7",
+      "category": "scope",
+      "status": "confirmed",
+      "statement": "Short-time staff of national bodies, administrative execution corporations and listed related corporations; exclusions: <=2-month designated employment, and for items (vii)-(ix) local mutual-aid / private-school scheme members. Size exclusion for non-specified corporations (>50, reading down >35/>20/>10) ends 2035-09-30.",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "f8",
+      "category": "obligation_type",
+      "status": "confirmed",
+      "statement": "Membership follows by operation of law for those meeting Art.2(1)(ix) (Act Art.37(1)); specified reduction-exception persons join/leave only by application; contribution adjustment is an optional employer application. No direct duty on ordinary private companies.",
+      "source_ids": [
+        "s1"
+      ],
+      "value": [
+        "obligation"
+      ]
+    },
+    {
+      "id": "f9",
+      "category": "transitional_measures",
+      "status": "confirmed",
+      "statement": "Suppl.3-2/3-3 opt-in regime 'for the time being'; 36-month contribution adjustment with exclusions and 2-year application window; size threshold phase-down to 2035-09-30. (Template 'none' superseded by full-text comparison.)",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "f10",
+      "category": "delegation",
+      "status": "confirmed",
+      "statement": "Act Art.2(1)(i) delegates staff categories to cabinet order; Act Suppl.14-2 delegates contribution-adjustment persons; procedures delegated to Ministry of Finance ordinance and association rules. Public-comment result cites Act Art.2(1)(i), Suppl.14-2, Act No.40 of 2020 Suppl.97, Act No.74 of 2025 Suppl.55.",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "id": "f11",
+      "category": "policy_background",
+      "status": "inference",
+      "statement": "2025 pension reform abolishes wage test and phases out size test; MHLW: at minimum wage ¥1,016/h, 20h/week yields ~¥1.06m/year so wage test loses meaning. Public comment 2026-08-20 to 09-18, 6 comments (3 unrelated).",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "id": "f12",
+      "category": "business_impact",
+      "status": "confirmed",
+      "statement": "No direct obligation on ordinary private companies; direct impact on covered public-sector employers/associations (membership from 2026-10-01 regardless of ¥88,000, contributions, opt-in handling, optional adjustment, 2027 threshold).",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  ],
+  "unresolved": [
+    "Number of staff newly becoming members on 2026-10-01 not established from primary sources.",
+    "End date of Suppl. Art.3-2 opt-in ('for the time being') not stated.",
+    "Public-comment detail page returned system error on 2026-12-17; relied on evidence-pack excerpt of result PDF."
+  ],
+  "created_on": "2026-12-17"
+}

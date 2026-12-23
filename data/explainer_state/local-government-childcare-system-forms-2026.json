@@ -1,0 +1,268 @@
+{
+  "created_on": "2026-12-09",
+  "dossier_id": "local-government-childcare-system-forms-2026",
+  "facts": [
+    {
+      "category": "instrument_form",
+      "evidence_ref": "raw-d85227cfd20f3234#instrument_form",
+      "id": "f1",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Cabinet Office Order No. 77 of 2026 (令和八年内閣府令第七十七号) amending Cabinet Office Order No. 17 of 2026; e-Gov records the amended order as in force (in_force_instrument).",
+      "status": "confirmed",
+      "value": "in_force_instrument"
+    },
+    {
+      "category": "promulgation_date",
+      "evidence_ref": "raw-d85227cfd20f3234#promulgation_date",
+      "id": "f2",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Promulgated 2026-09-14 (e-Gov revision record).",
+      "status": "confirmed"
+    },
+    {
+      "category": "effective_date",
+      "evidence_ref": "raw-d85227cfd20f3234#effective_date",
+      "id": "f3",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Effective 2026-09-14, from the day of promulgation (amending order's supplementary provisions: この府令は、公布の日から施行する。).",
+      "status": "confirmed"
+    },
+    {
+      "category": "partial_effective_date",
+      "evidence_ref": "raw-d85227cfd20f3234#partial_effective_date",
+      "id": "f4",
+      "source_ids": [
+        "s1"
+      ],
+      "statement": "Single commencement stage.",
+      "status": "not_applicable"
+    },
+    {
+      "category": "amended_provisions",
+      "evidence_ref": "raw-d85227cfd20f3234#amended_provisions",
+      "id": "f5",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Provisions changed (e-Gov old/new text): 第5条.",
+      "status": "confirmed"
+    },
+    {
+      "category": "old_vs_new",
+      "id": "f6",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "statement": "Article 5 gains two items after item 176: 176-2 子どものための教育・保育給付請求書（満三歳以上限定小規模保育事業） and 176-3 給付請求明細書・在籍児童一覧（満三歳以上限定小規模保育事業）. Item 153 is corrected to read 教育・保育給付認定結果登録一覧 (insertion of 保育). No other article changes.",
+      "status": "confirmed"
+    },
+    {
+      "category": "scope",
+      "id": "f7",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "Municipal childcare support systems (standard-compliant systems under the standardization law) and their vendors; the form standard governs which document formats the systems must be able to output (Article 1 defines the order as the standardization criteria for childcare support systems).",
+      "status": "confirmed"
+    },
+    {
+      "category": "obligation_type",
+      "id": "f8",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "No new legal duty on private businesses. The order sets the standard that municipal childcare support systems must meet; the implementation categories, conformance dates, form layouts and details are set by the Prime Minister (Article 5: 内閣総理大臣が定める).",
+      "status": "confirmed",
+      "value": [
+        "none"
+      ]
+    },
+    {
+      "category": "transitional_measures",
+      "evidence_ref": "raw-d85227cfd20f3234#transitional_measures",
+      "id": "f9",
+      "source_ids": [
+        "s1"
+      ],
+      "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+      "status": "not_applicable"
+    },
+    {
+      "category": "delegation",
+      "id": "f10",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "Legal basis: Standardization Act Article 6(1) (the competent minister sets the standardization criteria). Article 5 delegates the implementation categories, conformance dates, forms and details to the Prime Minister (内閣総理大臣が定める); the details are in the Prime Minister's notices. Article 6 prohibits implementing functions other than those in Articles 4 and 5.",
+      "status": "confirmed"
+    },
+    {
+      "category": "policy_background",
+      "id": "f11",
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s10",
+        "s13"
+      ],
+      "statement": "Standardization programme: 20 functions, migration target end of FY2025, 29.1% of systems designated for special migration support as of March 2026, five-year review from November 2026. CFA confirms the new preschool childcare category under Act No. 29 of 2025 extends the special-zone exception nationwide.",
+      "status": "inference"
+    },
+    {
+      "category": "business_impact",
+      "id": "f12",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s9",
+        "s11",
+        "s12"
+      ],
+      "statement": "The two form outputs are required implementations under the notice; vendors should plan updates in accordance with the standard and contracts. Municipalities should establish a workable claims process. The annex describes both facility- and municipality-prepared claims; no legal prerequisite of system output. No new direct duty imposed on private providers by the amendment.",
+      "status": "inference"
+    }
+  ],
+  "hold": null,
+  "kind": "new",
+  "next_action": "Review corrected legal distinctions and new annex evidence, verify latest-head CI and all translations; keep Draft until remaining substantive review and gate checks complete.",
+  "queue_id": "draft:raw-d85227cfd20f3234",
+  "schema_version": 1,
+  "seed_item_id": "raw-d85227cfd20f3234",
+  "sources": [
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-d85227cfd20f3234",
+      "fetched_at": "2026-12-06T02:11:32Z",
+      "id": "s1",
+      "kind": "egov_law",
+      "sha256": "771aaffe5f639c798f516125b286f124b82f8db08d82717029e3633e885389b0",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/508M60000002017"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-d85227cfd20f3234",
+      "fetched_at": "2026-12-06T02:11:33Z",
+      "id": "s2",
+      "kind": "egov_law",
+      "sha256": "1a9cc882f2b041bae041b13761a559735b8e1a46de83b5711e982f69063368e3",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/508M60000002017_20260914_508M60000002077?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-d85227cfd20f3234",
+      "fetched_at": "2026-12-06T02:11:33Z",
+      "id": "s3",
+      "kind": "egov_law",
+      "sha256": "d64c7056c91355d25dc4786c9203c2086743684bc7a929294c5844f80c4e8378",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/508M60000002017_20260401_000000000000000?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 0,
+      "excerpt": "Draft overview (July 2026, via evidence pack): amendment follows the August 2026 revision of the childcare support system standard specification; planned promulgation August 2026, effect 31 August 2026 (actual: 14 September 2026). Consultation 24 July - 6 August 2026. Results page (PCM1040) returns an e-Gov system error page when checked 9 December 2026.",
+      "id": "s4",
+      "kind": "egov_law",
+      "status": "not_fetched",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000233&Mode=0"
+    },
+    {
+      "attempts": 0,
+      "excerpt": "Digital Agency standardization page, read 2026-12-09: Act No. 40 of 2021; 20 functions; migration target end of FY2025; 10,013 of 34,366 systems (29.1%) designated as needing special migration support as of March 2026; five-year review panel first met 12 November 2026; 30% operating-cost reduction target vs FY2018.",
+      "id": "s5",
+      "kind": "egov_public_comment",
+      "status": "not_fetched",
+      "url": "https://www.digital.go.jp/policies/local_governments"
+    },
+    {
+      "attempts": 0,
+      "excerpt": "Children and Families Agency standard specification page, read 2026-12-09: childcare support system standard specification version 2.1 published 31 August 2026; version 2.0 on 30 January 2026.",
+      "id": "s6",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "url": "https://www.cfa.go.jp/jichitaijoho_system/shien/"
+    },
+    {
+      "attempts": 0,
+      "excerpt": "Children and Families Agency Q&A (second edition, 27 October 2025) on small-scale childcare limited to children aged three and over, read 2026-12-09: created by the Child Welfare Act amendment (Act No. 29 of 2025); new Child and Childcare Support Act Article 7(7); municipalities must set the required capacity separately (Article 61(2)(i)).",
+      "id": "s7",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/da77d98d-fba0-40c0-895d-34b1bdbcb940/cbe81e1c/20251027_policies_hoiku_Revised-Child-Welfare-Actr7_16.pdf"
+    },
+    {
+      "attempts": 0,
+      "excerpt": "Child and Childcare Support Act revision history, read 2026-12-09: Act No. 29 of 2025 promulgated 2025-04-25, relevant revision effective 2026-04-01.",
+      "id": "s8",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/424AC0000000065"
+    },
+    {
+      "attempts": 0,
+      "excerpt": "Results of consultation case 141000232 (Prime Minister's notices), read 2026-12-09: results published 14 September 2026; 8 comments received; the results table shows '-' for whether the draft was changed. The results PDF (download seqNo 0000320736) was also read 2026-12-09: it names the two new forms as added by case 141000233 and records the Children and Families Agency's response that the specification page publishes diff lists and that no action was required by 31 August 2026. Neither the results page nor the PDF states the amended notice's number.",
+      "id": "s9",
+      "kind": "egov_public_comment",
+      "status": "not_fetched",
+      "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&id=141000232&Mode=1"
+    },
+    {
+      "attempts": 0,
+      "excerpt": "Itoigawa City council committee record, 11 September 2026, read 2026-12-09: the new category was previously limited to ages 0-2; new category for ages 3 and over, capacity 6-19, Type A-equivalent equipment and staffing standards; piloted in Sakai City, Osaka, under the National Strategic Special Zones before nationwide rollout.",
+      "id": "s10",
+      "kind": "ministry",
+      "status": "not_fetched",
+      "url": "https://www.city.itoigawa.lg.jp/uploaded/attachment/20867.pdf"
+    },
+    {
+      "id": "s11",
+      "kind": "ministry",
+      "url": "https://www.cfa.go.jp/policies/jyouhouseisaku/",
+      "status": "not_fetched",
+      "attempts": 0,
+      "excerpt": "2026-12-10 browser text review: CFA lists Notice 22/2026 and amendment 116/2026, applicable 2026-09-14. No raw response hash captured."
+    },
+    {
+      "id": "s12",
+      "kind": "ministry",
+      "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/5b29a963-2e5a-485c-bebf-ccce2dab82a1/72ba4bc0/20260909_policies_jyouhouseisaku_29.pdf",
+      "status": "not_fetched",
+      "attempts": 0,
+      "excerpt": "2026-12-10 browser PDF text and page 7 screenshot reviewed: rows 0280201 and 0280202 both external, required implementation, 2029-04-01; municipality- or facility-prepared claim routes. No raw PDF hash captured."
+    },
+    {
+      "id": "s13",
+      "kind": "ministry",
+      "url": "https://www.cfa.go.jp/policies/hoiku/Revised-Child-Welfare-Actr7/shokibo",
+      "status": "not_fetched",
+      "attempts": 0,
+      "excerpt": "2026-12-10 browser review of official CFA page: Act No. 29 of 2025 extends the earlier special-zone category for ages 3–5 nationwide; no raw response hash captured."
+    }
+  ],
+  "unresolved": [
+    "Public consultation results for case 141000233 could not be confirmed: the results page (PCM1040) returns an e-Gov system error page when checked on 9 December 2026 (both URL forms, after reload). The number of comments received and whether the draft was changed are unconfirmed; the draft overview's planned dates (promulgation August 2026, effect 31 August 2026) differ from the actual dates (14 September 2026) and are not used.",
+    "CFA page and annex table 2 p.7 checked 2026-12-10: Notice 116/2026 amends 22/2026; both new forms are required external outputs with conformance date 2029-04-01. Municipality-specific migration and actual implementation dates remain unconfirmed. Browser inspection only; raw PDF hash not captured.",
+    "The nationwide extension of the special-zone model for ages 3–5 is confirmed by CFA's dedicated page. Specific pilot-city details and facility capacity are not asserted in the revised public article."
+  ]
+}
