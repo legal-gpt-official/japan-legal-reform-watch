@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "seed_item_id": "raw-893eb69a0db1a46e",
+  "queue_id": "instrument:令和八年厚生労働省令第百四十九号",
+  "title_ja": "雇用保険法施行規則の一部を改正する省令",
+  "related_item_ids": [
+    "raw-893eb69a0db1a46e"
+  ],
+  "source_fingerprint": "sha256:93f46733fa3d93ea309980b6471450cb",
+  "status": "ready",
+  "instruments": [
+    {
+      "status": "ok",
+      "law_id": "350M50002000003",
+      "law_title": "雇用保険法施行規則",
+      "law_num": "昭和五十年労働省令第三号",
+      "revision_id": "350M50002000003_20261022_508M60000100149",
+      "previous_revision_id": "350M50002000003_20261001_508M60000100147",
+      "amendment_law_id": "508M60000100149",
+      "amendment_law_num": "令和八年厚生労働省令第百四十九号",
+      "amendment_law_title": "雇用保険法施行規則の一部を改正する省令",
+      "promulgation_date": "2026-10-22",
+      "effective_stages": [
+        {
+          "revision_id": "350M50002000003_20261022_508M60000100149",
+          "effective_date": "2026-10-22",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "CurrentEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/350M50002000003",
+        "sha256": "53a875830e416a3bfc194f78879017b9b2e469df62cae1f6f5b86326b7d81668",
+        "fetched_at": "2026-12-24T01:47:41Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/350M50002000003_20261022_508M60000100149?response_format=json&law_full_text_format=json",
+        "sha256": "f17b989a942c216f68b089db69d0d682d5a72b487b9682fad6486f1d63a84e8b",
+        "fetched_at": "2026-12-24T01:47:42Z"
+      },
+      "supplementary_provisions": "附 則この省令は、公布の日から施行し、この省令による改正後の雇用保険法施行規則附則第十五条の四の六の規定は、令和八年十月一日以降の出向について適用する。",
+      "effective_sentences": [
+        "附 則この省令は、公布の日から施行し、この省令による改正後の雇用保険法施行規則附則第十五条の四の六の規定は、令和八年十月一日以降の出向について適用する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/350M50002000003_20261001_508M60000100147?response_format=json&law_full_text_format=json",
+        "sha256": "a95e0d1fd2fb2ed73089c5fe6b1f18d7b4e5382ba8b2bf2886cad33a7833218e",
+        "fetched_at": "2026-12-24T01:47:43Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 0,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [],
+      "modality_sentences": [],
+      "raw_id": "raw-893eb69a0db1a46e"
+    }
+  ],
+  "drafts": [],
+  "fetch_errors": [],
+  "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+  "facts": {
+    "instrument_form": {
+      "status": "machine_confirmed",
+      "value": "in_force_instrument",
+      "stage": "in_force",
+      "evidence": [
+        "350M50002000003_20261022_508M60000100149"
+      ]
+    },
+    "promulgation_date": {
+      "status": "machine_confirmed",
+      "value": "2026-10-22",
+      "evidence": [
+        "350M50002000003_20261022_508M60000100149"
+      ]
+    },
+    "effective_date": {
+      "status": "machine_confirmed",
+      "value": "2026-10-22",
+      "delegated": [],
+      "evidence": [
+        "350M50002000003_20261022_508M60000100149"
+      ]
+    },
+    "partial_effective_date": {
+      "status": "machine_confirmed",
+      "value": null,
+      "note": "single commencement stage"
+    },
+    "amended_provisions": {
+      "status": "machine_confirmed",
+      "value": [],
+      "evidence": [
+        "350M50002000003_20261022_508M60000100149"
+      ]
+    },
+    "old_vs_new": {
+      "status": "requires_ai",
+      "note": "diff below is exact; describe its legal effect from the quoted texts"
+    },
+    "transitional_measures": {
+      "status": "machine_confirmed",
+      "value": [],
+      "note": "the amending instrument's supplementary provisions contain no transitional sentence"
+    },
+    "delegation": {
+      "status": "requires_ai",
+      "value": [],
+      "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+    },
+    "scope": {
+      "status": "requires_ai"
+    },
+    "obligation_type": {
+      "status": "requires_ai",
+      "hints": []
+    },
+    "policy_background": {
+      "status": "requires_ai"
+    },
+    "business_impact": {
+      "status": "requires_ai"
+    }
+  },
+  "case_file_template": {
+    "schema_version": 1,
+    "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+    "kind": "new",
+    "queue_id": "instrument:令和八年厚生労働省令第百四十九号",
+    "seed_item_id": "raw-893eb69a0db1a46e",
+    "hold": null,
+    "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+    "sources": [
+      {
+        "id": "s1",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/350M50002000003",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-24T01:47:41Z",
+        "sha256": "53a875830e416a3bfc194f78879017b9b2e469df62cae1f6f5b86326b7d81668",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-893eb69a0db1a46e"
+      },
+      {
+        "id": "s2",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/350M50002000003_20261022_508M60000100149?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-24T01:47:42Z",
+        "sha256": "f17b989a942c216f68b089db69d0d682d5a72b487b9682fad6486f1d63a84e8b",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-893eb69a0db1a46e"
+      },
+      {
+        "id": "s3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/350M50002000003_20261001_508M60000100147?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-24T01:47:43Z",
+        "sha256": "a95e0d1fd2fb2ed73089c5fe6b1f18d7b4e5382ba8b2bf2886cad33a7833218e",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-893eb69a0db1a46e"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "category": "instrument_form",
+        "status": "confirmed",
+        "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-893eb69a0db1a46e#instrument_form",
+        "value": "in_force_instrument"
+      },
+      {
+        "id": "f2",
+        "category": "promulgation_date",
+        "status": "confirmed",
+        "statement": "Promulgated 2026-10-22 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-893eb69a0db1a46e#promulgation_date"
+      },
+      {
+        "id": "f3",
+        "category": "effective_date",
+        "status": "confirmed",
+        "statement": "Effective 2026-10-22 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-893eb69a0db1a46e#effective_date"
+      },
+      {
+        "id": "f4",
+        "category": "partial_effective_date",
+        "status": "not_applicable",
+        "statement": "Single commencement stage.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-893eb69a0db1a46e#partial_effective_date"
+      },
+      {
+        "id": "f5",
+        "category": "amended_provisions",
+        "status": "not_applicable",
+        "statement": "Provisions changed (e-Gov old/new text): ",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-893eb69a0db1a46e#amended_provisions"
+      },
+      {
+        "id": "f6",
+        "category": "old_vs_new",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f7",
+        "category": "scope",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f8",
+        "category": "obligation_type",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f9",
+        "category": "transitional_measures",
+        "status": "not_applicable",
+        "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-893eb69a0db1a46e#transitional_measures"
+      },
+      {
+        "id": "f10",
+        "category": "delegation",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f11",
+        "category": "policy_background",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f12",
+        "category": "business_impact",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      }
+    ],
+    "unresolved": []
+  }
+}

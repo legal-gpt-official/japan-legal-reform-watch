@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "seed_item_id": "raw-010850cad625aa55",
+  "queue_id": "instrument:令和八年財務省令第六十四号",
+  "title_ja": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する暫定的な不当廉売関税に関する政令第一条第二項に規定する特定国等において熱延鋼帯について冷間圧延をする工程を経て製造されていない旨の証明書の提出に関する省令の一部を改正する省令",
+  "related_item_ids": [
+    "raw-010850cad625aa55"
+  ],
+  "source_fingerprint": "sha256:a92af3d2f59cc2e4456e1c4d40bae943",
+  "status": "ready",
+  "instruments": [
+    {
+      "status": "ok",
+      "law_id": "508M60000040049",
+      "law_title": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する不当廉売関税に関する政令第一条第三項に規定する特定国等において熱延鋼帯について冷間圧延をする工程を経て製造されていない旨の証明書の提出に関する省令",
+      "law_num": "令和八年財務省令第四十九号",
+      "revision_id": "508M60000040049_20261031_508M60000040064",
+      "previous_revision_id": "508M60000040049_20260709_000000000000000",
+      "amendment_law_id": "508M60000040064",
+      "amendment_law_num": "令和八年財務省令第六十四号",
+      "amendment_law_title": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する暫定的な不当廉売関税に関する政令第一条第二項に規定する特定国等において熱延鋼帯について冷間圧延をする工程を経て製造されていない旨の証明書の提出に関する省令の一部を改正する省令",
+      "promulgation_date": "2026-10-30",
+      "effective_stages": [
+        {
+          "revision_id": "508M60000040049_20261031_508M60000040064",
+          "effective_date": "2026-10-31",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "CurrentEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/508M60000040049",
+        "sha256": "15e17784a1d30567ccac8c1e784d40f009fb92bb6af981e088eb01ec568385ef",
+        "fetched_at": "2026-12-24T01:47:40Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/508M60000040049_20261031_508M60000040064?response_format=json&law_full_text_format=json",
+        "sha256": "fe1d5c4cb6a351a7e3b2d74bee119e85cfc068260110ce3ec3f78da74c46f3c6",
+        "fetched_at": "2026-12-24T01:47:40Z"
+      },
+      "supplementary_provisions": "附 則この省令は、令和八年十月三十一日から施行する。",
+      "effective_sentences": [
+        "附 則この省令は、令和八年十月三十一日から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/508M60000040049_20260709_000000000000000?response_format=json&law_full_text_format=json",
+        "sha256": "1656192987f50e5c79b119ba26ce720712c4898cb426100d165785b34c786e35",
+        "fetched_at": "2026-12-24T01:47:41Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "本則/項1",
+            "label": "項1",
+            "old": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する暫定的な不当廉売関税に関する政令第一条第二項に規定する特定国等において熱延鋼帯（関税定率法（明治四十三年法律第五十四号）の別表第七二一九・一一号から第七二一九・一四号まで及び第七二一九・九〇号並びに第七二二〇・一一号、第七二二〇・一二号及び第七二二〇・九〇号に掲げる物品のうち、熱間圧延をしたもので巻いたものをいう。）について冷間圧延をする工程を経て製造されていない旨の証明書は、その証明に係る物品についての輸入申告（当該証明に係る物品について関税暫定措置法施行令（昭和三十五年政令第六十九号）第十四条第一項に規定する蔵入れ申請等がされる場合（以下「蔵入れ申請等の場合」という。）にあっては当該蔵入れ申請等とし、当該証明に係る物品が関税法（昭和二十九年法律第六十一号）第七条の二第二項に規定する特例申告に係る貨物である場合（蔵入れ申請等の場合を除く。）にあっては当該特例申告とする。）に際し税関長に提出するものとする。",
+            "new": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する不当廉売関税に関する政令第一条第三項に規定する特定国等において熱延鋼帯（関税定率法（明治四十三年法律第五十四号）の別表第七二一九・一一号から第七二一九・一四号まで及び第七二一九・九〇号並びに第七二二〇・一一号、第七二二〇・一二号及び第七二二〇・九〇号に掲げる物品のうち、熱間圧延をしたもので巻いたものをいう。）について冷間圧延をする工程を経て製造されていない旨の証明書は、その証明に係る物品についての輸入申告（当該証明に係る物品について関税暫定措置法施行令（昭和三十五年政令第六十九号）第十四条第一項に規定する蔵入れ申請等がされる場合（以下「蔵入れ申請等の場合」という。）にあっては当該蔵入れ申請等とし、当該証明に係る物品が関税法（昭和二十九年法律第六十一号）第七条の二第二項に規定する特例申告に係る貨物である場合（蔵入れ申請等の場合を除く。）にあっては当該特例申告とする。）に際し税関長に提出するものとする。",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "delete",
+                "before": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する",
+                "old": "暫定的な",
+                "new": "",
+                "after": "不当廉売関税に関する政令第一条第三項に規定する特定国等において熱延鋼帯（関税定率法（明治四十三年法律第五十四号）の別表第七二一九・一一号から第七二一九・一四号まで及び第七二一九・九〇号並びに第七二二〇・一一号、第七二二〇・一二号及び第七二二",
+                "sentence": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する不当廉売関税に関する政令第一条第三項に規定する特定国等において熱延鋼帯（関税定率法（明治四十三年法律第五十四号）の別表第七二一九・一一号から第七二一九・一四号まで及び第七二一九・九〇号並びに第七二二〇・一一号、第七二二〇・一二号及び第七二二〇・九〇号に掲げる物品のうち、熱間圧延をしたもので巻いたものをいう。）について冷間圧延をする工程を経て製造されていない旨の証明書は、その証明に係る物品についての輸入申告（当該証明に係る物品について関税暫定措置法施行令（昭和三十五年政令第六十九号）第十四条第一項に規定する蔵入れ申請等がされる場合（以下「蔵入れ申請等の場合」という。）にあっては当該蔵入れ申請等とし、当該証明に係る物品が関税法（昭和二十九年法律第六十一号）第七条の二第二項に規定する特例申告に係る貨物である場合（蔵入れ申請等の場合を除く。）にあっては当該特例申告とする。）に際し税関長に提出するものとする。"
+              },
+              {
+                "op": "replace",
+                "before": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する暫定的な不当廉売関税に関する政令第一条第",
+                "old": "二",
+                "new": "三",
+                "after": "項に規定する特定国等において熱延鋼帯（関税定率法（明治四十三年法律第五十四号）の別表第七二一九・一一号から第七二一九・一四号まで及び第七二一九・九〇号並びに第七二二〇・一一号、第七二二〇・一二号及び第七二二〇・九〇号に掲げる物品のうち、熱間",
+                "sentence": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する不当廉売関税に関する政令第一条第三項に規定する特定国等において熱延鋼帯（関税定率法（明治四十三年法律第五十四号）の別表第七二一九・一一号から第七二一九・一四号まで及び第七二一九・九〇号並びに第七二二〇・一一号、第七二二〇・一二号及び第七二二〇・九〇号に掲げる物品のうち、熱間圧延をしたもので巻いたものをいう。）について冷間圧延をする工程を経て製造されていない旨の証明書は、その証明に係る物品についての輸入申告（当該証明に係る物品について関税暫定措置法施行令（昭和三十五年政令第六十九号）第十四条第一項に規定する蔵入れ申請等がされる場合（以下「蔵入れ申請等の場合」という。）にあっては当該蔵入れ申請等とし、当該証明に係る物品が関税法（昭和二十九年法律第六十一号）第七条の二第二項に規定する特例申告に係る貨物である場合（蔵入れ申請等の場合を除く。）にあっては当該特例申告とする。）に際し税関長に提出するものとする。"
+              }
+            ],
+            "full_length": {
+              "old": 436,
+              "new": 432
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [],
+      "modality_sentences": [
+        {
+          "label": "項1",
+          "kind": "obligation",
+          "sentence": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する不当廉売関税に関する政令第一条第三項に規定する特定国等において熱延鋼帯（関税定率法（明治四十三年法律第五十四号）の別表第七二一九・一一号から第七二一九・一四号まで及び第七二一九・九〇号並びに第七二二〇・一一号、第七二二〇・一二号及び第七二二〇・九〇号に掲げる物品のうち、熱間圧延をしたもので巻いたものをいう。）について冷間圧延をする工程を経て製造されていない旨の証明書は、その証明に係る物品についての輸入申告（当該証明に係る物品について関税暫定措置法施行令（昭和三十五年政令第六十九号）第十四条第一項に規定する蔵入れ申請等がされる場合（以下「蔵入れ申請等の場合」という。）にあっては当該蔵入れ申請等とし、当該証明に係る物品が関税法（昭和二十九年法律第六十一号）第七条の二第二項に規定する特例申告に係る貨物である場合（蔵入れ申請等の場合を除く。）に"
+        }
+      ],
+      "raw_id": "raw-010850cad625aa55"
+    }
+  ],
+  "drafts": [],
+  "fetch_errors": [],
+  "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+  "facts": {
+    "instrument_form": {
+      "status": "machine_confirmed",
+      "value": "in_force_instrument",
+      "stage": "in_force",
+      "evidence": [
+        "508M60000040049_20261031_508M60000040064"
+      ]
+    },
+    "promulgation_date": {
+      "status": "machine_confirmed",
+      "value": "2026-10-30",
+      "evidence": [
+        "508M60000040049_20261031_508M60000040064"
+      ]
+    },
+    "effective_date": {
+      "status": "machine_confirmed",
+      "value": "2026-10-31",
+      "delegated": [],
+      "evidence": [
+        "508M60000040049_20261031_508M60000040064"
+      ]
+    },
+    "partial_effective_date": {
+      "status": "machine_confirmed",
+      "value": null,
+      "note": "single commencement stage"
+    },
+    "amended_provisions": {
+      "status": "machine_confirmed",
+      "value": [
+        "項1"
+      ],
+      "evidence": [
+        "508M60000040049_20261031_508M60000040064"
+      ]
+    },
+    "old_vs_new": {
+      "status": "requires_ai",
+      "note": "diff below is exact; describe its legal effect from the quoted texts"
+    },
+    "transitional_measures": {
+      "status": "machine_confirmed",
+      "value": [],
+      "note": "the amending instrument's supplementary provisions contain no transitional sentence"
+    },
+    "delegation": {
+      "status": "requires_ai",
+      "value": [],
+      "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+    },
+    "scope": {
+      "status": "requires_ai"
+    },
+    "obligation_type": {
+      "status": "requires_ai",
+      "hints": [
+        {
+          "label": "項1",
+          "kind": "obligation",
+          "sentence": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する不当廉売関税に関する政令第一条第三項に規定する特定国等において熱延鋼帯（関税定率法（明治四十三年法律第五十四号）の別表第七二一九・一一号から第七二一九・一四号まで及び第七二一九・九〇号並びに第七二二〇・一一号、第七二二〇・一二号及び第七二二〇・九〇号に掲げる物品のうち、熱間圧延をしたもので巻いたものをいう。）について冷間圧延をする工程を経て製造されていない旨の証明書は、その証明に係る物品についての輸入申告（当該証明に係る物品について関税暫定措置法施行令（昭和三十五年政令第六十九号）第十四条第一項に規定する蔵入れ申請等がされる場合（以下「蔵入れ申請等の場合」という。）にあっては当該蔵入れ申請等とし、当該証明に係る物品が関税法（昭和二十九年法律第六十一号）第七条の二第二項に規定する特例申告に係る貨物である場合（蔵入れ申請等の場合を除く。）に"
+        }
+      ]
+    },
+    "policy_background": {
+      "status": "requires_ai"
+    },
+    "business_impact": {
+      "status": "requires_ai"
+    }
+  },
+  "case_file_template": {
+    "schema_version": 1,
+    "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+    "kind": "new",
+    "queue_id": "instrument:令和八年財務省令第六十四号",
+    "seed_item_id": "raw-010850cad625aa55",
+    "hold": null,
+    "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+    "sources": [
+      {
+        "id": "s1",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/508M60000040049",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-24T01:47:40Z",
+        "sha256": "15e17784a1d30567ccac8c1e784d40f009fb92bb6af981e088eb01ec568385ef",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-010850cad625aa55"
+      },
+      {
+        "id": "s2",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/508M60000040049_20261031_508M60000040064?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-24T01:47:40Z",
+        "sha256": "fe1d5c4cb6a351a7e3b2d74bee119e85cfc068260110ce3ec3f78da74c46f3c6",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-010850cad625aa55"
+      },
+      {
+        "id": "s3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/508M60000040049_20260709_000000000000000?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-24T01:47:41Z",
+        "sha256": "1656192987f50e5c79b119ba26ce720712c4898cb426100d165785b34c786e35",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-010850cad625aa55"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "category": "instrument_form",
+        "status": "confirmed",
+        "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-010850cad625aa55#instrument_form",
+        "value": "in_force_instrument"
+      },
+      {
+        "id": "f2",
+        "category": "promulgation_date",
+        "status": "confirmed",
+        "statement": "Promulgated 2026-10-30 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-010850cad625aa55#promulgation_date"
+      },
+      {
+        "id": "f3",
+        "category": "effective_date",
+        "status": "confirmed",
+        "statement": "Effective 2026-10-31 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-010850cad625aa55#effective_date"
+      },
+      {
+        "id": "f4",
+        "category": "partial_effective_date",
+        "status": "not_applicable",
+        "statement": "Single commencement stage.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-010850cad625aa55#partial_effective_date"
+      },
+      {
+        "id": "f5",
+        "category": "amended_provisions",
+        "status": "confirmed",
+        "statement": "Provisions changed (e-Gov old/new text): 項1",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-010850cad625aa55#amended_provisions"
+      },
+      {
+        "id": "f6",
+        "category": "old_vs_new",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f7",
+        "category": "scope",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f8",
+        "category": "obligation_type",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f9",
+        "category": "transitional_measures",
+        "status": "not_applicable",
+        "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-010850cad625aa55#transitional_measures"
+      },
+      {
+        "id": "f10",
+        "category": "delegation",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f11",
+        "category": "policy_background",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f12",
+        "category": "business_impact",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      }
+    ],
+    "unresolved": []
+  }
+}
