@@ -2896,7 +2896,7 @@
       "pr": 253,
       "branch": "explainer/raw-9d2ddf21601b7faa",
       "head_sha": "fc47a5cc9bff9f04c0c0f0849263bfdae3bed6bf",
-      "pr_state": "open",
+      "pr_state": "merged",
       "pr_draft": false,
       "labels": [
         "legal-content-verified"
@@ -2914,8 +2914,15 @@
         "completed_at": "2026-12-24T00:35:41Z",
         "duration_s": 110
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-24T02:21:56Z",
+      "introduced": {
+        "pr": 253,
+        "drafted_at": "2026-12-24T00:33:49Z",
+        "ci_passed_at": "2026-12-24T00:35:41Z",
+        "merged_at": "2026-12-24T02:21:56Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-12-24T00:33:49Z",
         "RESEARCH_REQUIRED": "2026-12-24T00:33:49Z",
@@ -2923,7 +2930,8 @@
         "EN_READY": "2026-12-24T01:56:53Z",
         "JA_ZH_READY": "2026-12-24T01:56:53Z",
         "STAMPED_AND_SYNCED": "2026-12-24T01:56:53Z",
-        "CI_PASSED": "2026-12-24T00:35:41Z"
+        "CI_PASSED": "2026-12-24T00:35:41Z",
+        "MERGED": "2026-12-24T02:21:56Z"
       },
       "sources": {
         "fetched": 6,
@@ -2938,9 +2946,9 @@
         "Penalties for breach of Article 26 are not quoted in the evidence pack diff and are not stated in the explainer."
       ],
       "blockers": [],
-      "next_action": "Automerge will merge on the next event or the hourly safety run (:10).",
-      "updated_at": "2026-12-24T02:22:05Z",
-      "run_id": "51490651153"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-24T02:22:57Z",
+      "run_id": "51490746848"
     },
     "tax-special-measures-research-designation-notice-2026": {
       "dossier_id": "tax-special-measures-research-designation-notice-2026",
@@ -2959,7 +2967,7 @@
       "pr": 156,
       "branch": "explainer/raw-0549bdaf78bfe729",
       "head_sha": "abf23d1fb660f973362ebb45e1ce62b6901519b9",
-      "pr_state": "open",
+      "pr_state": "merged",
       "pr_draft": false,
       "labels": [
         "legal-content-verified"
@@ -2977,8 +2985,15 @@
         "completed_at": "2026-12-24T00:34:28Z",
         "duration_s": 113
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-24T02:21:44Z",
+      "introduced": {
+        "pr": 156,
+        "drafted_at": "2026-11-14T05:04:48Z",
+        "ci_passed_at": "2026-12-24T00:34:28Z",
+        "merged_at": "2026-12-24T02:21:44Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-11-14T05:04:48Z",
         "RESEARCH_REQUIRED": "2026-11-14T05:04:48Z",
@@ -2986,7 +3001,8 @@
         "EN_READY": "2026-12-24T01:56:53Z",
         "JA_ZH_READY": "2026-12-24T01:56:53Z",
         "STAMPED_AND_SYNCED": "2026-12-24T01:56:53Z",
-        "CI_PASSED": "2026-12-24T00:34:28Z"
+        "CI_PASSED": "2026-12-24T00:34:28Z",
+        "MERGED": "2026-12-24T02:21:44Z"
       },
       "sources": {
         "fetched": 4,
@@ -2996,9 +3012,9 @@
       },
       "unconfirmed": [],
       "blockers": [],
-      "next_action": "Automerge will merge on the next event or the hourly safety run (:10).",
-      "updated_at": "2026-12-24T02:22:05Z",
-      "run_id": "51490651153"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-24T02:22:57Z",
+      "run_id": "51490746848"
     },
     "waste-management-act-2026-ministerial-ordinance-25": {
       "dossier_id": "waste-management-act-2026-ministerial-ordinance-25",
@@ -3293,7 +3309,7 @@
       "new": {
         "drafted": 1,
         "ci_passed": 4,
-        "merged": 2,
+        "merged": 4,
         "pages_deployed": 0,
         "live_verified": 0
       },
