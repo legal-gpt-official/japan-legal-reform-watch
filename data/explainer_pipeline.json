@@ -1701,85 +1701,6 @@
       "updated_at": "2026-12-19T15:59:54Z",
       "run_id": "50508113605"
     },
-    "local-government-childcare-system-forms-2026": {
-      "dossier_id": "local-government-childcare-system-forms-2026",
-      "kind": "new",
-      "queue_id": "draft:raw-d85227cfd20f3234",
-      "seed_item_id": "raw-d85227cfd20f3234",
-      "related_item_ids": [
-        "raw-d85227cfd20f3234"
-      ],
-      "source_fingerprint": "sha256:e2b1cd2942f9cfbf6b5cc8ce171dfff2",
-      "pr": 203,
-      "branch": "explainer/raw-d85227cfd20f3234",
-      "head_sha": "8ff2926fad2ba3935f67419d90b7e09dc6dce6b2",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-09T05:52:29Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 48499499470,
-        "head_sha": "8ff2926fad2ba3935f67419d90b7e09dc6dce6b2",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-10T07:54:43Z",
-        "duration_s": 105
-      },
-      "merged_at": "2026-12-10T07:57:09Z",
-      "publish": {
-        "run_id": 48500113077,
-        "completed_at": "2026-12-10T08:01:08Z"
-      },
-      "live": {
-        "run_id": 48500686455,
-        "completed_at": "2026-12-10T08:01:40Z",
-        "version": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518"
-      },
-      "introduced": {
-        "pr": 203,
-        "drafted_at": "2026-12-09T05:52:29Z",
-        "ci_passed_at": "2026-12-10T07:54:43Z",
-        "merged_at": "2026-12-10T07:57:09Z",
-        "pages_at": "2026-12-10T08:01:08Z",
-        "live_at": "2026-12-10T08:01:40Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-09T05:52:29Z",
-        "RESEARCH_REQUIRED": "2026-12-09T05:52:29Z",
-        "SOURCES_VERIFIED": "2026-12-09T06:05:34Z",
-        "EN_READY": "2026-12-09T06:11:18Z",
-        "JA_ZH_READY": "2026-12-09T06:11:18Z",
-        "STAMPED_AND_SYNCED": "2026-12-09T06:11:18Z",
-        "CI_PASSED": "2026-12-10T06:22:55Z",
-        "MERGED": "2026-12-10T07:57:09Z",
-        "PAGES_DEPLOYED": "2026-12-10T08:01:08Z",
-        "LIVE_VERIFIED": "2026-12-10T08:01:40Z"
-      },
-      "sources": {
-        "fetched": 3,
-        "failed": 0,
-        "not_fetched": 10,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "Public consultation results for case 141000233 could not be confirmed: the results page (PCM1040) returns an e-Gov system error page when checked on 9 December 2026 (both URL forms, after reload). The number of comments received and whether the draft was changed are unconfirmed; the draft overview's planned dates (promulgation August 2026, effect 31 August 2026) differ from the actual dates (14 September 2026) and are not used.",
-        "CFA page and annex table 2 p.7 checked 2026-12-10: Notice 116/2026 amends 22/2026; both new forms are required external outputs with conformance date 2029-04-01. Municipality-specific migration and actual implementation dates remain unconfirmed. Browser inspection only; raw PDF hash not captured.",
-        "The nationwide extension of the special-zone model for ages 3–5 is confirmed by CFA's dedicated page. Specific pilot-city details and facility capacity are not asserted in the revised public article."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-10T08:02:15Z",
-      "run_id": "48500703962"
-    },
     "national-pension-childcare-exemption-procedure-2026": {
       "dossier_id": "national-pension-childcare-exemption-procedure-2026",
       "kind": "new",
@@ -1798,7 +1719,7 @@
       "pr": 157,
       "branch": "explainer/national-pension-childcare-exemption-2026",
       "head_sha": "b6f54855e76b5da80caac3b523104ce8f24e38e2",
-      "pr_state": "open",
+      "pr_state": "merged",
       "pr_draft": false,
       "labels": [
         "legal-content-verified"
@@ -1806,7 +1727,7 @@
       "pr_created_at": "2026-11-15T05:05:45Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 1,
+        "failed_runs": 0,
         "run_id": 51491093993,
         "head_sha": "b6f54855e76b5da80caac3b523104ce8f24e38e2",
         "status": "completed",
@@ -1816,8 +1737,15 @@
         "completed_at": "2026-12-24T02:26:03Z",
         "duration_s": 110
       },
-      "stage": "CI_PASSED",
-      "last_success_stage": "CI_PASSED",
+      "merged_at": "2026-12-24T11:24:45Z",
+      "introduced": {
+        "pr": 157,
+        "drafted_at": "2026-11-15T05:05:45Z",
+        "ci_passed_at": "2026-12-24T02:26:03Z",
+        "merged_at": "2026-12-24T11:24:45Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
       "stage_history": {
         "DRAFTED": "2026-11-15T05:05:45Z",
         "RESEARCH_REQUIRED": "2026-11-15T05:05:45Z",
@@ -1825,7 +1753,8 @@
         "EN_READY": "2026-12-24T03:42:50Z",
         "JA_ZH_READY": "2026-12-24T03:42:50Z",
         "STAMPED_AND_SYNCED": "2026-12-24T03:42:50Z",
-        "CI_PASSED": "2026-12-24T02:26:03Z"
+        "CI_PASSED": "2026-12-24T02:26:03Z",
+        "MERGED": "2026-12-24T11:24:45Z"
       },
       "sources": {
         "fetched": 8,
@@ -1835,9 +1764,9 @@
       },
       "unconfirmed": [],
       "blockers": [],
-      "next_action": "Automerge will merge on the next event or the hourly safety run (:10).",
-      "updated_at": "2026-12-24T03:42:50Z",
-      "run_id": "51502657362"
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-24T11:25:34Z",
+      "run_id": "51574888328"
     },
     "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": {
       "dossier_id": "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
@@ -3303,7 +3232,7 @@
       "new": {
         "drafted": 1,
         "ci_passed": 5,
-        "merged": 4,
+        "merged": 5,
         "pages_deployed": 4,
         "live_verified": 4
       },
