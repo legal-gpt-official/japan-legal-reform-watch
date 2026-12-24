@@ -13,11 +13,6 @@
         "raw-e99fb5d75f52ac7d"
       ],
       "source_fingerprint": "sha256:dfbb377f039bc0fc7879866b99d2375f",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:97fed17b6296f0597226761416ee49e4",
-        "pack": "data/explainer_evidence/raw-a774a90138a1dcf2.json"
-      },
       "pr": 168,
       "branch": "explainer/raw-a774a90138a1dcf2",
       "head_sha": "a40e4ce6f341853e9515342122327940c851a785",
@@ -1711,11 +1706,6 @@
         "raw-d38230df21e2f625"
       ],
       "source_fingerprint": "sha256:b10a860da8d3cb299e595643549a85ad",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:4e24c7a0f1a9c501adfdca6e215dcf00",
-        "pack": "data/explainer_evidence/raw-15b5c5a72bfae0a1.json"
-      },
       "pr": 157,
       "branch": "explainer/national-pension-childcare-exemption-2026",
       "head_sha": "b6f54855e76b5da80caac3b523104ce8f24e38e2",
@@ -1738,14 +1728,25 @@
         "duration_s": 110
       },
       "merged_at": "2026-12-24T11:24:45Z",
+      "publish": {
+        "run_id": 51574886301,
+        "completed_at": "2026-12-24T11:28:49Z"
+      },
+      "live": {
+        "run_id": 51575508739,
+        "completed_at": "2026-12-24T11:29:20Z",
+        "version": "581edb22d0d1819921243595429e37c4370d01fc59d37939a08c1aedc157f076"
+      },
       "introduced": {
         "pr": 157,
         "drafted_at": "2026-11-15T05:05:45Z",
         "ci_passed_at": "2026-12-24T02:26:03Z",
-        "merged_at": "2026-12-24T11:24:45Z"
+        "merged_at": "2026-12-24T11:24:45Z",
+        "pages_at": "2026-12-24T11:28:49Z",
+        "live_at": "2026-12-24T11:29:20Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-11-15T05:05:45Z",
         "RESEARCH_REQUIRED": "2026-11-15T05:05:45Z",
@@ -1754,7 +1755,9 @@
         "JA_ZH_READY": "2026-12-24T03:42:50Z",
         "STAMPED_AND_SYNCED": "2026-12-24T03:42:50Z",
         "CI_PASSED": "2026-12-24T02:26:03Z",
-        "MERGED": "2026-12-24T11:24:45Z"
+        "MERGED": "2026-12-24T11:24:45Z",
+        "PAGES_DEPLOYED": "2026-12-24T11:28:49Z",
+        "LIVE_VERIFIED": "2026-12-24T11:29:20Z"
       },
       "sources": {
         "fetched": 8,
@@ -1764,9 +1767,9 @@
       },
       "unconfirmed": [],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-24T11:25:34Z",
-      "run_id": "51574888328"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-24T17:52:02Z",
+      "run_id": "51638150074"
     },
     "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": {
       "dossier_id": "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
@@ -2401,11 +2404,6 @@
         "raw-c58c1ff88590212b"
       ],
       "source_fingerprint": "sha256:15adc261cc591f137c3830d862659707",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:6c270534a7fa3eb0f5ba7305e40ed8ef",
-        "pack": "data/explainer_evidence/raw-b116141db6cb37a4.json"
-      },
       "pr": 167,
       "branch": "explainer/raw-b116141db6cb37a4",
       "head_sha": "dbc3b1e75b48fbdd8bfad98f7d791862c75ae3e7",
@@ -2785,11 +2783,6 @@
         "raw-c923f1eb55ba5603"
       ],
       "source_fingerprint": "sha256:45593ad3fbba6f380bd80965c55cfcbf",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:8b5193a9bbfe4e5df23539f381b41da5",
-        "pack": "data/explainer_evidence/raw-9d2ddf21601b7faa.json"
-      },
       "pr": 253,
       "branch": "explainer/raw-9d2ddf21601b7faa",
       "head_sha": "fc47a5cc9bff9f04c0c0f0849263bfdae3bed6bf",
@@ -2869,11 +2862,6 @@
         "raw-0549bdaf78bfe729"
       ],
       "source_fingerprint": "sha256:3f51bc7f7e99fdcda9bc2d2059ed7c02",
-      "evidence": {
-        "status": "draft_only",
-        "digest": "sha256:3439797d07620518124ce9e2f22232d4",
-        "pack": "data/explainer_evidence/raw-0549bdaf78bfe729.json"
-      },
       "pr": 156,
       "branch": "explainer/raw-0549bdaf78bfe729",
       "head_sha": "abf23d1fb660f973362ebb45e1ce62b6901519b9",
@@ -3098,16 +3086,6 @@
     }
   },
   "daily": {
-    "2026-12-11": {
-      "new": {
-        "drafted": 1,
-        "ci_passed": 1,
-        "merged": 1,
-        "pages_deployed": 1,
-        "live_verified": 1
-      },
-      "updates_merged": 0
-    },
     "2026-12-12": {
       "new": {
         "drafted": 0,
@@ -3233,8 +3211,18 @@
         "drafted": 1,
         "ci_passed": 5,
         "merged": 5,
-        "pages_deployed": 4,
-        "live_verified": 4
+        "pages_deployed": 5,
+        "live_verified": 5
+      },
+      "updates_merged": 0
+    },
+    "2026-12-25": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
       },
       "updates_merged": 0
     }
@@ -3282,12 +3270,6 @@
       "instruments": 70,
       "draft_documents": false
     },
-    "raw-0549bdaf78bfe729": {
-      "status": "draft_only",
-      "source_fingerprint": "sha256:3f51bc7f7e99fdcda9bc2d2059ed7c02",
-      "instruments": 0,
-      "draft_documents": true
-    },
     "raw-05cc97a90eac2544": {
       "status": "ready",
       "source_fingerprint": "sha256:3e5e839e7623b5472ec11b42a4bec983",
@@ -3303,6 +3285,12 @@
     "raw-087e2870c3c93bf0": {
       "status": "ready",
       "source_fingerprint": "sha256:d858817facbaf6340790fa2baaaf45f6",
+      "instruments": 1,
+      "draft_documents": false
+    },
+    "raw-090cc78c402c1240": {
+      "status": "partial",
+      "source_fingerprint": "sha256:0ec50212d9d0cb0d2f2ff365096e5448",
       "instruments": 1,
       "draft_documents": false
     },
@@ -3323,12 +3311,6 @@
       "source_fingerprint": "sha256:e475be5f0dea97682e5e315feee36a21",
       "instruments": 4,
       "draft_documents": false
-    },
-    "raw-15b5c5a72bfae0a1": {
-      "status": "ready",
-      "source_fingerprint": "sha256:b10a860da8d3cb299e595643549a85ad",
-      "instruments": 1,
-      "draft_documents": true
     },
     "raw-1d73cbefe775848f": {
       "status": "ready",
@@ -3418,7 +3400,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:f470eb2865ea3ce13673d75fdae63579",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-619e41d94dbb9c83": {
       "status": "draft_only",
@@ -3492,35 +3474,23 @@
       "instruments": 0,
       "draft_documents": true
     },
-    "raw-9d2ddf21601b7faa": {
-      "status": "ready",
-      "source_fingerprint": "sha256:45593ad3fbba6f380bd80965c55cfcbf",
-      "instruments": 3,
-      "draft_documents": false
-    },
-    "raw-a774a90138a1dcf2": {
-      "status": "ready",
-      "source_fingerprint": "sha256:dfbb377f039bc0fc7879866b99d2375f",
-      "instruments": 1,
-      "draft_documents": true
-    },
     "raw-adfa4f126ee9710e": {
       "status": "partial",
       "source_fingerprint": "sha256:15f9ba15b39d15fa358cd9bd5d3564c3",
       "instruments": 1,
       "draft_documents": false
     },
-    "raw-b116141db6cb37a4": {
-      "status": "ready",
-      "source_fingerprint": "sha256:15adc261cc591f137c3830d862659707",
-      "instruments": 1,
-      "draft_documents": true
-    },
     "raw-b2af6417a4c9ab61": {
       "status": "draft_only",
       "source_fingerprint": "sha256:9ddb548f1941a9106b3abfaa154f80bb",
       "instruments": 0,
       "draft_documents": true
+    },
+    "raw-b3a6715bcf3523c8": {
+      "status": "draft_only",
+      "source_fingerprint": "sha256:20f985dcaa92eb2b434bd3a13c84d5ee",
+      "instruments": 0,
+      "draft_documents": false
     },
     "raw-ba7db1107cbc6710": {
       "status": "draft_only",
@@ -4905,6 +4875,50 @@
       "source_sha": "26c8b8f6fc84719c6b3a6e747b0dd0bdd1eefcf4",
       "publish_run_id": "48450682054",
       "pages_run_id": "48450893200"
+    },
+    "51575508739:1": {
+      "dossiers": [
+        "agricultural-credit-guarantee-loss-accounting-2026",
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
+        "dc-pension-administrator-form-7-2026-ordinance-10",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57",
+        "food-consumption-tax-temporary-cut-2026-bill",
+        "fusion-energy-promotion-2026-bill",
+        "high-pressure-gas-safety-act-amendment-2022-act-74",
+        "national-pension-childcare-exemption-procedure-2026",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161",
+        "pension-system-strengthening-2026-mhlw-ordinance-111",
+        "septic-tank-manager-license-nationality-2026",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3",
+        "social-insurance-labor-consultant-act-amendment-2025-act-77",
+        "tax-special-measures-research-designation-notice-2026"
+      ],
+      "dossier_versions": {
+        "agricultural-credit-guarantee-loss-accounting-2026": "b157bcb544ca327380c85a0720dfd13ff5f2bc6f5f01e68e625c787a21b0c149",
+        "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": "9985a1978ac21e296aa95bec21e076ae17903477247708b69e28c9b248359f74",
+        "dc-pension-administrator-form-7-2026-ordinance-10": "9de3adb9a6acce671d2a54709aa35d5cc474c76acd00d64166b42529bfcc2f9a",
+        "financial-functions-strengthening-2026-cabinet-office-ordinance-57": "0ec431de7e4a3671425132162ec8fe84abdac22e4115bf5b1ea6b524b927ffb7",
+        "food-consumption-tax-temporary-cut-2026-bill": "bb1ab6e5e12e2de950f07974f86e5bb087c167bfd18e5e0e77c310aa5957a5fc",
+        "fusion-energy-promotion-2026-bill": "afafa451af6448d2ab8bb3079784dce3e6c2ec4c35436b4769e14fabe31086de",
+        "high-pressure-gas-safety-act-amendment-2022-act-74": "21a2dcc424ab9fbd512bf80cda4fa824eaf1ae71204996fc0367aaeda5b59bc7",
+        "national-pension-childcare-exemption-procedure-2026": "581edb22d0d1819921243595429e37c4370d01fc59d37939a08c1aedc157f076",
+        "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": "062a4aed7c82fb1a85be7b721cb3d288cb11cd3951a2d05ebf4f8bbd4c297c60",
+        "nhi-union-subsidy-calculation-rules-2026-mhlw-ordinance-161": "82480e039dbc908b310164404e8650a3b95abc41a0450ef47e344c48d11aa067",
+        "pension-system-strengthening-2026-mhlw-ordinance-111": "53059d471fdd3d679fae676f74a3db1c0b905f3e03eeab3133e35f4fba2e01a8",
+        "septic-tank-manager-license-nationality-2026": "7f01d8c79c1973a70e3db90a238c1fea9ac0821f6ad71cc10727a082dde65f16",
+        "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81": "6a9631ee671ae01fb8091f89c026d72e343358792266eb4c92268c8556ed19ce",
+        "sme-credit-insurance-rules-2026-meti-ordinance-84": "ab1a650bcc41fa2aede9bcd7d74df038163c5552b1942851d5851b59087e0075",
+        "smrj-industrial-infrastructure-operations-2026-ordinance-3": "a7093ac37ff558832296819355b22fc2688e815cf04a01a81ba9922d93485a8e",
+        "social-insurance-labor-consultant-act-amendment-2025-act-77": "fada2f53ab35b539e570b5ba766c9291bd0c8b1bc8f43a533df8c67b47d0269d",
+        "tax-special-measures-research-designation-notice-2026": "439548a1791594cebb6093019e6124d5277e916ff675c48661ca4901e871127d"
+      },
+      "checked_started_at": "2026-12-24T11:29:11.822078+00:00",
+      "source_sha": "c90d81c7b7b9f8f9794dc6c3e5d7bbd2007e75a2",
+      "publish_run_id": "51574886301",
+      "pages_run_id": "51575203712"
     }
   }
 }
