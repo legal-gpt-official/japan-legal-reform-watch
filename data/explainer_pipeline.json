@@ -20,7 +20,7 @@
       },
       "pr": 168,
       "branch": "explainer/raw-a774a90138a1dcf2",
-      "head_sha": "f7ce9c511241add5e398f5098cf95d42388a62a0",
+      "head_sha": "a40e4ce6f341853e9515342122327940c851a785",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
@@ -28,22 +28,24 @@
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 0,
-        "run_id": 51234640722,
-        "head_sha": "f7ce9c511241add5e398f5098cf95d42388a62a0",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
+        "run_id": 51473683139,
+        "head_sha": "a40e4ce6f341853e9515342122327940c851a785",
+        "status": "in_progress",
+        "conclusion": null,
+        "tests_ok": false,
         "failed_steps": [],
-        "completed_at": "2026-12-23T03:09:30Z",
-        "duration_s": 103
+        "completed_at": null,
+        "duration_s": null
       },
-      "stage": "EN_READY",
-      "last_success_stage": "EN_READY",
+      "stage": "CI_RUNNING",
+      "last_success_stage": "CI_RUNNING",
       "stage_history": {
         "DRAFTED": "2026-11-20T02:04:05Z",
         "RESEARCH_REQUIRED": "2026-11-20T02:04:05Z",
         "SOURCES_VERIFIED": "2026-12-23T03:39:41Z",
-        "EN_READY": "2026-12-23T03:39:41Z"
+        "EN_READY": "2026-12-23T03:39:41Z",
+        "JA_ZH_READY": "2026-12-24T00:32:35Z",
+        "STAMPED_AND_SYNCED": "2026-12-24T00:32:35Z"
       },
       "sources": {
         "fetched": 7,
@@ -52,13 +54,10 @@
         "failed_by_error": {}
       },
       "unconfirmed": [],
-      "blockers": [
-        "English status is not 'published'",
-        "add data/explainer_locales/agricultural-credit-guarantee-loss-accounting-2026.json (ja and zh-Hans)"
-      ],
-      "next_action": "Complete the ja and zh-Hans translations (every section, same counts). First: English status is not 'published'",
-      "updated_at": "2026-12-23T03:39:41Z",
-      "run_id": "51239602254"
+      "blockers": [],
+      "next_action": "Wait for Pull request checks run 51473683139 on a40e4ce6f341.",
+      "updated_at": "2026-12-24T00:32:35Z",
+      "run_id": "51473825265"
     },
     "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": {
       "dossier_id": "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
@@ -1834,22 +1833,24 @@
       },
       "pr": 157,
       "branch": "explainer/national-pension-childcare-exemption-2026",
-      "head_sha": "e6d2edfb444ed1a57044308137301a3965a5d2f6",
+      "head_sha": "171d127f4bf09cd0711f56e31ef5022d79d3b604",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
       "pr_created_at": "2026-11-15T05:05:45Z",
-      "automerge_eligible_files": false,
+      "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 0,
-        "run_id": 51233098088,
-        "head_sha": "e6d2edfb444ed1a57044308137301a3965a5d2f6",
+        "failed_runs": 1,
+        "run_id": 51473738299,
+        "head_sha": "171d127f4bf09cd0711f56e31ef5022d79d3b604",
         "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-23T03:00:09Z",
-        "duration_s": 116
+        "conclusion": "failure",
+        "tests_ok": false,
+        "failed_steps": [
+          "Dossier preflight (changed explainers)"
+        ],
+        "completed_at": "2026-12-24T00:31:51Z",
+        "duration_s": 32
       },
       "stage": "SOURCES_VERIFIED",
       "last_success_stage": "SOURCES_VERIFIED",
@@ -1866,11 +1867,11 @@
       },
       "unconfirmed": [],
       "blockers": [
-        "write the English explainer data/explainers/national-pension-childcare-exemption-procedure-2026.json"
+        "instruments: name of 令和八年厚生労働省令第百二十一号 differs from e-Gov Law Search"
       ],
-      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check national-pension-childcare-exemption-procedure-2026. First: write the English explainer data/explainers/national-pension-childcare-exemption-procedure-2026.json",
-      "updated_at": "2026-12-23T03:39:41Z",
-      "run_id": "51239602254"
+      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check national-pension-childcare-exemption-procedure-2026. First: instruments: name of 令和八年厚生労働省令第百二十一号 differs from e-Gov Law Search",
+      "updated_at": "2026-12-24T00:32:35Z",
+      "run_id": "51473825265"
     },
     "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442": {
       "dossier_id": "national-pension-fund-dc-contribution-caps-2025-cabinet-order-442",
@@ -2511,7 +2512,7 @@
       },
       "pr": 167,
       "branch": "explainer/raw-b116141db6cb37a4",
-      "head_sha": "d2f444959a8c62885662867b3a7cfb948036c762",
+      "head_sha": "dbc3b1e75b48fbdd8bfad98f7d791862c75ae3e7",
       "pr_state": "open",
       "pr_draft": true,
       "labels": [],
@@ -2519,23 +2520,25 @@
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 0,
-        "run_id": 51234772481,
-        "head_sha": "d2f444959a8c62885662867b3a7cfb948036c762",
+        "run_id": 51471738671,
+        "head_sha": "dbc3b1e75b48fbdd8bfad98f7d791862c75ae3e7",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-12-23T03:10:27Z",
-        "duration_s": 109
+        "completed_at": "2026-12-24T00:20:33Z",
+        "duration_s": 113
       },
-      "stage": "JA_ZH_READY",
-      "last_success_stage": "JA_ZH_READY",
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
       "stage_history": {
         "DRAFTED": "2026-11-17T01:56:53Z",
         "RESEARCH_REQUIRED": "2026-11-17T01:56:53Z",
         "SOURCES_VERIFIED": "2026-11-17T03:57:24Z",
         "EN_READY": "2026-11-17T03:57:24Z",
-        "JA_ZH_READY": "2026-11-17T05:06:02Z"
+        "JA_ZH_READY": "2026-11-17T05:06:02Z",
+        "STAMPED_AND_SYNCED": "2026-12-24T00:32:35Z",
+        "CI_PASSED": "2026-12-24T00:20:33Z"
       },
       "sources": {
         "fetched": 7,
@@ -2544,12 +2547,10 @@
         "failed_by_error": {}
       },
       "unconfirmed": [],
-      "blockers": [
-        "English status is not 'published'"
-      ],
-      "next_action": "Stamp English (explainers.py stamp septic-tank-manager-license-nationality-2026 --verified-on <date>), check each language against it, then explainer_preflight.py sync-stamps septic-tank-manager-license-nationality-2026 --lang ja --lang zh-Hans. First: English status is not 'published'",
-      "updated_at": "2026-12-23T03:39:41Z",
-      "run_id": "51239602254"
+      "blockers": [],
+      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
+      "updated_at": "2026-12-24T00:32:35Z",
+      "run_id": "51473825265"
     },
     "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81": {
       "dossier_id": "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
@@ -3200,7 +3201,7 @@
     "2026-12-24": {
       "new": {
         "drafted": 0,
-        "ci_passed": 0,
+        "ci_passed": 1,
         "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
