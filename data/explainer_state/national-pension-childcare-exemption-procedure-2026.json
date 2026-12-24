@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "dossier_id": "national-pension-childcare-exemption-procedure-2026",
+  "kind": "new",
+  "queue_id": "instrument:令和八年厚生労働省令第百二十一号",
+  "seed_item_id": "raw-15b5c5a72bfae0a1",
+  "hold": null,
+  "next_action": "2026-12-24: trilingual explainer completed and independently reviewed (ai_checked); submitted for CI, merge, Publish and LIVE verification.",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/335M50000100012",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-15T13:46:41Z",
+      "sha256": "3065094ab1af007ee7448bede63df5957e4df72aa1c582a9d88d361910389236",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-15b5c5a72bfae0a1"
+    },
+    {
+      "id": "s2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/335M50000100012_20261001_508M60000100121?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-15T13:46:41Z",
+      "sha256": "7b0086a03a573db76812d639a12b56e12fe2d0aae8ad4c3bd7e71ea0f70d1b7f",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-15b5c5a72bfae0a1"
+    },
+    {
+      "id": "s3",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/335M50000100012_20261001_508M60000100113?response_format=json&law_full_text_format=json",
+      "kind": "egov_law",
+      "status": "fetched",
+      "fetched_at": "2026-11-15T13:46:42Z",
+      "sha256": "5faf4f75c707c2b8cf6ef284082e762794a88d507434d8503adec97ce9f73db0",
+      "error_class": null,
+      "attempts": 1,
+      "evidence_pack": "raw-15b5c5a72bfae0a1"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240612047.htm",
+      "kind": "diet",
+      "status": "fetched",
+      "fetched_at": "2026-12-23T02:57:06.457Z",
+      "attempts": 1,
+      "error_class": null,
+      "sha256": "132f9a0a50d0a3b2d46b36001b0fbad12f0731912fa4c58aa8ad5a4e818d5887",
+      "hash_scope": "Retrieved official text, lines 2047-2049 of rendered view, line labels stripped, UTF-8 LF including terminal LF. Not the HTML response."
+    },
+    {
+      "id": "s5",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=85001000&dataType=0",
+      "kind": "ministry",
+      "status": "fetched",
+      "fetched_at": "2026-12-23T02:57:06.450Z",
+      "attempts": 1,
+      "error_class": null,
+      "sha256": "00a5ce639b7adc1763c4334ef63c9ee4d8111d7587edf79acdcd94dc10e902cb",
+      "hash_scope": "Retrieved official text, lines 1127-1132 of rendered view, line labels stripped, UTF-8 LF including terminal LF. Not the HTML response."
+    },
+    {
+      "id": "s6",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=85003000&dataType=0",
+      "kind": "ministry",
+      "status": "fetched",
+      "fetched_at": "2026-12-23T02:57:06.401Z",
+      "attempts": 1,
+      "error_class": null,
+      "sha256": "cc30a4671e9d7534facea6e6838a489e0d9cec3410aac83c09f1ba2c1274f712",
+      "hash_scope": "Retrieved official text, lines 3428-3512 of rendered view, line labels stripped, UTF-8 LF including terminal LF. Not the HTML response."
+    },
+    {
+      "id": "s7",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00td0421&dataType=1&pageNo=1",
+      "kind": "ministry",
+      "status": "fetched",
+      "fetched_at": "2026-12-23T02:57:06.418Z",
+      "attempts": 1,
+      "error_class": null,
+      "sha256": "be80455b7553541de5733f40e7d03d62fb6f6173d286f812b235044e6b048924",
+      "hash_scope": "Retrieved official text, lines 10-60 of rendered view, line labels stripped, UTF-8 LF including terminal LF. Not the HTML response."
+    },
+    {
+      "id": "s8",
+      "url": "https://www.nenkin.go.jp/service/kokunen/menjo/ikujimenjo.html",
+      "kind": "other_official",
+      "status": "fetched",
+      "fetched_at": "2026-12-23T02:57:06.261Z",
+      "attempts": 1,
+      "error_class": null,
+      "sha256": "b02386474069b8e76c0c91ea13907fb2d4b57033f0081f7e78d54467def1b424",
+      "hash_scope": "Retrieved official text, lines 217-272 of rendered view, line labels stripped, UTF-8 LF including terminal LF. Not the HTML response."
+    }
+  ],
+  "facts": [
+    {
+      "id": "f1",
+      "category": "instrument_form",
+      "status": "confirmed",
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-15b5c5a72bfae0a1#instrument_form",
+      "value": "in_force_instrument"
+    },
+    {
+      "id": "f2",
+      "category": "promulgation_date",
+      "status": "confirmed",
+      "statement": "Promulgated 2026-07-31 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-15b5c5a72bfae0a1#promulgation_date"
+    },
+    {
+      "id": "f3",
+      "category": "effective_date",
+      "status": "confirmed",
+      "statement": "Effective 2026-10-01 (e-Gov revision record).",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "evidence_ref": "raw-15b5c5a72bfae0a1#effective_date"
+    },
+    {
+      "id": "f4",
+      "category": "partial_effective_date",
+      "status": "not_applicable",
+      "statement": "Single commencement stage.",
+      "source_ids": [
+        "s1"
+      ],
+      "evidence_ref": "raw-15b5c5a72bfae0a1#partial_effective_date"
+    },
+    {
+      "id": "f5",
+      "category": "amended_provisions",
+      "status": "confirmed",
+      "statement": "規則73条の7を改正し73条の8〜11を追加。99条に確認権限を追加。96条の調査項目の削減は別論点。77条の6・98条は引用法令番号の整理。",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s6",
+        "s7"
+      ],
+      "evidence_ref": "raw-15b5c5a72bfae0a1#amended_provisions"
+    },
+    {
+      "id": "f6",
+      "category": "old_vs_new",
+      "status": "confirmed",
+      "statement": "従来の産前産後免除に加え、令和6年法律47号9条による国民年金法88条の3が育児期間の保険料免除を創設。省令121号はその届出・確認等を具体化。規則73条の7第1項ただし書は逆方向の省略も定め、育児の届書・所定の添付書類を提出して産前産後免除の該当性を厚生労働大臣が確認できるときに限る。",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5",
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "id": "f7",
+      "category": "scope",
+      "status": "confirmed",
+      "statement": "第1号被保険者。法88条の3第1項は産前産後免除を受けた者が当該子を養育する場合。法定の出産予定日（所定の場合は出産日）から3月経過日の属する月から12月経過日の属する月の前月までが原則。第2項は第1項以外の者で、養育開始月から1歳到達日の翌日が属する月の前月までが原則。実父、養父母、産前産後免除のない実母等のほか、特別養子縁組の審判係属中かつ現に監護する場合、養子縁組里親への委託や規則73条の10の限定的な委託を含む。いずれも他児の産前産後免除期間を除外。子の死亡・所定の養育終了時は、その翌日が属する月の前月までに短縮。",
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ]
+    },
+    {
+      "id": "f8",
+      "category": "obligation_type",
+      "status": "confirmed",
+      "statement": "規則73条の9。原則として本人が所定の書類を添え市町村長に届出。法88条の3第1項該当者が産前産後免除の届書と所定の添付書類を提出し、大臣が該当性を確認できる場合は別途の育児届出を省略できる。産前産後免除の末日までに養育を終了した場合を除く。機構案内では産前産後免除が2026年9月以降に終了し、番号連携で親子関係・同一世帯を確認できる場合等を説明。実父・養父母は届出が必要。子の死亡・所定の養育終了時は速やかに別途届出。",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "value": [
+        "obligation"
+      ]
+    },
+    {
+      "id": "f9",
+      "category": "transitional_measures",
+      "status": "confirmed",
+      "statement": "省令121号附則は2026年10月1日施行。令和6年法律47号附則10条は同年10月分以降の保険料に適用。施行前出生でも法定期間に重なる月が対象になり得る。機構の2026年1月1日出生例では同年10〜12月の3か月。9月分以前には適用しない。",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5",
+        "s8"
+      ]
+    },
+    {
+      "id": "f10",
+      "category": "delegation",
+      "status": "confirmed",
+      "statement": "法88条の3第1・2項の養育終了事由を規則73条の8・11、同条2項の委託対象を規則73条の10で具体化。別居等による養育終了のほか、第2項では離縁、縁組取消し、成立確定を除く審判事件の終了、縁組不成立のままの措置解除等を区別する。",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s6",
+        "s7"
+      ]
+    },
+    {
+      "id": "f11",
+      "category": "policy_background",
+      "status": "confirmed",
+      "statement": "育児期間の保険料負担を軽減し、免除期間を老齢基礎年金額に反映する。別に、自治体の事務負担軽減のため規則96条の統計調査項目を整理。",
+      "source_ids": [
+        "s5",
+        "s7",
+        "s8"
+      ]
+    },
+    {
+      "id": "f12",
+      "category": "business_impact",
+      "status": "inference",
+      "statement": "第1号被保険者本人の手続。雇用主の厚生年金保険料の免除手続とは区別し、企業の新たな届出義務とは説明しない。",
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "related_item_ids": [
+    "raw-15b5c5a72bfae0a1",
+    "raw-d38230df21e2f625"
+  ],
+  "source_fingerprint": "sha256:b10a860da8d3cb299e595643549a85ad",
+  "created_on": "2026-11-15",
+  "policy_analysis_draft": {
+    "en": "The reform addresses the administrative friction faced by self-employed and freelance parents seeking national-pension contribution relief during childcare. The consultation reveals a tension between proactive automatic enrollment and the government's stated inability to identify every eligible insured person. The government retained a notification-based design, while allowing electronic filing, information-sharing-based document waivers, and a limited notification exception for continuity from prenatal/postnatal exemption. These are procedural measures, not a general declaration that all parents receive automatic exemption.",
+    "ja": "この改正は、自営業者・フリーランス等の子育て期間における国民年金保険料免除の手続負担を背景とする。意見募集では自動適用・プッシュ型通知を求める意見があったが、厚生労働省は対象者を網羅的に把握することが困難であるとして届出制を維持した。他方、マイナポータルによる電子申請、情報連携による添付書類の省略、産前産後免除からの継続確認時の届出省略を説明している。これらは手続上の負担軽減であり、全対象者への一律自動適用を意味しない。",
+    "zh_Hans": "此次修订涉及个体经营者和自由职业者等在育儿期间申请日本国民年金保险费免除时的手续负担。公众意见要求自动适用和主动通知，但厚生劳动省表示难以全面识别所有符合条件的参保人，因此保留申报制。同时，官方说明可通过个人编号门户在线申请、通过信息共享免交部分证明材料，并在产前产后免除与育儿免除资格连续且可确认时免除重复申报。这些属于手续简化，并不意味着所有符合条件者均自动获得免除。"
+  },
+  "prior_research": {
+    "as_of": "2026-11-15",
+    "verified_sources": [
+      {
+        "id": "s1",
+        "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260082",
+        "type": "primary",
+        "accessed_on": "2026-11-15",
+        "findings": "Results published July 31, 2026; MHLW Ordinance No.121 promulgated same day; four submitted comments; no changes in response to comments."
+      },
+      {
+        "id": "s2",
+        "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000318530",
+        "type": "primary",
+        "accessed_on": "2026-11-15",
+        "findings": "Three-page MHLW responses identify childcare-period national-pension contribution exemption, notification procedure, prenatal/postnatal notification exception, My Number information sharing, electronic filing, retrospective approval, and concerns about automated enrollment."
+      },
+      {
+        "id": "s3",
+        "url": "https://laws.e-gov.go.jp/law/335M50000100012",
+        "type": "primary",
+        "accessed_on": "2026-11-15",
+        "findings": "Amendment history lists Ordinance No.121 effective October 1, 2026; full amended operative provisions still need article-by-article comparison."
+      }
+    ],
+    "confirmed_facts": [
+      {
+        "statement": "The public-comment results identify the final instrument as MHLW Ordinance No.121 of 2026 and state promulgation on July 31, 2026.",
+        "sources": [
+          "s1"
+        ]
+      },
+      {
+        "statement": "The public-comment results record four submitted comments and no draft revision in response to them.",
+        "sources": [
+          "s1"
+        ]
+      },
+      {
+        "statement": "MHLW states that childcare-period exemption generally uses notification because comprehensive identification of eligible insured persons is difficult, while electronic filing via Mynaportal and omission of certain attachments via My Number information sharing are available.",
+        "sources": [
+          "s2"
+        ]
+      },
+      {
+        "statement": "MHLW states that where a Category I insured person previously notified a prenatal/postnatal exemption and continuing childcare exemption eligibility can be confirmed, the childcare notification can be omitted.",
+        "sources": [
+          "s2"
+        ]
+      },
+      {
+        "statement": "MHLW states that notifications can be made from October 1, 2026 and that the notification itself has no limitation period; qualifying past periods can be approved retrospectively on proof, though prompt filing is encouraged.",
+        "sources": [
+          "s2"
+        ]
+      }
+    ],
+    "original_hold": {
+      "state": "BLOCKED",
+      "reason": "Promulgated operative text of MHLW Ordinance 121, amended provisions, precise eligibility and transitional measures have not been independently compared. Policy analysis is draft only; publication prohibited.",
+      "unblock_condition": "official_records_change"
+    },
+    "open_questions_at_hold": [
+      "Inspect the complete promulgated Ordinance No.121 and the exact amended articles and forms; compare previous and current text before finalizing the explainer.",
+      "Confirm the precise eligibility rules, parent categories, months of exemption, transitional rules and any exceptions directly against operative law and the Child and Child-Rearing Support Act amendment.",
+      "Review any official explanatory materials on policy background and ensure three-language text aligns with each exact operative provision.",
+      "Produce full English dossier JSON and aligned JA/zh-Hans locale JSON, then compute native fingerprint and English blob SHA, run mandatory CI and substantive review."
+    ]
+  }
+}
