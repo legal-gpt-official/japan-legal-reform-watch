@@ -6,26 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:JLRW public comment deadlines — Energy / Environment
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:jlrw-raw-65ffc978298ac054-comment-deadline@legal-gpt-official.github.io
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Public comment closes: Draft revisions to long-term decarbonized po
- wer auction guidelines and fourth-round framework
-DESCRIPTION:Closes 2026-12-23 23:59 JST.\nOriginal title: 次世代電力
- ・ガス事業基盤構築小委員会 電力安定供給ワーキング
- グループ 長期脱炭素電源オークションの第４回募集に
- 向けて（改定案） 長期脱炭素電源オークションガイド
- ライン（改定案）についての意見公募\ne-Gov Public Comment\
- nOfficial source: https://public-comment.e-gov.go.jp/servlet/Public?CLASSN
- AME=PCMMSTDETAIL&id=620340106&Mode=0\nMonitoring aid only\; not legal advi
- ce or an official translation. Original Japanese official sources remain a
- uthoritative.
-TRANSP:TRANSPARENT
-URL:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAI
- L&id=620340106&Mode=0
-END:VEVENT
-BEGIN:VEVENT
 UID:jlrw-raw-198e2210c2a4c9f4-comment-deadline@legal-gpt-official.github.io
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20270104
@@ -207,5 +187,23 @@ DESCRIPTION:Closes 2027-01-25 23:59 JST.\nOriginal title: 特定ガス消
 TRANSP:TRANSPARENT
 URL:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAI
  L&id=595320139&Mode=0
+END:VEVENT
+BEGIN:VEVENT
+UID:jlrw-raw-e6ebeccf5caff7c7-comment-deadline@legal-gpt-official.github.io
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Public comment closes: Draft revised guidelines for designating mar
+ ine renewable energy development promotion zones
+DESCRIPTION:Closes 2027-01-29 17:00 JST.\nOriginal title: 海洋再生可
+ 能エネルギー発電設備整備促進区域指定ガイドライン
+ （改訂案）に対する意見募集について\ne-Gov Public Comment\
+ nOfficial source: https://public-comment.e-gov.go.jp/servlet/Public?CLASSN
+ AME=PCMMSTDETAIL&id=620340109&Mode=0\nMonitoring aid only\; not legal advi
+ ce or an official translation. Original Japanese official sources remain a
+ uthoritative.
+TRANSP:TRANSPARENT
+URL:https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAI
+ L&id=620340109&Mode=0
 END:VEVENT
 END:VCALENDAR
