@@ -22,7 +22,7 @@
       "branch": "explainer/raw-a774a90138a1dcf2",
       "head_sha": "a40e4ce6f341853e9515342122327940c851a785",
       "pr_state": "open",
-      "pr_draft": true,
+      "pr_draft": false,
       "labels": [],
       "pr_created_at": "2026-11-20T02:04:05Z",
       "automerge_eligible_files": true,
@@ -30,22 +30,23 @@
         "failed_runs": 0,
         "run_id": 51473683139,
         "head_sha": "a40e4ce6f341853e9515342122327940c851a785",
-        "status": "in_progress",
-        "conclusion": null,
-        "tests_ok": false,
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
         "failed_steps": [],
-        "completed_at": null,
-        "duration_s": null
+        "completed_at": "2026-12-24T00:32:36Z",
+        "duration_s": 97
       },
-      "stage": "CI_RUNNING",
-      "last_success_stage": "CI_RUNNING",
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
       "stage_history": {
         "DRAFTED": "2026-11-20T02:04:05Z",
         "RESEARCH_REQUIRED": "2026-11-20T02:04:05Z",
         "SOURCES_VERIFIED": "2026-12-23T03:39:41Z",
         "EN_READY": "2026-12-23T03:39:41Z",
         "JA_ZH_READY": "2026-12-24T00:32:35Z",
-        "STAMPED_AND_SYNCED": "2026-12-24T00:32:35Z"
+        "STAMPED_AND_SYNCED": "2026-12-24T00:32:35Z",
+        "CI_PASSED": "2026-12-24T00:32:36Z"
       },
       "sources": {
         "fetched": 7,
@@ -55,9 +56,9 @@
       },
       "unconfirmed": [],
       "blockers": [],
-      "next_action": "Wait for Pull request checks run 51473683139 on a40e4ce6f341.",
-      "updated_at": "2026-12-24T00:32:35Z",
-      "run_id": "51473825265"
+      "next_action": "Add legal-content-verified only after the substantive legal review is complete.",
+      "updated_at": "2026-12-24T01:56:53Z",
+      "run_id": "51486856250"
     },
     "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7": {
       "dossier_id": "agricultural-fisheries-cooperative-financial-strengthening-2026-ordinance-7",
@@ -2033,9 +2034,10 @@
       "seed_item_id": "raw-0e515967ae2d69ca",
       "related_item_ids": [
         "raw-0e515967ae2d69ca",
+        "raw-27b4961e8fe69664",
         "raw-ef65305480583a2a"
       ],
-      "source_fingerprint": "sha256:971012308255fb080a3e5269c9a9b948",
+      "source_fingerprint": "sha256:a26eb6c1288d7e12b27cf3d8485c5d95",
       "pr": 243,
       "branch": "explainer/raw-0e515967ae2d69ca",
       "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
@@ -2514,8 +2516,10 @@
       "branch": "explainer/raw-b116141db6cb37a4",
       "head_sha": "dbc3b1e75b48fbdd8bfad98f7d791862c75ae3e7",
       "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-11-17T01:56:53Z",
       "automerge_eligible_files": true,
       "ci": {
@@ -2548,9 +2552,9 @@
       },
       "unconfirmed": [],
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-12-24T00:32:35Z",
-      "run_id": "51473825265"
+      "next_action": "Automerge will merge on the next event or the hourly safety run (:10).",
+      "updated_at": "2026-12-24T01:56:53Z",
+      "run_id": "51486856250"
     },
     "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81": {
       "dossier_id": "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
@@ -2855,6 +2859,69 @@
       "updated_at": "2026-12-21T02:40:48Z",
       "run_id": "50715866129"
     },
+    "social-insurance-labor-consultant-act-amendment-2025-act-77": {
+      "dossier_id": "social-insurance-labor-consultant-act-amendment-2025-act-77",
+      "kind": "new",
+      "queue_id": "instrument:令和七年法律第七十七号",
+      "seed_item_id": "raw-9d2ddf21601b7faa",
+      "related_item_ids": [
+        "raw-9d2ddf21601b7faa",
+        "raw-adcc0885a2f36a8a",
+        "raw-c923f1eb55ba5603"
+      ],
+      "source_fingerprint": "sha256:45593ad3fbba6f380bd80965c55cfcbf",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:8b5193a9bbfe4e5df23539f381b41da5",
+        "pack": "data/explainer_evidence/raw-9d2ddf21601b7faa.json"
+      },
+      "pr": 253,
+      "branch": "explainer/raw-9d2ddf21601b7faa",
+      "head_sha": "fc47a5cc9bff9f04c0c0f0849263bfdae3bed6bf",
+      "pr_state": "open",
+      "pr_draft": false,
+      "labels": [],
+      "pr_created_at": "2026-12-24T00:33:49Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 51474141774,
+        "head_sha": "fc47a5cc9bff9f04c0c0f0849263bfdae3bed6bf",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-24T00:35:41Z",
+        "duration_s": 110
+      },
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
+      "stage_history": {
+        "DRAFTED": "2026-12-24T00:33:49Z",
+        "RESEARCH_REQUIRED": "2026-12-24T00:33:49Z",
+        "SOURCES_VERIFIED": "2026-12-24T01:56:53Z",
+        "EN_READY": "2026-12-24T01:56:53Z",
+        "JA_ZH_READY": "2026-12-24T01:56:53Z",
+        "STAMPED_AND_SYNCED": "2026-12-24T01:56:53Z",
+        "CI_PASSED": "2026-12-24T00:35:41Z"
+      },
+      "sources": {
+        "fetched": 6,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "No ministry overview, Diet rationale or official explanation of the Article 2-2 deletion of 'litigation' is in the evidence pack; the explainer states the text change only and does not infer an expansion of court-assistant scope.",
+        "Whether MHLW guidance defines standards, reporting or independence requirements for the Article 2 item 3 compliance audit is unconfirmed in the materials reviewed.",
+        "Penalties for breach of Article 26 are not quoted in the evidence pack diff and are not stated in the explainer."
+      ],
+      "blockers": [],
+      "next_action": "Add legal-content-verified only after the substantive legal review is complete.",
+      "updated_at": "2026-12-24T01:56:53Z",
+      "run_id": "51486856250"
+    },
     "tax-special-measures-research-designation-notice-2026": {
       "dossier_id": "tax-special-measures-research-designation-notice-2026",
       "kind": "new",
@@ -2871,29 +2938,33 @@
       },
       "pr": 156,
       "branch": "explainer/raw-0549bdaf78bfe729",
-      "head_sha": "d5746b8d65b5cd47dda0c8228922f0a3e8d1a6b5",
+      "head_sha": "abf23d1fb660f973362ebb45e1ce62b6901519b9",
       "pr_state": "open",
-      "pr_draft": true,
+      "pr_draft": false,
       "labels": [],
       "pr_created_at": "2026-11-14T05:04:48Z",
-      "automerge_eligible_files": false,
+      "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 0,
-        "run_id": 51234907119,
-        "head_sha": "d5746b8d65b5cd47dda0c8228922f0a3e8d1a6b5",
+        "run_id": 51473939747,
+        "head_sha": "abf23d1fb660f973362ebb45e1ce62b6901519b9",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-12-23T03:11:37Z",
-        "duration_s": 127
+        "completed_at": "2026-12-24T00:34:28Z",
+        "duration_s": 113
       },
-      "stage": "SOURCES_VERIFIED",
-      "last_success_stage": "SOURCES_VERIFIED",
+      "stage": "CI_PASSED",
+      "last_success_stage": "CI_PASSED",
       "stage_history": {
         "DRAFTED": "2026-11-14T05:04:48Z",
         "RESEARCH_REQUIRED": "2026-11-14T05:04:48Z",
-        "SOURCES_VERIFIED": "2026-12-23T03:39:41Z"
+        "SOURCES_VERIFIED": "2026-12-23T03:39:41Z",
+        "EN_READY": "2026-12-24T01:56:53Z",
+        "JA_ZH_READY": "2026-12-24T01:56:53Z",
+        "STAMPED_AND_SYNCED": "2026-12-24T01:56:53Z",
+        "CI_PASSED": "2026-12-24T00:34:28Z"
       },
       "sources": {
         "fetched": 4,
@@ -2902,12 +2973,10 @@
         "failed_by_error": {}
       },
       "unconfirmed": [],
-      "blockers": [
-        "write the English explainer data/explainers/tax-special-measures-research-designation-notice-2026.json"
-      ],
-      "next_action": "Write / fix the English explainer, then run explainer_preflight.py check tax-special-measures-research-designation-notice-2026. First: write the English explainer data/explainers/tax-special-measures-research-designation-notice-2026.json",
-      "updated_at": "2026-12-23T03:39:41Z",
-      "run_id": "51239602254"
+      "blockers": [],
+      "next_action": "Add legal-content-verified only after the substantive legal review is complete.",
+      "updated_at": "2026-12-24T01:56:53Z",
+      "run_id": "51486856250"
     },
     "waste-management-act-2026-ministerial-ordinance-25": {
       "dossier_id": "waste-management-act-2026-ministerial-ordinance-25",
@@ -3200,8 +3269,8 @@
     },
     "2026-12-24": {
       "new": {
-        "drafted": 0,
-        "ci_passed": 1,
+        "drafted": 1,
+        "ci_passed": 4,
         "merged": 0,
         "pages_deployed": 0,
         "live_verified": 0
@@ -3234,6 +3303,12 @@
     ]
   },
   "evidence_index": {
+    "raw-010850cad625aa55": {
+      "status": "ready",
+      "source_fingerprint": "sha256:a92af3d2f59cc2e4456e1c4d40bae943",
+      "instruments": 1,
+      "draft_documents": false
+    },
     "raw-01e68fae9a6a2a17": {
       "status": "ready",
       "source_fingerprint": "sha256:16b7f925579445bbc939dc989d4f7b14",
@@ -3270,6 +3345,18 @@
       "instruments": 1,
       "draft_documents": false
     },
+    "raw-110fd259dc3b25a7": {
+      "status": "ready",
+      "source_fingerprint": "sha256:11903530ec190f2081bc54be319ec827",
+      "instruments": 1,
+      "draft_documents": false
+    },
+    "raw-12b66ec953087ab4": {
+      "status": "ready",
+      "source_fingerprint": "sha256:79d450cc70e19f4e74cb4bbb12d67718",
+      "instruments": 5,
+      "draft_documents": false
+    },
     "raw-13e8ec9c622f3a8a": {
       "status": "ready",
       "source_fingerprint": "sha256:e475be5f0dea97682e5e315feee36a21",
@@ -3281,6 +3368,12 @@
       "source_fingerprint": "sha256:b10a860da8d3cb299e595643549a85ad",
       "instruments": 1,
       "draft_documents": true
+    },
+    "raw-1d73cbefe775848f": {
+      "status": "ready",
+      "source_fingerprint": "sha256:6a88b70587da1e10b628c36bc79664a6",
+      "instruments": 1,
+      "draft_documents": false
     },
     "raw-275968e53a583f44": {
       "status": "partial",
@@ -3306,11 +3399,23 @@
       "instruments": 15,
       "draft_documents": false
     },
+    "raw-3271db4589e00248": {
+      "status": "ready",
+      "source_fingerprint": "sha256:9a5a9ce7431e4fd384baf3ed28907b47",
+      "instruments": 2,
+      "draft_documents": false
+    },
     "raw-37f8e60f31a1169b": {
       "status": "draft_only",
       "source_fingerprint": "sha256:6dbf1f89df9d21629e6b6d25efc9d7c6",
       "instruments": 0,
       "draft_documents": true
+    },
+    "raw-3c2ea02bc7c5b1ab": {
+      "status": "ready",
+      "source_fingerprint": "sha256:83621bf57bdbaa23f42573f9cf0c15b2",
+      "instruments": 4,
+      "draft_documents": false
     },
     "raw-478aed8d187d97e4": {
       "status": "ready",
@@ -3372,6 +3477,12 @@
       "instruments": 0,
       "draft_documents": false
     },
+    "raw-790b72c22426999c": {
+      "status": "ready",
+      "source_fingerprint": "sha256:0f1cfefc7696bf285b1dbb68d48a7082",
+      "instruments": 1,
+      "draft_documents": false
+    },
     "raw-8050a32989c89dcd": {
       "status": "draft_only",
       "source_fingerprint": "sha256:8f458fd066791597ce44aa7f33c79516",
@@ -3383,6 +3494,12 @@
       "source_fingerprint": "sha256:cebe6091f3536e68fb1d3a18d2d2c5c4",
       "instruments": 0,
       "draft_documents": true
+    },
+    "raw-893eb69a0db1a46e": {
+      "status": "ready",
+      "source_fingerprint": "sha256:93f46733fa3d93ea309980b6471450cb",
+      "instruments": 1,
+      "draft_documents": false
     },
     "raw-8bd08d4083d34049": {
       "status": "draft_only",
