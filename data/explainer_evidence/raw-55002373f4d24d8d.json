@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "seed_item_id": "raw-55002373f4d24d8d",
+  "queue_id": "instrument:令和八年内閣府・厚生労働省令第八号",
+  "title_ja": "労働金庫法施行規則の一部を改正する命令",
+  "related_item_ids": [
+    "raw-55002373f4d24d8d"
+  ],
+  "source_fingerprint": "sha256:e640ebfed8b046319245c5ae65cf0015",
+  "status": "ready",
+  "instruments": [
+    {
+      "status": "ok",
+      "law_id": "357M50002040001",
+      "law_title": "労働金庫法施行規則",
+      "law_num": "昭和五十七年大蔵省・労働省令第一号",
+      "revision_id": "357M50002040001_20270401_508M60000102008",
+      "previous_revision_id": "357M50002040001_20261211_508M60000102011",
+      "amendment_law_id": "508M60000102008",
+      "amendment_law_num": "令和八年内閣府・厚生労働省令第八号",
+      "amendment_law_title": "労働金庫法施行規則の一部を改正する命令",
+      "promulgation_date": "2026-06-12",
+      "effective_stages": [
+        {
+          "revision_id": "357M50002040001_20270401_508M60000102008",
+          "effective_date": "2027-04-01",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "UnEnforced"
+        },
+        {
+          "revision_id": "357M50002040001_20260615_508M60000102008",
+          "effective_date": "2026-06-15",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "PreviousEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "partially_in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/357M50002040001",
+        "sha256": "da61610963bf3df20b8dc8ed704da06b260781e209e1c26accab94161e54c003",
+        "fetched_at": "2026-12-25T01:32:19Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/357M50002040001_20270401_508M60000102008?response_format=json&law_full_text_format=json",
+        "sha256": "b3c6ca1d5e2e1f03df3e3e101a341b265bb82d3e8d5792da7e73d2850c3c942a",
+        "fetched_at": "2026-12-25T01:32:20Z"
+      },
+      "supplementary_provisions": "附 則この命令は、令和八年六月十五日から施行する。ただし、第四十五条第三項第十一号の改正規定は、令和九年四月一日から施行する。",
+      "effective_sentences": [
+        "附 則この命令は、令和八年六月十五日から施行する。",
+        "ただし、第四十五条第三項第十一号の改正規定は、令和九年四月一日から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/357M50002040001_20261211_508M60000102011?response_format=json&law_full_text_format=json",
+        "sha256": "f4f70afe5789143bb61bd9c2c6c4cc080b7f35f755fc7d85782053e5b4c4d437",
+        "fetched_at": "2026-12-25T01:32:20Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "本則/第45条",
+            "label": "第45条",
+            "old": "（金庫の子会社の範囲等） 第四十五条 法第五十八条の三第一項第一号に規定する労働金庫その他これに類する者として内閣府令・厚生労働省令で定めるもの及び法第五十八条の五第一項第六号に規定する労働金庫連合会、その子会社その他これらに類する者として内閣府令・厚生労働省令で定めるものは、金庫の子会社等（銀行法第十四条の二第二号に規定する子会社等をいい、労働金庫連合会にあつては、当該労働金庫連合会の子会社（同項第一号及び第一号の二に掲げる会社に限る。）を除く。）とする。\n２ 法第五十八条の三第一項第一号イ又は第五十八条の五第二項第一号に規定する内閣府令・厚生労働省令で定めるものは、次に掲げるもの（労働金庫にあつては、第二十三号及び同号に掲げる業務に準ずるものとして第二十五号に基づき定められた業務並びに附帯する業務を除く。）とする。一 他の事業者等のための不動産（原則として、自らを子会社とする金庫又はその子会社から取得し、又は賃借した事業用不動産に限る。）の賃貸又は他の事業者等の所有する不動産若しくはそれに付随する設備の保守、点検その他の管理を行う業務\n二 他の事業者等の役員又は職員のための福利厚生に関する事務を行う業務\n三 他の事業者等の事務の用に供する物品の購入又は管理を行う業務\n四 他の事業者等の事務に係る文書、証票その他の書類の印刷又は製本を行う業務\n五 他の事業者等の業務に関する広告、宣伝、調査、情報の分析又は情報の提供を行う業務（第九号に掲げる業務に該当するものを除く。）\n六 他の事業者等のための自動車の運行又は保守、点検その他の管理を行う業務\n七 他の事業者等の現金自動支払機その他の金融庁長官及び厚生労働大臣が別に定める機械（以下「現金自動支払機等」という。）の保守、点検その他の管理を行う業務\n八 他の事業者等の業務に係る契約の締結についての勧誘又は当該契約の内容に係る説明を行う葉書又は封書の作成又は発送を行う業務\n九 他の事業者等の行う資金の貸付けその他の信用供与に係る債権の担保の目的となる財産の評価、当該担保の目的となつている財産の管理その他当該財産に関し必要となる事務を行う業務\n十 他の事業者等が資金の貸付けその他の信用供与に係る債権の回収のために担保権を実行する必要がある場合に、当該他の事業者等のために当該債権の担保の目的となつている財産（不動産を除く。）の売買の代理又は媒介を行う業務\n十一 他の事業者等の行う資金の貸付け（住宅の購入に必要な資金の貸付けその他の消費者に対する資金の貸付けに限る。）に関し相談に応ずる業務又は当該資金の貸付けに係る事務の取次ぎその他当該資金の貸付けに関し必要となる事務を行う業務\n十二 他の事業者等の行う外国為替取引、信用状若しくは旅行小切手に関する業務又は輸出入その他の対外取引のため直接必要な資金に関する貸付け、手形の割引、債務の保証若しくは手形の引受けに関し必要となる事務を行う業務\n十三 他の事業者等の事務に係る計算を行う業務\n十四 他の事業者等の事務に係る文書、証票その他の書類の作成、整理、保管、発送又は配送を行う業務\n十五 他の事業者等と当該他の事業者等の顧客との間の事務の取次ぎを行う業務\n十六 労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律第二条第三号に規定する労働者派遣事業\n十七 他の事業者等のために電子計算機に関する事務を行う業務（電子計算機を使用することにより機能するシステムの設計、開発若しくは保守又はプログラムの設計、作成、販売（プログラムの販売に伴い必要となる附属機器の販",
+            "new": "（金庫の子会社の範囲等） 第四十五条 法第五十八条の三第一項第一号に規定する労働金庫その他これに類する者として内閣府令・厚生労働省令で定めるもの及び法第五十八条の五第一項第六号に規定する労働金庫連合会、その子会社その他これらに類する者として内閣府令・厚生労働省令で定めるものは、金庫の子会社等（銀行法第十四条の二第二号に規定する子会社等をいい、労働金庫連合会にあつては、当該労働金庫連合会の子会社（同項第一号及び第一号の二に掲げる会社に限る。）を除く。）とする。\n２ 法第五十八条の三第一項第一号イ又は第五十八条の五第二項第一号に規定する内閣府令・厚生労働省令で定めるものは、次に掲げるもの（労働金庫にあつては、第二十三号及び同号に掲げる業務に準ずるものとして第二十五号に基づき定められた業務並びに附帯する業務を除く。）とする。一 他の事業者等のための不動産（原則として、自らを子会社とする金庫又はその子会社から取得し、又は賃借した事業用不動産に限る。）の賃貸又は他の事業者等の所有する不動産若しくはそれに付随する設備の保守、点検その他の管理を行う業務\n二 他の事業者等の役員又は職員のための福利厚生に関する事務を行う業務\n三 他の事業者等の事務の用に供する物品の購入又は管理を行う業務\n四 他の事業者等の事務に係る文書、証票その他の書類の印刷又は製本を行う業務\n五 他の事業者等の業務に関する広告、宣伝、調査、情報の分析又は情報の提供を行う業務（第九号に掲げる業務に該当するものを除く。）\n六 他の事業者等のための自動車の運行又は保守、点検その他の管理を行う業務\n七 他の事業者等の現金自動支払機その他の金融庁長官及び厚生労働大臣が別に定める機械（以下「現金自動支払機等」という。）の保守、点検その他の管理を行う業務\n八 他の事業者等の業務に係る契約の締結についての勧誘又は当該契約の内容に係る説明を行う葉書又は封書の作成又は発送を行う業務\n九 他の事業者等の行う資金の貸付けその他の信用供与に係る債権の担保の目的となる財産の評価、当該担保の目的となつている財産の管理その他当該財産に関し必要となる事務を行う業務\n十 他の事業者等が資金の貸付けその他の信用供与に係る債権の回収のために担保権を実行する必要がある場合に、当該他の事業者等のために当該債権の担保の目的となつている財産（不動産を除く。）の売買の代理又は媒介を行う業務\n十一 他の事業者等の行う資金の貸付け（住宅の購入に必要な資金の貸付けその他の消費者に対する資金の貸付けに限る。）に関し相談に応ずる業務又は当該資金の貸付けに係る事務の取次ぎその他当該資金の貸付けに関し必要となる事務を行う業務\n十二 他の事業者等の行う外国為替取引、信用状若しくは旅行小切手に関する業務又は輸出入その他の対外取引のため直接必要な資金に関する貸付け、手形の割引、債務の保証若しくは手形の引受けに関し必要となる事務を行う業務\n十三 他の事業者等の事務に係る計算を行う業務\n十四 他の事業者等の事務に係る文書、証票その他の書類の作成、整理、保管、発送又は配送を行う業務\n十五 他の事業者等と当該他の事業者等の顧客との間の事務の取次ぎを行う業務\n十六 労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律第二条第三号に規定する労働者派遣事業\n十七 他の事業者等のために電子計算機に関する事務を行う業務（電子計算機を使用することにより機能するシステムの設計、開発若しくは保守又はプログラムの設計、作成、販売（プログラムの販売に伴い必要となる附属機器の販",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "delete",
+                "before": "くは同条第五項に規定する第三者型前払式支払手段を発行する業務又はこれらの手段を販売する業務\n十 削除\n十一 機械類その他の物件を使用させる業務（法第五十八条第二項第二十二号又は第五十八条の二第一項第二十号に掲げる要件を全て満たす契約に基づき",
+                "old": "行われる業務であつて、金融庁長官及び厚生労働大臣が定める基準により主として",
+                "new": "",
+                "after": "当該業務が行われない場合を除く。）\n十二 次に掲げる行為により他の国内の会社その他の団体に対しその事業に必要な資金を供給する業務イ 当該団体に対し資金の貸付けを行うこと。\nロ 当該団体の発行する社債（法第五十八条第六項第一号イに掲げる短期社",
+                "sentence": "十一 機械類その他の物件を使用させる業務（法第五十八条第二項第二十二号又は第五十八条の二第一項第二十号に掲げる要件を全て満たす契約に基づき当該業務が行われない場合を除く。）"
+              },
+              {
+                "op": "replace",
+                "before": "\n十 削除\n十一 機械類その他の物件を使用させる業務（法第五十八条第二項第二十二号又は第五十八条の二第一項第二十号に掲げる要件を全て満たす契約に基づき行われる業務であつて、金融庁長官及び厚生労働大臣が定める基準により主として当該業務が行われ",
+                "old": "る",
+                "new": "ない",
+                "after": "場合を除く。）\n十二 次に掲げる行為により他の国内の会社その他の団体に対しその事業に必要な資金を供給する業務イ 当該団体に対し資金の貸付けを行うこと。\nロ 当該団体の発行する社債（法第五十八条第六項第一号イに掲げる短期社債を除く。）を取得す",
+                "sentence": "十一 機械類その他の物件を使用させる業務（法第五十八条第二項第二十二号又は第五十八条の二第一項第二十号に掲げる要件を全て満たす契約に基づき当該業務が行われない場合を除く。）"
+              },
+              {
+                "op": "replace",
+                "before": "削除\n十一 機械類その他の物件を使用させる業務（法第五十八条第二項第二十二号又は第五十八条の二第一項第二十号に掲げる要件を全て満たす契約に基づき行われる業務であつて、金融庁長官及び厚生労働大臣が定める基準により主として当該業務が行われる場合",
+                "old": "に限る",
+                "new": "を除く",
+                "after": "。）\n十二 次に掲げる行為により他の国内の会社その他の団体に対しその事業に必要な資金を供給する業務イ 当該団体に対し資金の貸付けを行うこと。\nロ 当該団体の発行する社債（法第五十八条第六項第一号イに掲げる短期社債を除く。）を取得すること。\n",
+                "sentence": "十一 機械類その他の物件を使用させる業務（法第五十八条第二項第二十二号又は第五十八条の二第一項第二十号に掲げる要件を全て満たす契約に基づき当該業務が行われない場合を除く。）"
+              }
+            ],
+            "full_length": {
+              "old": 16794,
+              "new": 16758
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [
+        {
+          "label": "第45条",
+          "kind": "further",
+          "sentence": "（金庫の子会社の範囲等） 第四十五条 法第五十八条の三第一項第一号に規定する労働金庫その他これに類する者として内閣府令・厚生労働省令で定めるもの及び法第五十八条の五第一項第六号に規定する労働金庫連合会、その子会社その他これらに類する者として内閣府令・厚生労働省令で定めるものは、金庫の子会社等（銀行法第十四条の二第二号に規定する子会社等をいい、労働金庫連合会にあつては、当該労働金庫連合会の子会社（同項第一号及び第一号の二に掲げる会社に限る。）を除く。）とする。"
+        },
+        {
+          "label": "第45条",
+          "kind": "implements",
+          "sentence": "２ 法第五十八条の三第一項第一号イ又は第五十八条の五第二項第一号に規定する内閣府令・厚生労働省令で定めるものは、次に掲げるもの（労働金庫にあつては、第二十三号及び同号に掲げる業務に準ずるものとして第二十五号に基づき定められた業務並びに附帯する業務を除く。）とする。"
+        }
+      ],
+      "modality_sentences": [
+        {
+          "label": "第45条",
+          "kind": "exception",
+          "sentence": "（金庫の子会社の範囲等） 第四十五条 法第五十八条の三第一項第一号に規定する労働金庫その他これに類する者として内閣府令・厚生労働省令で定めるもの及び法第五十八条の五第一項第六号に規定する労働金庫連合会、その子会社その他これらに類する者として内閣府令・厚生労働省令で定めるものは、金庫の子会社等（銀行法第十四条の二第二号に規定する子会社等をいい、労働金庫連合会にあつては、当該労働金庫連合会の子会社（同項第一号及び第一号の二に掲げる会社に限る。）を除く。）とする。"
+        },
+        {
+          "label": "第45条",
+          "kind": "exception",
+          "sentence": "２ 法第五十八条の三第一項第一号イ又は第五十八条の五第二項第一号に規定する内閣府令・厚生労働省令で定めるものは、次に掲げるもの（労働金庫にあつては、第二十三号及び同号に掲げる業務に準ずるものとして第二十五号に基づき定められた業務並びに附帯する業務を除く。）とする。"
+        },
+        {
+          "label": "第45条",
+          "kind": "exception",
+          "sentence": "五 他の事業者等の業務に関する広告、宣伝、調査、情報の分析又は情報の提供を行う業務（第九号に掲げる業務に該当するものを除く。）"
+        },
+        {
+          "label": "第45条",
+          "kind": "exception",
+          "sentence": "十 他の事業者等が資金の貸付けその他の信用供与に係る債権の回収のために担保権を実行する必要がある場合に、当該他の事業者等のために当該債権の担保の目的となつている財産（不動産を除く。）の売買の代理又は媒介を行う業務"
+        },
+        {
+          "label": "第45条",
+          "kind": "exception",
+          "sentence": "十一 機械類その他の物件を使用させる業務（法第五十八条第二項第二十二号又は第五十八条の二第一項第二十号に掲げる要件を全て満たす契約に基づき当該業務が行われない場合を除く。）"
+        }
+      ],
+      "raw_id": "raw-55002373f4d24d8d"
+    }
+  ],
+  "drafts": [],
+  "fetch_errors": [],
+  "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+  "facts": {
+    "instrument_form": {
+      "status": "machine_confirmed",
+      "value": "in_force_instrument",
+      "stage": "partially_in_force",
+      "evidence": [
+        "357M50002040001_20270401_508M60000102008"
+      ]
+    },
+    "promulgation_date": {
+      "status": "machine_confirmed",
+      "value": "2026-06-12",
+      "evidence": [
+        "357M50002040001_20270401_508M60000102008"
+      ]
+    },
+    "effective_date": {
+      "status": "machine_confirmed",
+      "value": [
+        "2026-06-15",
+        "2027-04-01"
+      ],
+      "delegated": [],
+      "evidence": [
+        "357M50002040001_20260615_508M60000102008",
+        "357M50002040001_20270401_508M60000102008"
+      ]
+    },
+    "partial_effective_date": {
+      "status": "machine_confirmed",
+      "value": [
+        "2026-06-15",
+        "2027-04-01"
+      ],
+      "note": "several commencement stages"
+    },
+    "amended_provisions": {
+      "status": "machine_confirmed",
+      "value": [
+        "第45条"
+      ],
+      "evidence": [
+        "357M50002040001_20270401_508M60000102008"
+      ]
+    },
+    "old_vs_new": {
+      "status": "requires_ai",
+      "note": "diff below is exact; describe its legal effect from the quoted texts"
+    },
+    "transitional_measures": {
+      "status": "machine_confirmed",
+      "value": [],
+      "note": "the amending instrument's supplementary provisions contain no transitional sentence"
+    },
+    "delegation": {
+      "status": "requires_ai",
+      "value": [
+        {
+          "label": "第45条",
+          "kind": "further",
+          "sentence": "（金庫の子会社の範囲等） 第四十五条 法第五十八条の三第一項第一号に規定する労働金庫その他これに類する者として内閣府令・厚生労働省令で定めるもの及び法第五十八条の五第一項第六号に規定する労働金庫連合会、その子会社その他これらに類する者として内閣府令・厚生労働省令で定めるものは、金庫の子会社等（銀行法第十四条の二第二号に規定する子会社等をいい、労働金庫連合会にあつては、当該労働金庫連合会の子会社（同項第一号及び第一号の二に掲げる会社に限る。）を除く。）とする。"
+        },
+        {
+          "label": "第45条",
+          "kind": "implements",
+          "sentence": "２ 法第五十八条の三第一項第一号イ又は第五十八条の五第二項第一号に規定する内閣府令・厚生労働省令で定めるものは、次に掲げるもの（労働金庫にあつては、第二十三号及び同号に掲げる業務に準ずるものとして第二十五号に基づき定められた業務並びに附帯する業務を除く。）とする。"
+        }
+      ],
+      "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+    },
+    "scope": {
+      "status": "requires_ai"
+    },
+    "obligation_type": {
+      "status": "requires_ai",
+      "hints": [
+        {
+          "label": "第45条",
+          "kind": "exception",
+          "sentence": "（金庫の子会社の範囲等） 第四十五条 法第五十八条の三第一項第一号に規定する労働金庫その他これに類する者として内閣府令・厚生労働省令で定めるもの及び法第五十八条の五第一項第六号に規定する労働金庫連合会、その子会社その他これらに類する者として内閣府令・厚生労働省令で定めるものは、金庫の子会社等（銀行法第十四条の二第二号に規定する子会社等をいい、労働金庫連合会にあつては、当該労働金庫連合会の子会社（同項第一号及び第一号の二に掲げる会社に限る。）を除く。）とする。"
+        },
+        {
+          "label": "第45条",
+          "kind": "exception",
+          "sentence": "２ 法第五十八条の三第一項第一号イ又は第五十八条の五第二項第一号に規定する内閣府令・厚生労働省令で定めるものは、次に掲げるもの（労働金庫にあつては、第二十三号及び同号に掲げる業務に準ずるものとして第二十五号に基づき定められた業務並びに附帯する業務を除く。）とする。"
+        },
+        {
+          "label": "第45条",
+          "kind": "exception",
+          "sentence": "五 他の事業者等の業務に関する広告、宣伝、調査、情報の分析又は情報の提供を行う業務（第九号に掲げる業務に該当するものを除く。）"
+        },
+        {
+          "label": "第45条",
+          "kind": "exception",
+          "sentence": "十 他の事業者等が資金の貸付けその他の信用供与に係る債権の回収のために担保権を実行する必要がある場合に、当該他の事業者等のために当該債権の担保の目的となつている財産（不動産を除く。）の売買の代理又は媒介を行う業務"
+        },
+        {
+          "label": "第45条",
+          "kind": "exception",
+          "sentence": "十一 機械類その他の物件を使用させる業務（法第五十八条第二項第二十二号又は第五十八条の二第一項第二十号に掲げる要件を全て満たす契約に基づき当該業務が行われない場合を除く。）"
+        }
+      ]
+    },
+    "policy_background": {
+      "status": "requires_ai"
+    },
+    "business_impact": {
+      "status": "requires_ai"
+    }
+  },
+  "case_file_template": {
+    "schema_version": 1,
+    "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+    "kind": "new",
+    "queue_id": "instrument:令和八年内閣府・厚生労働省令第八号",
+    "seed_item_id": "raw-55002373f4d24d8d",
+    "hold": null,
+    "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+    "sources": [
+      {
+        "id": "s1",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/357M50002040001",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-25T01:32:19Z",
+        "sha256": "da61610963bf3df20b8dc8ed704da06b260781e209e1c26accab94161e54c003",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-55002373f4d24d8d"
+      },
+      {
+        "id": "s2",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/357M50002040001_20270401_508M60000102008?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-25T01:32:20Z",
+        "sha256": "b3c6ca1d5e2e1f03df3e3e101a341b265bb82d3e8d5792da7e73d2850c3c942a",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-55002373f4d24d8d"
+      },
+      {
+        "id": "s3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/357M50002040001_20261211_508M60000102011?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-25T01:32:20Z",
+        "sha256": "f4f70afe5789143bb61bd9c2c6c4cc080b7f35f755fc7d85782053e5b4c4d437",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-55002373f4d24d8d"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "category": "instrument_form",
+        "status": "confirmed",
+        "statement": "e-Gov records the amendment as partially_in_force (in_force_instrument) as of the evidence date.",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-55002373f4d24d8d#instrument_form",
+        "value": "in_force_instrument"
+      },
+      {
+        "id": "f2",
+        "category": "promulgation_date",
+        "status": "confirmed",
+        "statement": "Promulgated 2026-06-12 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-55002373f4d24d8d#promulgation_date"
+      },
+      {
+        "id": "f3",
+        "category": "effective_date",
+        "status": "confirmed",
+        "statement": "Effective ['2026-06-15', '2027-04-01'] (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-55002373f4d24d8d#effective_date"
+      },
+      {
+        "id": "f4",
+        "category": "partial_effective_date",
+        "status": "confirmed",
+        "statement": "Several commencement stages: 2026-06-15, 2027-04-01",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-55002373f4d24d8d#partial_effective_date"
+      },
+      {
+        "id": "f5",
+        "category": "amended_provisions",
+        "status": "confirmed",
+        "statement": "Provisions changed (e-Gov old/new text): 第45条",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-55002373f4d24d8d#amended_provisions"
+      },
+      {
+        "id": "f6",
+        "category": "old_vs_new",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f7",
+        "category": "scope",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f8",
+        "category": "obligation_type",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f9",
+        "category": "transitional_measures",
+        "status": "not_applicable",
+        "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-55002373f4d24d8d#transitional_measures"
+      },
+      {
+        "id": "f10",
+        "category": "delegation",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f11",
+        "category": "policy_background",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f12",
+        "category": "business_impact",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      }
+    ],
+    "unresolved": []
+  }
+}
