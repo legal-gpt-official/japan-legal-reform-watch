@@ -516,6 +516,49 @@
       "updated_at": "2026-12-25T10:21:59Z",
       "run_id": "51769672757"
     },
+    "chemical-trade-secret-record-custodian-2026": {
+      "dossier_id": "chemical-trade-secret-record-custodian-2026",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-26ca5feb3b6108b6",
+      "related_item_ids": [
+        "raw-26ca5feb3b6108b6"
+      ],
+      "source_fingerprint": "sha256:119e902e0f2537003f8229e54d1a83e0",
+      "pr": 256,
+      "branch": "update/explainers-december-review-20261225",
+      "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-25T10:22:06Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 51769782866,
+        "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-25T10:23:55Z",
+        "duration_s": 106
+      },
+      "merged_at": "2026-12-25T10:24:03Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-25T10:22:06Z",
+        "CI_PASSED": "2026-12-25T10:23:55Z",
+        "MERGED": "2026-12-25T10:24:03Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-25T10:24:42Z",
+      "run_id": "51770030998"
+    },
     "cpa-surcharge-rules-2026-cabinet-office-ordinance-81": {
       "dossier_id": "cpa-surcharge-rules-2026-cabinet-office-ordinance-81",
       "kind": "new",
@@ -815,6 +858,55 @@
       "updated_at": "2026-12-15T20:55:46Z",
       "run_id": "49645107550"
     },
+    "election-online-ai-2026-amendment": {
+      "dossier_id": "election-online-ai-2026-amendment",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-0d3112096f733526",
+      "related_item_ids": [
+        "raw-0d3112096f733526",
+        "raw-0d58d5cceaa7fcb0",
+        "raw-216ab112ab6d7b3e",
+        "raw-3f487c2aaa57379c",
+        "raw-688515010112945d",
+        "raw-8699ec498f4fc026",
+        "raw-99131b0a0eff51f6"
+      ],
+      "source_fingerprint": "sha256:6e79e2c86c09eeffb0151ec7dc6642dd",
+      "pr": 256,
+      "branch": "update/explainers-december-review-20261225",
+      "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-25T10:22:06Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 51769782866,
+        "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-25T10:23:55Z",
+        "duration_s": 106
+      },
+      "merged_at": "2026-12-25T10:24:03Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-25T10:22:06Z",
+        "CI_PASSED": "2026-12-25T10:23:55Z",
+        "MERGED": "2026-12-25T10:24:03Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-25T10:24:42Z",
+      "run_id": "51770030998"
+    },
     "electricity-business-act-2026-cabinet-order-363": {
       "dossier_id": "electricity-business-act-2026-cabinet-order-363",
       "kind": "new",
@@ -975,6 +1067,51 @@
       "updated_at": "2026-12-19T15:59:54Z",
       "run_id": "50508113605"
     },
+    "energy-cargo-marine-insurance-2026-bill": {
+      "dossier_id": "energy-cargo-marine-insurance-2026-bill",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-58a9d2ac5849308f",
+      "related_item_ids": [
+        "raw-58a9d2ac5849308f",
+        "raw-b87e83d9a75a72e8",
+        "raw-cc3121f31b874d31"
+      ],
+      "source_fingerprint": "sha256:496c2dbc279fbf2d37f747f20bf1b8c0",
+      "pr": 256,
+      "branch": "update/explainers-december-review-20261225",
+      "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-25T10:22:06Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 51769782866,
+        "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-25T10:23:55Z",
+        "duration_s": 106
+      },
+      "merged_at": "2026-12-25T10:24:03Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-25T10:22:06Z",
+        "CI_PASSED": "2026-12-25T10:23:55Z",
+        "MERGED": "2026-12-25T10:24:03Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-25T10:24:42Z",
+      "run_id": "51770030998"
+    },
     "energy-measures-special-account-rules-2026-ordinance-3": {
       "dossier_id": "energy-measures-special-account-rules-2026-ordinance-3",
       "kind": "new",
@@ -1129,6 +1266,49 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-17T02:00:34Z",
       "run_id": "49955400530"
+    },
+    "export-control-2026-october-draft": {
+      "dossier_id": "export-control-2026-october-draft",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-e45e78485c5b4613",
+      "related_item_ids": [
+        "raw-e45e78485c5b4613"
+      ],
+      "source_fingerprint": "sha256:93032ac86ced1d78646a35b716dc7329",
+      "pr": 256,
+      "branch": "update/explainers-december-review-20261225",
+      "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-25T10:22:06Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 51769782866,
+        "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-25T10:23:55Z",
+        "duration_s": 106
+      },
+      "merged_at": "2026-12-25T10:24:03Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-25T10:22:06Z",
+        "CI_PASSED": "2026-12-25T10:23:55Z",
+        "MERGED": "2026-12-25T10:24:03Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-25T10:24:42Z",
+      "run_id": "51770030998"
     },
     "financial-functions-strengthening-2026-cabinet-office-ordinance-57": {
       "dossier_id": "financial-functions-strengthening-2026-cabinet-office-ordinance-57",
@@ -1702,6 +1882,88 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-18T05:18:23Z",
       "run_id": "50231092468"
+    },
+    "industrial-competitiveness-2026-amendment": {
+      "dossier_id": "industrial-competitiveness-2026-amendment",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-25ade374ca57e9ec",
+      "related_item_ids": [
+        "raw-004953ff35f66fe2",
+        "raw-0969ec0eca59988f",
+        "raw-11c84b8a5954d4b0",
+        "raw-1341efb73ac4da6d",
+        "raw-139be32467c698be",
+        "raw-15eb56a61753dba0",
+        "raw-189c056bad67fafc",
+        "raw-1ba11f9f588dd95b",
+        "raw-1fbfebac209835be",
+        "raw-23d90cb70d5a607e",
+        "raw-25ade374ca57e9ec",
+        "raw-27cd30f78fd72c98",
+        "raw-2bd6056a2433bb10",
+        "raw-37f2b9764d1bed86",
+        "raw-3deec5ddc1bf007a",
+        "raw-49d6c915a68f7f8c",
+        "raw-5500deefc977e115",
+        "raw-580294ddc2353c15",
+        "raw-5cf92e99aabe2f34",
+        "raw-5e38d7bfdbd1d8c7",
+        "raw-75a744f4c4a2d898",
+        "raw-7c4119c042a56d1c",
+        "raw-7d57965ea33c2b1c",
+        "raw-844080984a8b3116",
+        "raw-8c9c21118c62aa65",
+        "raw-94a5abcf9d179f39",
+        "raw-96217001eb2833c8",
+        "raw-a2dbec9954450cfe",
+        "raw-a52a78a1d94da503",
+        "raw-b045f57c621a2c7c",
+        "raw-c01eddaa774f428d",
+        "raw-c176b2f4eaaba655",
+        "raw-d0afb45569b47d2a",
+        "raw-df376882d8164750",
+        "raw-df6585f9b2f66984",
+        "raw-e066668901e04f22",
+        "raw-e16a36439f8c8339",
+        "raw-e635fc4ae06c4b89",
+        "raw-e867a9cd61d80210",
+        "raw-eb29b4107e12ab2b"
+      ],
+      "source_fingerprint": "sha256:27b3a3aec9a484abe629ac41ffe6a999",
+      "pr": 256,
+      "branch": "update/explainers-december-review-20261225",
+      "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-25T10:22:06Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 51769782866,
+        "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-25T10:23:55Z",
+        "duration_s": 106
+      },
+      "merged_at": "2026-12-25T10:24:03Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-25T10:22:06Z",
+        "CI_PASSED": "2026-12-25T10:23:55Z",
+        "MERGED": "2026-12-25T10:24:03Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-25T10:24:42Z",
+      "run_id": "51770030998"
     },
     "industrial-safety-health-act-amendment-2025-act-33": {
       "dossier_id": "industrial-safety-health-act-amendment-2025-act-33",
@@ -2302,6 +2564,135 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-23T01:40:00Z",
       "run_id": "51220436769"
+    },
+    "noto-disaster-employment-secondment-2026": {
+      "dossier_id": "noto-disaster-employment-secondment-2026",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-085572d0055bd111",
+      "related_item_ids": [
+        "raw-085572d0055bd111"
+      ],
+      "source_fingerprint": "sha256:abd3cefe0c428ed96de49980bbaf2319",
+      "pr": 256,
+      "branch": "update/explainers-december-review-20261225",
+      "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-25T10:22:06Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 51769782866,
+        "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-25T10:23:55Z",
+        "duration_s": 106
+      },
+      "merged_at": "2026-12-25T10:24:03Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-25T10:22:06Z",
+        "CI_PASSED": "2026-12-25T10:23:55Z",
+        "MERGED": "2026-12-25T10:24:03Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-25T10:24:42Z",
+      "run_id": "51770030998"
+    },
+    "osh-chemical-label-sds-2026-draft": {
+      "dossier_id": "osh-chemical-label-sds-2026-draft",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-bbe3073b46935614",
+      "related_item_ids": [
+        "raw-bbe3073b46935614"
+      ],
+      "source_fingerprint": "sha256:b48acd9ef8b346892635f5055189eab6",
+      "pr": 256,
+      "branch": "update/explainers-december-review-20261225",
+      "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-25T10:22:06Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 51769782866,
+        "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-25T10:23:55Z",
+        "duration_s": 106
+      },
+      "merged_at": "2026-12-25T10:24:03Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-25T10:22:06Z",
+        "CI_PASSED": "2026-12-25T10:23:55Z",
+        "MERGED": "2026-12-25T10:24:03Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-25T10:24:42Z",
+      "run_id": "51770030998"
+    },
+    "osh-skin-hazard-chemicals-2026-draft": {
+      "dossier_id": "osh-skin-hazard-chemicals-2026-draft",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-08b316bd494b648e",
+      "related_item_ids": [
+        "raw-08b316bd494b648e"
+      ],
+      "source_fingerprint": "sha256:96898ed7d2040832be5b5c01d56f6c4a",
+      "pr": 256,
+      "branch": "update/explainers-december-review-20261225",
+      "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-25T10:22:06Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 51769782866,
+        "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-25T10:23:55Z",
+        "duration_s": 106
+      },
+      "merged_at": "2026-12-25T10:24:03Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-25T10:22:06Z",
+        "CI_PASSED": "2026-12-25T10:23:55Z",
+        "MERGED": "2026-12-25T10:24:03Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-25T10:24:42Z",
+      "run_id": "51770030998"
     },
     "pension-reform-2026-mhlw-ordinance-138": {
       "dossier_id": "pension-reform-2026-mhlw-ordinance-138",
@@ -3122,6 +3513,49 @@
       "updated_at": "2026-12-24T03:42:50Z",
       "run_id": "51502657362"
     },
+    "social-welfare-local-support-rules-2026": {
+      "dossier_id": "social-welfare-local-support-rules-2026",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-d1acfbf3bf956d83",
+      "related_item_ids": [
+        "raw-d1acfbf3bf956d83"
+      ],
+      "source_fingerprint": "sha256:59b49f5f01f30c14db6ce29c1b043d9e",
+      "pr": 256,
+      "branch": "update/explainers-december-review-20261225",
+      "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-25T10:22:06Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 51769782866,
+        "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-25T10:23:55Z",
+        "duration_s": 106
+      },
+      "merged_at": "2026-12-25T10:24:03Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-25T10:22:06Z",
+        "CI_PASSED": "2026-12-25T10:23:55Z",
+        "MERGED": "2026-12-25T10:24:03Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-25T10:24:42Z",
+      "run_id": "51770030998"
+    },
     "tax-special-measures-research-designation-notice-2026": {
       "dossier_id": "tax-special-measures-research-designation-notice-2026",
       "kind": "new",
@@ -3257,6 +3691,49 @@
       "updated_at": "2026-12-25T10:21:59Z",
       "run_id": "51769672757"
     },
+    "telecom-interconnection-cost-model-2026": {
+      "dossier_id": "telecom-interconnection-cost-model-2026",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-da94b18be0f182ed",
+      "related_item_ids": [
+        "raw-da94b18be0f182ed"
+      ],
+      "source_fingerprint": "sha256:8690eca05fbbb8512bdac2de293da826",
+      "pr": 256,
+      "branch": "update/explainers-december-review-20261225",
+      "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-25T10:22:06Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 51769782866,
+        "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-25T10:23:55Z",
+        "duration_s": 106
+      },
+      "merged_at": "2026-12-25T10:24:03Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-25T10:22:06Z",
+        "CI_PASSED": "2026-12-25T10:23:55Z",
+        "MERGED": "2026-12-25T10:24:03Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-25T10:24:42Z",
+      "run_id": "51770030998"
+    },
     "waste-management-act-2026-ministerial-ordinance-25": {
       "dossier_id": "waste-management-act-2026-ministerial-ordinance-25",
       "kind": "new",
@@ -3332,6 +3809,51 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-18T05:18:23Z",
       "run_id": "50231092468"
+    },
+    "water-heater-energy-efficiency-2026-order": {
+      "dossier_id": "water-heater-energy-efficiency-2026-order",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-07760b27d11c3cae",
+      "related_item_ids": [
+        "raw-07760b27d11c3cae",
+        "raw-265d544815f0e65e",
+        "raw-56ff075b388e8705"
+      ],
+      "source_fingerprint": "sha256:0af59f79bd2b264f6be8efdef4c1316a",
+      "pr": 256,
+      "branch": "update/explainers-december-review-20261225",
+      "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-25T10:22:06Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 51769782866,
+        "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-25T10:23:55Z",
+        "duration_s": 106
+      },
+      "merged_at": "2026-12-25T10:24:03Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-25T10:22:06Z",
+        "CI_PASSED": "2026-12-25T10:23:55Z",
+        "MERGED": "2026-12-25T10:24:03Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-25T10:24:42Z",
+      "run_id": "51770030998"
     },
     "workers-compensation-latent-disease-2026-mhlw-ordinance-160": {
       "dossier_id": "workers-compensation-latent-disease-2026-mhlw-ordinance-160",
@@ -3413,6 +3935,52 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-19T15:59:54Z",
       "run_id": "50508113605"
+    },
+    "working-tax-social-insurance-relief-2026-bill": {
+      "dossier_id": "working-tax-social-insurance-relief-2026-bill",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-66ad06863627386b",
+      "related_item_ids": [
+        "raw-108fca84c6fa8aa6",
+        "raw-66ad06863627386b",
+        "raw-7d12032b91bd7e97",
+        "raw-c762d838e00a24c1"
+      ],
+      "source_fingerprint": "sha256:615a7bbadf55f24dde42c4c0bca70aa7",
+      "pr": 256,
+      "branch": "update/explainers-december-review-20261225",
+      "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-25T10:22:06Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 51769782866,
+        "head_sha": "7552d92579eec0cfcdfe5de234129d5b1a4cf934",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-25T10:23:55Z",
+        "duration_s": 106
+      },
+      "merged_at": "2026-12-25T10:24:03Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-25T10:22:06Z",
+        "CI_PASSED": "2026-12-25T10:23:55Z",
+        "MERGED": "2026-12-25T10:24:03Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-25T10:24:42Z",
+      "run_id": "51770030998"
     }
   },
   "daily": {
@@ -3554,7 +4122,7 @@
         "pages_deployed": 0,
         "live_verified": 0
       },
-      "updates_merged": 0
+      "updates_merged": 12
     }
   },
   "research_notes": {
