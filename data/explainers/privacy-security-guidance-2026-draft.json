@@ -3,14 +3,14 @@
   "dossier_id": "privacy-security-guidance-2026-draft",
   "status": "published",
   "review_state": "ai_checked",
-  "title_en": "Japan's 2026 privacy-security guidance draft: breaches, zero trust and clearer safeguards",
+  "title_en": "Japan's 2026 privacy-security guidance: breaches, zero trust and clearer safeguards",
   "quick_take": {
-    "what_changed": "The Personal Information Protection Commission is consulting on updated examples of security safeguards, including multifactor authentication, access controls and containment of intrusions. The draft does not itself create new legal duties.",
-    "who_is_affected": "Personal-information handlers and organizations handling Individual Numbers should assess the proposed examples against their data risks; existing statutory safeguard duties continue.",
-    "what_to_do_now": "Review privileged access, permitted devices, authentication and breach detection, and submit evidence-based comments by the published consultation deadline if needed."
+    "what_changed": "On 16 December 2026 the Personal Information Protection Commission adopted 3 amending notices updating security-safeguard examples, effective 17 January 2027. The examples do not themselves create new statutory duties.",
+    "who_is_affected": "Personal-information handlers and organizations handling Individual Numbers should assess the adopted examples against their data risks; existing statutory safeguard duties continue.",
+    "what_to_do_now": "Before 17 January 2027, review privileged access, multifactor authentication, intrusion detection and containment, employee training and disposal methods against the adopted examples."
   },
   "instrument_type": "guideline",
-  "current_stage": "public_comment_open",
+  "current_stage": "published",
   "related_item_ids": [
     "raw-a8b165651fe15430"
   ],
@@ -18,7 +18,7 @@
     {
       "number": "平成二十八年個人情報保護委員会告示第六号",
       "name_ja": "個人情報の保護に関する法律についてのガイドライン（通則編）",
-      "name_en": "General Guidelines under the Act on the Protection of Personal Information, existing notice proposed for amendment"
+      "name_en": "General Guidelines under the Act on the Protection of Personal Information (amendment adopted 16 December 2026, effective 17 January 2027)"
     }
   ],
   "watch_pages": [
@@ -35,59 +35,60 @@
     "paragraphs": [
       "The Personal Information Protection Act already requires businesses to take necessary and appropriate security-control measures according to their risks. The Commission's guidelines explain required measures and provide non-exclusive examples of methods; an example is not automatically a universally compulsory technology.",
       "The Commission points to increasingly complex attacks, expanding cloud and device use, and intrusions that spread inside a network. In its 2026 review it identified the limits of a perimeter-only security model, the need for zero-trust concepts and lateral-movement containment, and the need to distinguish mandatory safeguards from illustrative implementation methods.",
-      "After recent large-scale unauthorized-access incidents involving businesses holding extensive personal data, the Commission proposed accelerating a timetable that had previously envisaged implementation in April 2027. This is an announced policy intention, not a confirmed effective date."
+      "After recent large-scale unauthorized-access incidents involving businesses holding extensive personal data, the Commission accelerated a timetable that had previously envisaged implementation in April 2027. The adopted notices now take effect on 17 January 2027."
     ],
     "source_ids": [
-      "s1",
       "s2",
       "s3",
-      "s4"
+      "s4",
+      "s5",
+      "s6"
     ]
   },
   "history": {
     "paragraphs": [
-      "The Commission's 16 September 2026 meeting set out a direction for revising safeguard examples. Its 28 October meeting examined draft updates to the general guideline and related Individual Number guidance, with materials explaining the relationship between obligations and examples.",
-      "Public consultation opened on 29 October 2026 and is scheduled to close on 27 November. The proposal includes multifactor authentication, restrictions on privileged accounts and permitted devices, log retention, dynamic access evaluation and limiting the spread of an intrusion; the Commission expressly says the illustrative additions do not establish new regulatory duties."
+      "The Commission's 16 September 2026 meeting set out a direction for revising safeguard examples. Its 28 October meeting examined draft updates to the general guideline and the two Specific Personal Information guidelines, with materials explaining the relationship between obligations and examples.",
+      "Consultation ran from 29 October to 27 November 2026 and drew 62 opinions in total. At its 380th meeting on 16 December 2026 the Commission adopted the 3 amending notices, effective 17 January 2027, with only technical corrections after consultation. The final general-guideline text adds, in section 10-6, early detection of unauthorized access and preventing spread within the network, and gives method examples including minimising privileged accounts, terminals and scenarios, changing access rights on personnel moves, periodic audit and inventory, dynamic context evaluation, multifactor authentication, employee training at least about once a year, and crypto-erasure for disposal."
     ],
     "source_ids": [
-      "s1",
       "s2",
-      "s3",
-      "s4"
+      "s5",
+      "s6",
+      "s7"
     ]
   },
   "next_steps": {
     "confirmed": [
       {
-        "text": "The PPC's public-comment period closes on 27 November 2026.",
-        "date": "2026-11-27",
+        "text": "The 3 adopted amending notices take effect on 17 January 2027.",
+        "date": "2027-01-17",
         "source_ids": [
-          "s1"
+          "s6"
         ]
       }
     ],
     "expected": [
-      "The Commission will consider comments before deciding final wording and any implementation date; continued technical revisions are possible."
+      "Organizations can expect the adopted examples to be used as a reference point when the Commission and auditors assess whether existing statutory safeguard duties are met in a given risk context."
     ],
     "uncertainties": [
-      "The final examples and implementation date have not been established; applicability of a particular method depends on the organization's risk context."
+      "The amending notice numbers and the Official Gazette promulgation date remain unconfirmed: the adopted text still showed blank notice-number and date fields, and whether a consolidated guideline has been republished is also unconfirmed.",
+      "Whether a particular method example is appropriate depends on the organization risk context; the examples are not a uniform checklist for every handler."
     ]
   },
   "business_impact": {
     "paragraphs": [
-      "For companies using outsourced cloud services or federated identity systems, the draft clarifies what regulators may view as practical means of meeting existing security duties. The legal duty remains risk-sensitive: it is inaccurate to present every listed control as a newly mandatory requirement for every data handler.",
-      "The proposed emphasis on privileged-account limits, access verification and containment could affect vendor oversight, security architecture and evidence of reasonable safeguards. Contract and audit teams can use the draft as a benchmark while distinguishing the Commission's examples from statutory obligations."
+      "For companies using outsourced cloud services or federated identity systems, the adopted examples clarify what regulators may view as practical means of meeting existing security duties, including multifactor authentication (including phishing-resistant methods) for external, administrator and important-data access. The legal duty remains risk-sensitive: it is inaccurate to present every listed control as a newly mandatory requirement for every data handler.",
+      "The emphasis on privileged-account limits, access verification, early detection and containment, training review and crypto-erasure could affect vendor oversight, security architecture and evidence of reasonable safeguards. Contract and audit teams can use the examples as a benchmark while distinguishing them from statutory obligations."
     ],
     "checklist": [
       "Inventory privileged accounts and third-party cloud access paths, then assess whether multifactor authentication and device controls address the actual risk.",
-      "Confirm logging, incident detection and lateral-movement containment responsibilities across vendors and internal teams.",
-      "For material operational concerns, review the draft text and consider comments before the consultation deadline."
+      "Confirm logging, early intrusion detection and lateral-movement containment responsibilities across vendors and internal teams.",
+      "Check employee training frequency and review, and whether disposal methods including crypto-erasure are documented, before 17 January 2027."
     ],
     "source_ids": [
-      "s1",
-      "s2",
-      "s3",
-      "s4"
+      "s5",
+      "s6",
+      "s7"
     ]
   },
   "key_dates": [
@@ -96,27 +97,36 @@
       "date": "2026-10-29",
       "label": "PPC opened consultation on revised security-safeguard examples",
       "source_ids": [
-        "s1"
+        "s6"
       ]
     },
     {
       "kind": "comment_deadline",
       "date": "2026-11-27",
-      "label": "Deadline for public comments",
+      "label": "Deadline for public comments; 62 opinions received in total",
       "source_ids": [
-        "s1"
+        "s6"
+      ]
+    },
+    {
+      "kind": "other",
+      "date": "2026-12-16",
+      "label": "PPC adopted the 3 amending notices at its 380th meeting",
+      "source_ids": [
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "kind": "effective",
+      "date": "2027-01-17",
+      "label": "Adopted amending notices take effect",
+      "source_ids": [
+        "s6"
       ]
     }
   ],
   "official_sources": [
-    {
-      "id": "s1",
-      "kind": "primary",
-      "publisher": "Personal Information Protection Commission",
-      "title": "Current public-comment register and deadline",
-      "url": "https://www.ppc.go.jp/news/public-comment/",
-      "accessed_at": "2026-10-30"
-    },
     {
       "id": "s2",
       "kind": "primary",
@@ -140,10 +150,34 @@
       "title": "369th meeting: earlier security review direction",
       "url": "https://www.ppc.go.jp/aboutus/minutes/2026/20260916/",
       "accessed_at": "2026-10-30"
+    },
+    {
+      "id": "s5",
+      "kind": "primary",
+      "publisher": "Personal Information Protection Commission",
+      "title": "380th meeting, 16 December 2026: consultation results on guideline amendments",
+      "url": "https://www.ppc.go.jp/aboutus/minutes/2026/20261216/",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "s6",
+      "kind": "primary",
+      "publisher": "Personal Information Protection Commission",
+      "title": "Consultation results: 62 opinions, 3 amending notices adopted, effective 17 January 2027 (material 4-1)",
+      "url": "https://www.ppc.go.jp/files/pdf/261216_shiryou-4-1.pdf",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "s7",
+      "kind": "primary",
+      "publisher": "Personal Information Protection Commission",
+      "title": "Adopted amendment to the General Guidelines (material 4-2)",
+      "url": "https://www.ppc.go.jp/files/pdf/261216_shiryou-4-2.pdf",
+      "accessed_at": "2026-12-25"
     }
   ],
-  "verified_at": "2026-10-30",
+  "verified_at": "2026-12-25",
   "source_fingerprint": "sha256:1dc182daf29d59269795b97b8f6a1648",
   "author": "chatgpt",
-  "review_notes": "Read PPC 28 October materials and 29 October public-comment listing; examples distinguished from existing statutory duty."
+  "review_notes": "Updated 2026-12-25 from PPC 380th meeting page and materials 4-1 and 4-2. Notice numbers and Gazette promulgation date unconfirmed (blank in adopted text). Examples distinguished from existing statutory duty."
 }
