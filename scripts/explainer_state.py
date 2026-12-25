@@ -120,7 +120,7 @@ INSTRUMENT_FORMS = (
 OBLIGATION_TYPES = ("obligation", "prohibition", "effort_duty", "recommendation", "none")
 # The explainer's ``current_stage`` must agree with the confirmed instrument form.
 FORM_STAGES = {
-    "bill": {"under_consideration", "bill_submitted", "diet_deliberation", "lapsed", "withdrawn"},
+    "bill": {"under_consideration", "bill_submitted", "diet_deliberation", "lapsed", "rejected", "withdrawn"},
     "enacted_act": {"enacted"},
     "promulgated_instrument": {"promulgated", "partially_in_force"},
     "in_force_instrument": {"in_force", "partially_in_force"},

@@ -955,7 +955,10 @@ def update_plan(ledger, queue, today, canonical):
                 or (state and state.get("stage") != "LIVE_VERIFIED")):
             continue
         triggers = sorted(set(reasons) & {"stage_overtaken:promulgated",
-                                          "stage_overtaken:effective_date_passed"})
+                                          "stage_overtaken:effective_date_passed",
+                                          "stage_overtaken:diet_concluded"})
+        triggers += sorted(r for r in reasons
+                           if str(r).startswith(("correction_not_in_body:", "correction_state_conflict:")))
         if correction(key, article):
             triggers.append("dated_correction:2026-12-23")
         if triggers:

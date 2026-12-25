@@ -63,6 +63,7 @@ if str(SCRIPTS_DIR) not in sys.path:
 from alert_common import JST, safe_http_url, strict_iso_date, write_text_atomic  # noqa: E402
 from public_comment_deadlines import explainer_deadline_dates  # noqa: E402
 import law_timeline as lt  # noqa: E402
+from review_updates import correction, correction_dates, retired_corrections  # noqa: E402
 
 REPO_ROOT = SCRIPTS_DIR.parent
 EXPLAINERS_DIR = REPO_ROOT / "data" / "explainers"
@@ -113,6 +114,7 @@ STATUTE_STAGES = (
     "bill_submitted",
     "diet_deliberation",
     "lapsed",
+    "rejected",
     "withdrawn",
     "enacted",
     "promulgated",
@@ -151,6 +153,9 @@ STAGE_LABELS = {
     "bill_submitted": "Bill submitted to the Diet",
     "diet_deliberation": "Under Diet deliberation",
     "lapsed": "Bill not concluded (lapsed) in the Diet",
+    "rejected": "Bill rejected by the Diet",
+    # Display only (never a current_stage): promulgated with no effective date stated.
+    "promulgated_commencement_unconfirmed": "Promulgated; commencement date not confirmed",
     "withdrawn": "Bill withdrawn",
     "enacted": "Enacted by the Diet, not yet promulgated",
     "promulgated": "Promulgated, not yet in force",
@@ -164,7 +169,11 @@ STAGE_LABELS = {
     "in_effect": "In effect",
 }
 PRE_ENACTMENT = frozenset({"under_consideration", "bill_submitted", "diet_deliberation"})
-ENDED_BILL = frozenset({"lapsed", "withdrawn"})
+# Diet bill-list statuses that end consideration in a House without enactment.
+DIET_CONCLUDED_STATUSES = frozenset({"未了", "撤回", "本院議了", "参議院議了"})
+# Of those, the statuses that end the bill as a whole (not just one House's proceedings).
+DIET_BILL_ENDED_STATUSES = frozenset({"未了", "撤回"})
+ENDED_BILL = frozenset({"lapsed", "rejected", "withdrawn"})
 PRE_PROMULGATION = frozenset(
     {"under_consideration", "public_comment_open", "public_comment_closed", "comment_results_published"}
 )
@@ -212,7 +221,7 @@ STALE_VERIFICATION_DAYS = 180
 # ingest, and absence of a record is never evidence that nothing happened.
 # The explainer's ``watch_pages`` name the official pages to re-check.
 MOVING_STAGE_VERIFICATION_DAYS = 14
-SETTLED_STAGES = frozenset({"in_force", "in_effect", "lapsed", "withdrawn", "not_adopted"})
+SETTLED_STAGES = frozenset({"in_force", "in_effect", "lapsed", "rejected", "withdrawn", "not_adopted"})
 _MARKUP_RE = re.compile(r"<\s*[A-Za-z/!]|```|\]\(")
 
 QUEUE_NEW_LIMIT = 50  # general ranking, including bills and consultations
@@ -734,6 +743,7 @@ def validate(
         errors.append("key_dates must be a list")
         key_dates = []
     parsed_dates: list[tuple[str, date, str]] = []
+    case_page_deadlines: set[date] = set()
     for i, entry in enumerate(key_dates):
         where = f"key_dates[{i}]"
         if not isinstance(entry, Mapping):
@@ -760,8 +770,13 @@ def validate(
                     "comment_results_published") and verified and when > verified:
             errors.append(f"{where}: a past-event date ({kind}) cannot be after verified_at")
         parsed_dates.append((str(kind), when, number))
+        if "case_page_check" in entry:
+            checked = _case_page_check(entry, where, kind, when, sources, verified, errors)
+            if checked:
+                case_page_deadlines.add(checked)
 
-    _consistency(report, stage, related, parsed_dates, index, today, verified)
+    _consistency(report, stage, related, parsed_dates, index, today, verified, case_page_deadlines)
+    _freshness(report, data, stage, parsed_dates, today, verified)
     recorded = index.instruments(related)
     for entry in instruments:
         if not isinstance(entry, Mapping) or not isinstance(entry.get("number"), str):
@@ -774,6 +789,54 @@ def validate(
     return report.dedupe()
 
 
+CASE_PAGE_HOST = "public-comment.e-gov.go.jp"
+
+
+def _case_page_check(
+    entry: Mapping[str, Any],
+    where: str,
+    kind: Any,
+    when: date,
+    sources: Sequence[Any],
+    verified: date | None,
+    errors: list[str],
+) -> date | None:
+    """A comment deadline read on the e-Gov case page, with its source and check date recorded.
+
+    Returns the deadline when the record is complete; otherwise adds an error and returns None,
+    so an unrecorded difference from the ingested records still fails as before.
+    """
+    check = entry.get("case_page_check")
+    if not isinstance(check, Mapping):
+        errors.append(f"{where}.case_page_check must be an object with source_id and checked_on")
+        return None
+    if kind != "comment_deadline":
+        errors.append(f"{where}.case_page_check is only allowed on a comment_deadline date")
+        return None
+    source_id = check.get("source_id")
+    checked_on = strict_iso_date(check.get("checked_on"))
+    if not isinstance(source_id, str) or source_id not in (entry.get("source_ids") or []):
+        errors.append(f"{where}.case_page_check.source_id must be one of this date's source_ids")
+        return None
+    source = next((s for s in sources if isinstance(s, Mapping) and s.get("id") == source_id), None)
+    if source is None:
+        errors.append(f"{where}.case_page_check.source_id {source_id} is not an official source")
+        return None
+    if source.get("kind") != "primary" or urlsplit(str(source.get("url") or "")).hostname != CASE_PAGE_HOST:
+        errors.append(f"{where}.case_page_check must cite a primary e-Gov public comment case page")
+        return None
+    if checked_on is None:
+        errors.append(f"{where}.case_page_check.checked_on must be a YYYY-MM-DD date")
+        return None
+    if verified is not None and checked_on > verified:
+        errors.append(f"{where}.case_page_check.checked_on is after verified_at")
+        return None
+    if strict_iso_date(source.get("accessed_at")) != checked_on:
+        errors.append(f"{where}.case_page_check.checked_on must equal the accessed_at of {source_id}")
+        return None
+    return when
+
+
 def _consistency(
     report: Report,
     stage: Any,
@@ -782,6 +845,7 @@ def _consistency(
     index: OfficialIndex,
     today: date,
     verified: date | None,
+    case_page_deadlines: set[date] = frozenset(),
 ) -> None:
     """Contradictions with the official records are errors; dates overtaken since verification are warnings."""
     errors, warnings = report.errors, report.warnings
@@ -798,7 +862,13 @@ def _consistency(
             errors.append(f"promulgation date {when} for {number} differs from e-Gov Law Search ({shown})")
         if kind == "comment_deadline" and deadlines and when not in deadlines:
             shown = ", ".join(sorted(d.isoformat() for d in deadlines))
-            errors.append(f"comment deadline {when} differs from the e-Gov public comment record ({shown})")
+            if when in case_page_deadlines:
+                # The ingested RSS record can lag the case page. A deadline read on the e-Gov
+                # case page, with its source and check date recorded, takes precedence; the
+                # difference stays visible as a warning for the next reviewer.
+                warnings.append(f"comment_deadline_differs_from_records_case_page_checked:{when.isoformat()}")
+            else:
+                errors.append(f"comment deadline {when} differs from the e-Gov public comment record ({shown})")
         if number and not facts and kind in ("promulgated", "effective", "partially_effective"):
             warnings.append(f"instrument_not_in_records:{number}")
         if (
@@ -848,6 +918,25 @@ def _consistency(
             f"An effective date listed below ({passed[-1].isoformat()}) has passed since this explainer "
             "was last verified; the current stage may have advanced."
         )
+    concluded = sorted(statuses & DIET_CONCLUDED_STATUSES)
+    if stage in PRE_ENACTMENT and concluded and "成立" not in statuses:
+        # 未了 and 撤回 end the bill. 本院議了 and 参議院議了 only say that one
+        # House has finished with it (passed and sent on, or rejected), so the
+        # record alone never decides the stage: a person checks the Diet record.
+        warnings.append("stage_overtaken:diet_concluded")
+        whole = [s for s in concluded if s in DIET_BILL_ENDED_STATUSES]
+        house = [s for s in concluded if s not in DIET_BILL_ENDED_STATUSES]
+        if whole:
+            report.notices.append(
+                "The Diet's bill records show that a related bill was not concluded or was withdrawn ("
+                + ", ".join(whole) + "), which the stage shown here does not reflect. Check the Diet record."
+            )
+        if house:
+            report.notices.append(
+                "The Diet's bill records show that one House has finished its proceedings on a related bill ("
+                + ", ".join(house) + "). This alone does not show whether the bill was passed, rejected or "
+                "dropped overall; check the Diet record. The stage shown here may be out of date."
+            )
     if stage == "public_comment_open":
         closing = sorted(d for k, d, _ in key_dates if k == "comment_deadline") or sorted(deadlines)
         if closing and closing[-1] < today:
@@ -856,6 +945,193 @@ def _consistency(
                 f"The public comment period closed on {closing[-1].isoformat()}, after this explainer was verified."
             )
 
+
+_DEADLINE_WORDS = re.compile(r"\b(deadline|closes?|due|must be received)\b|締切|期限|必着|截止", re.I)
+_EN_MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September",
+              "October", "November", "December")
+_WAREKI_REIWA = 2018  # 令和元年 = 2019
+
+
+def english_date(when: date) -> str:
+    """The house style for dates in English prose, e.g. 18 November 2026."""
+    return f"{when.day} {_EN_MONTHS[when.month - 1]} {when.year}"
+
+
+def date_forms(when: date) -> list[str]:
+    """Ways the same calendar date is written in EN, JA and ZH text (after NFKC normalisation)."""
+    month = _EN_MONTHS[when.month - 1]
+    reiwa = when.year - _WAREKI_REIWA
+    return [
+        english_date(when), f"{month} {when.day}, {when.year}", f"{when.day} {month[:3]} {when.year}",
+        f"{month[:3]} {when.day}, {when.year}", when.isoformat(), f"{when.year}/{when.month}/{when.day}",
+        f"{when.year}/{when.month:02d}/{when.day:02d}", f"{when.year}年{when.month}月{when.day}日",
+        f"令和{reiwa}年{when.month}月{when.day}日", f"令和{_KANJI_NUMBERS.get(reiwa, reiwa)}年{when.month}月{when.day}日",
+    ]
+
+
+_KANJI_NUMBERS = {1: "元", 2: "二", 3: "三", 4: "四", 5: "五", 6: "六", 7: "七", 8: "八", 9: "九", 10: "十"}
+
+
+def date_mentioned(text: str, when: date, *, allow_without_year: bool = False) -> bool:
+    """True when ``text`` states ``when`` in any recognised EN/JA/ZH form (full-width digits included)."""
+    import unicodedata
+
+    norm = unicodedata.normalize("NFKC", text or "")
+    if any(form in norm for form in date_forms(when)):
+        return True
+    if allow_without_year:
+        # 「11月18日」 in a Japanese or Chinese sentence, not preceded by a different year.
+        for m in re.finditer(rf"(?<!\d){when.month}月{when.day}日", norm):
+            before = norm[max(0, m.start() - 6):m.start()]
+            if not re.search(r"\d{4}年$|令和.{1,2}年$", before):
+                return True
+    return False
+
+
+def deadline_dates(data: Mapping[str, Any], key_dates: Sequence[tuple[str, date, str]] = ()) -> set[date]:
+    """Comment or submission deadlines this explainer states, from structured dates and their labels."""
+    deadlines = {when for kind, when, _ in key_dates if kind == "comment_deadline"}
+    labelled = [(e.get("kind"), e.get("date"), e.get("label")) for e in data.get("key_dates") or []
+                if isinstance(e, Mapping)]
+    steps = (data.get("next_steps") or {}).get("confirmed") if isinstance(data.get("next_steps"), Mapping) else []
+    labelled += [(None, e.get("date"), e.get("text")) for e in steps or [] if isinstance(e, Mapping)]
+    for kind, raw, text in labelled:
+        when = strict_iso_date(raw)
+        if when and (kind == "comment_deadline" or (isinstance(text, str) and _DEADLINE_WORDS.search(text))):
+            deadlines.add(when)
+    return deadlines
+
+
+def passed_deadline_in(text: str, deadlines: Iterable[date], today: date, verified: date | None,
+                       *, allow_without_year: bool = False) -> date | None:
+    """The latest deadline written in ``text`` that has passed since verification, if any."""
+    for when in sorted(deadlines, reverse=True):
+        if when < today and (verified is None or when >= verified) and date_mentioned(
+                text, when, allow_without_year=allow_without_year):
+            return when
+    return None
+
+
+# Legal states a dated correction can assert, and the stages consistent with each.
+# Order matters only for reporting. Patterns are matched on the EN, JA and ZH notes.
+CORRECTION_STATES = (
+    ("in_force", re.compile(r"\b(took effect|in force|came into force|commenced)\b|施行され|施行済|已施行|生效", re.I),
+     frozenset({"partially_in_force", "in_force", "in_effect"})),
+    ("promulgated", re.compile(r"\bpromulgated\b|公布|颁布", re.I),
+     frozenset({"promulgated", "partially_in_force", "in_force", "published", "in_effect"})),
+    ("enacted", re.compile(r"\b(enacted|passed)\b|成立|可決|通过", re.I),
+     frozenset({"enacted", "promulgated", "partially_in_force", "in_force"})),
+    ("rejected", re.compile(r"\brejected\b|否決|否决", re.I), frozenset({"rejected", "not_adopted"})),
+    ("withdrawn", re.compile(r"\bwithdrawn\b|撤回", re.I), frozenset({"withdrawn"})),
+    ("lapsed", re.compile(r"\b(lapsed|not concluded)\b|審議未了|廃案|未审结", re.I), frozenset({"lapsed"})),
+    ("comment_closed", re.compile(r"\b(closed|ended)\b|終了|结束", re.I),
+     frozenset(STAGES_BY_TYPE["other"]) - {"public_comment_open"}),
+)
+# Words that say the stated state belongs to some other instrument (another Act, a separate order).
+_OTHER_INSTRUMENT = re.compile(r"\b(separate|another|other)\b|別の|別法|另一|另含|另外", re.I)
+# Body wording that a promulgated or in-force correction contradicts.
+_PRE_ENACTMENT_WORDING = re.compile(
+    r"not yet (?:enacted|promulgated|adopted)|remains? (?:a bill|open)|still a bill|has not become law|"
+    r"proposals?,? not (?:yet )?enacted|are proposals|comments? (?:are|is) due|consultation remains open",
+    re.I)
+
+
+def correction_states(entry: Mapping[str, Any]) -> dict[str, set[str]]:
+    """Legal states asserted by each language of a correction note."""
+    out: dict[str, set[str]] = {}
+    for lang in ("en", "ja", "zh-Hans"):
+        text = str(entry.get(lang) or "")
+        out[lang] = {name for name, pattern, _ in CORRECTION_STATES if pattern.search(text)}
+    return out
+
+
+def correction_conflicts(entry: Mapping[str, Any], stage: Any, quick_take_text: str) -> tuple[list[str], list[str]]:
+    """(conflicts, review) for one correction against the article's stage and summary.
+
+    A conflict is a state the note asserts that the stage cannot have. Anything
+    the rules cannot decide (several states, a state of another instrument, the
+    languages disagreeing) goes to ``review`` for a person, never to a pass.
+    """
+    states = correction_states(entry)
+    en = states["en"]
+    allowed = {name: ok for name, _, ok in CORRECTION_STATES}
+    review: list[str] = []
+    for lang in ("ja", "zh-Hans"):
+        # In Chinese 公布 also means "published", so it cannot show a promulgation by itself.
+        local = states[lang] - ({"promulgated"} if lang == "zh-Hans" else set())
+        theirs = en - ({"promulgated"} if lang == "zh-Hans" else set())
+        if entry.get(lang) and local != theirs:
+            review.append("languages_disagree")
+            break
+    if _OTHER_INSTRUMENT.search(str(entry.get("en") or "")) or len(en - {"comment_closed"}) > 1:
+        # Several states, or a state of another instrument: settled only when the
+        # stage already fits one of them; otherwise a person decides.
+        if not any(stage in allowed[name] for name in en):
+            review.append("mixed_or_other_instrument")
+        return [], review
+    conflicts = sorted(name for name in en if stage not in allowed[name])
+    if en & {"promulgated", "in_force", "enacted"} and _PRE_ENACTMENT_WORDING.search(quick_take_text):
+        conflicts.append("summary_wording")
+    return conflicts, review
+
+
+def _freshness(
+    report: Report,
+    data: Mapping[str, Any],
+    stage: Any,
+    key_dates: Sequence[tuple[str, date, str]],
+    today: date,
+    verified: date | None,
+) -> None:
+    """Warnings for summary text that time has overtaken. Never errors: a person decides the correction."""
+    quick_take = data.get("quick_take") if isinstance(data.get("quick_take"), Mapping) else {}
+    summary = " ".join(str(v) for v in quick_take.values() if isinstance(v, str))
+    passed = passed_deadline_in(summary, deadline_dates(data, key_dates), today, verified)
+    if passed:
+        report.warnings.append("quick_take_deadline_passed")
+        if "stage_overtaken:comment_closed" not in report.warnings:
+            report.notices.append(
+                f"The comment deadline given in the summary ({passed.isoformat()}) has passed since this "
+                "explainer was last verified."
+            )
+    dossier_id = str(data.get("dossier_id"))
+    body = json.dumps({k: data.get(k) for k in ("quick_take", "background", "history", "next_steps",
+                                                  "business_impact", "key_dates")}, ensure_ascii=False)
+    # A dated correction retires when the article is re-verified. The new body
+    # must then carry the corrected facts; otherwise the page silently loses them.
+    for old_verified, entry in retired_corrections(dossier_id, data):
+        missing = [d for d in correction_dates(entry["en"]) if not date_mentioned(body, d)]
+        if missing:
+            report.warnings.append(f"correction_not_in_body:{old_verified}")
+        conflicts, review = correction_conflicts(entry, stage, summary)
+        for name in conflicts:
+            report.warnings.append(f"correction_state_conflict:{name}")
+        if review:
+            report.warnings.append("correction_needs_human_review")
+    # An active correction is shown above an older body. Say which legal state
+    # the body still lacks, so the update slot can fix it rather than re-date it.
+    active = correction(dossier_id, data)
+    if active:
+        conflicts, review = correction_conflicts(active, stage, summary)
+        for name in conflicts:
+            report.warnings.append(f"correction_state_conflict:{name}")
+        if review:
+            report.warnings.append("correction_needs_human_review")
+    if stage == "promulgated" and not any(kind in ("effective", "partially_effective") for kind, _, _ in key_dates):
+        # Promulgated, commencement left to a Cabinet Order: whether that order is made, and whether its
+        # date has arrived, are separate facts the explainer has not stated.
+        report.warnings.append("commencement_unconfirmed")
+
+
+def stage_display_key(data: Mapping[str, Any]) -> str:
+    """The stage label key for pages. Promulgated without a stated effective date is not called 'not in force'."""
+    stage = str(data.get("current_stage"))
+    if stage == "promulgated" and not any(
+        isinstance(k, Mapping) and k.get("kind") in ("effective", "partially_effective")
+        for k in data.get("key_dates") or []
+    ):
+        return "promulgated_commencement_unconfirmed"
+    return stage
 
 def _check_review(data: Mapping[str, Any], report: Report) -> None:
     section_review = data.get("section_review", {})
@@ -1050,7 +1326,10 @@ def build_queue(
         reasons = []
         if report.errors and data.get("status") in ("published", "draft"):
             reasons.append("validation_errors")
-        reasons += [w for w in report.warnings if w == "official_records_changed" or w.startswith("stage_overtaken")]
+        reasons += [w for w in report.warnings
+                    if w in ("official_records_changed", "quick_take_deadline_passed", "commencement_unconfirmed",
+                             "correction_needs_human_review")
+                    or w.startswith(("stage_overtaken", "correction_not_in_body:", "correction_state_conflict:"))]
         for reason in ("verification_old", "scheduled_recheck"):
             if reason in report.warnings and data.get("status") in ("published", "draft"):
                 reasons.append(reason)
@@ -1065,6 +1344,9 @@ def build_queue(
         priority += 60 if "validation_errors" in reasons else 0
         priority += 40 if "official_records_changed" in reasons else 0
         priority += 30 if any(r.startswith("stage_overtaken") for r in reasons) else 0
+        priority += 30 if any(r.startswith(("correction_not_in_body:", "correction_state_conflict:"))
+                              for r in reasons) else 0
+        priority += 10 if "quick_take_deadline_passed" in reasons else 0
         priority += 5 if "verification_old" in reasons else 0
         priority += 20 if "scheduled_recheck" in reasons else 0
         priority += 10 if held else 0

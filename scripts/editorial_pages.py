@@ -134,6 +134,8 @@ STAGES = {
     "bill_submitted": ("国会提出済み", "已提交日本国会"),
     "diet_deliberation": ("国会審議中", "日本国会审议中"),
     "lapsed": ("審議未了・廃案", "未审结，法案失效"),
+    "rejected": ("否決", "已被否决"),
+    "promulgated_commencement_unconfirmed": ("公布済み・施行日未確認", "已公布，施行日期未确认"),
     "withdrawn": ("撤回", "已撤回"),
     "enacted": ("成立・未公布", "已获通过，尚未公布"),
     "promulgated": ("公布済み・未施行", "已公布，尚未施行"),

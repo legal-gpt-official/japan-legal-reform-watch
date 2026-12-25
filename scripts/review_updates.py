@@ -1,5 +1,8 @@
 """Dated editorial corrections. No changes to verification, publication or translation stamps."""
 
+import re
+from datetime import date
+
 # Keyed to the original article revision. Retire with its next substantive review.
 CORRECTIONS = {
     ("working-tax-social-insurance-relief-2026-bill", "2026-11-30"): {
@@ -57,3 +60,29 @@ CORRECTIONS = {
 
 def correction(key, data):
     return CORRECTIONS.get((key, data.get("verified_at")))
+
+
+_MONTHS = {m: i for i, m in enumerate(
+    ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+     "November", "December"), 1)}
+_DATE = re.compile(r"\b(\d{1,2}) (" + "|".join(_MONTHS) + r")(?: (20\d\d))?\b")
+
+
+def retired_corrections(key, data):
+    """Corrections written for an earlier revision of this article, oldest first.
+
+    They no longer show once the article is re-verified, so the re-verified body
+    has to state what they said (checked by explainers.validate)."""
+    current = str(data.get("verified_at") or "")
+    return sorted((verified, entry) for (k, verified), entry in CORRECTIONS.items()
+                  if k == key and verified < current)
+
+
+def correction_dates(text):
+    """Dates written in an English correction note. A day without a year takes the previous one."""
+    out, year = [], None
+    for day, month, y in _DATE.findall(text or ""):
+        year = int(y) if y else year
+        if year:
+            out.append(date(year, _MONTHS[month], int(day)))
+    return out

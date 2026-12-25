@@ -1124,11 +1124,12 @@ def render_explainer(entry: "ex.Published", page_status: Mapping[str, Any] | Non
     ui = EXPLAINER_UI.get(locale, EXPLAINER_UI['en'])
     sources = [s for s in data.get("official_sources") or [] if isinstance(s, Mapping)]
     numbers = {s.get("id"): n for n, s in enumerate(sources, start=1)}
-    stage = ex.STAGE_LABELS.get(str(data.get("current_stage")), "")
+    stage_key = ex.stage_display_key(data)
+    stage = ex.STAGE_LABELS.get(stage_key, "")
     instrument = INSTRUMENT_TYPE_LABELS.get(str(data.get("instrument_type")), "")
     if locale in ("ja", "zh-Hans"):
         column = int(locale == "zh-Hans")
-        stage = ed.STAGES.get(data.get("current_stage"), (stage, stage))[column]
+        stage = ed.STAGES.get(stage_key, (stage, stage))[column]
         instrument = ed.INSTRUMENTS.get(data.get("instrument_type"), (instrument, instrument))[column]
     verified = clean_text(data.get("verified_at"))
     note = freshness_note(entry, locale)
