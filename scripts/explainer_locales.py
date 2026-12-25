@@ -194,6 +194,32 @@ STALE_MARKERS = (
 )
 
 
+def passed_deadline_warnings(data: Mapping[str, Any], bundle: Mapping[str, Any], today) -> list[str]:
+    """Translated summaries that still announce a deadline which has passed since verification.
+
+    Dates are matched in Japanese and Chinese forms (2026年11月18日, 令和8年11月18日,
+    11月18日, full-width digits). The deadlines come from the English structured
+    dates plus translated key-date labels that name a deadline."""
+    verified = ex.strict_iso_date(data.get("verified_at"))
+    english_dates = [ex.strict_iso_date(k.get("date")) if isinstance(k, Mapping) else None
+                     for k in data.get("key_dates") or []]
+    out = []
+    for lang in LOCALES:
+        tr = (bundle.get("translations") or {}).get(lang)
+        if not isinstance(tr, Mapping):
+            continue
+        deadlines = set(ex.deadline_dates(data))
+        for when, label in zip(english_dates, tr.get("key_dates") or []):
+            if when and isinstance(label, str) and ex._DEADLINE_WORDS.search(label):
+                deadlines.add(when)
+        quick = tr.get("quick_take") if isinstance(tr.get("quick_take"), Mapping) else {}
+        text = " ".join(str(v) for v in quick.values() if isinstance(v, str))
+        when = ex.passed_deadline_in(text, deadlines, today, verified, allow_without_year=True)
+        if when:
+            out.append(f"{data.get('dossier_id')} ({lang}): summary still gives the passed deadline {when.isoformat()}")
+    return out
+
+
 def validate_translations() -> tuple[list[str], list[str]]:
     """Return blocking errors and non-blocking absence/staleness warnings.
 
@@ -240,6 +266,12 @@ def main() -> int:
         print("usage: python scripts/explainer_locales.py validate")
         return 2
     errors, warnings = validate_translations()
+    today = ex.datetime.now(ex.JST).date()
+    english, bundles = ex.load_explainers(), load_locales()
+    for dossier_id, data in sorted(english.items()):
+        if data.get("status") == "published" and dossier_id in bundles:
+            for notice in passed_deadline_warnings(data, bundles[dossier_id], today):
+                print(f"NOTICE: {notice}")
     for warning in warnings:
         print(f"WARNING: {warning}")
     for error in errors:
