@@ -3,14 +3,14 @@
   "dossier_id": "social-welfare-local-support-rules-2026",
   "status": "published",
   "review_state": "ai_checked",
-  "title_en": "Japan's 2026 social-welfare implementation draft: small municipalities, rights protection and disaster support",
+  "title_en": "Japan's 2026 social-welfare implementation draft: small municipalities, rights protection and disaster support (consultation closed)",
   "quick_take": {
-    "what_changed": "Draft implementing regulations would specify local support collaboration, rights-protection centres and disaster welfare personnel under the enacted 2026 Social Welfare Act amendments. The subordinate rules remain under consultation.",
+    "what_changed": "Draft implementing regulations would specify local support collaboration, rights-protection centres and disaster welfare personnel under the enacted 2026 Social Welfare Act amendments. The consultation closed on 16 November 2026; no results had been published when checked on 25 December 2026.",
     "who_is_affected": "Municipalities, social-welfare corporations, non-profit service partners and prospective rights-protection centre operators may face new procedural requirements after adoption.",
     "what_to_do_now": "Map potential programme eligibility and delegated-service duties, but distinguish the enacted parent statute from the unfinalized ministerial rules."
   },
   "instrument_type": "ministerial_ordinance",
-  "current_stage": "public_comment_open",
+  "current_stage": "public_comment_closed",
   "related_item_ids": [
     "raw-d1acfbf3bf956d83"
   ],
@@ -54,21 +54,23 @@
   "history": {
     "paragraphs": [
       "The Social Security Council's welfare division discussed the institutional questions in 2025 and issued a report in December 2025. The government introduced a Social Welfare Act package in April 2026, later enacted as Act No. 51 of 2026. Its objectives span municipal support capacity, welfare-sector collaboration, rights protection and disaster response.",
-      "On 16 October 2026, MHLW opened consultation on implementing ministerial rules. The official outline specifies staffing, municipal consultation and delegation processes, rights-protection centre filings and information disclosure, and related adjustments. It proposes publication in January 2027 and implementation on 1 April 2027, but the draft ordinance itself has not yet been adopted."
+      "On 16 October 2026, MHLW opened consultation on implementing ministerial rules. The official outline specifies staffing, municipal consultation and delegation processes, rights-protection centre filings and information disclosure, and related adjustments. It proposes publication in January 2027 and implementation on 1 April 2027, but the draft ordinance itself has not yet been adopted.",
+      "The e-Gov case page, checked on 25 December 2026, gives the closing time as 16 November 2026 at 23:59 and shows no results. An earlier version of this explainer gave 15 November, taken from the consultation feed."
     ],
     "source_ids": [
       "s1",
       "s2",
-      "s3"
+      "s3",
+      "s4"
     ]
   },
   "next_steps": {
     "confirmed": [
       {
-        "text": "Public comments on the implementing ordinance are due by 15 November 2026.",
-        "date": "2026-11-15",
+        "date": "2026-11-16",
+        "text": "Public comments on the implementing ordinance closed on 16 November 2026 at 23:59 JST, according to the e-Gov case page.",
         "source_ids": [
-          "s1"
+          "s4"
         ]
       }
     ],
@@ -105,11 +107,16 @@
     },
     {
       "kind": "comment_deadline",
-      "date": "2026-11-15",
-      "label": "Deadline for comments on the draft ordinance",
+      "date": "2026-11-16",
+      "label": "Comment period on the draft ordinance closed at 23:59 JST (e-Gov case page)",
       "source_ids": [
-        "s1"
-      ]
+        "s1",
+        "s4"
+      ],
+      "case_page_check": {
+        "source_id": "s4",
+        "checked_on": "2026-12-25"
+      }
     }
   ],
   "official_sources": [
@@ -136,10 +143,18 @@
       "title": "Social Security Council welfare division: 2025 report and 2026 bill discussion",
       "url": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126700.html",
       "accessed_at": "2026-11-01"
+    },
+    {
+      "id": "s4",
+      "kind": "primary",
+      "publisher": "Ministry of Health, Labour and Welfare / e-Gov",
+      "title": "Consultation 495260222: case page showing the closing date (checked 25 December 2026)",
+      "url": "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260222",
+      "accessed_at": "2026-12-25"
     }
   ],
-  "verified_at": "2026-11-01",
+  "verified_at": "2026-12-25",
   "source_fingerprint": "sha256:59b49f5f01f30c14db6ce29c1b043d9e",
   "author": "chatgpt",
-  "review_notes": "Checked original MHLW six-page outline, consultation and Welfare Division meeting list on 2026-11-01. Parent Act enacted; implementing ordinance still proposed."
+  "review_notes": "Re-verified 2026-12-25 on the owner's decision to use the e-Gov case-page date: case page 495260222 gives the deadline as 16 November 2026 23:59 (feed record: 15 November 12:00) and shows no results; stage changed to public_comment_closed. Earlier: Checked original MHLW six-page outline, consultation and Welfare Division meeting list on 2026-11-01. Parent Act enacted; implementing ordinance still proposed."
 }
