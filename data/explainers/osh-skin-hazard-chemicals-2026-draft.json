@@ -3,14 +3,14 @@
   "dossier_id": "osh-skin-hazard-chemicals-2026-draft",
   "status": "published",
   "review_state": "ai_checked",
-  "title_en": "Japan's evolving skin and eye hazard list: the 2026 draft based on updated GHS classifications",
+  "title_en": "Japan's evolving skin and eye hazard list: the 2026 draft based on updated GHS classifications (consultation closed)",
   "quick_take": {
-    "what_changed": "MHLW proposes revising the list of skin- and eye-hazardous chemicals as national GHS classifications change. The proposed update includes removals and a later classification-based scope; it is not yet promulgated.",
+    "what_changed": "MHLW consulted on revising the list of skin- and eye-hazardous chemicals as national GHS classifications change. The consultation closed on 20 November 2026; the update is not yet promulgated and no results had been published when checked on 25 December 2026.",
     "who_is_affected": "Employers manufacturing or handling designated hazardous chemicals, including industrial laboratories and manufacturers, should assess potential changes to protective-equipment requirements.",
     "what_to_do_now": "Compare substances used at each site with the current designation and the proposed GHS-based revisions, while continuing to apply existing protective-equipment duties."
   },
   "instrument_type": "notice",
-  "current_stage": "public_comment_open",
+  "current_stage": "public_comment_closed",
   "related_item_ids": [
     "raw-08b316bd494b648e"
   ],
@@ -49,21 +49,23 @@
   "history": {
     "paragraphs": [
       "The MHLW's broader chemical-management reform strengthened workplace risk assessment, safety-data-sheet communication and controls for dermal exposure. The 2025 ministerial notice designated substances using national GHS classification results; a static list can become inaccurate as those classifications are revised.",
-      "On 20 October 2026 the ministry opened consultation on a staged revision. Its outline proposes one set of exclusions from the date of the eventual notice, and a later update based on classifications through March 2026 to apply on 1 April 2028. The ministry links the later date to allowing time for safety-data-sheet preparation and other business adjustments."
+      "On 20 October 2026 the ministry opened consultation on a staged revision. Its outline proposes one set of exclusions from the date of the eventual notice, and a later update based on classifications through March 2026 to apply on 1 April 2028. The ministry links the later date to allowing time for safety-data-sheet preparation and other business adjustments.",
+      "The e-Gov case page, checked on 25 December 2026, gives the closing time as 20 November 2026 at 16:00 and shows no results. An earlier version of this explainer gave 18 November, taken from the consultation feed."
     ],
     "source_ids": [
       "s1",
       "s2",
-      "s3"
+      "s3",
+      "s4"
     ]
   },
   "next_steps": {
     "confirmed": [
       {
-        "text": "The consultation on the draft notice closes on 18 November 2026.",
-        "date": "2026-11-18",
+        "date": "2026-11-20",
+        "text": "The consultation on the draft notice closed on 20 November 2026 at 16:00 JST, according to the e-Gov case page.",
         "source_ids": [
-          "s1"
+          "s4"
         ]
       }
     ],
@@ -100,11 +102,16 @@
     },
     {
       "kind": "comment_deadline",
-      "date": "2026-11-18",
-      "label": "Deadline for comments on draft designation",
+      "date": "2026-11-20",
+      "label": "Comment period on the draft designation closed at 16:00 JST (e-Gov case page)",
       "source_ids": [
-        "s1"
-      ]
+        "s1",
+        "s4"
+      ],
+      "case_page_check": {
+        "source_id": "s4",
+        "checked_on": "2026-12-25"
+      }
     }
   ],
   "official_sources": [
@@ -131,10 +138,18 @@
       "title": "New occupational chemical management controls and current lists",
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000099121_00005.html",
       "accessed_at": "2026-11-01"
+    },
+    {
+      "id": "s4",
+      "kind": "primary",
+      "publisher": "Ministry of Health, Labour and Welfare / e-Gov",
+      "title": "Consultation 495260227: case page showing the closing date (checked 25 December 2026)",
+      "url": "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260227",
+      "accessed_at": "2026-12-25"
     }
   ],
-  "verified_at": "2026-11-01",
+  "verified_at": "2026-12-25",
   "source_fingerprint": "sha256:96898ed7d2040832be5b5c01d56f6c4a",
   "author": "chatgpt",
-  "review_notes": "Checked draft notice, MHLW overview and current chemical-management page on 2026-11-01. Distinguishes existing PPE duty, draft removal and proposed future GHS update."
+  "review_notes": "Re-verified 2026-12-25 on the owner's decision to use the e-Gov case-page date: case page 495260227 gives the deadline as 20 November 2026 16:00 (feed record: 18 November) and shows no results; stage changed to public_comment_closed. Earlier: Checked draft notice, MHLW overview and current chemical-management page on 2026-11-01. Distinguishes existing PPE duty, draft removal and proposed future GHS update."
 }

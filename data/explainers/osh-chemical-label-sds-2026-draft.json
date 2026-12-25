@@ -3,14 +3,14 @@
   "dossier_id": "osh-chemical-label-sds-2026-draft",
   "status": "published",
   "review_state": "ai_checked",
-  "title_en": "Japan's 2026 draft chemical-hazard labeling and SDS revisions",
+  "title_en": "Japan's 2026 draft chemical-hazard labeling and SDS revisions: consultation closed, final rules pending",
   "quick_take": {
-    "what_changed": "MHLW is consulting on draft changes to the Industrial Safety and Health Act Enforcement Order and Ordinance that would update substances subject to hazard labels and safety data sheet notification.",
+    "what_changed": "MHLW consulted until 20 November 2026 on draft changes to the Industrial Safety and Health Act Enforcement Order and Ordinance that would update substances subject to hazard labels and safety data sheet notification. No results or final instruments were shown on the e-Gov record when checked on 25 December 2026.",
     "who_is_affected": "Manufacturers, importers, distributors and employers handling chemical substances potentially added to or removed from the covered lists.",
-    "what_to_do_now": "Check the proposed substance annexes against inventories and supplier documentation. Comments close on 18 November 2026 at 16:00 JST. The draft's 1 April 2029 start is not yet a binding commencement date."
+    "what_to_do_now": "Check the proposed substance annexes against inventories and supplier documentation, but keep applying the current lists until final instruments are promulgated. The draft's 1 April 2029 start is not yet a binding commencement date."
   },
   "instrument_type": "cabinet_order",
-  "current_stage": "public_comment_open",
+  "current_stage": "public_comment_closed",
   "related_item_ids": [
     "raw-bbe3073b46935614"
   ],
@@ -60,7 +60,8 @@
   "history": {
     "paragraphs": [
       "On 20 October 2026, MHLW opened consultation on a draft Cabinet Order and ministerial ordinance amending the chemical-substance scope of the Industrial Safety and Health rules.",
-      "The official Order and Ordinance outlines describe the proposed classification cutoff, changes to the listed substances, a planned February 2027 promulgation and a planned 1 April 2029 commencement. These dates appear in draft outlines and are not evidence of a promulgated instrument."
+      "The official Order and Ordinance outlines describe the proposed classification cutoff, changes to the listed substances, a planned February 2027 promulgation and a planned 1 April 2029 commencement. These dates appear in draft outlines and are not evidence of a promulgated instrument.",
+      "The consultation closed on 20 November 2026 at 16:00 JST, according to the e-Gov record checked on 25 December 2026; an earlier version of this explainer gave 18 November. No consultation results or promulgated instruments were shown on that record on 25 December 2026."
     ],
     "source_ids": [
       "s1",
@@ -72,11 +73,10 @@
   "next_steps": {
     "confirmed": [
       {
-        "date": "2026-11-18",
-        "text": "Public comments on the draft instruments are due by 18 November 2026 at 16:00 JST.",
+        "date": "2026-11-20",
+        "text": "The public comment period closed on 20 November 2026 at 16:00 JST.",
         "source_ids": [
-          "s1",
-          "s2"
+          "s1"
         ]
       }
     ],
@@ -97,7 +97,7 @@
       "Compare the official proposed substance annexes with current chemical inventories and supplier SDS records.",
       "Separate duties already in force from duties that would arise only if the draft amendments are adopted.",
       "Review the proposed labeling transition for newly covered existing stocks without assuming a blanket SDS exemption.",
-      "Consider comments before the deadline and monitor the final promulgation, effective dates and annex wording."
+      "Monitor e-Gov for the consultation results, the final promulgation, effective dates and annex wording."
     ],
     "source_ids": [
       "s1",
@@ -118,11 +118,10 @@
     },
     {
       "kind": "other",
-      "date": "2026-11-18",
-      "label": "Scheduled public-comment deadline: Deadline for public comments at 16:00 JST",
+      "date": "2026-11-20",
+      "label": "Public comment period closed at 16:00 JST",
       "source_ids": [
-        "s1",
-        "s2"
+        "s1"
       ]
     }
   ],
@@ -133,7 +132,7 @@
       "publisher": "Ministry of Health, Labour and Welfare / e-Gov",
       "title": "Public comment case 495260226: draft Industrial Safety and Health Order and Ordinance",
       "url": "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&Mode=0&id=495260226",
-      "accessed_at": "2026-10-26"
+      "accessed_at": "2026-12-25"
     },
     {
       "id": "s2",
@@ -160,8 +159,8 @@
       "accessed_at": "2026-10-26"
     }
   ],
-  "verified_at": "2026-10-26",
+  "verified_at": "2026-12-25",
   "source_fingerprint": "sha256:b48acd9ef8b346892635f5055189eab6",
   "author": "chatgpt",
-  "review_notes": "AI checked 2026-10-26 against e-Gov/MHLW consultation and Order/Ordinance outlines. Separates existing mandatory labeling/SDS duties from proposed substance changes, and planned from confirmed dates. No human review claimed."
+  "review_notes": "Re-verified 2026-12-25: the e-Gov record 495260226 shows the comment deadline as 20 November 2026 16:00 (the earlier text said 18 November) and no results; stage changed from public_comment_open to public_comment_closed. Draft content not re-read. Earlier: AI checked 2026-10-26 against e-Gov/MHLW consultation and Order/Ordinance outlines. Separates existing mandatory labeling/SDS duties from proposed substance changes, and planned from confirmed dates. No human review claimed."
 }

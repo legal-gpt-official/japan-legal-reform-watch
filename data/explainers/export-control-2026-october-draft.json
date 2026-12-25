@@ -3,14 +3,14 @@
   "dossier_id": "export-control-2026-october-draft",
   "status": "published",
   "review_state": "ai_checked",
-  "title_en": "Japan's October 2026 draft export-control revisions: goods, technology and payment exceptions",
+  "title_en": "Japan's export-control revisions promulgated on 18 December 2026: goods, technology and payment exceptions",
   "quick_take": {
-    "what_changed": "METI opened consultation on draft amendments to the Foreign Exchange Order and Export Trade Control Order, with related ministerial and administrative texts. The proposals are not yet enacted rules.",
+    "what_changed": "Amendments to the Foreign Exchange Order and Export Trade Control Order, with a related ministerial ordinance and notice, were promulgated on 18 December 2026 after consultation; METI received 31 comments and revised the drafts. They update controlled goods and technology, a payment exception and a temporary-landing definition.",
     "who_is_affected": "Exporters, manufacturers of controlled equipment, technology providers, research institutions and businesses screening cross-border transactions.",
-    "what_to_do_now": "Compare affected products and technologies with the proposed schedules and technical specifications. Comments are due by 18 November 2026 at 17:00 JST; do not apply draft requirements as current law."
+    "what_to_do_now": "Compare products and technologies with the final texts, not the October drafts. The Cabinet Order text attached to the results takes effect mainly two months after promulgation, with two provisions earlier; confirm the dates in the promulgated texts."
   },
   "instrument_type": "cabinet_order",
-  "current_stage": "public_comment_open",
+  "current_stage": "promulgated",
   "related_item_ids": [
     "raw-e45e78485c5b4613"
   ],
@@ -18,12 +18,12 @@
     {
       "number": "昭和五十五年政令第二百六十号",
       "name_ja": "外国為替令",
-      "name_en": "Foreign Exchange Order (existing order proposed for amendment)"
+      "name_en": "Foreign Exchange Order (existing order amended by the Cabinet Order promulgated on 18 December 2026)"
     },
     {
       "number": "昭和二十四年政令第三百七十八号",
       "name_ja": "輸出貿易管理令",
-      "name_en": "Export Trade Control Order (existing order proposed for amendment)"
+      "name_en": "Export Trade Control Order (existing order amended by the Cabinet Order promulgated on 18 December 2026)"
     }
   ],
   "watch_pages": [
@@ -50,64 +50,81 @@
   ],
   "background": {
     "paragraphs": [
-      "Japan's Foreign Exchange and Foreign Trade Act provides the legal basis for controls on exports of specified goods and certain cross-border technology transactions. METI's October 2026 consultation concerns proposed changes to the implementing Cabinet Orders, a ministerial ordinance, a notice and related administrative circulars.",
-      "The draft Export Trade Control Order revises the treatment of nucleic-acid synthesis and joining equipment, adds certain additive-manufacturing equipment used for explosive-related products, replaces a sampling-oscilloscope category with a real-time-oscilloscope category, and removes an underwater-lighting category. Detailed technical coverage depends on the companion ministerial ordinance.",
-      "The draft Foreign Exchange Order also proposes changes to controlled technology categories, an additional exception concerning payments before required approvals for specified exports, and a revised definition of foreign-bound temporarily landed cargo. These are proposed changes, not current compliance exemptions or obligations."
+      "Japan's Foreign Exchange and Foreign Trade Act provides the legal basis for controls on exports of specified goods and certain cross-border technology transactions. The December 2026 package amends the implementing Cabinet Orders, a ministerial ordinance, a notice and related administrative circulars, after a consultation held from 19 October to 18 November 2026.",
+      "As consulted on, the Export Trade Control Order changes revise the treatment of nucleic-acid equipment, add certain additive-manufacturing equipment used for explosive-related products, replace a sampling-oscilloscope category with a real-time-oscilloscope category and remove an underwater-lighting category. METI's results record a revision not based on comments: the nucleic-acid item now covers equipment for synthesising nucleic acids, including equipment that does so together with joining them.",
+      "The Foreign Exchange Order changes concern controlled technology categories, an additional exception concerning payments before required approvals for specified exports, and a revised definition of foreign-bound temporarily landed cargo. Detailed technical coverage depends on the ministerial ordinance, whose secondary-cell energy-density criterion was revised after comments to match the Wassenaar Arrangement. Each change applies only from its commencement date."
     ],
     "source_ids": [
       "s1",
       "s2",
       "s3",
-      "s4"
+      "s4",
+      "s5",
+      "s6"
     ]
   },
   "history": {
     "paragraphs": [
       "On 19 October 2026, METI published the consultation on draft Cabinet Order, ministerial ordinance, notice and circular changes. The e-Gov record lists the Foreign Exchange and Foreign Trade Act as the statutory basis.",
-      "METI's consultation memorandum describes the proposed goods and technology revisions and the payment and temporary-landing provisions. The draft comparison tables show proposed wording against existing provisions. As of 26 October 2026, the consultation remains open and no final promulgation or commencement date is established by the reviewed materials."
+      "METI's consultation memorandum described the proposed goods and technology revisions and the payment and temporary-landing provisions, with comparison tables against existing provisions. Comments were accepted until 18 November 2026 at 17:00 JST.",
+      "On 18 December 2026 the e-Gov record showed the results: 31 comments, revisions to the drafts in response, and promulgation of the instruments on the same day. METI's results list mostly drafting corrections plus substantive changes such as the secondary-cell criterion. The Cabinet Order text attached to the results takes effect two months after promulgation, except that the Export Trade Control Order Article 4(1)(i) amendment applies from promulgation and the Foreign Exchange Order Article 6(5)(ii) amendment from the following day."
     ],
     "source_ids": [
       "s1",
       "s2",
       "s3",
-      "s4"
+      "s4",
+      "s5",
+      "s6",
+      "s7"
     ]
   },
   "next_steps": {
     "confirmed": [
       {
         "date": "2026-11-18",
-        "text": "Public comments must be received by 18 November 2026 at 17:00 JST.",
+        "text": "The public comment period closed on 18 November 2026 at 17:00 JST.",
         "source_ids": [
           "s1",
-          "s2"
+          "s5"
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "text": "On 18 December 2026 METI published the consultation results (31 comments; drafts revised) and the instruments were promulgated.",
+        "source_ids": [
+          "s5",
+          "s6"
         ]
       }
     ],
     "expected": [
-      "After consultation, the competent ministry ordinarily considers submissions and may publish final instruments and the consultation results; this is a procedural description, not a prediction of adoption."
+      "Under the Cabinet Order text attached to the results, most provisions take effect two months after promulgation and two provisions earlier. METI's results also mention a planned two-month interval before commencement."
     ],
     "uncertainties": [
-      "Final controlled-item wording, detailed specifications and the scope of any exceptions may differ from the draft. No proposed amendment should be treated as already in force.",
-      "The reviewed consultation materials do not establish a final promulgation or commencement date for the proposed revisions."
+      "The Cabinet Order's number and promulgated text were not yet shown in e-Gov Law Search when checked on 25 December 2026; the dates above come from the text attached to the results notice.",
+      "The commencement dates of the ministerial ordinance, the notice and the circulars were not confirmed in the materials reviewed."
     ]
   },
   "business_impact": {
     "paragraphs": [
-      "Businesses exporting equipment or providing technology in the affected categories should compare their classification matrices with the draft Cabinet Order and ministerial specifications, documenting any potential change without prematurely revising the current legal classification.",
-      "Export-control and payment teams should separately assess proposed goods controls, technology controls, payment-related exceptions and temporary-landing definitions. A proposed exception is not yet an available legal basis for a transaction."
+      "Businesses exporting equipment or providing technology in the affected categories should compare their classification matrices with the final Cabinet Order, ministerial ordinance and notice rather than the October drafts, because several technical criteria changed after consultation.",
+      "Export-control and payment teams should separately assess goods controls, technology controls, payment-related exceptions and temporary-landing definitions. A payment exception becomes an available legal basis only from the commencement date of the provision that creates it."
     ],
     "checklist": [
-      "Identify goods and technologies potentially affected by the draft category additions, removals or wording changes.",
-      "Compare the draft Cabinet Order and ministerial specifications with current classification decisions; retain a dated comparison.",
-      "Review whether the proposed payment and temporary-landing provisions would affect internal procedures, without applying them before enactment.",
-      "Consider submitting evidence-based comments before the stated deadline and monitor e-Gov for results, final instruments and commencement dates."
+      "Identify goods and technologies affected by the final category additions, removals or wording changes.",
+      "Compare the final Cabinet Order, ministerial ordinance and notice with current classification decisions, noting the post-consultation revisions.",
+      "Map which provisions apply from promulgation, from the following day and from the general commencement date before changing procedures.",
+      "Check e-Gov Law Search and METI notices for the promulgated texts, the Cabinet Order number and any guidance before relying on the dates."
     ],
     "source_ids": [
       "s1",
       "s2",
       "s3",
-      "s4"
+      "s4",
+      "s5",
+      "s6",
+      "s7"
     ]
   },
   "key_dates": [
@@ -123,10 +140,27 @@
     {
       "kind": "other",
       "date": "2026-11-18",
-      "label": "Scheduled public-comment deadline: Public comment deadline at 17:00 JST",
+      "label": "Public comment period closed at 17:00 JST",
       "source_ids": [
         "s1",
         "s2"
+      ]
+    },
+    {
+      "kind": "comment_results_published",
+      "date": "2026-12-18",
+      "label": "Consultation results published (31 comments; drafts revised)",
+      "source_ids": [
+        "s5",
+        "s6"
+      ]
+    },
+    {
+      "kind": "promulgated",
+      "date": "2026-12-18",
+      "label": "Cabinet Order and related instruments promulgated",
+      "source_ids": [
+        "s5"
       ]
     }
   ],
@@ -162,10 +196,34 @@
       "title": "Draft ministerial ordinance: proposed technical specifications and comparison",
       "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000322502",
       "accessed_at": "2026-10-26"
+    },
+    {
+      "id": "s5",
+      "kind": "primary",
+      "publisher": "Ministry of Economy, Trade and Industry / e-Gov",
+      "title": "Public comment case 595320041: results notice and promulgation date (e-Gov record)",
+      "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&Mode=1&id=595320041",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "s6",
+      "kind": "primary",
+      "publisher": "Ministry of Economy, Trade and Industry",
+      "title": "Results of the public comment procedure (18 December 2026)",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325715",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "s7",
+      "kind": "primary",
+      "publisher": "Ministry of Economy, Trade and Industry",
+      "title": "Cabinet Order text and reasons attached to the results",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325716",
+      "accessed_at": "2026-12-25"
     }
   ],
-  "verified_at": "2026-10-26",
+  "verified_at": "2026-12-25",
   "source_fingerprint": "sha256:93032ac86ced1d78646a35b716dc7329",
   "author": "chatgpt",
-  "review_notes": "AI checked 2026-10-26 against METI/e-Gov case 595320041 and the official memorandum and draft Cabinet Order and ordinance comparisons. Distinguishes proposed changes from binding current requirements; final date not established. No human review claimed."
+  "review_notes": "Re-verified 2026-12-25: the e-Gov public comment record 595320041 shows results and promulgation on 18 December 2026, 31 comments and revisions to the drafts; a revision not based on comments changed the nucleic-acid item. The results document lists the post-comment revisions (including the secondary-cell criterion) and a planned two-month interval. The Cabinet Order text attached to the results provides commencement two months after promulgation with two earlier provisions; its number is blank and e-Gov Law Search did not yet show the amendment on 25 December 2026, so stage is promulgated with commencement unconfirmed. Earlier: AI checked 2026-10-26 against METI/e-Gov case 595320041 and the official memorandum and draft Cabinet Order and ordinance comparisons. Distinguishes proposed changes from binding current requirements; final date not established. No human review claimed."
 }

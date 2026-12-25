@@ -3,20 +3,25 @@
   "dossier_id": "energy-cargo-marine-insurance-2026-bill",
   "status": "published",
   "review_state": "ai_checked",
-  "title_en": "Japan's 2026 energy-shipping insurance bill: why a reinsurance gap prompted a state backstop",
+  "title_en": "Japan's 2026 energy-shipping insurance Act (Act No. 93): why a reinsurance gap prompted a state backstop",
   "quick_take": {
-    "what_changed": "The Diet enacted the Special Measures Act on 2 December 2026, creating conditional government payment agreements with qualifying marine cargo and vessel insurers when foreign reinsurance restrictions threaten imports of specified oil, petroleum products or LNG. It is not yet promulgated or in force.",
+    "what_changed": "The Special Measures Act, enacted on 2 December 2026, was promulgated on 9 December 2026 as Act No. 93 of 2026. It creates conditional government payment agreements with qualifying marine cargo and vessel insurers when foreign reinsurance restrictions threaten specified oil, petroleum-product or LNG imports. It takes effect on a date set by Cabinet Order.",
     "who_is_affected": "Potentially affected parties include eligible insurers, energy importers, shipping operators and traders whose routes and cargo meet future statutory and Cabinet Order conditions.",
-    "what_to_do_now": "Review marine insurance and reinsurance continuity for affected cargoes, but do not treat the state backstop as available until the Act is promulgated and in force and the Cabinet Orders set the conditions."
+    "what_to_do_now": "Review marine insurance and reinsurance continuity for affected cargoes, but do not treat the state backstop as available until a Cabinet Order fixes the commencement date, that date arrives and the implementing orders set the conditions."
   },
   "instrument_type": "statute",
-  "current_stage": "enacted",
+  "current_stage": "promulgated",
   "related_item_ids": [
     "raw-58a9d2ac5849308f",
     "raw-b87e83d9a75a72e8",
     "raw-cc3121f31b874d31"
   ],
   "instruments": [
+    {
+      "number": "令和八年法律第九十三号",
+      "name_ja": "特定貨物保険契約及び特定船舶保険契約の履行の確保に関する特別措置法",
+      "name_en": "Act on Special Measures for Securing Performance of Specified Cargo and Vessel Insurance Contracts (Act No. 93 of 2026)"
+    },
     {
       "number": "平成七年法律第百五号",
       "name_ja": "保険業法",
@@ -51,8 +56,8 @@
   "history": {
     "paragraphs": [
       "On 13 October 2026 the Cabinet approved and submitted the proposed Special Measures Act as Cabinet Bill No. 12 in the 222nd Diet. The bill's statement of reasons specifically identifies foreign reinsurance-underwriting prohibitions as the risk to continuity of insurance for selected energy shipments.",
-      "The House referred the bill to its Economy, Trade and Industry Committee on 22 October. Its official bulletin records that the Minister of Economy, Trade and Industry explained the purpose of the bill on 23 October. The House committee approved the bill on 6 November and the House passed it on 10 November; the House of Councillors committee approved it on 1 December and the House passed it on 2 December, enacting the bill. As of 5 December the Diet record shows no promulgation date or law number.",
-      "The mechanism requires the insurer to pay a fee, provide specified notices, and comply with reporting requests and contract conditions. It also provides for government recovery rights in certain circumstances. These are terms for a future state-insurer agreement under the enacted Act, not obligations currently in force: the Act is not yet promulgated, and its commencement is a date set by Cabinet Order within three months after promulgation."
+      "The House referred the bill to its Economy, Trade and Industry Committee on 22 October. Its official bulletin records that the Minister of Economy, Trade and Industry explained the purpose of the bill on 23 October. The House committee approved the bill on 6 November and the House passed it on 10 November; the House of Councillors committee approved it on 1 December and the House passed it on 2 December, enacting the bill. The Act was promulgated on 9 December 2026 as Act No. 93 of 2026, according to the Diet record.",
+      "The mechanism requires the insurer to pay a fee, provide specified notices, and comply with reporting requests and contract conditions. It also provides for government recovery rights in certain circumstances. These are terms for a future state-insurer agreement under the Act, not obligations currently in force: under Supplementary Provisions paragraph 1, the Act takes effect on a date set by Cabinet Order within three months after promulgation."
     ],
     "source_ids": [
       "s1",
@@ -67,13 +72,21 @@
         "source_ids": [
           "s1"
         ]
+      },
+      {
+        "text": "The Act was promulgated on 9 December 2026 as Act No. 93 of 2026.",
+        "date": "2026-12-09",
+        "source_ids": [
+          "s1"
+        ]
       }
     ],
     "expected": [
-      "Promulgation and commencement: the Act takes effect on a date set by Cabinet Order within three months after promulgation; neither date is confirmed."
+      "Commencement needs two further facts: a Cabinet Order fixing the date (within three months after promulgation) and the arrival of that date. Orders setting the countries and amounts are also needed before agreements can be made."
     ],
     "uncertainties": [
-      "The promulgation date, the commencement date, the designated countries, the implementing financial thresholds and the availability of any government-insurer agreements remain undecided."
+      "Whether the Cabinet Order fixing the commencement date has been made, and so whether the Act is already in force, was not confirmed. e-Gov Law Search, checked on 25 December 2026, still listed the Act with commencement on a date to be set by Cabinet Order and marked it as having provisions not yet in force; a recent order may not yet appear there.",
+      "The designated countries, the implementing financial thresholds and the availability of any government-insurer agreements were not confirmed in the records reviewed."
     ]
   },
   "business_impact": {
@@ -83,8 +96,8 @@
     ],
     "checklist": [
       "Map cargo origin or loading country, insurance carrier and reinsurance counterparties for critical oil, petroleum-product and LNG routes.",
-      "Identify the policy and contractual consequences of a foreign reinsurance prohibition without assuming a state agreement is already available.",
-      "Track promulgation and the Cabinet Orders specifying countries, payment limits and fees before assessing eligibility."
+      "Identify the policy and contractual consequences of a foreign reinsurance prohibition without assuming a state agreement is available before the Act takes effect.",
+      "Track the Cabinet Orders fixing the commencement date and specifying countries, payment limits and fees before assessing eligibility."
     ],
     "source_ids": [
       "s1",
@@ -123,6 +136,14 @@
       "source_ids": [
         "s1"
       ]
+    },
+    {
+      "kind": "promulgated",
+      "date": "2026-12-09",
+      "label": "Promulgated as Act No. 93 of 2026",
+      "source_ids": [
+        "s1"
+      ]
     }
   ],
   "official_sources": [
@@ -132,7 +153,7 @@
       "publisher": "House of Representatives",
       "title": "Current proceedings for Cabinet Bill No. 12 of the 222nd Diet",
       "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE350A.htm",
-      "accessed_at": "2026-10-30"
+      "accessed_at": "2026-12-25"
     },
     {
       "id": "s2",
@@ -140,7 +161,7 @@
       "publisher": "House of Representatives",
       "title": "Full proposed Special Measures Act on marine cargo and vessel insurance",
       "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/houan/g22209012.htm",
-      "accessed_at": "2026-10-30"
+      "accessed_at": "2026-12-25"
     },
     {
       "id": "s4",
@@ -149,10 +170,18 @@
       "title": "Official committee proceedings of 23 October 2026",
       "url": "https://www.shugiin.go.jp/Internet/itdb_kouhou.nsf/html/kouhou/658C02_2221023.htm",
       "accessed_at": "2026-10-30"
+    },
+    {
+      "id": "s5",
+      "kind": "primary",
+      "publisher": "Digital Agency / e-Gov Law Search",
+      "title": "Act No. 93 of 2026: text and revision record (e-Gov Law Search)",
+      "url": "https://laws.e-gov.go.jp/law/508AC0000000093",
+      "accessed_at": "2026-12-25"
     }
   ],
-  "verified_at": "2026-12-05",
+  "verified_at": "2026-12-25",
   "source_fingerprint": "sha256:496c2dbc279fbf2d37f747f20bf1b8c0",
   "author": "chatgpt",
-  "review_notes": "Re-verified 2026-12-05: Diet record shows enactment on 2 December 2026 (House of Councillors passage on 2 December; House of Representatives passage on 10 November). No promulgation date or law number recorded as of 5 December 2026. Commencement is a date set by Cabinet Order within three months after promulgation. Earlier verification 2026-10-30: Cabinet bill not enacted; commencement conditional and unspecified."
+  "review_notes": "2026-12-25 follow-up: e-Gov Law Search (viewed in a browser) lists Act No. 93 of 2026 with revision 'on a date set by Cabinet Order within three months after promulgation' and a 'not yet in force' marker; no commencement order is recorded there. The explainer therefore states neither 'in force' nor 'not in force' and shows commencement as unconfirmed. Re-verified 2026-12-25: the House of Representatives progress record for Cabinet Bill No. 12 (222nd Diet) shows passage on 10 November and 2 December 2026 and promulgation on 9 December 2026 as Act No. 93; stage moved from enacted to promulgated. Supplementary Provisions paragraph 1 of the bill text (no amendment recorded) provides commencement on a date set by Cabinet Order within three months after promulgation. Whether that Cabinet Order has been made was not confirmed: e-Gov Law Search and the Official Gazette could not be read in this review. The reading tool served copies of the Diet pages; the bill-text copy was retrieved on 23 December 2026. Earlier: Re-verified 2026-12-05: Diet record shows enactment on 2 December 2026 (House of Councillors passage on 2 December; House of Representatives passage on 10 November). No promulgation date or law number recorded as of 5 December 2026. Commencement is a date set by Cabinet Order within three months after promulgation. Earlier verification 2026-10-30: Cabinet bill not enacted; commencement conditional and unspecified."
 }
