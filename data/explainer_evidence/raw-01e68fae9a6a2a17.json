@@ -349,7 +349,7 @@
       "law_title": "地方自治法施行令",
       "law_num": "昭和二十二年政令第十六号",
       "revision_id": "322CO0000000016_20270401_508CO0000000347",
-      "previous_revision_id": "322CO0000000016_20261001_508CO0000000274",
+      "previous_revision_id": "322CO0000000016_20261225_508CO0000000373",
       "amendment_law_id": "508CO0000000347",
       "amendment_law_num": "令和八年政令第三百四十七号",
       "amendment_law_title": "健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
@@ -368,13 +368,13 @@
       "stage": "promulgated",
       "revisions_source": {
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/322CO0000000016",
-        "sha256": "9aaddc113b37cd94b080715aff45a5dbb5e6ad2fa2e5bf57b50131706f72b20a",
-        "fetched_at": "2026-12-22T07:38:22Z"
+        "sha256": "b6009408afc79e55109a261f13b0f054e30b82800311fc1c7b5478c538114171",
+        "fetched_at": "2026-12-25T07:44:29Z"
       },
       "law_data_source": {
         "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20270401_508CO0000000347?response_format=json&law_full_text_format=json",
-        "sha256": "def549142e41df8d7824c64c39f82f992c4a50fe7e1018dfb99f155152d4fb9f",
-        "fetched_at": "2026-12-22T07:38:22Z"
+        "sha256": "3e7cc1055670e5aaa2c2305077ce6c2c55e13c208dae4f0a68e044c7852c306b",
+        "fetched_at": "2026-12-25T07:44:30Z"
       },
       "supplementary_provisions": "附 則（施行期日） １ この政令は、令和九年四月一日から施行する。",
       "effective_sentences": [
@@ -382,9 +382,9 @@
       ],
       "transitional_sentences": [],
       "previous_law_data_source": {
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20261001_508CO0000000274?response_format=json&law_full_text_format=json",
-        "sha256": "d26b5ea8d0f517f35ab6419fc8a1b678d4380077d16c675cfacee597b1b90016",
-        "fetched_at": "2026-12-22T07:38:23Z"
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20261225_508CO0000000373?response_format=json&law_full_text_format=json",
+        "sha256": "80ecbc42d50b78308b95936b1e8e3cc68843f26e33563caa75519d6e08180de3",
+        "fetched_at": "2026-12-25T07:44:30Z"
       },
       "diff": {
         "added": [],
@@ -2160,8 +2160,8 @@
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/322CO0000000016",
         "kind": "egov_law",
         "status": "fetched",
-        "fetched_at": "2026-12-22T07:38:22Z",
-        "sha256": "9aaddc113b37cd94b080715aff45a5dbb5e6ad2fa2e5bf57b50131706f72b20a",
+        "fetched_at": "2026-12-25T07:44:29Z",
+        "sha256": "b6009408afc79e55109a261f13b0f054e30b82800311fc1c7b5478c538114171",
         "error_class": null,
         "attempts": 1,
         "evidence_pack": "raw-01e68fae9a6a2a17"
@@ -2171,19 +2171,19 @@
         "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20270401_508CO0000000347?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
-        "fetched_at": "2026-12-22T07:38:22Z",
-        "sha256": "def549142e41df8d7824c64c39f82f992c4a50fe7e1018dfb99f155152d4fb9f",
+        "fetched_at": "2026-12-25T07:44:30Z",
+        "sha256": "3e7cc1055670e5aaa2c2305077ce6c2c55e13c208dae4f0a68e044c7852c306b",
         "error_class": null,
         "attempts": 1,
         "evidence_pack": "raw-01e68fae9a6a2a17"
       },
       {
         "id": "s9",
-        "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20261001_508CO0000000274?response_format=json&law_full_text_format=json",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20261225_508CO0000000373?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
-        "fetched_at": "2026-12-22T07:38:23Z",
-        "sha256": "d26b5ea8d0f517f35ab6419fc8a1b678d4380077d16c675cfacee597b1b90016",
+        "fetched_at": "2026-12-25T07:44:30Z",
+        "sha256": "80ecbc42d50b78308b95936b1e8e3cc68843f26e33563caa75519d6e08180de3",
         "error_class": null,
         "attempts": 1,
         "evidence_pack": "raw-01e68fae9a6a2a17"
