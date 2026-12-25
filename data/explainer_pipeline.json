@@ -1848,71 +1848,6 @@
       "updated_at": "2026-12-17T02:00:34Z",
       "run_id": "49955400530"
     },
-    "jogmec-2026-october-bill": {
-      "dossier_id": "jogmec-2026-october-bill",
-      "kind": "update",
-      "queue_id": null,
-      "seed_item_id": "raw-5a08ed933c98e331",
-      "related_item_ids": [
-        "raw-00a62af5711649e2",
-        "raw-0ee39e447fef87db",
-        "raw-391dc71cf8e48b1e",
-        "raw-54db7fa101b1b820",
-        "raw-5a08ed933c98e331",
-        "raw-d3ccd54b53c6b9d3",
-        "raw-efbfeef8ebd5abc2"
-      ],
-      "source_fingerprint": "sha256:75e0ec15b065597c20737911e8859167",
-      "pr": 224,
-      "branch": "explainer/raw-ef8e373fd6a24953",
-      "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-18T00:33:07Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 50226750401,
-        "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-18T04:45:01Z",
-        "duration_s": 111
-      },
-      "merged_at": "2026-12-18T04:45:14Z",
-      "publish": {
-        "run_id": 50227009406,
-        "completed_at": "2026-12-18T04:49:18Z"
-      },
-      "live": {
-        "run_id": 50227499479,
-        "completed_at": "2026-12-18T04:49:38Z",
-        "version": "96f71078de7ae1cbd440388c782f2f1dd5f46ebab22dc62e42e69bae20bb8020"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-11T03:22:26Z",
-        "RESEARCH_REQUIRED": "2026-12-11T03:22:26Z",
-        "SOURCES_VERIFIED": "2026-12-11T03:24:09Z",
-        "EN_READY": "2026-12-11T03:24:09Z",
-        "JA_ZH_READY": "2026-12-11T03:24:09Z",
-        "STAMPED_AND_SYNCED": "2026-12-11T03:24:09Z",
-        "CI_PASSED": "2026-12-11T03:28:43Z",
-        "MERGED": "2026-12-11T05:14:17Z",
-        "PAGES_DEPLOYED": "2026-12-11T05:18:23Z",
-        "LIVE_VERIFIED": "2026-12-11T05:18:41Z"
-      },
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-18T05:18:23Z",
-      "run_id": "50231092468"
-    },
     "labour-bank-early-business-regeneration-subsidiary-2026-ordinance-11": {
       "dossier_id": "labour-bank-early-business-regeneration-subsidiary-2026-ordinance-11",
       "kind": "new",
@@ -2302,84 +2237,6 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-23T01:40:00Z",
       "run_id": "51220436769"
-    },
-    "osh-sds-notification-items-2026": {
-      "dossier_id": "osh-sds-notification-items-2026",
-      "kind": "new",
-      "queue_id": "instrument:令和八年厚生労働省令第百五十八号",
-      "seed_item_id": "raw-f8257d01868de285",
-      "related_item_ids": [
-        "raw-f8257d01868de285"
-      ],
-      "source_fingerprint": "sha256:f685b45c77df7983e74d018113a789be",
-      "pr": 215,
-      "branch": "explainer/raw-f8257d01868de285",
-      "head_sha": "66e608a887adb39a57dc88f8abeb400e9da86594",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-11T03:22:26Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 48705931716,
-        "head_sha": "66e608a887adb39a57dc88f8abeb400e9da86594",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-11T03:28:43Z",
-        "duration_s": 69
-      },
-      "merged_at": "2026-12-11T05:14:17Z",
-      "publish": {
-        "run_id": 48719146838,
-        "completed_at": "2026-12-11T05:18:23Z"
-      },
-      "live": {
-        "run_id": 48719663716,
-        "completed_at": "2026-12-11T05:18:41Z",
-        "version": "f9a95f3635fdc5642357c7f3a79744f2fe4ef28036f9d7602ee2c5079ced7442"
-      },
-      "introduced": {
-        "pr": 215,
-        "drafted_at": "2026-12-11T03:22:26Z",
-        "ci_passed_at": "2026-12-11T03:28:43Z",
-        "merged_at": "2026-12-11T05:14:17Z",
-        "pages_at": "2026-12-11T05:18:23Z",
-        "live_at": "2026-12-11T05:18:41Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-11T03:22:26Z",
-        "RESEARCH_REQUIRED": "2026-12-11T03:22:26Z",
-        "SOURCES_VERIFIED": "2026-12-11T03:24:09Z",
-        "EN_READY": "2026-12-11T04:47:43Z",
-        "JA_ZH_READY": "2026-12-11T04:47:43Z",
-        "STAMPED_AND_SYNCED": "2026-12-11T04:47:43Z",
-        "CI_PASSED": "2026-12-11T03:28:43Z",
-        "MERGED": "2026-12-11T05:14:17Z",
-        "PAGES_DEPLOYED": "2026-12-11T05:18:23Z",
-        "LIVE_VERIFIED": "2026-12-11T05:18:41Z"
-      },
-      "sources": {
-        "fetched": 3,
-        "failed": 0,
-        "not_fetched": 2,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "Public-comment results for the draft are unconfirmed: the e-Gov detail page returned the system-error page on 2026-12-11, so comment count and any draft changes are not stated.",
-        "Practical treatment of identifiers for mixtures and trade-secret alternative names beyond Article 34-2-4 item 3 exceptions awaits MHLW guidance."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-11T11:06:19Z",
-      "run_id": "48769702877"
     },
     "pension-reform-2026-mhlw-ordinance-138": {
       "dossier_id": "pension-reform-2026-mhlw-ordinance-138",
@@ -3557,7 +3414,7 @@
         "pages_deployed": 5,
         "live_verified": 5
       },
-      "updates_merged": 1
+      "updates_merged": 0
     },
     "2026-12-19": {
       "new": {
