@@ -1,25 +1,27 @@
 {
   "schema_version": 1,
-  "seed_item_id": "raw-a8b165651fe15430",
-  "queue_id": null,
-  "title_ja": "個人情報の保護に関する法律についてのガイドライン（通則編）の一部を改正する告示（案）等に関する意見募集について",
+  "seed_item_id": "raw-2c7529d0da3dcf5c",
+  "queue_id": "draft:raw-2c7529d0da3dcf5c",
+  "title_ja": "国民健康保険法施行令の一部を改正する政令案に関する御意見の募集について",
   "related_item_ids": [
-    "raw-a8b165651fe15430"
+    "raw-2c7529d0da3dcf5c"
   ],
-  "source_fingerprint": "sha256:1dc182daf29d59269795b97b8f6a1648",
+  "source_fingerprint": "sha256:3245045a07d554abe116f5791158efc5",
   "status": "draft_only",
   "instruments": [],
   "drafts": [
     {
-      "raw_id": "raw-a8b165651fe15430",
-      "title": "個人情報の保護に関する法律についてのガイドライン（通則編）の一部を改正する告示（案）等に関する意見募集について",
-      "draft_name": "個人情報の保護に関する法律についてのガイドライン(通則編)の一部を改正する告示",
-      "source_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=240000133&Mode=0",
-      "published": "2026-10-29",
-      "deadline": "2026-11-27",
+      "raw_id": "raw-2c7529d0da3dcf5c",
+      "title": "国民健康保険法施行令の一部を改正する政令案に関する御意見の募集について",
+      "draft_name": "国民健康保険法施行令の一部を改正する政令",
+      "source_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260326&Mode=0",
+      "published": "2026-12-25",
+      "deadline": "2027-01-12",
+      "target_law_title": "国民健康保険法施行令",
+      "target_law_id": "333CO0000000362",
       "resolution": {
         "status": "not_found_in_egov",
-        "note": "0 e-Gov laws titled 個人情報の保護に関する法律についてのガイドライン(通則編)"
+        "note": "no amendment titled 国民健康保険法施行令の一部を改正する政令 promulgated on or after 2026-12-25 in e-Gov as of 2026-12-26; this is not evidence that the draft was abandoned"
       },
       "documents_status": "error:blocked_or_waf"
     }
@@ -37,8 +39,8 @@
     "schema_version": 1,
     "dossier_id": "REPLACE-WITH-DOSSIER-ID",
     "kind": "new",
-    "queue_id": null,
-    "seed_item_id": "raw-a8b165651fe15430",
+    "queue_id": "draft:raw-2c7529d0da3dcf5c",
+    "seed_item_id": "raw-2c7529d0da3dcf5c",
     "hold": null,
     "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
     "sources": [],
