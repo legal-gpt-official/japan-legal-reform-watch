@@ -238,11 +238,6 @@
         "raw-110fd259dc3b25a7"
       ],
       "source_fingerprint": "sha256:11903530ec190f2081bc54be319ec827",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:5663a3aee07b63ec705b7091be9b18b4",
-        "pack": "data/explainer_evidence/raw-110fd259dc3b25a7.json"
-      },
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
       "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
@@ -487,11 +482,6 @@
         "raw-b31f92554c2e2b70"
       ],
       "source_fingerprint": "sha256:5e2f9eb030a262720b43278915f76545",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:a84d82137cee0d157e29feb312def647",
-        "pack": "data/explainer_evidence/raw-943ab0688b1fff9e.json"
-      },
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
       "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
@@ -628,11 +618,6 @@
         "raw-fe9308c8a2e2f326"
       ],
       "source_fingerprint": "sha256:b594018a9ff5f23eb4f8837a969cb8cf",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:4f92406e23ee2c215751dbb56a6da2e9",
-        "pack": "data/explainer_evidence/raw-4a1a034224662fee.json"
-      },
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
       "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
@@ -1728,11 +1713,6 @@
         "raw-d388e6a8b2ad9674"
       ],
       "source_fingerprint": "sha256:61978f51db25a8512b633eec3a514da3",
-      "evidence": {
-        "status": "draft_only",
-        "digest": "sha256:3439797d07620518124ce9e2f22232d4",
-        "pack": "data/explainer_evidence/raw-d388e6a8b2ad9674.json"
-      },
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
       "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
@@ -1797,11 +1777,6 @@
         "raw-e71341eb3f916f8c"
       ],
       "source_fingerprint": "sha256:16b7f925579445bbc939dc989d4f7b14",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:78d16e3f9bbbad99a367759cf274801e",
-        "pack": "data/explainer_evidence/raw-01e68fae9a6a2a17.json"
-      },
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
       "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
@@ -3208,11 +3183,6 @@
         "raw-a8b165651fe15430"
       ],
       "source_fingerprint": "sha256:1dc182daf29d59269795b97b8f6a1648",
-      "evidence": {
-        "status": "draft_only",
-        "digest": "sha256:3439797d07620518124ce9e2f22232d4",
-        "pack": "data/explainer_evidence/raw-a8b165651fe15430.json"
-      },
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
       "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
@@ -3859,11 +3829,6 @@
         "raw-478aed8d187d97e4"
       ],
       "source_fingerprint": "sha256:dcd5ac47c4d3f640308230b414c3e21e",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:aec1c5533b6919ce7310b70410d3c6fb",
-        "pack": "data/explainer_evidence/raw-478aed8d187d97e4.json"
-      },
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
       "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
@@ -4432,12 +4397,6 @@
       "instruments": 1,
       "draft_documents": false
     },
-    "raw-01e68fae9a6a2a17": {
-      "status": "ready",
-      "source_fingerprint": "sha256:16b7f925579445bbc939dc989d4f7b14",
-      "instruments": 6,
-      "draft_documents": false
-    },
     "raw-01e874c0c36e00be": {
       "status": "partial",
       "source_fingerprint": "sha256:3154c5274b76f3d098b6d2367db813c0",
@@ -4465,12 +4424,6 @@
     "raw-090cc78c402c1240": {
       "status": "partial",
       "source_fingerprint": "sha256:0ec50212d9d0cb0d2f2ff365096e5448",
-      "instruments": 1,
-      "draft_documents": false
-    },
-    "raw-110fd259dc3b25a7": {
-      "status": "ready",
-      "source_fingerprint": "sha256:11903530ec190f2081bc54be319ec827",
       "instruments": 1,
       "draft_documents": false
     },
@@ -4522,6 +4475,12 @@
       "instruments": 0,
       "draft_documents": false
     },
+    "raw-2c7529d0da3dcf5c": {
+      "status": "draft_only",
+      "source_fingerprint": "sha256:3245045a07d554abe116f5791158efc5",
+      "instruments": 0,
+      "draft_documents": false
+    },
     "raw-2dd388f1cd677908": {
       "status": "partial",
       "source_fingerprint": "sha256:ad6fb56cb389b68a3f3ef274bb9eb47a",
@@ -4564,23 +4523,11 @@
       "instruments": 1,
       "draft_documents": false
     },
-    "raw-478aed8d187d97e4": {
-      "status": "ready",
-      "source_fingerprint": "sha256:dcd5ac47c4d3f640308230b414c3e21e",
-      "instruments": 1,
-      "draft_documents": false
-    },
     "raw-48d7dfe44637ea30": {
       "status": "draft_only",
       "source_fingerprint": "sha256:9432d033ad4ba96ff0f504dc6a4788f5",
       "instruments": 0,
       "draft_documents": true
-    },
-    "raw-4a1a034224662fee": {
-      "status": "ready",
-      "source_fingerprint": "sha256:b594018a9ff5f23eb4f8837a969cb8cf",
-      "instruments": 4,
-      "draft_documents": false
     },
     "raw-4bee291026b246c0": {
       "status": "ready",
@@ -4609,6 +4556,12 @@
     "raw-55db966ad401aa9d": {
       "status": "draft_only",
       "source_fingerprint": "sha256:f470eb2865ea3ce13673d75fdae63579",
+      "instruments": 0,
+      "draft_documents": false
+    },
+    "raw-5bf43300ee20d822": {
+      "status": "draft_only",
+      "source_fingerprint": "sha256:470566950be122f834a1b12f74cf4bf0",
       "instruments": 0,
       "draft_documents": false
     },
@@ -4678,12 +4631,6 @@
       "instruments": 1,
       "draft_documents": false
     },
-    "raw-943ab0688b1fff9e": {
-      "status": "ready",
-      "source_fingerprint": "sha256:5e2f9eb030a262720b43278915f76545",
-      "instruments": 2,
-      "draft_documents": false
-    },
     "raw-972590644c56ca31": {
       "status": "ready",
       "source_fingerprint": "sha256:a178bacb10932c492f7273516688e810",
@@ -4701,12 +4648,6 @@
       "source_fingerprint": "sha256:8c4c994ad00195d827052257f164c191",
       "instruments": 0,
       "draft_documents": true
-    },
-    "raw-a8b165651fe15430": {
-      "status": "draft_only",
-      "source_fingerprint": "sha256:1dc182daf29d59269795b97b8f6a1648",
-      "instruments": 0,
-      "draft_documents": false
     },
     "raw-adfa4f126ee9710e": {
       "status": "partial",
@@ -4780,12 +4721,6 @@
       "instruments": 0,
       "draft_documents": true
     },
-    "raw-d388e6a8b2ad9674": {
-      "status": "draft_only",
-      "source_fingerprint": "sha256:61978f51db25a8512b633eec3a514da3",
-      "instruments": 0,
-      "draft_documents": false
-    },
     "raw-d4e3948034a99261": {
       "status": "draft_only",
       "source_fingerprint": "sha256:97092558a3603dfaa51bafe02af326e9",
@@ -4836,6 +4771,64 @@
     }
   },
   "live_report_index": {
+    "51898150864:1": {
+      "dossiers": [
+        "agricultural-credit-guarantee-loss-accounting-2026",
+        "antarctic-environmental-protection-rules-2026-ordinance-30",
+        "book-entry-securities-digitalisation-act-2023-act-80",
+        "chemical-trade-secret-record-custodian-2026",
+        "cpa-surcharge-rules-2026-cabinet-office-ordinance-81",
+        "election-online-ai-2026-amendment",
+        "energy-cargo-marine-insurance-2026-bill",
+        "export-control-2026-october-draft",
+        "gas-safety-shutoff-advanced-operator-2026",
+        "health-insurance-2026-related-cabinet-order-347",
+        "industrial-competitiveness-2026-amendment",
+        "national-pension-childcare-exemption-procedure-2026",
+        "noto-disaster-employment-secondment-2026",
+        "osh-chemical-label-sds-2026-draft",
+        "osh-skin-hazard-chemicals-2026-draft",
+        "privacy-security-guidance-2026-draft",
+        "septic-tank-manager-license-nationality-2026",
+        "social-insurance-labor-consultant-act-amendment-2025-act-77",
+        "social-welfare-local-support-rules-2026",
+        "tax-special-measures-research-designation-notice-2026",
+        "telecom-business-enforcement-rules-2026-mic-ordinance-70",
+        "telecom-interconnection-cost-model-2026",
+        "water-heater-energy-efficiency-2026-order",
+        "working-tax-social-insurance-relief-2026-bill"
+      ],
+      "dossier_versions": {
+        "agricultural-credit-guarantee-loss-accounting-2026": "b157bcb544ca327380c85a0720dfd13ff5f2bc6f5f01e68e625c787a21b0c149",
+        "antarctic-environmental-protection-rules-2026-ordinance-30": "d74715de3f780e4c783f8dd0755118096dad9b98c521eb81e38dfc37aeb53ae3",
+        "book-entry-securities-digitalisation-act-2023-act-80": "eaf6d556f5c74d7515ff455c58100993fc4faf14b3861672288751cd3469a978",
+        "chemical-trade-secret-record-custodian-2026": "d7264e7039208f7cd4da9cf62fc0ced16d93c89c410a6cb75178417d655fd725",
+        "cpa-surcharge-rules-2026-cabinet-office-ordinance-81": "4c1e72e7d5c5e0c58db49767f21449f86210163d2a89aa3fba723ab9d793a55c",
+        "election-online-ai-2026-amendment": "58c7ef4b7fb01a0040fdcb5b4d15dab68da4f01cab732c6e449f07e00054db89",
+        "energy-cargo-marine-insurance-2026-bill": "49d481e33f34bc5f99b926a9b96f91ebf1554a2c4448639da87c19f041394e4f",
+        "export-control-2026-october-draft": "170fb47df07daad96cdb986a3751511ef068e33c434530e313e16ce39c3a5307",
+        "gas-safety-shutoff-advanced-operator-2026": "b91c98bb589802df9fc0233ed28fd8ccf0878250718b4c9df454fcf6697ad82e",
+        "health-insurance-2026-related-cabinet-order-347": "a1d9186d01c52ab9935801a84699027c27e220f8118789f3b7de9d6c6f120093",
+        "industrial-competitiveness-2026-amendment": "6bcf1e9746408b00cd5b482eb7129eead83db652dd453715d2248c31d6794fc9",
+        "national-pension-childcare-exemption-procedure-2026": "581edb22d0d1819921243595429e37c4370d01fc59d37939a08c1aedc157f076",
+        "noto-disaster-employment-secondment-2026": "58244926de599c9f29f20493df4358da6aef6bd42cacf4629ee45317155112a1",
+        "osh-chemical-label-sds-2026-draft": "9d8740851c3d9850189a7737fc16ac1567806b07566dd85d461a345430ca5f92",
+        "osh-skin-hazard-chemicals-2026-draft": "52863b0defa4c06c7159a17f9b97150860237eeeba920e7f2eeeca4579c024e2",
+        "privacy-security-guidance-2026-draft": "5a15e70efb108f30e606440f23f0dc8842131253ff463b46518afb4b1240901c",
+        "septic-tank-manager-license-nationality-2026": "7f01d8c79c1973a70e3db90a238c1fea9ac0821f6ad71cc10727a082dde65f16",
+        "social-insurance-labor-consultant-act-amendment-2025-act-77": "fada2f53ab35b539e570b5ba766c9291bd0c8b1bc8f43a533df8c67b47d0269d",
+        "social-welfare-local-support-rules-2026": "43295baf1ef098937d74b3d5fdfdedcec57b43856709d327b830ddc69bf8cd35",
+        "tax-special-measures-research-designation-notice-2026": "439548a1791594cebb6093019e6124d5277e916ff675c48661ca4901e871127d",
+        "telecom-business-enforcement-rules-2026-mic-ordinance-70": "0cbdc55f77ccfba817e37797bdffac7cac26462605872ee7c768593dd1e54b68",
+        "telecom-interconnection-cost-model-2026": "e9e5b39ee601eaa53f93c2f47a44abda6816de52206e2a938422895161e147f2",
+        "water-heater-energy-efficiency-2026-order": "6b07b4eeefdee1c522fa1f639cf33c463601fb4d30f4aae53346ff08461a251b",
+        "working-tax-social-insurance-relief-2026-bill": "615256212153c07507d9ec3e5c037fca4cf07a8b9462d6607fcfbbe863cb9a5a"
+      },
+      "checked_started_at": "2026-12-26T04:41:51.361108+00:00",
+      "source_sha": "cc04f46ad5842a02853d6052f3a9ac6dc0a4964e",
+      "publish_run_id": "51897722606",
+      "pages_run_id": "51897920233"
+    },
     "51825673874:1": {
       "dossiers": [
         "agricultural-credit-guarantee-loss-accounting-2026",
@@ -6317,64 +6310,6 @@
       "source_sha": "19ece821d57527deae2630ce93ae1c2138b34fe0",
       "publish_run_id": "48930959688",
       "pages_run_id": "48931146549"
-    },
-    "51898150864:1": {
-      "dossiers": [
-        "agricultural-credit-guarantee-loss-accounting-2026",
-        "antarctic-environmental-protection-rules-2026-ordinance-30",
-        "book-entry-securities-digitalisation-act-2023-act-80",
-        "chemical-trade-secret-record-custodian-2026",
-        "cpa-surcharge-rules-2026-cabinet-office-ordinance-81",
-        "election-online-ai-2026-amendment",
-        "energy-cargo-marine-insurance-2026-bill",
-        "export-control-2026-october-draft",
-        "gas-safety-shutoff-advanced-operator-2026",
-        "health-insurance-2026-related-cabinet-order-347",
-        "industrial-competitiveness-2026-amendment",
-        "national-pension-childcare-exemption-procedure-2026",
-        "noto-disaster-employment-secondment-2026",
-        "osh-chemical-label-sds-2026-draft",
-        "osh-skin-hazard-chemicals-2026-draft",
-        "privacy-security-guidance-2026-draft",
-        "septic-tank-manager-license-nationality-2026",
-        "social-insurance-labor-consultant-act-amendment-2025-act-77",
-        "social-welfare-local-support-rules-2026",
-        "tax-special-measures-research-designation-notice-2026",
-        "telecom-business-enforcement-rules-2026-mic-ordinance-70",
-        "telecom-interconnection-cost-model-2026",
-        "water-heater-energy-efficiency-2026-order",
-        "working-tax-social-insurance-relief-2026-bill"
-      ],
-      "dossier_versions": {
-        "agricultural-credit-guarantee-loss-accounting-2026": "b157bcb544ca327380c85a0720dfd13ff5f2bc6f5f01e68e625c787a21b0c149",
-        "antarctic-environmental-protection-rules-2026-ordinance-30": "d74715de3f780e4c783f8dd0755118096dad9b98c521eb81e38dfc37aeb53ae3",
-        "book-entry-securities-digitalisation-act-2023-act-80": "eaf6d556f5c74d7515ff455c58100993fc4faf14b3861672288751cd3469a978",
-        "chemical-trade-secret-record-custodian-2026": "d7264e7039208f7cd4da9cf62fc0ced16d93c89c410a6cb75178417d655fd725",
-        "cpa-surcharge-rules-2026-cabinet-office-ordinance-81": "4c1e72e7d5c5e0c58db49767f21449f86210163d2a89aa3fba723ab9d793a55c",
-        "election-online-ai-2026-amendment": "58c7ef4b7fb01a0040fdcb5b4d15dab68da4f01cab732c6e449f07e00054db89",
-        "energy-cargo-marine-insurance-2026-bill": "49d481e33f34bc5f99b926a9b96f91ebf1554a2c4448639da87c19f041394e4f",
-        "export-control-2026-october-draft": "170fb47df07daad96cdb986a3751511ef068e33c434530e313e16ce39c3a5307",
-        "gas-safety-shutoff-advanced-operator-2026": "b91c98bb589802df9fc0233ed28fd8ccf0878250718b4c9df454fcf6697ad82e",
-        "health-insurance-2026-related-cabinet-order-347": "a1d9186d01c52ab9935801a84699027c27e220f8118789f3b7de9d6c6f120093",
-        "industrial-competitiveness-2026-amendment": "6bcf1e9746408b00cd5b482eb7129eead83db652dd453715d2248c31d6794fc9",
-        "national-pension-childcare-exemption-procedure-2026": "581edb22d0d1819921243595429e37c4370d01fc59d37939a08c1aedc157f076",
-        "noto-disaster-employment-secondment-2026": "58244926de599c9f29f20493df4358da6aef6bd42cacf4629ee45317155112a1",
-        "osh-chemical-label-sds-2026-draft": "9d8740851c3d9850189a7737fc16ac1567806b07566dd85d461a345430ca5f92",
-        "osh-skin-hazard-chemicals-2026-draft": "52863b0defa4c06c7159a17f9b97150860237eeeba920e7f2eeeca4579c024e2",
-        "privacy-security-guidance-2026-draft": "5a15e70efb108f30e606440f23f0dc8842131253ff463b46518afb4b1240901c",
-        "septic-tank-manager-license-nationality-2026": "7f01d8c79c1973a70e3db90a238c1fea9ac0821f6ad71cc10727a082dde65f16",
-        "social-insurance-labor-consultant-act-amendment-2025-act-77": "fada2f53ab35b539e570b5ba766c9291bd0c8b1bc8f43a533df8c67b47d0269d",
-        "social-welfare-local-support-rules-2026": "43295baf1ef098937d74b3d5fdfdedcec57b43856709d327b830ddc69bf8cd35",
-        "tax-special-measures-research-designation-notice-2026": "439548a1791594cebb6093019e6124d5277e916ff675c48661ca4901e871127d",
-        "telecom-business-enforcement-rules-2026-mic-ordinance-70": "0cbdc55f77ccfba817e37797bdffac7cac26462605872ee7c768593dd1e54b68",
-        "telecom-interconnection-cost-model-2026": "e9e5b39ee601eaa53f93c2f47a44abda6816de52206e2a938422895161e147f2",
-        "water-heater-energy-efficiency-2026-order": "6b07b4eeefdee1c522fa1f639cf33c463601fb4d30f4aae53346ff08461a251b",
-        "working-tax-social-insurance-relief-2026-bill": "615256212153c07507d9ec3e5c037fca4cf07a8b9462d6607fcfbbe863cb9a5a"
-      },
-      "checked_started_at": "2026-12-26T04:41:51.361108+00:00",
-      "source_sha": "cc04f46ad5842a02853d6052f3a9ac6dc0a4964e",
-      "publish_run_id": "51897722606",
-      "pages_run_id": "51897920233"
     }
   }
 }
