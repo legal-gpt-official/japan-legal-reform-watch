@@ -2392,6 +2392,50 @@
       "updated_at": "2026-12-19T15:59:54Z",
       "run_id": "50508113605"
     },
+    "lithium-battery-waste-fire-standards-2026": {
+      "dossier_id": "lithium-battery-waste-fire-standards-2026",
+      "kind": "update",
+      "queue_id": null,
+      "seed_item_id": "raw-4affbbedc8612bb8",
+      "related_item_ids": [
+        "raw-4affbbedc8612bb8",
+        "raw-fb3733c298e4f4aa"
+      ],
+      "source_fingerprint": "sha256:8361178c8ea52bdeac7e257201634d52",
+      "pr": 257,
+      "branch": "update/lithium-battery-20261226",
+      "head_sha": "2ef3d4f67e5a3e40309e01abb58751d8cf9295bb",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-26T12:04:18Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 51945055454,
+        "head_sha": "2ef3d4f67e5a3e40309e01abb58751d8cf9295bb",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-26T12:05:45Z",
+        "duration_s": 84
+      },
+      "merged_at": "2026-12-26T12:15:11Z",
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-26T12:04:18Z",
+        "CI_PASSED": "2026-12-26T12:05:45Z",
+        "MERGED": "2026-12-26T12:15:11Z"
+      },
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-26T12:15:57Z",
+      "run_id": "51946260376"
+    },
     "national-pension-childcare-exemption-procedure-2026": {
       "dossier_id": "national-pension-childcare-exemption-procedure-2026",
       "kind": "new",
@@ -4363,7 +4407,7 @@
         "pages_deployed": 5,
         "live_verified": 5
       },
-      "updates_merged": 2
+      "updates_merged": 3
     }
   },
   "research_notes": {
