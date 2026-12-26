@@ -245,22 +245,24 @@
       },
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
-      "head_sha": "28ca34ab4abc70de1940f48c6a6d9330ed151018",
+      "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
       "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-25T01:14:36Z",
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 0,
-        "run_id": 51769443219,
-        "head_sha": "28ca34ab4abc70de1940f48c6a6d9330ed151018",
+        "run_id": 51875388861,
+        "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-12-25T10:21:05Z",
-        "duration_s": 94
+        "completed_at": "2026-12-26T01:09:53Z",
+        "duration_s": 75
       },
       "stage": "CI_PASSED",
       "last_success_stage": "CI_PASSED",
@@ -276,19 +278,19 @@
       "sources": {
         "fetched": 3,
         "failed": 0,
-        "not_fetched": 2,
+        "not_fetched": 3,
         "failed_by_error": {}
       },
       "unconfirmed": [],
       "unresolved": [
         "Public-comment result for the October 2026 draft (number of opinions, changes in response) not confirmed in sources read.",
-        "Names/boundaries of the 2 newly designated ASPAs (in the separate list to the Rules) not confirmed from the truncated Appendix 6 diff; explainer does not name them.",
-        "Appendix 6 diff in the evidence pack is truncated at 1500 characters per side; area changes beyond the First/Second ASPA examples visible are described only at the 2-new/13-revised level from Ministry materials."
+        "Geographic names and exact boundaries of ASPA 83 and 84 must be checked in the separate list of the current Rules text; numbers and map-change areas confirmed in the consultation overview (s6).",
+        "Appendix 6 diff in the evidence pack is truncated; area requirements beyond the examples read are described at the 2-new/13-revised level from Ministry materials, with deletions (ASPA 16, 66, 67) noted from the overview."
       ],
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-12-25T10:21:59Z",
-      "run_id": "51769672757"
+      "next_action": "Automerge will merge on the next event or the hourly safety run (:10).",
+      "updated_at": "2026-12-26T03:23:05Z",
+      "run_id": "51889806960"
     },
     "bank-insurance-subsidiary-leasing-2026-ordinance-55": {
       "dossier_id": "bank-insurance-subsidiary-leasing-2026-ordinance-55",
@@ -471,22 +473,24 @@
       },
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
-      "head_sha": "28ca34ab4abc70de1940f48c6a6d9330ed151018",
+      "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
       "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-25T01:14:36Z",
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 0,
-        "run_id": 51769443219,
-        "head_sha": "28ca34ab4abc70de1940f48c6a6d9330ed151018",
+        "run_id": 51875388861,
+        "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-12-25T10:21:05Z",
-        "duration_s": 94
+        "completed_at": "2026-12-26T01:09:53Z",
+        "duration_s": 75
       },
       "stage": "CI_PASSED",
       "last_success_stage": "CI_PASSED",
@@ -512,9 +516,9 @@
         "Detailed content of the 2025-04-01 item-2 CPA tranche beyond the provision list in supplementary Art 1 item 2 and FSA outline (adjudication digitalisation; designated staff claim-change scope) was not separately diffed in the evidence pack."
       ],
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-12-25T10:21:59Z",
-      "run_id": "51769672757"
+      "next_action": "Automerge will merge on the next event or the hourly safety run (:10).",
+      "updated_at": "2026-12-26T03:23:05Z",
+      "run_id": "51889806960"
     },
     "chemical-trade-secret-record-custodian-2026": {
       "dossier_id": "chemical-trade-secret-record-custodian-2026",
@@ -589,22 +593,24 @@
       },
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
-      "head_sha": "28ca34ab4abc70de1940f48c6a6d9330ed151018",
+      "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
       "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-25T01:14:36Z",
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 0,
-        "run_id": 51769443219,
-        "head_sha": "28ca34ab4abc70de1940f48c6a6d9330ed151018",
+        "run_id": 51875388861,
+        "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-12-25T10:21:05Z",
-        "duration_s": 94
+        "completed_at": "2026-12-26T01:09:53Z",
+        "duration_s": 75
       },
       "stage": "CI_PASSED",
       "last_success_stage": "CI_PASSED",
@@ -620,19 +626,18 @@
       "sources": {
         "fetched": 6,
         "failed": 0,
-        "not_fetched": 2,
+        "not_fetched": 3,
         "failed_by_error": {}
       },
       "unconfirmed": [],
       "unresolved": [
-        "2024 public-comment results and draft changes in response not confirmed in sources read.",
-        "Detailed change to scope for designated officials to change assertions (FSA 2024) not confirmed from truncated diff (284 chars/article); not described in detail.",
+        "Whether any of the 8 comments in the 10 July-10 August 2026 consultation changed the draft text not confirmed in sources read; comment summary and FSA views published 16 September 2026 not read in full.",
         "FSA 2026 comparison PDF text extraction garbled; used only for date/title corroboration, legal content from e-Gov texts."
       ],
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-12-25T10:21:59Z",
-      "run_id": "51769672757"
+      "next_action": "Automerge will merge on the next event or the hourly safety run (:10).",
+      "updated_at": "2026-12-26T03:23:05Z",
+      "run_id": "51889806960"
     },
     "dc-pension-administrator-form-7-2026-ordinance-10": {
       "dossier_id": "dc-pension-administrator-form-7-2026-ordinance-10",
@@ -1667,22 +1672,24 @@
       },
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
-      "head_sha": "28ca34ab4abc70de1940f48c6a6d9330ed151018",
+      "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
       "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-25T01:14:36Z",
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 0,
-        "run_id": 51769443219,
-        "head_sha": "28ca34ab4abc70de1940f48c6a6d9330ed151018",
+        "run_id": 51875388861,
+        "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-12-25T10:21:05Z",
-        "duration_s": 94
+        "completed_at": "2026-12-26T01:09:53Z",
+        "duration_s": 75
       },
       "stage": "CI_PASSED",
       "last_success_stage": "CI_PASSED",
@@ -1696,9 +1703,9 @@
         "CI_PASSED": "2026-12-25T01:16:02Z"
       },
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-12-25T10:21:59Z",
-      "run_id": "51769672757"
+      "next_action": "Automerge will merge on the next event or the hourly safety run (:10).",
+      "updated_at": "2026-12-26T03:23:05Z",
+      "run_id": "51889806960"
     },
     "health-insurance-2026-related-cabinet-order-347": {
       "dossier_id": "health-insurance-2026-related-cabinet-order-347",
@@ -1721,22 +1728,24 @@
       },
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
-      "head_sha": "28ca34ab4abc70de1940f48c6a6d9330ed151018",
+      "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
       "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-25T01:14:36Z",
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 0,
-        "run_id": 51769443219,
-        "head_sha": "28ca34ab4abc70de1940f48c6a6d9330ed151018",
+        "run_id": 51875388861,
+        "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-12-25T10:21:05Z",
-        "duration_s": 94
+        "completed_at": "2026-12-26T01:09:53Z",
+        "duration_s": 75
       },
       "stage": "CI_PASSED",
       "last_success_stage": "CI_PASSED",
@@ -1752,20 +1761,20 @@
       "sources": {
         "fetched": 18,
         "failed": 0,
-        "not_fetched": 1,
+        "not_fetched": 2,
         "failed_by_error": {}
       },
       "unconfirmed": [],
       "unresolved": [
-        "The specific rates in paras.14-15 of Art.5 of the NHI Treasury Contributions Order and the full criteria in paras.11-13 are truncated in the evidence pack excerpts; the explainer states the 12%/10% split and the para.11 criteria that are quoted and does not state the specific rates.",
+        "The specific rates in paras.14-15 of Art.5 of the NHI Treasury Contributions Order and the full criteria in paras.11-13 are truncated in the evidence pack excerpts; the explainer states the 12%/10% split, the Art.73(6) 3-condition limit confirmed in the MHLW bill outline (s20), and the para.11 criteria that are quoted, and does not state the specific rates.",
         "The Child and Child-rearing Support Act Enforcement Order is listed among the 6 amended orders but shows no textual diff in the evidence pack; whether the change is citation-only is unconfirmed.",
         "Actual FY2027 premium/tax amounts depend on municipal ordinances and rates, which are not in the materials reviewed.",
-        "No MHLW overview specific to Cabinet Order No.347 itself was found; background is taken from the MHLW overview of the parent Act and the order text."
+        "No MHLW overview specific to Cabinet Order No.347 itself was found; background is taken from the MHLW overview and outline of the parent Act and the order text."
       ],
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-12-25T10:21:59Z",
-      "run_id": "51769672757"
+      "next_action": "Automerge will merge on the next event or the hourly safety run (:10).",
+      "updated_at": "2026-12-26T03:23:05Z",
+      "run_id": "51889806960"
     },
     "high-pressure-gas-safety-act-amendment-2022-act-74": {
       "dossier_id": "high-pressure-gas-safety-act-amendment-2022-act-74",
@@ -3109,22 +3118,24 @@
       },
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
-      "head_sha": "28ca34ab4abc70de1940f48c6a6d9330ed151018",
+      "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
       "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-25T01:14:36Z",
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 0,
-        "run_id": 51769443219,
-        "head_sha": "28ca34ab4abc70de1940f48c6a6d9330ed151018",
+        "run_id": 51875388861,
+        "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-12-25T10:21:05Z",
-        "duration_s": 94
+        "completed_at": "2026-12-26T01:09:53Z",
+        "duration_s": 75
       },
       "stage": "CI_PASSED",
       "last_success_stage": "CI_PASSED",
@@ -3138,9 +3149,9 @@
         "CI_PASSED": "2026-12-25T01:16:02Z"
       },
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-12-25T10:21:59Z",
-      "run_id": "51769672757"
+      "next_action": "Automerge will merge on the next event or the hourly safety run (:10).",
+      "updated_at": "2026-12-26T03:23:05Z",
+      "run_id": "51889806960"
     },
     "septic-tank-manager-license-nationality-2026": {
       "dossier_id": "septic-tank-manager-license-nationality-2026",
@@ -3745,22 +3756,24 @@
       },
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
-      "head_sha": "28ca34ab4abc70de1940f48c6a6d9330ed151018",
+      "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
       "pr_state": "open",
-      "pr_draft": true,
-      "labels": [],
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
       "pr_created_at": "2026-12-25T01:14:36Z",
       "automerge_eligible_files": true,
       "ci": {
         "failed_runs": 0,
-        "run_id": 51769443219,
-        "head_sha": "28ca34ab4abc70de1940f48c6a6d9330ed151018",
+        "run_id": 51875388861,
+        "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
         "status": "completed",
         "conclusion": "success",
         "tests_ok": true,
         "failed_steps": [],
-        "completed_at": "2026-12-25T10:21:05Z",
-        "duration_s": 94
+        "completed_at": "2026-12-26T01:09:53Z",
+        "duration_s": 75
       },
       "stage": "CI_PASSED",
       "last_success_stage": "CI_PASSED",
@@ -3786,9 +3799,9 @@
         "Whether any operator had been certified as a tower etc. provision operator by 25 December 2026 is unconfirmed in the materials reviewed."
       ],
       "blockers": [],
-      "next_action": "Finish the substantive legal and three-language review against the official sources; then mark the PR ready and add legal-content-verified.",
-      "updated_at": "2026-12-25T10:21:59Z",
-      "run_id": "51769672757"
+      "next_action": "Automerge will merge on the next event or the hourly safety run (:10).",
+      "updated_at": "2026-12-26T03:23:05Z",
+      "run_id": "51889806960"
     },
     "telecom-interconnection-cost-model-2026": {
       "dossier_id": "telecom-interconnection-cost-model-2026",
@@ -4692,6 +4705,50 @@
     }
   },
   "live_report_index": {
+    "51825673874:1": {
+      "dossiers": [
+        "agricultural-credit-guarantee-loss-accounting-2026",
+        "chemical-trade-secret-record-custodian-2026",
+        "election-online-ai-2026-amendment",
+        "energy-cargo-marine-insurance-2026-bill",
+        "export-control-2026-october-draft",
+        "industrial-competitiveness-2026-amendment",
+        "national-pension-childcare-exemption-procedure-2026",
+        "noto-disaster-employment-secondment-2026",
+        "osh-chemical-label-sds-2026-draft",
+        "osh-skin-hazard-chemicals-2026-draft",
+        "septic-tank-manager-license-nationality-2026",
+        "social-insurance-labor-consultant-act-amendment-2025-act-77",
+        "social-welfare-local-support-rules-2026",
+        "tax-special-measures-research-designation-notice-2026",
+        "telecom-interconnection-cost-model-2026",
+        "water-heater-energy-efficiency-2026-order",
+        "working-tax-social-insurance-relief-2026-bill"
+      ],
+      "dossier_versions": {
+        "agricultural-credit-guarantee-loss-accounting-2026": "b157bcb544ca327380c85a0720dfd13ff5f2bc6f5f01e68e625c787a21b0c149",
+        "chemical-trade-secret-record-custodian-2026": "d7264e7039208f7cd4da9cf62fc0ced16d93c89c410a6cb75178417d655fd725",
+        "election-online-ai-2026-amendment": "58c7ef4b7fb01a0040fdcb5b4d15dab68da4f01cab732c6e449f07e00054db89",
+        "energy-cargo-marine-insurance-2026-bill": "49d481e33f34bc5f99b926a9b96f91ebf1554a2c4448639da87c19f041394e4f",
+        "export-control-2026-october-draft": "170fb47df07daad96cdb986a3751511ef068e33c434530e313e16ce39c3a5307",
+        "industrial-competitiveness-2026-amendment": "6bcf1e9746408b00cd5b482eb7129eead83db652dd453715d2248c31d6794fc9",
+        "national-pension-childcare-exemption-procedure-2026": "581edb22d0d1819921243595429e37c4370d01fc59d37939a08c1aedc157f076",
+        "noto-disaster-employment-secondment-2026": "58244926de599c9f29f20493df4358da6aef6bd42cacf4629ee45317155112a1",
+        "osh-chemical-label-sds-2026-draft": "9d8740851c3d9850189a7737fc16ac1567806b07566dd85d461a345430ca5f92",
+        "osh-skin-hazard-chemicals-2026-draft": "52863b0defa4c06c7159a17f9b97150860237eeeba920e7f2eeeca4579c024e2",
+        "septic-tank-manager-license-nationality-2026": "7f01d8c79c1973a70e3db90a238c1fea9ac0821f6ad71cc10727a082dde65f16",
+        "social-insurance-labor-consultant-act-amendment-2025-act-77": "fada2f53ab35b539e570b5ba766c9291bd0c8b1bc8f43a533df8c67b47d0269d",
+        "social-welfare-local-support-rules-2026": "43295baf1ef098937d74b3d5fdfdedcec57b43856709d327b830ddc69bf8cd35",
+        "tax-special-measures-research-designation-notice-2026": "439548a1791594cebb6093019e6124d5277e916ff675c48661ca4901e871127d",
+        "telecom-interconnection-cost-model-2026": "e9e5b39ee601eaa53f93c2f47a44abda6816de52206e2a938422895161e147f2",
+        "water-heater-energy-efficiency-2026-order": "6b07b4eeefdee1c522fa1f639cf33c463601fb4d30f4aae53346ff08461a251b",
+        "working-tax-social-insurance-relief-2026-bill": "615256212153c07507d9ec3e5c037fca4cf07a8b9462d6607fcfbbe863cb9a5a"
+      },
+      "checked_started_at": "2026-12-25T17:59:37.846211+00:00",
+      "source_sha": "3e416f8a22a89a176d3ac4cd719d194a64c9d257",
+      "publish_run_id": "51825209645",
+      "pages_run_id": "51825469566"
+    },
     "51825465889:1": {
       "dossiers": [
         "agricultural-credit-guarantee-loss-accounting-2026",
@@ -6129,96 +6186,6 @@
       "source_sha": "19ece821d57527deae2630ce93ae1c2138b34fe0",
       "publish_run_id": "48930959688",
       "pages_run_id": "48931146549"
-    },
-    "48719663716:1": {
-      "dossiers": [
-        "jogmec-2026-october-bill",
-        "local-government-childcare-system-forms-2026",
-        "long-chain-pfas-firefighting-foam-2026-draft",
-        "osh-sds-notification-items-2026"
-      ],
-      "dossier_versions": {
-        "jogmec-2026-october-bill": "c7d0d0c3341e72f6d49ba50cc6e10b0ff63ae1f30b31bef300045a3f12daab57",
-        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
-        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10",
-        "osh-sds-notification-items-2026": "f9a95f3635fdc5642357c7f3a79744f2fe4ef28036f9d7602ee2c5079ced7442"
-      },
-      "checked_started_at": "2026-12-11T05:18:37.150399+00:00",
-      "source_sha": "da9a1618d2f16f303ff1cc106665574c55bf43a4",
-      "publish_run_id": "48719146838",
-      "pages_run_id": "48719416730"
-    },
-    "48716003181:1": {
-      "dossiers": [
-        "local-government-childcare-system-forms-2026",
-        "long-chain-pfas-firefighting-foam-2026-draft"
-      ],
-      "dossier_versions": {
-        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
-        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10"
-      },
-      "checked_started_at": "2026-12-11T04:48:59.008953+00:00",
-      "source_sha": "44cba76bbbf2708b0aa2a80ad0aecd93123a75c1",
-      "publish_run_id": null,
-      "pages_run_id": null
-    },
-    "48715751234:1": {
-      "dossiers": [
-        "local-government-childcare-system-forms-2026",
-        "long-chain-pfas-firefighting-foam-2026-draft"
-      ],
-      "dossier_versions": {
-        "local-government-childcare-system-forms-2026": "e88a88a1cb762efd76aa94360b8775f4ad29e68003c1f2cd70da4d12ff68b518",
-        "long-chain-pfas-firefighting-foam-2026-draft": "301e2cf020e71601b514a841c821e1e1311a7f142875685c3085da61152e2c10"
-      },
-      "checked_started_at": "2026-12-11T04:46:51.935412+00:00",
-      "source_sha": "ec571e52216e942244740363b3d62a20381360e3",
-      "publish_run_id": "48715324550",
-      "pages_run_id": "48715516868"
-    },
-    "51825673874:1": {
-      "dossiers": [
-        "agricultural-credit-guarantee-loss-accounting-2026",
-        "chemical-trade-secret-record-custodian-2026",
-        "election-online-ai-2026-amendment",
-        "energy-cargo-marine-insurance-2026-bill",
-        "export-control-2026-october-draft",
-        "industrial-competitiveness-2026-amendment",
-        "national-pension-childcare-exemption-procedure-2026",
-        "noto-disaster-employment-secondment-2026",
-        "osh-chemical-label-sds-2026-draft",
-        "osh-skin-hazard-chemicals-2026-draft",
-        "septic-tank-manager-license-nationality-2026",
-        "social-insurance-labor-consultant-act-amendment-2025-act-77",
-        "social-welfare-local-support-rules-2026",
-        "tax-special-measures-research-designation-notice-2026",
-        "telecom-interconnection-cost-model-2026",
-        "water-heater-energy-efficiency-2026-order",
-        "working-tax-social-insurance-relief-2026-bill"
-      ],
-      "dossier_versions": {
-        "agricultural-credit-guarantee-loss-accounting-2026": "b157bcb544ca327380c85a0720dfd13ff5f2bc6f5f01e68e625c787a21b0c149",
-        "chemical-trade-secret-record-custodian-2026": "d7264e7039208f7cd4da9cf62fc0ced16d93c89c410a6cb75178417d655fd725",
-        "election-online-ai-2026-amendment": "58c7ef4b7fb01a0040fdcb5b4d15dab68da4f01cab732c6e449f07e00054db89",
-        "energy-cargo-marine-insurance-2026-bill": "49d481e33f34bc5f99b926a9b96f91ebf1554a2c4448639da87c19f041394e4f",
-        "export-control-2026-october-draft": "170fb47df07daad96cdb986a3751511ef068e33c434530e313e16ce39c3a5307",
-        "industrial-competitiveness-2026-amendment": "6bcf1e9746408b00cd5b482eb7129eead83db652dd453715d2248c31d6794fc9",
-        "national-pension-childcare-exemption-procedure-2026": "581edb22d0d1819921243595429e37c4370d01fc59d37939a08c1aedc157f076",
-        "noto-disaster-employment-secondment-2026": "58244926de599c9f29f20493df4358da6aef6bd42cacf4629ee45317155112a1",
-        "osh-chemical-label-sds-2026-draft": "9d8740851c3d9850189a7737fc16ac1567806b07566dd85d461a345430ca5f92",
-        "osh-skin-hazard-chemicals-2026-draft": "52863b0defa4c06c7159a17f9b97150860237eeeba920e7f2eeeca4579c024e2",
-        "septic-tank-manager-license-nationality-2026": "7f01d8c79c1973a70e3db90a238c1fea9ac0821f6ad71cc10727a082dde65f16",
-        "social-insurance-labor-consultant-act-amendment-2025-act-77": "fada2f53ab35b539e570b5ba766c9291bd0c8b1bc8f43a533df8c67b47d0269d",
-        "social-welfare-local-support-rules-2026": "43295baf1ef098937d74b3d5fdfdedcec57b43856709d327b830ddc69bf8cd35",
-        "tax-special-measures-research-designation-notice-2026": "439548a1791594cebb6093019e6124d5277e916ff675c48661ca4901e871127d",
-        "telecom-interconnection-cost-model-2026": "e9e5b39ee601eaa53f93c2f47a44abda6816de52206e2a938422895161e147f2",
-        "water-heater-energy-efficiency-2026-order": "6b07b4eeefdee1c522fa1f639cf33c463601fb4d30f4aae53346ff08461a251b",
-        "working-tax-social-insurance-relief-2026-bill": "615256212153c07507d9ec3e5c037fca4cf07a8b9462d6607fcfbbe863cb9a5a"
-      },
-      "checked_started_at": "2026-12-25T17:59:37.846211+00:00",
-      "source_sha": "3e416f8a22a89a176d3ac4cd719d194a64c9d257",
-      "publish_run_id": "51825209645",
-      "pages_run_id": "51825469566"
     }
   }
 }
