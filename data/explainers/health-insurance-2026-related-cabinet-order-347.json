@@ -4,24 +4,25 @@
   "paragraphs": [
    "This Cabinet Order implements the National Health Insurance (NHI) parts of the Act Partially Amending the Health Insurance Act and Other Acts (Act No. 31 of 2026) that take effect on 1 April 2027. The Ministry of Health, Labour and Welfare (MHLW) bill overview states the parent Act's purpose as a sustainable medical insurance system, proper insurance benefits and fairness of burden within and between generations. Its NHI items implemented here are: expanding the 50% reduction of the per-capita NHI premium/tax amount for children from preschool children to high-school age; applying a subsidy rate lower than the current floor to NHI unions in certain cases; and allowing drawdown of the main part of the NHI fiscal stabilisation fund to suppress contributions (premiums). Cabinet Order No. 347 of 2026 was promulgated on 11 November 2026, takes effect on 1 April 2027 and amends 6 cabinet orders. Other parent-Act parts, such as partially non-insured medical care for drugs highly substitutable with over-the-counter medicines and reflection of financial income in late-stage elderly premiums, are not implemented by this order.",
    "The household-facing change is the child reduction. Under the current standard, the reduction of the per-capita amount applies to a preschool child, defined by reference to the first 31 March after reaching age 6. Article 29-7(6)(vi) and (x) of the NHI Act Enforcement Order and Article 56-89(2)(i) of the Local Tax Act Enforcement Order now define the eligible child as an insured person on or before the first 31 March after reaching age 18, labelled an insured person under 18 in Article 29-7(6)(vi). The amount to be reduced is the per-capita amount calculated for that child under Article 29-7(2), (3) and (5) (excluding the part under paragraph (5)(vi)), after any reduction under the preceding items of paragraph (6); the MHLW overview describes the measure as a 50% reduction of the child per-capita premium/tax amount. The supplementary provisions apply the new Article 29-7(6) to premiums for FY2027 and later, leaving FY2026 and earlier premiums under the former rules.",
-   "Other blocks concern NHI finance. New Article 5(10) of the NHI Treasury Contributions Order sets the State subsidy to NHI unions under Article 73(6) of the NHI Act at 12% where per-insured income is below 2,800,000 yen and 10% where it is 2,800,000 yen or more, plus specific benefit/payment amounts at Article 5(14)-(15) rates; Article 5(11) criteria include income of at least 2,700,000 yen and a burden-rate ranking below the 25% rank. Appended Tables 1 to 3 shift brackets up by 300,000 yen (below 1,500,000 to below 1,800,000 yen; 2,400,000 or more to 2,700,000 yen or more), rates unchanged. Articles 21-2 to 21-4 limit main-fund fiscal stabilisation drawdown (Article 81-2(3)) to disaster/special-need or standard-method/levelling changes with a marked contribution rise, capped at the lesser of prior year-end balance less specified amounts and one-half of the FY2018 balance, repayable by the end of the fiscal year containing 1 April 7 years later (10 years in disaster). Fiscal-adjustment business continues in Article 21-4; other changes are citation updates, and the Child and Child-rearing Support Act Enforcement Order shows no textual diff (citation-only or not is unconfirmed)."
+   "New Article 5(10) of the NHI Treasury Contributions Order sets the Article 73(6) State subsidy at 12% where per-insured income is below 2,800,000 yen and 10% at 2,800,000 yen or more, plus specific amounts at Article 5(14)-(15) rates. That rate (10% to below 13%) applies only if all 3 Article 73(6) conditions are met: financial capacity, financial management and medical-cost optimisation efforts each meet the standards in Article 5(11) to (13). Quoted Article 5(11) criteria include income of at least 2,700,000 yen and a burden-rate ranking below the 25% rank, so the 12% band in practice covers unions at 2,700,000 yen or more but below 2,800,000 yen meeting the other conditions; others stay on former rates. Appended Tables 1 to 3 shift brackets up by 300,000 yen, rates unchanged. Articles 21-2 to 21-4 limit main-fund drawdown (Article 81-2(3)), where fund income is expected to fall short of costs (Article 18(1)), to disaster/special-need or levelling-change cases, capped at the lesser of prior year-end balance less specified amounts and half the FY2018 balance, repayable within 7 years (10 years where securing funds is markedly difficult for disaster or other special reasons)."
   ],
   "source_ids": [
    "s5",
    "s11",
    "s17",
-   "s19"
+   "s19",
+   "s20"
   ]
  },
  "business_impact": {
   "checklist": [
    "For NHI households, check whether a child is on or before the first 31 March after reaching age 18 and confirm the municipality's FY2027 per-capita amount before estimating the 50% reduction.",
    "Municipalities: apply new Article 29-7(6) from FY2027 premiums only; FY2026 and earlier premiums stay under the former rules.",
-   "Prefectures: before any main-fund drawdown, test the Article 21-2 cases and cap (lesser of prior year-end balance less specified amounts and one-half of the FY2018 year-end balance) and diarise the 7-year (10-year disaster) repayment deadline.",
-   "NHI unions: model the Article 5(10) subsidy at 12% or 10% by the 2,800,000 yen per-insured income split and the shifted Appended Tables 1 to 3 brackets; obtain the Article 5(14)-(15) specific rates from the full text before forecasting."
+   "Prefectures: before any main-fund drawdown, test the Article 21-2 cases and cap (lesser of prior year-end balance less specified amounts and one-half of the FY2018 year-end balance) and diarise the 7-year (10-year where securing funds is markedly difficult for disaster or other special reasons) repayment deadline.",
+   "NHI unions: first test all 3 Article 73(6) conditions (financial capacity, financial management, medical-cost optimisation efforts); only a union meeting all 3 models the Article 5(10) subsidy at 12% or 10% by the 2,800,000 yen per-insured income split, others stay on the former appended-table rates. Obtain the Article 5(14)-(15) specific rates from the full text before forecasting."
   ],
   "paragraphs": [
-   "The central legal distinction is that this order sets calculation and reduction standards for public NHI finance; it does not impose a new general duty on employers. The child reduction is a standard municipalities must follow when assessing the per-capita amount for a household with an eligible child, not a benefit employers must administer. The fiscal stabilisation fund provisions bind prefectures: drawdown is permitted only in the cases listed in Articles 21-2 and 21-4(1), repayment within the 7-year (10-year disaster) deadline in Article 21-3 is mandatory, and fiscal-adjustment accounting must be kept separate under Article 21-4(2). The Article 5(10) formula determines what the State pays NHI unions; it does not oblige a union to claim, although a union that does not model the 12%/10% split, the paragraph (11) criteria and the shifted income tables may misforecast its subsidy. Existing reserve duties of NHI unions under Articles 19 and 20 of the NHI Act Enforcement Order are unchanged in substance; only the subsidy citation expands to Article 73(6) of the Act.",
+   "This order sets calculation and reduction standards for public NHI finance; it imposes no new general duty on employers. The child reduction is a standard municipalities must follow in assessing the per-capita amount, not a benefit employers administer. The fiscal stabilisation fund provisions bind prefectures: drawdown is permitted only in the cases listed in Articles 21-2 and 21-4(1), repayment within the 7-year (10-year where securing funds is markedly difficult for disaster or other special reasons) deadline in Article 21-3 is mandatory, and fiscal-adjustment accounting must be kept separate under Article 21-4(2). The Article 5(10) formula determines what the State pays an NHI union that meets all 3 Article 73(6) conditions (financial capacity, financial management and medical-cost optimisation efforts); it does not oblige a union to claim, and a union not meeting all 3 stays on the former appended-table rates, although a union that does not test the 3 conditions, the 12%/10% split, the paragraph (11) criteria and the shifted income tables may misforecast its subsidy. Reserve duties under Articles 19 and 20 of the Enforcement Order are unchanged in substance.",
    "For households and their advisers, the point to verify is eligibility by age and fiscal year: a child on or before the first 31 March after reaching age 18 is within the new standard, and the new standard applies from FY2027 premiums, not retrospectively to FY2026. Because the reduction is 50% of the child per-capita amount as described by MHLW, and the amount is calculated after reductions under the preceding items of Article 29-7(6), the yen effect depends on the municipality's per-capita amount and on whether low-income reductions already apply; neither figure is in this order. Employers with staff insured under NHI, for example part-time or self-employed workers, should not promise a specific premium saving without the municipal figure.",
    "As analysis rather than official statement: the three blocks pull in the same direction of burden fairness stated in the MHLW overview, but by different routes. The child reduction lowers the per-child fixed component that made larger households pay more regardless of income; the union subsidy reset and the upward shift of income brackets by 300,000 yen recalibrate State support by reference to per-insured income and burden; and main-fund drawdown lets a prefecture smooth a marked rise in per-insured contributions, at the price of a fixed repayment deadline. The cap of one-half of the FY2018 year-end balance and the disaster/levelling conditions mean drawdown is a smoothing tool, not a permanent subsidy, and prefectures that use it must plan the repayment into later contributions."
   ],
@@ -29,7 +30,8 @@
    "s5",
    "s11",
    "s17",
-   "s19"
+   "s19",
+   "s20"
   ]
  },
  "current_stage": "promulgated",
@@ -237,6 +239,14 @@
    "publisher": "Ministry of Health, Labour and Welfare",
    "title": "MHLW overview of the bill to partially amend the Health Insurance Act and other Acts: purpose, child per-capita reduction expansion, NHI union subsidy and fiscal stabilisation fund items, and 1 April 2027 commencement",
    "url": "https://www.mhlw.go.jp/content/001672831.pdf"
+  },
+  {
+   "accessed_at": "2026-12-26",
+   "id": "s20",
+   "kind": "primary",
+   "publisher": "Ministry of Health, Labour and Welfare",
+   "title": "Outline of the bill to partially amend the Health Insurance Act and other Acts, part 3 items 4 and 5: the 3 conditions for the NHI union subsidy rate below 13% and fiscal stabilisation fund drawdown",
+   "url": "https://www.mhlw.go.jp/content/001754191.pdf"
   }
  ],
  "quick_take": {
@@ -252,13 +262,13 @@
   "raw-bb9967b778b07874",
   "raw-e71341eb3f916f8c"
  ],
- "review_notes": "Written and self-reviewed 2026-12-25 from the e-Gov evidence pack (6 amended orders, old/new diffs, supplementary provisions) and the MHLW overview of the parent Act. Numbers re-checked: age 6 to age 18 (first 31 March after reaching the age), 50% child per-capita reduction per MHLW overview, subsidy 12% below 2,800,000 yen and 10% at or above, para.11 income criterion 2,700,000 yen and 25% burden-rate rank, income tables shifted by 300,000 yen (1.5 to 1,800,000 yen bottom, 2.4 to 2,700,000 yen top) with rates unchanged, fund cap one-half of FY2018 year-end balance, repayment 7 years (10 years disaster). Scope limited to this order; other parent-Act items are expressly excluded. Specific rates in Art.5(14)-(15) truncated in evidence and not stated. Not human-reviewed.",
+ "review_notes": "Written and self-reviewed 2026-12-25 from the e-Gov evidence pack (6 amended orders, old/new diffs, supplementary provisions) and the MHLW overview of the parent Act. Numbers re-checked: age 6 to age 18 (first 31 March after reaching the age), 50% child per-capita reduction per MHLW overview, subsidy 12% below 2,800,000 yen and 10% at or above, para.11 income criterion 2,700,000 yen and 25% burden-rate rank, income tables shifted by 300,000 yen (1.5 to 1,800,000 yen bottom, 2.4 to 2,700,000 yen top) with rates unchanged, fund cap one-half of FY2018 year-end balance, repayment 7 years (10 years disaster). Scope limited to this order; other parent-Act items are expressly excluded. Specific rates in Art.5(14)-(15) truncated in evidence and not stated. Not human-reviewed. Independent review 2026-12-26: Article 73(6) 3-condition limit on the 12%/10% subsidy, fund drawdown premise and 10-year condition clarified in all 3 languages against the MHLW bill outline.",
  "review_state": "ai_checked",
  "schema_version": 1,
  "source_fingerprint": "sha256:16b7f925579445bbc939dc989d4f7b14",
  "status": "published",
  "title_en": "NHI child premium reduction expands to high-school age; union subsidies and fund reset (Cabinet Order No. 347 of 2026)",
- "verified_at": "2026-12-25",
+ "verified_at": "2026-12-26",
  "watch_pages": [
   {
    "label": "e-Gov Laws: National Health Insurance Act Enforcement Order",

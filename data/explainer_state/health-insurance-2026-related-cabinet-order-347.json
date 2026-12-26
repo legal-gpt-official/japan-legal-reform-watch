@@ -193,7 +193,7 @@
  ],
  "hold": null,
  "kind": "new",
- "next_action": "2026-12-25: trilingual explainer completed and independently reviewed (ai_checked); submitted for CI, merge, Publish and LIVE verification.",
+ "next_action": "2026-12-26: independent review corrections applied in EN/JA/ZH; resubmitted for CI, then Draft release, legal-content-verified label, merge, Publish and LIVE verification.",
  "queue_id": "instrument:令和八年政令第三百四十七号",
  "schema_version": 1,
  "seed_item_id": "raw-01e68fae9a6a2a17",
@@ -406,12 +406,23 @@
    "note": "Read by the writer on 2026-12-25 via browser; not fetched through the official source-fetch tool, so no content hash is recorded.",
    "status": "not_fetched",
    "url": "https://www.mhlw.go.jp/content/001672831.pdf"
+  },
+  {
+   "attempts": 0,
+   "error_class": null,
+   "evidence_pack": "raw-01e68fae9a6a2a17",
+   "excerpt": "MHLW bill outline part 3 item 4: NHI union subsidy rate 10% to below 13% only where the union meets all 3 conditions (financial capacity, financial management, medical-cost optimisation efforts) under NHI Act Art.73(6)-(7); item 5: fiscal stabilisation fund drawdown where fund income falls short of costs.",
+   "id": "s20",
+   "kind": "ministry",
+   "note": "Read 2026-12-26 in independent review; not fetched through the official source-fetch tool, so no content hash is recorded.",
+   "status": "not_fetched",
+   "url": "https://www.mhlw.go.jp/content/001754191.pdf"
   }
  ],
  "unresolved": [
-  "The specific rates in paras.14-15 of Art.5 of the NHI Treasury Contributions Order and the full criteria in paras.11-13 are truncated in the evidence pack excerpts; the explainer states the 12%/10% split and the para.11 criteria that are quoted and does not state the specific rates.",
+  "The specific rates in paras.14-15 of Art.5 of the NHI Treasury Contributions Order and the full criteria in paras.11-13 are truncated in the evidence pack excerpts; the explainer states the 12%/10% split, the Art.73(6) 3-condition limit confirmed in the MHLW bill outline (s20), and the para.11 criteria that are quoted, and does not state the specific rates.",
   "The Child and Child-rearing Support Act Enforcement Order is listed among the 6 amended orders but shows no textual diff in the evidence pack; whether the change is citation-only is unconfirmed.",
   "Actual FY2027 premium/tax amounts depend on municipal ordinances and rates, which are not in the materials reviewed.",
-  "No MHLW overview specific to Cabinet Order No.347 itself was found; background is taken from the MHLW overview of the parent Act and the order text."
+  "No MHLW overview specific to Cabinet Order No.347 itself was found; background is taken from the MHLW overview and outline of the parent Act and the order text."
  ]
 }

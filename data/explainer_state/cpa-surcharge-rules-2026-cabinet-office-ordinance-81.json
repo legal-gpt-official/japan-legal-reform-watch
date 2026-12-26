@@ -142,7 +142,7 @@
  ],
  "hold": null,
  "kind": "new",
- "next_action": "2026-12-25: trilingual explainer completed and independently reviewed (ai_checked); submitted for CI, merge, Publish and LIVE verification.",
+ "next_action": "2026-12-26: independent review corrections applied in EN/JA/ZH; resubmitted for CI, then Draft release, legal-content-verified label, merge, Publish and LIVE verification.",
  "queue_id": "instrument:令和八年内閣府令第八十一号",
  "schema_version": 1,
  "seed_item_id": "raw-4a1a034224662fee",
@@ -232,11 +232,20 @@
    "note": "Read by the writer on 2026-12-25; not fetched through the official source-fetch tool, so no content hash is recorded.",
    "status": "not_fetched",
    "url": "https://www.fsa.go.jp/news/r8/sonota/20260916/03.pdf"
+  },
+  {
+   "attempts": 0,
+   "error_class": null,
+   "excerpt": "FSA release 16 September 2026: consultation on the 3-years-6-months tranche draft ordinances 10 July-10 August 2026, 8 comments, ordinances promulgated that day, in force 30 November 2026.",
+   "id": "s9",
+   "kind": "ministry",
+   "note": "Read 2026-12-26 in independent review; not fetched through the official source-fetch tool, so no content hash is recorded.",
+   "status": "not_fetched",
+   "url": "https://www.fsa.go.jp/news/r8/sonota/20260916/20260916.html"
   }
  ],
  "unresolved": [
-  "2024 public-comment results and draft changes in response not confirmed in sources read.",
-  "Detailed change to scope for designated officials to change assertions (FSA 2024) not confirmed from truncated diff (284 chars/article); not described in detail.",
+  "Whether any of the 8 comments in the 10 July-10 August 2026 consultation changed the draft text not confirmed in sources read; comment summary and FSA views published 16 September 2026 not read in full.",
   "FSA 2026 comparison PDF text extraction garbled; used only for date/title corroboration, legal content from e-Gov texts."
  ]
 }
