@@ -3,14 +3,14 @@
   "dossier_id": "gas-safety-shutoff-advanced-operator-2026",
   "status": "published",
   "review_state": "ai_checked",
-  "title_en": "Japan's 2026 gas-safety draft: emergency shutoff maintenance and certified advanced operators",
+  "title_en": "Japan's 2026 gas-safety rules: emergency shutoff maintenance and certified advanced operators",
   "quick_take": {
-    "what_changed": "A draft package would revise gas business and technical safety rules and clarify maintenance of emergency shutoff devices, including flexibility for certified advanced-safety operators. Consultation has closed; final rules are unconfirmed.",
-    "who_is_affected": "Gas retailers, pipeline operators, manufacturers and certified advanced-safety operators may be affected depending on their facilities and certification status.",
-    "what_to_do_now": "Review emergency shutoff maintenance and gas safety engineer arrangements against the draft, but do not apply proposed exemptions before final enactment."
+    "what_changed": "METI Ordinances No. 90 and No. 91 of 2026 were promulgated and took effect on 14 December 2026, as did the circular on emergency gas shutoff maintenance. The pressure-regulator measure in Article 56(1) applies from 1 February 2027.",
+    "who_is_affected": "Gas retailers, general and specific pipeline operators, gas manufacturers and certified advanced-safety operators are affected according to their facilities and certification. The regulator measure also covers existing regulators at risk of abnormal pressure rise.",
+    "what_to_do_now": "Apply visual and function checks at least once a year unless certified-operator flexibility applies, prepare regulator measures before 1 February 2027, and keep any special chief-engineer appointment record for 7 years."
   },
   "instrument_type": "ministerial_ordinance",
-  "current_stage": "public_comment_closed",
+  "current_stage": "partially_in_force",
   "related_item_ids": [
     "raw-d388e6a8b2ad9674"
   ],
@@ -18,12 +18,12 @@
     {
       "number": "昭和四十五年通商産業省令第九十七号",
       "name_ja": "ガス事業法施行規則",
-      "name_en": "Enforcement Regulation of the Gas Business Act (proposed amendment)"
+      "name_en": "Enforcement Regulation of the Gas Business Act (as amended by METI Ordinance No. 90 of 2026)"
     },
     {
       "number": "平成十二年通商産業省令第百十一号",
       "name_ja": "ガス工作物の技術上の基準を定める省令",
-      "name_en": "Technical Standards for Gas Facilities (proposed amendment)"
+      "name_en": "Technical Standards for Gas Facilities (as amended by METI Ordinance No. 91 of 2026)"
     }
   ],
   "watch_pages": [
@@ -38,50 +38,65 @@
   ],
   "background": {
     "paragraphs": [
-      "Emergency gas shutoff devices are designed to stop gas flow in dangerous conditions; a safety device is only useful if it will close reliably when needed. Existing operational guidance already addresses maintenance, while gas operators differ in technical capability and regulatory certification.",
-      "The 2026 draft package seeks to connect practical maintenance standards with the regulatory treatment of operators certified to conduct advanced safety management. It would describe periodic visual and functional checks and recognize a risk- and condition-based schedule for qualifying certified operators. This is a proposed distinction, not an exemption for every gas business."
+      "Emergency gas shutoff devices must close reliably in dangerous conditions, so a device that is never function-tested gives false assurance. At the same time, operators certified as able to conduct advanced safety management can use technology and condition data rather than a uniform interval, provided the basis for their judgement can be checked afterwards.",
+      "The 2026 package therefore moves in two directions at once: it strengthens the physical standard for pressure regulators at risk of abnormal pressure rise, while allowing certified advanced-safety operators flexibility in inspection timing and chief-engineer appointment. METI states that this is not a contradiction and not an omission of inspection: safety responsibility stays with the gas operator even where systems are outsourced."
     ],
     "source_ids": [
       "s1",
       "s2",
-      "s3"
+      "s3",
+      "s5",
+      "s6"
     ]
   },
   "history": {
     "paragraphs": [
-      "Japan's Gas Business Act provides a framework for technical standards, safety supervision and recognition of advanced safety-management operators. The ministry prepared a package covering the Gas Business Act Enforcement Regulation, technical standards, interpretative guidance and a separate operational notice on emergency shutoff maintenance.",
-      "On 18 September 2026, the Ministry of Economy, Trade and Industry opened consultation, which closed on 19 October. The draft operational notice describes at least annual visual and function checks as a baseline, while certified advanced-safety operators may set suitable inspection timing by considering operating hours and equipment condition. No final adopted text or commencement date was established in the sources reviewed."
+      "Japan's Gas Business Act provides the framework for technical standards, safety supervision and certification of advanced safety-management operators. METI prepared a package covering the Enforcement Regulation, the technical standards, interpretative guidance and a circular on emergency shutoff maintenance.",
+      "Consultation ran from 18 September to 19 October 2026 and drew 6 opinions; revisions were made in response. On 14 December 2026 METI promulgated Ordinance No. 90 and Ordinance No. 91, both in force that day, and issued circular 20261110保局第1号 effective the same day. Ordinance No. 90 adds Articles 210-2 and 210-3 on special chief-engineer appointments; Ordinance No. 91 adds Article 65 on inspection frequency for certified operators, while revised Article 56(1) on regulators applies from 1 February 2027."
     ],
     "source_ids": [
       "s1",
       "s2",
       "s3",
-      "s4"
+      "s5",
+      "s6"
     ]
   },
   "next_steps": {
-    "confirmed": [],
+    "confirmed": [
+      {
+        "text": "Revised Article 56(1), requiring preventive measures for pressure regulators at risk of abnormal pressure rise, applies from 1 February 2027.",
+        "date": "2027-02-01",
+        "source_ids": [
+          "s3",
+          "s5"
+        ]
+      }
+    ],
     "expected": [
-      "METI may publish consultation results and finalize the ordinances and operational guidance after considering submissions."
+      "Operators using certified-operator flexibility can expect its appropriateness to be checked at certification and renewal reviews and through on-site inspections during the certification period."
     ],
     "uncertainties": [
-      "Whether the final rules preserve the proposed inspection frequencies and certification-specific flexibility, and their commencement dates, remains unconfirmed."
+      "The precise full list of facilities in the Article 65 table and the exceptions to Article 56(1) were not verified from the vertical promulgated text and should be checked in the official text before being relied on for a specific facility.",
+      "The content of the interpretative-guidance revision and the exact technical corrections made in response to opinions, beyond METI stating that technical corrections were made, remain unconfirmed."
     ]
   },
   "business_impact": {
     "paragraphs": [
-      "Gas utilities and facilities teams should distinguish equipment maintenance obligations from any separate exemption for certified advanced-safety operators. The draft notice envisages annual checks as the general baseline, while permitting qualifying operators to determine appropriate timing using equipment operating hours and condition.",
-      "The package also addresses gas safety engineer appointment arrangements for certified operators. Operators considering shared or non-resident appointments should verify certification and the exact final conditions rather than infer a general right to combine supervisory roles."
+      "The circular sets the general baseline for emergency shutoff devices: visual inspection at least once a year, a function check at least once a year confirming instant closing and reliable shutoff, and periodic maintenance such as lubrication, parts replacement and battery care. Certified advanced-safety operators need not follow that frequency, but must inspect at an appropriate time considering operating hours and condition; likewise, Article 65 lets them inspect listed facilities at an appropriate frequency considering period and state of use instead of the prescribed frequency. METI requires the operator to set and be able to explain that frequency by reference to period, deterioration, environment and past results, and to keep records.",
+      "Ordinance No. 90 allows certified operators to appoint gas chief engineers on special terms, including non-resident or concurrent appointments across sites, if a written record covering the sites, appointee, licence, reason, duties and safety measures is created and retained for 7 years; electronic storage is permitted. Separately, the Article 56(1) regulator measure applies to existing regulators too, and METI stated that no grace period or financial support is currently planned."
     ],
     "checklist": [
-      "Inventory emergency shutoff devices and compare current visual, functional and preventive maintenance intervals with the draft notice.",
-      "For any advanced-safety exemption, document certification status, responsible safety engineers, operating conditions and the inspection decision trail."
+      "Inventory emergency shutoff devices and confirm at least annual visual and function checks and periodic maintenance, or document the certified-operator basis for a different timing.",
+      "Identify pressure regulators at risk of abnormal pressure rise, including existing regulators, and complete preventive measures before 1 February 2027.",
+      "For any special chief-engineer appointment or flexible inspection frequency, record certification status, the reason, duties, safety measures and the evidence for the chosen timing, and retain the appointment record for 7 years."
     ],
     "source_ids": [
       "s1",
       "s2",
       "s3",
-      "s4"
+      "s5",
+      "s6"
     ]
   },
   "key_dates": [
@@ -100,6 +115,41 @@
       "source_ids": [
         "s1"
       ]
+    },
+    {
+      "kind": "comment_results_published",
+      "date": "2026-12-14",
+      "label": "Consultation results published; 6 opinions and revisions made",
+      "source_ids": [
+        "s1",
+        "s5"
+      ]
+    },
+    {
+      "kind": "promulgated",
+      "date": "2026-12-14",
+      "label": "METI Ordinances No. 90 and No. 91 of 2026 promulgated",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    {
+      "kind": "partially_effective",
+      "date": "2026-12-14",
+      "label": "Ordinances No. 90 and No. 91 and the shutoff-maintenance circular took effect",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s6"
+      ]
+    },
+    {
+      "kind": "partially_effective",
+      "date": "2027-02-01",
+      "label": "Revised Article 56(1) pressure-regulator measure applies",
+      "source_ids": [
+        "s3"
+      ]
     }
   ],
   "official_sources": [
@@ -107,37 +157,45 @@
       "id": "s1",
       "kind": "primary",
       "publisher": "METI / e-Gov",
-      "title": "Public comment 595320032 on Gas Business Act safety rule amendments",
-      "url": "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&Mode=0&id=595320032",
-      "accessed_at": "2026-11-01"
+      "title": "Public comment 595320032 results: Ordinances No. 90 and No. 91 promulgated 14 December 2026",
+      "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&Mode=1&id=595320032",
+      "accessed_at": "2026-12-25"
     },
     {
       "id": "s2",
       "kind": "primary",
       "publisher": "METI",
-      "title": "Draft amendment to Gas Business Act Enforcement Regulation",
-      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000321275",
-      "accessed_at": "2026-11-01"
+      "title": "METI Ordinance No. 90 of 2026 amending the Gas Business Act Enforcement Regulation (promulgated text)",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325553",
+      "accessed_at": "2026-12-25"
     },
     {
       "id": "s3",
       "kind": "primary",
       "publisher": "METI",
-      "title": "Draft operational guidance for emergency gas shutoff device maintenance",
-      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000321278",
-      "accessed_at": "2026-11-01"
+      "title": "METI Ordinance No. 91 of 2026 amending the Technical Standards for Gas Facilities (promulgated text)",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325554",
+      "accessed_at": "2026-12-25"
     },
     {
-      "id": "s4",
+      "id": "s5",
       "kind": "primary",
-      "publisher": "METI / e-Gov",
-      "title": "Draft technical standards and interpretation listed in consultation 595320032",
-      "url": "https://public-comment.e-gov.go.jp/pcm/detail?CLASSNAME=PCMMSTDETAIL&Mode=0&id=595320032",
-      "accessed_at": "2026-11-01"
+      "publisher": "METI",
+      "title": "METI response to opinions on consultation 595320032, 14 December 2026",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325552",
+      "accessed_at": "2026-12-25"
+    },
+    {
+      "id": "s6",
+      "kind": "primary",
+      "publisher": "METI",
+      "title": "Circular 20261110保局第1号 on operation of emergency gas shutoff device maintenance, 14 December 2026",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000325556",
+      "accessed_at": "2026-12-25"
     }
   ],
-  "verified_at": "2026-11-01",
+  "verified_at": "2026-12-25",
   "source_fingerprint": "sha256:61978f51db25a8512b633eec3a514da3",
   "author": "chatgpt",
-  "review_notes": "Read METI draft ordinance and emergency shutoff operational notice and e-Gov case 595320032 on 2026-11-01. Consultation closed; no final promulgation established."
+  "review_notes": "Updated 2026-12-25 from e-Gov consultation 595320032 results, promulgated Ordinances No. 90 and No. 91, METI opinion response and shutoff circular. Article 65 full facility list and Article 56(1) exceptions left unconfirmed (vertical text)."
 }

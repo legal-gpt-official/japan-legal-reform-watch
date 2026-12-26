@@ -1,0 +1,211 @@
+{
+ "dossier_id": "antarctic-environmental-protection-rules-2026-ordinance-30",
+ "facts": [
+  {
+   "category": "instrument_form",
+   "evidence_ref": "raw-110fd259dc3b25a7#instrument_form",
+   "id": "f1",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+   "status": "confirmed",
+   "value": "in_force_instrument"
+  },
+  {
+   "category": "promulgation_date",
+   "evidence_ref": "raw-110fd259dc3b25a7#promulgation_date",
+   "id": "f2",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Promulgated 2026-12-10 (e-Gov revision record).",
+   "status": "confirmed"
+  },
+  {
+   "category": "effective_date",
+   "evidence_ref": "raw-110fd259dc3b25a7#effective_date",
+   "id": "f3",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Effective 2026-12-10 (e-Gov revision record).",
+   "status": "confirmed"
+  },
+  {
+   "category": "partial_effective_date",
+   "evidence_ref": "raw-110fd259dc3b25a7#partial_effective_date",
+   "id": "f4",
+   "source_ids": [
+    "s1"
+   ],
+   "statement": "Single commencement stage.",
+   "status": "not_applicable"
+  },
+  {
+   "category": "amended_provisions",
+   "evidence_ref": "raw-110fd259dc3b25a7#amended_provisions",
+   "id": "f5",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Provisions changed (e-Gov old/new text): 別表等[別表第六]",
+   "status": "confirmed"
+  },
+  {
+   "category": "old_vs_new",
+   "id": "f6",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Old vs new: Appendix 6 (requirements for each ASPA, Article 12 of the Rules) was replaced. Visible diff examples: First ASPA adds entry on foot; aircraft disturbance of penguin breeding colonies must always be avoided, no take-off/landing within 930 metres of a penguin breeding site and no flight at or below 750 metres in the stated circumstances; no fuel storage; structures secured/maintained, removed promptly and by the end of the confirmation period at the latest, work minimising effects on breeding birds, permanent structures never permitted. Second ASPA adds vehicles and boats parked/moored at the coastline. The pack diff is truncated, so other area changes are not enumerated; the 2-new/13-revised context is in f11.",
+   "status": "confirmed"
+  },
+  {
+   "category": "scope",
+   "id": "f7",
+   "source_ids": [
+    "s2"
+   ],
+   "statement": "Scope: organizers/participants in Antarctic activities entering an ASPA, whose plan confirmation under the Act requires satisfying the Appendix 6 area requirements (Rules Article 12, Act Article 7(1)(iii)), and the Minister of the Environment. No direct duty for persons with no Antarctic activity.",
+   "status": "confirmed"
+  },
+  {
+   "category": "obligation_type",
+   "id": "f8",
+   "source_ids": [
+    "s2"
+   ],
+   "statement": "Obligation type: area-specific prohibitions, permissions and duties as confirmation requirements, e.g. vehicle/aircraft/camping limits, bans on poultry products, living organisms, herbicides/insecticides and waste disposal, post-activity report; not a general duty on companies.",
+   "status": "confirmed",
+   "value": [
+    "obligation",
+    "prohibition"
+   ]
+  },
+  {
+   "category": "transitional_measures",
+   "id": "f9",
+   "source_ids": [
+    "s2"
+   ],
+   "statement": "Transitional measures: supplementary Article 2 - confirmation applications under Act Article 6(1) pending undecided at commencement are decided under former requirements; Article 3 - confirmations already given under Act Article 7(1) are deemed given under the amended Rules for item 3 requirements; Article 4 - penalties for pre-commencement acts remain under former rules. Commencement on promulgation (Article 1), 2026-12-10.",
+   "status": "confirmed"
+  },
+  {
+   "category": "delegation",
+   "id": "f10",
+   "source_ids": [
+    "s2"
+   ],
+   "statement": "Delegation: implements the Act's delegation - Rules Article 12 prescribes the ASPA requirements under Act Article 7(1)(iii) by ordinance in Appendix 6, reflecting management plans under the Antarctic Treaty Protocol. No further delegation identified in the changed text.",
+   "status": "confirmed"
+  },
+  {
+   "category": "policy_background",
+   "id": "f11",
+   "source_ids": [
+    "s4",
+    "s5"
+   ],
+   "statement": "Policy background: Ministry of the Environment states the 48th Antarctic Treaty Consultative Meeting (11-21 May 2026) newly designated 2 ASPAs and revised 13 management plans, and domestic measures were needed because adopted measures normally take effect on the 90th day after the meeting. Distinct from Ordinance No. 24 of 2026 (Annex VI procedure, promulgated 2026-09-02).",
+   "status": "inference"
+  },
+  {
+   "category": "business_impact",
+   "id": "f12",
+   "source_ids": [
+    "s2",
+    "s5"
+   ],
+   "statement": "Business impact: narrow. ASPA expedition design (routes, aviation distances/altitudes, fuel, structures and removal, reporting) must be rechecked area by area; pending applications keep former requirements, existing confirmations are deemed under amended Rules for item 3. No duty for companies without Antarctic activity.",
+   "status": "inference"
+  }
+ ],
+ "hold": null,
+ "kind": "new",
+ "next_action": "2026-12-26: independent review corrections applied in EN/JA/ZH; resubmitted for CI, then Draft release, legal-content-verified label, merge, Publish and LIVE verification.",
+ "queue_id": "instrument:令和八年環境省令第三十号",
+ "schema_version": 1,
+ "seed_item_id": "raw-110fd259dc3b25a7",
+ "sources": [
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-110fd259dc3b25a7",
+   "fetched_at": "2026-12-24T01:46:27Z",
+   "id": "s1",
+   "kind": "egov_law",
+   "sha256": "54d01ec42f0b3090f72f7f9558060cc4384b28dee5160aa455067f5e57e228c6",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/409M50000002053"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-110fd259dc3b25a7",
+   "fetched_at": "2026-12-24T01:46:28Z",
+   "id": "s2",
+   "kind": "egov_law",
+   "sha256": "cb8ce4b0686df3bb0a2ae3ff1f481683b323a87483cb0c78b521affec5384c7a",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000002053_20261210_508M60001000030?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-110fd259dc3b25a7",
+   "fetched_at": "2026-12-24T01:46:28Z",
+   "id": "s3",
+   "kind": "egov_law",
+   "sha256": "d40a329c8287851992b11390b30ac1db0bcea04c27325e2d39c9dd6adb5a3cf0",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/409M50000002053_20260902_508M60001000024?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 0,
+   "error_class": null,
+   "excerpt": "環境省2026-10-01: 第48回南極条約協議国会議（2026-05-11〜21）で特別保護地区の新規指定と管理計画の新規策定・改定、意見募集2026-10-01〜30。",
+   "id": "s4",
+   "kind": "ministry",
+   "note": "Read by the writer on 2026-12-25; not fetched through the official source-fetch tool, so no content hash is recorded.",
+   "status": "not_fetched",
+   "url": "https://www.env.go.jp/press/press_05622.html"
+  },
+  {
+   "attempts": 0,
+   "error_class": null,
+   "excerpt": "意見募集資料: 新規2件指定、既存13件管理計画改定（区域変更・要件変更追加）、国内担保措置として施行規則改正、公布・施行予定2026-12-04、別記及び別表第6に名称・場所・許可条件。",
+   "id": "s5",
+   "kind": "egov_public_comment",
+   "note": "Read by the writer on 2026-12-25; not fetched through the official source-fetch tool, so no content hash is recorded.",
+   "status": "not_fetched",
+   "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000321947"
+  },
+  {
+   "attempts": 0,
+   "error_class": null,
+   "excerpt": "Consultation overview: separate-list area/map changes for ASPA 1,3,16,20,24,50,66,67,78 and ASPA 83,84 newly added; Appendix 6 activity requirements changed/added per area, including deletions for ASPA 16, 66, 67.",
+   "id": "s6",
+   "kind": "ministry",
+   "note": "Read 2026-12-26 in independent review; not fetched through the official source-fetch tool, so no content hash is recorded.",
+   "status": "not_fetched",
+   "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000321948"
+  }
+ ],
+ "unresolved": [
+  "Public-comment result for the October 2026 draft (number of opinions, changes in response) not confirmed in sources read.",
+  "Geographic names and exact boundaries of ASPA 83 and 84 must be checked in the separate list of the current Rules text; numbers and map-change areas confirmed in the consultation overview (s6).",
+  "Appendix 6 diff in the evidence pack is truncated; area requirements beyond the examples read are described at the 2-new/13-revised level from Ministry materials, with deletions (ASPA 16, 66, 67) noted from the overview."
+ ]
+}
