@@ -2424,17 +2424,28 @@
         "duration_s": 84
       },
       "merged_at": "2026-12-26T12:15:11Z",
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "publish": {
+        "run_id": 51946258053,
+        "completed_at": "2026-12-26T12:19:28Z"
+      },
+      "live": {
+        "run_id": 51946730025,
+        "completed_at": "2026-12-26T12:19:54Z",
+        "version": "3844fe7479908850430d6015f236db2485fad8916694c3a6ae7ab8a85ea444d6"
+      },
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2026-12-26T12:04:18Z",
         "CI_PASSED": "2026-12-26T12:05:45Z",
-        "MERGED": "2026-12-26T12:15:11Z"
+        "MERGED": "2026-12-26T12:15:11Z",
+        "PAGES_DEPLOYED": "2026-12-26T12:19:28Z",
+        "LIVE_VERIFIED": "2026-12-26T12:19:54Z"
       },
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2026-12-26T12:15:57Z",
-      "run_id": "51946260376"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2026-12-26T16:56:53Z",
+      "run_id": "51978736664"
     },
     "national-pension-childcare-exemption-procedure-2026": {
       "dossier_id": "national-pension-childcare-exemption-procedure-2026",
@@ -4269,16 +4280,6 @@
     }
   },
   "daily": {
-    "2026-12-13": {
-      "new": {
-        "drafted": 0,
-        "ci_passed": 0,
-        "merged": 0,
-        "pages_deployed": 0,
-        "live_verified": 0
-      },
-      "updates_merged": 0
-    },
     "2026-12-14": {
       "new": {
         "drafted": 1,
@@ -4408,6 +4409,16 @@
         "live_verified": 5
       },
       "updates_merged": 3
+    },
+    "2026-12-27": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
+      },
+      "updates_merged": 0
     }
   },
   "research_notes": {
@@ -4571,7 +4582,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:9432d033ad4ba96ff0f504dc6a4788f5",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-4bee291026b246c0": {
       "status": "ready",
@@ -6354,6 +6365,66 @@
       "source_sha": "19ece821d57527deae2630ce93ae1c2138b34fe0",
       "publish_run_id": "48930959688",
       "pages_run_id": "48931146549"
+    },
+    "51946730025:1": {
+      "dossiers": [
+        "agricultural-credit-guarantee-loss-accounting-2026",
+        "antarctic-environmental-protection-rules-2026-ordinance-30",
+        "book-entry-securities-digitalisation-act-2023-act-80",
+        "chemical-trade-secret-record-custodian-2026",
+        "cpa-surcharge-rules-2026-cabinet-office-ordinance-81",
+        "election-online-ai-2026-amendment",
+        "energy-cargo-marine-insurance-2026-bill",
+        "export-control-2026-october-draft",
+        "gas-safety-shutoff-advanced-operator-2026",
+        "health-insurance-2026-related-cabinet-order-347",
+        "industrial-competitiveness-2026-amendment",
+        "lithium-battery-waste-fire-standards-2026",
+        "national-pension-childcare-exemption-procedure-2026",
+        "noto-disaster-employment-secondment-2026",
+        "osh-chemical-label-sds-2026-draft",
+        "osh-skin-hazard-chemicals-2026-draft",
+        "privacy-security-guidance-2026-draft",
+        "septic-tank-manager-license-nationality-2026",
+        "social-insurance-labor-consultant-act-amendment-2025-act-77",
+        "social-welfare-local-support-rules-2026",
+        "tax-special-measures-research-designation-notice-2026",
+        "telecom-business-enforcement-rules-2026-mic-ordinance-70",
+        "telecom-interconnection-cost-model-2026",
+        "water-heater-energy-efficiency-2026-order",
+        "working-tax-social-insurance-relief-2026-bill"
+      ],
+      "dossier_versions": {
+        "agricultural-credit-guarantee-loss-accounting-2026": "b157bcb544ca327380c85a0720dfd13ff5f2bc6f5f01e68e625c787a21b0c149",
+        "antarctic-environmental-protection-rules-2026-ordinance-30": "d74715de3f780e4c783f8dd0755118096dad9b98c521eb81e38dfc37aeb53ae3",
+        "book-entry-securities-digitalisation-act-2023-act-80": "eaf6d556f5c74d7515ff455c58100993fc4faf14b3861672288751cd3469a978",
+        "chemical-trade-secret-record-custodian-2026": "d7264e7039208f7cd4da9cf62fc0ced16d93c89c410a6cb75178417d655fd725",
+        "cpa-surcharge-rules-2026-cabinet-office-ordinance-81": "4c1e72e7d5c5e0c58db49767f21449f86210163d2a89aa3fba723ab9d793a55c",
+        "election-online-ai-2026-amendment": "58c7ef4b7fb01a0040fdcb5b4d15dab68da4f01cab732c6e449f07e00054db89",
+        "energy-cargo-marine-insurance-2026-bill": "49d481e33f34bc5f99b926a9b96f91ebf1554a2c4448639da87c19f041394e4f",
+        "export-control-2026-october-draft": "170fb47df07daad96cdb986a3751511ef068e33c434530e313e16ce39c3a5307",
+        "gas-safety-shutoff-advanced-operator-2026": "b91c98bb589802df9fc0233ed28fd8ccf0878250718b4c9df454fcf6697ad82e",
+        "health-insurance-2026-related-cabinet-order-347": "a1d9186d01c52ab9935801a84699027c27e220f8118789f3b7de9d6c6f120093",
+        "industrial-competitiveness-2026-amendment": "6bcf1e9746408b00cd5b482eb7129eead83db652dd453715d2248c31d6794fc9",
+        "lithium-battery-waste-fire-standards-2026": "3844fe7479908850430d6015f236db2485fad8916694c3a6ae7ab8a85ea444d6",
+        "national-pension-childcare-exemption-procedure-2026": "581edb22d0d1819921243595429e37c4370d01fc59d37939a08c1aedc157f076",
+        "noto-disaster-employment-secondment-2026": "58244926de599c9f29f20493df4358da6aef6bd42cacf4629ee45317155112a1",
+        "osh-chemical-label-sds-2026-draft": "9d8740851c3d9850189a7737fc16ac1567806b07566dd85d461a345430ca5f92",
+        "osh-skin-hazard-chemicals-2026-draft": "52863b0defa4c06c7159a17f9b97150860237eeeba920e7f2eeeca4579c024e2",
+        "privacy-security-guidance-2026-draft": "5a15e70efb108f30e606440f23f0dc8842131253ff463b46518afb4b1240901c",
+        "septic-tank-manager-license-nationality-2026": "7f01d8c79c1973a70e3db90a238c1fea9ac0821f6ad71cc10727a082dde65f16",
+        "social-insurance-labor-consultant-act-amendment-2025-act-77": "fada2f53ab35b539e570b5ba766c9291bd0c8b1bc8f43a533df8c67b47d0269d",
+        "social-welfare-local-support-rules-2026": "43295baf1ef098937d74b3d5fdfdedcec57b43856709d327b830ddc69bf8cd35",
+        "tax-special-measures-research-designation-notice-2026": "439548a1791594cebb6093019e6124d5277e916ff675c48661ca4901e871127d",
+        "telecom-business-enforcement-rules-2026-mic-ordinance-70": "0cbdc55f77ccfba817e37797bdffac7cac26462605872ee7c768593dd1e54b68",
+        "telecom-interconnection-cost-model-2026": "e9e5b39ee601eaa53f93c2f47a44abda6816de52206e2a938422895161e147f2",
+        "water-heater-energy-efficiency-2026-order": "6b07b4eeefdee1c522fa1f639cf33c463601fb4d30f4aae53346ff08461a251b",
+        "working-tax-social-insurance-relief-2026-bill": "615256212153c07507d9ec3e5c037fca4cf07a8b9462d6607fcfbbe863cb9a5a"
+      },
+      "checked_started_at": "2026-12-26T12:19:45.574119+00:00",
+      "source_sha": "46dfc5ee0ad3450767b42788247ab2078ab91511",
+      "publish_run_id": "51946258053",
+      "pages_run_id": "51946492068"
     }
   }
 }
