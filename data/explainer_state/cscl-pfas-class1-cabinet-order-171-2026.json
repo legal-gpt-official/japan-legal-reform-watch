@@ -1,0 +1,274 @@
+{
+  "dossier_id": "cscl-pfas-class1-cabinet-order-171-2026",
+  "facts": [
+    {
+      "category": "instrument_form",
+      "evidence_ref": "raw-97c9c7b9166bbaa9#instrument_form",
+      "id": "f1",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+      "status": "confirmed",
+      "value": "in_force_instrument"
+    },
+    {
+      "category": "promulgation_date",
+      "evidence_ref": "raw-97c9c7b9166bbaa9#promulgation_date",
+      "id": "f2",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "statement": "Cabinet Order No. 171 of 2026 promulgated 2026-05-22; Ordinance No. 6 of 2026 promulgated 2026-09-18.",
+      "status": "confirmed"
+    },
+    {
+      "category": "effective_date",
+      "evidence_ref": "raw-97c9c7b9166bbaa9#effective_date",
+      "id": "f3",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "statement": "Main designation and Ordinance No. 6 effective 2026-11-22 (six months after promulgation) (stages 2026-05-22 and 2026-11-22).",
+      "status": "confirmed"
+    },
+    {
+      "category": "partial_effective_date",
+      "evidence_ref": "raw-97c9c7b9166bbaa9#partial_effective_date",
+      "id": "f4",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "statement": "Several commencement stages: supplementary paragraph 2 on 2026-05-22, main provisions on 2026-11-22.",
+      "status": "confirmed"
+    },
+    {
+      "category": "amended_provisions",
+      "evidence_ref": "raw-97c9c7b9166bbaa9#amended_provisions",
+      "id": "f5",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Provisions changed (e-Gov old/new text): Article 1 and Article 7 of the CSCL Enforcement Order; ministries also state a technical-standards product designation under original supplementary paragraph 4, whose exact table wording was not in the diff.",
+      "status": "confirmed"
+    },
+    {
+      "category": "old_vs_new",
+      "id": "f6",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s7"
+      ],
+      "statement": "Old vs new: Article 1(1) items 41-44 added - LC-PFCA C9-21 or salts; LC-PFCA-related substances (C8-20 perfluoroalkyl group, ordinance-specified, excl. PFOA-related; 156 substances in Ordinance No.6 items 1-156); chlorpyrifos; MCCP polychlorinated linear paraffins C14-17 chlorine 45%+ of molecular weight. Article 1(2) council hearing extended to item 42. Article 7 rows 24-25: same 10 product categories for LC-PFCA/salts and related substances; row 26 wood insecticides (chlorpyrifos); row 27 six MCCP categories. Enacted MCCP definition is narrower than the Oct 2025 consultation description.",
+      "status": "confirmed"
+    },
+    {
+      "category": "scope",
+      "id": "f7",
+      "source_ids": [
+        "s2",
+        "s11"
+      ],
+      "statement": "Scope: manufacturers, importers and users of the four groups; importers of Article 7 listed products; handlers of LC-PFCA fire-extinguishing products. Domestic use of a product as such is not banned by CSCL and waste is not governed by CSCL (METI FAQ).",
+      "status": "confirmed"
+    },
+    {
+      "category": "obligation_type",
+      "id": "f8",
+      "source_ids": [
+        "s11"
+      ],
+      "statement": "Obligation type: prohibition/permission regime - manufacture and import only with permission, in principle prohibited except testing/research (CSCL Arts.17-18, 22); listed-product import ban (Art.24, Art.7 list, METI-designated difficult-to-substitute exception); use only for designated essential uses and none designated, so prohibited except testing/research (Art.25); technical standards for handlers (Art.28(2)). No content-rate exemption; trace-impurity BAT report route may apply.",
+      "status": "confirmed",
+      "value": [
+        "obligation"
+      ]
+    },
+    {
+      "category": "transitional_measures",
+      "id": "f9",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "statement": "Transitional measures: supplementary para.1 commencement six months after promulgation (2026-11-22), para.2 prior council hearings for item 42 ordinance from promulgation (2026-05-22), para.3 former penalty rules for acts before enforcement. Ordinance No.6 effective same day as main designation.",
+      "status": "confirmed"
+    },
+    {
+      "category": "delegation",
+      "id": "f10",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s11"
+      ],
+      "statement": "Delegation: CSCL Art.2(2) leaves Class I substances to Cabinet Order; Enforcement Order Art.1(1) item 42 leaves the related-substance list to joint MHLW/METI/MOE ordinance (Ordinance No.6 of 2026, 156 items), with Art.1(2) council hearings; Art.7 implements CSCL Art.24 product list.",
+      "status": "confirmed"
+    },
+    {
+      "category": "policy_background",
+      "id": "f11",
+      "source_ids": [
+        "s7",
+        "s8"
+      ],
+      "statement": "Policy background: Stockholm Convention COP12 (Apr-May 2025) decided Annex A elimination additions; joint councils concluded Class I designation appropriate; three-ministry consultation document dated 2025-10-03. Comment outcome unconfirmed.",
+      "status": "confirmed"
+    },
+    {
+      "category": "business_impact",
+      "id": "f12",
+      "source_ids": [],
+      "statement": "Business impact: cease manufacture/import/use except testing/research or permission; screen 156-item list, carbon/chlorine thresholds and Article 7 rows 24-27; no content-rate exemption; fire-product technical standards. Supply-chain opacity is the main practical risk (analysis).",
+      "status": "inference"
+    }
+  ],
+  "hold": null,
+  "kind": "new",
+  "next_action": "2026-12-27: EN/JA/ZH and case state written and self-reviewed in staging; submit for CI, then Draft release, legal-content-verified label, merge, Publish and LIVE verification.",
+  "queue_id": "instrument:令和八年政令第百七十一号",
+  "schema_version": 1,
+  "seed_item_id": "raw-97c9c7b9166bbaa9",
+  "sources": [
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-97c9c7b9166bbaa9",
+      "fetched_at": "2026-12-23T07:20:59Z",
+      "id": "s1",
+      "kind": "egov_law",
+      "sha256": "534356379e70d1f0935b175f032bc6e8cf16223d7310b01e8b2b1dc8547cc460",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/349CO0000000202"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-97c9c7b9166bbaa9",
+      "fetched_at": "2026-12-23T07:20:59Z",
+      "id": "s2",
+      "kind": "egov_law",
+      "sha256": "dd67146c44d6aff098014a9536d82ac8f0d23874edc55e4156b89203e6e0902f",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/349CO0000000202_20261122_508CO0000000171?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-97c9c7b9166bbaa9",
+      "fetched_at": "2026-12-23T07:21:00Z",
+      "id": "s3",
+      "kind": "egov_law",
+      "sha256": "5006bf3e22b8981c32569209923a81e51cb388d9e182ab9f4c6a3004f5c092e9",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/349CO0000000202_20260617_507CO0000000416?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-c774005f8ac03a1d",
+      "fetched_at": "2026-12-23T01:38:10Z",
+      "id": "s4",
+      "kind": "egov_law",
+      "sha256": "e8f4e5d85cc44c6ea15dcab4077b219ca4925c4bd0a660ff95c9b3b4bf0be1d3",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/508M60001500006"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-c774005f8ac03a1d",
+      "fetched_at": "2026-12-23T01:38:10Z",
+      "id": "s5",
+      "kind": "egov_law",
+      "sha256": "ecec92075572f24e84622e2e8c956051aa9773f32b814fe411641bb72f7fa326",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/508M60001500006_20261122_000000000000000?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 0,
+      "error_class": null,
+      "excerpt": "METI 2026-05-19: Cabinet decision; Stockholm COP12 (Apr-May 2025) elimination decision; designation, product import ban, fire-product technical standards; promulgation 2026-05-22, main effect 2026-11-22.",
+      "id": "s6",
+      "kind": "ministry",
+      "note": "Read by the writer on 2026-12-27; not fetched through the official source-fetch tool, so no content hash is recorded.",
+      "status": "not_fetched",
+      "url": "https://www.meti.go.jp/press/2026/05/20260519001/20260519001.html",
+      "fetched_at": "2026-12-27T00:00:00Z"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "excerpt": "MHLW 2026-05-19: exact definitions C9-21, C8-20 related, chlorpyrifos, MCCP C14-17 chlorine 45%+; Art.7 products; original supplementary para.4 technical standards; staged effect 2026-05-22/2026-11-22.",
+      "id": "s7",
+      "kind": "ministry",
+      "note": "Read by the writer on 2026-12-27; not fetched through the official source-fetch tool, so no content hash is recorded.",
+      "status": "fetched",
+      "url": "https://www.mhlw.go.jp/stf/newpage_72960.html",
+      "fetched_at": "2026-12-27T00:25:00Z",
+      "sha256": "7a530b335fc08995228b98914cd0fef67731b7913e096478166f848c682b4ebd"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "excerpt": "MOE 2026-05-19: Stockholm COP12 background, designation Art.1(1), products Art.7, technical standards original supplementary para.4, related-substance ordinance after joint council.",
+      "id": "s8",
+      "kind": "ministry",
+      "note": "Read by the writer on 2026-12-27; not fetched through the official source-fetch tool, so no content hash is recorded.",
+      "status": "fetched",
+      "url": "https://www.env.go.jp/press/press_04704.html",
+      "fetched_at": "2026-12-27T00:25:00Z",
+      "sha256": "277ce480b5815d1fdf888007989e4f7bce9a4d1625b0fb7da1437b80d36e061e"
+    },
+    {
+      "attempts": 0,
+      "error_class": null,
+      "excerpt": "METI Class I page: from 2026-11-22 manufacture/import/use in principle prohibited except testing/research; product table; no content-rate exemption, BAT impurity route; domestic product use not banned; no CSCL waste rule.",
+      "id": "s9",
+      "kind": "ministry",
+      "note": "Read by the writer on 2026-12-27; not fetched through the official source-fetch tool, so no content hash is recorded.",
+      "status": "not_fetched",
+      "url": "https://www.meti.go.jp/policy/chemical_management/kasinhou/information/class1_shitei.html",
+      "fetched_at": "2026-12-27T00:00:00Z"
+    },
+    {
+      "attempts": 0,
+      "error_class": null,
+      "excerpt": "Three-ministry consultation document 2025-10-03: Annex A addition, designation, product lists, no essential use, fire-product technical standards; broader MCCP description than enacted item 44.",
+      "id": "s10",
+      "kind": "ministry",
+      "note": "Read by the writer on 2026-12-27; not fetched through the official source-fetch tool, so no content hash is recorded.",
+      "status": "not_fetched",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000300392",
+      "fetched_at": "2026-12-27T00:00:00Z"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "excerpt": "CSCL Act No.117 of 1973: Art.2(2) definition, Arts.17-18 manufacture, 22 import, 24 product import, 25 use, 28 technical standards.",
+      "id": "s11",
+      "kind": "egov_law",
+      "note": "Read by the writer on 2026-12-27; not fetched through the official source-fetch tool, so no content hash is recorded.",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/law/348AC0000000117",
+      "fetched_at": "2026-12-27T00:25:00Z",
+      "sha256": "7ea386518e45a8c68a28e80762c00e2a8c076a56c7f78c58a819206af1bd8403"
+    }
+  ],
+  "unresolved": [
+    "Whether comments on the October 2025 consultation changed the proposal, and the consultation deadline and comment count, not confirmed in sources read.",
+    "e-Gov diff lists Articles 1 and 7 only; exact amended table wording for the original supplementary paragraph 4 technical-standards designation (stated in ministry releases) not verified in the diff.",
+    "Whether METI has designated any excepted product under new Article 7 rows 24-27 not confirmed."
+  ]
+}

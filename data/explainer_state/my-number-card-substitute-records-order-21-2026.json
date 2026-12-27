@@ -1,0 +1,211 @@
+{
+  "dossier_id": "my-number-card-substitute-records-order-21-2026",
+  "facts": [
+    {
+      "category": "instrument_form",
+      "evidence_ref": "raw-91d8c16a7d44b9e6#instrument_form",
+      "id": "f1",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+      "status": "confirmed",
+      "value": "in_force_instrument"
+    },
+    {
+      "category": "promulgation_date",
+      "evidence_ref": "raw-91d8c16a7d44b9e6#promulgation_date",
+      "id": "f2",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Promulgated 2026-10-15 (e-Gov revision record).",
+      "status": "confirmed"
+    },
+    {
+      "category": "effective_date",
+      "evidence_ref": "raw-91d8c16a7d44b9e6#effective_date",
+      "id": "f3",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "statement": "Effective 2026-10-15, on promulgation (supplementary Article 1).",
+      "status": "confirmed"
+    },
+    {
+      "category": "partial_effective_date",
+      "evidence_ref": "raw-91d8c16a7d44b9e6#partial_effective_date",
+      "id": "f4",
+      "source_ids": [
+        "s1"
+      ],
+      "statement": "Single commencement stage.",
+      "status": "not_applicable"
+    },
+    {
+      "category": "amended_provisions",
+      "evidence_ref": "raw-91d8c16a7d44b9e6#amended_provisions",
+      "id": "f5",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Provisions changed (e-Gov old/new text): 第39条, 第39条の5, 第39条の10, 第39条の11, 第39条の22, 第39条の25, 第39条の26 (7 provisions).",
+      "status": "confirmed"
+    },
+    {
+      "category": "old_vs_new",
+      "id": "f6",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "statement": "Old vs new: Art.39-22 item 5 single notification function (notify when transmission to a different recipient became impossible) becomes either (a) notify when all issued records sent or (b) count sent records and immediately request replacements, plus new item 6 expiry-grasp function for (b); items 6-7 renumbered 7-8. Item 4 no-resend rule gains exception where prompt transmission to the requesting different recipient is otherwise impossible. Art.39-11(1)(i) expiry split by item 5 function, deferred while the item 4 exceptional transmittable state continues. Art.39-5 issuer signature split: per-issue signature para.5, periodic (minister-set interval) signature over verification information new para.6, paras.6-7 renumbered 7-8. Arts.39, 39-25, 39-26 wording/cross-references updated; Art.39-10 wording correction.",
+      "status": "confirmed"
+    },
+    {
+      "category": "scope",
+      "id": "f7",
+      "source_ids": [
+        "s2",
+        "s6"
+      ],
+      "statement": "Scope: directly, providers of transmission programs certified under My Number Act Art.18-3(1) (Digital Agency list: Apple Wallet certified 2025-06-23, Google Wallet 2026-10-17) and J-LIS as issuer; indirectly relying administrative bodies/businesses, confirmation program providers and users. No new duty for businesses or municipalities merely accepting records.",
+      "status": "confirmed"
+    },
+    {
+      "category": "obligation_type",
+      "id": "f8",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "Obligation type: Art.39-22 criteria are conditions of ministerial certification under Act Art.18-3(1)(iv) for program providers, not duties on all relying parties; J-LIS duty to sign verification information periodically (Art.39-5(6)); expiry operates by law under Art.39-11.",
+      "status": "confirmed",
+      "value": [
+        "obligation"
+      ]
+    },
+    {
+      "category": "transitional_measures",
+      "id": "f9",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "Transitional measures: supplementary Article 2 deems a provider already certified under the former Art.18-3(1)(iv) criteria at commencement (2026-10-15) to be certified under the amended criteria; no re-certification required solely by this Order.",
+      "status": "confirmed"
+    },
+    {
+      "category": "delegation",
+      "id": "f10",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "Delegation: implements My Number Act delegations cited in the public comment record (Art.2(8), Art.18-2(3),(8),(9), Art.18-3(1), Art.18-4(1)); Art.39-5(6) further leaves the periodic-signature interval to the competent ministers, with technical standards amended by Public Notice No.38 of 2026.",
+      "status": "confirmed"
+    },
+    {
+      "category": "policy_background",
+      "id": "f11",
+      "source_ids": [
+        "s6"
+      ],
+      "statement": "Policy background: smartphone attribute-proof expansion beyond the first certified wallet; Digital Agency comment responses state the no-resend rule is maintained in principle with an emergency-type exception, the two notification functions are equivalent (both notifications to J-LIS, differing trigger), and expiry follows notification receipt or end of the exceptional state. Consultation 2026-08-31 to 2026-09-30, 26 comments, no draft change.",
+      "status": "inference"
+    },
+    {
+      "category": "business_impact",
+      "id": "f12",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "Business impact: providers must evidence which Art.39-22 item 5 function they implement (plus item 6 if (b)); relying parties must update Art.39-5(5)/(6) verification references and handle expiry on J-LIS notification receipt, and must not assume resent-to-different-recipient reuse. No substantive change to confirmation checks in Arts.39-25/39-26.",
+      "status": "inference"
+    }
+  ],
+  "hold": null,
+  "kind": "new",
+  "next_action": "2026-12-27: dossier written and self-reviewed in staging; parent to integrate, run preflight/validate, push once in Draft PR, CI, Draft release, legal-content-verified label, merge, Publish and LIVE verification.",
+  "queue_id": "instrument:令和八年デジタル庁・総務省令第二十一号",
+  "schema_version": 1,
+  "seed_item_id": "raw-91d8c16a7d44b9e6",
+  "sources": [
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-91d8c16a7d44b9e6",
+      "fetched_at": "2026-12-25T17:50:18Z",
+      "id": "s1",
+      "kind": "egov_law",
+      "sha256": "1ff22ff526a12cc7731b1d41d4e271414108828a09ca61045783fb23c6d2ddaf",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/426M60000008085"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-91d8c16a7d44b9e6",
+      "fetched_at": "2026-12-25T17:50:18Z",
+      "id": "s2",
+      "kind": "egov_law",
+      "sha256": "421079ec5640b90e8567c5ddc9538c5ce1bfe91f211dcae0fa22823064d293c1",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/426M60000008085_20261015_508M60004008021?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-91d8c16a7d44b9e6",
+      "fetched_at": "2026-12-25T17:50:18Z",
+      "id": "s3",
+      "kind": "egov_law",
+      "sha256": "60540fd21ed8070e595d03835a2f82361cfa317542ef40f1692c8100f31d5bc2",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/426M60000008085_20260614_508M60004008011?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 0,
+      "error_class": null,
+      "excerpt": "e-Govパブリック・コメント案件290608071: 案公示2026-08-31、締切2026-09-30、結果公示・公布2026-10-15、意見26件、修正無。告示第38号と併せて公布。",
+      "id": "s4",
+      "kind": "ministry",
+      "note": "Read by the writer on 2026-12-27; not fetched through the official source-fetch tool, so no content hash is recorded.",
+      "status": "not_fetched",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=290608071&Mode=1",
+      "fetched_at": "2026-12-27T00:00:00Z"
+    },
+    {
+      "attempts": 0,
+      "error_class": null,
+      "excerpt": "意見募集結果別紙（2026-10-15）: 不送信基準は原則維持し例外的に送信可能、2通知機能は同等基準、失効は通知到達時又は例外状態終了時、既認定はみなし経過措置。",
+      "id": "s5",
+      "kind": "ministry",
+      "note": "Read by the writer on 2026-12-27 (in part); not fetched through the official source-fetch tool, so no content hash is recorded.",
+      "status": "not_fetched",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000322312",
+      "fetched_at": "2026-12-27T00:00:00Z"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "excerpt": "デジタル庁: カード代替電磁的記録（属性証明機能）の定義・利用手続、認定送信用プログラム Appleウォレット2025-06-23認定、Googleウォレット2026-10-17認定。",
+      "id": "s6",
+      "kind": "ministry",
+      "note": "Read by the writer on 2026-12-27; not fetched through the official source-fetch tool, so no content hash is recorded.",
+      "status": "fetched",
+      "url": "https://www.digital.go.jp/policies/mynumber/mynumbercard-mdoc",
+      "fetched_at": "2026-12-27T00:25:00Z",
+      "sha256": "1f10378d2a9ae3c58e6b35ebf2ed4eba80277a4da239cf4a3520013c5f6389b8"
+    }
+  ],
+  "unresolved": [
+    "Which Art.39-22 item 5 function (a) or (b) each certified wallet implements is not stated in sources read.",
+    "Length of the minister-set interval for the Art.39-5(6) periodic signature (technical standards as amended by Public Notice No.38 of 2026) not confirmed in sources read.",
+    "26 comments read only in part; e-Gov record confirms no draft change resulted."
+  ]
+}
