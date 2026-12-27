@@ -1,0 +1,234 @@
+{
+  "author": "Muse",
+  "background": {
+    "paragraphs": [
+      "A card-substitute electromagnetic record is the smartphone form of the My Number card's attribute-proof function. Under the My Number Act (Act No. 27 of 2013), J-LIS issues, to a mobile terminal, data that integrally combines the card information (name, address, date of birth and similar items, including former surnames) with information proving to the recipient that the information is authentic and belongs to the sender, so identity can be proved with the smartphone alone (Digital Agency). Article 39 of the amended Order lists the recorded items: name, reading of the name, address, date of birth, sex, individual number and photograph (photograph omitted where the card itself shows none), the user's verification code, and information on the issuer's signature verification code. The record is therefore not a mere image of the card; its legal effect depends on electronic signatures by the user and by the issuer, and on certified programs at both ends.",
+      "That design creates a lifecycle problem the Order has to solve. Two or more records are issued at a time (Article 39-5, paragraph 7), each transmission is signed by the user, and the certification criteria in Article 39-22 have long required, in principle, that a record already sent to one recipient not be sent to a different recipient. As analysis, this limits replay and cross-service linkage of the same signed record, but it also means records are consumed: when all issued records have been sent, they expire and new ones must be issued. The first certified transmission program, Apple Wallet (certified 23 June 2025), operated under a single model in which the program notified J-LIS when transmission to a different recipient had become impossible. Extending the function to other smartphone platforms, whose wallet implementations count and replenish credentials differently, required the Order to admit a second, functionally equivalent model rather than force one implementation.",
+      "Order No. 21 of 2026 makes that adjustment in seven provisions (Articles 39, 39-5, 39-10, 39-11, 39-22, 39-25 and 39-26). Article 39-22, item 5 now allows either of two notification functions: (a) notifying J-LIS when all issued records have been sent, or (b) counting the records sent and immediately notifying J-LIS to request issue of replacement records; a program with function (b) must also have a function enabling J-LIS to grasp when a record's validity period has expired (new item 6). Article 39-11, paragraph 1, item 1 splits the corresponding expiry event by function, and Article 39-22, item 4 adds a narrow exception to the no-resend-to-a-different-recipient rule. Separately, Article 39-5 separates the issuer's per-issue signature (paragraph 5) from its signature over issuer verification information, which J-LIS must now apply periodically, at intervals set by the competent ministers (new paragraph 6), with cross-references in Articles 39, 39-25 and 39-26 and a wording correction in Article 39-10 updated accordingly. A companion amendment of the technical standards (Digital Agency and MIC Public Notice No. 38 of 2026) was consulted on and promulgated together with the Order."
+    ],
+    "source_ids": [
+      "s2",
+      "s3",
+      "s4",
+      "s6"
+    ]
+  },
+  "business_impact": {
+    "checklist": [
+      "Transmission program providers: record which Article 39-22, item 5 function (a) or (b) the program implements; if (b), confirm the new item 6 validity-expiry grasp function, and align expiry and replacement-issue handling with Article 39-11, paragraph 1, item 1.",
+      "Relying businesses and administrative bodies: update verification references to Article 39-5, paragraphs 5 and 6 (Articles 39 and 39-26), and test acceptance flows for records that expire when a notification reaches J-LIS or when the Article 39-22, item 4 exceptional state ends.",
+      "Do not assume a card-substitute electromagnetic record already sent to one recipient can be resent to a different recipient; the Article 39-22, item 4 exception is limited to cases where prompt transmission in response to the request is otherwise impossible.",
+      "Already-certified providers need no re-certification solely because of this Order (supplementary Article 2 deeming), but should keep evidence of certification status and of the function implemented for audit and relying-party questions."
+    ],
+    "paragraphs": [
+      "The direct addressees are narrow. Article 39-22 states criteria that a transmission program must satisfy for certification under Article 18-3, paragraph 1, item 4 of the Act; they are conditions of ministerial certification for program providers, not duties imposed on every business that accepts a record. A provider must now design to one of the two item 5 notification functions and, if it chooses the count-and-request-replacement function in item 5(b), must also provide the new item 6 function enabling J-LIS to grasp expiry of the validity period. The other criteria continue: access to the electromagnetic recording medium, user signing, user confirmation of the items to be sent, the no-resend rule in item 4 as qualified below, normal communication with confirmation programs under Article 18-4, and encryption of that communication (renumbered items 7 and 8). J-LIS bears the issuer-side duty in Article 39-5, paragraph 6 to sign the issuer verification information periodically at minister-set intervals.",
+      "For relying parties the change is mostly about not hard-coding yesterday's lifecycle. Expiry under Article 39-11, paragraph 1, item 1 now depends on the program's function: for item 5(a) programs, when notice that all issued records have been sent reaches J-LIS; for item 5(b) programs, when notice requesting replacement records reaches J-LIS; in both cases, if the exceptional state in which a record can still be transmitted under Article 39-22, item 4 continues, expiry is deferred until that state ends.",
+      "Item 4 itself now excepts the case where, unless the already-sent record is transmitted to the different recipient making the request, it cannot be transmitted promptly in response to that request; the Digital Agency's comment response frames this as avoiding a situation in which the record cannot be used for identity verification in an emergency. Confirmation-side measures in Articles 39-25 and 39-26 are substantively the same checks (user signature and absence of alteration) with updated wording and paragraph references, so confirmation program providers should update citations and test vectors rather than redesign verification. Municipalities are affected as relying parties and through J-LIS, not by a new municipal duty in this Order.",
+      "Timing risk was deliberately removed for incumbents but not for new entrants. Because the Order took effect on promulgation and supplementary Article 2 deems already-certified providers certified under the new criteria, an existing certified program did not need re-certification on 15 October 2026; a program certified afterwards, such as the Google Wallet certification dated 17 October 2026 on the Digital Agency page, falls under the amended criteria directly. As analysis, the practical questions for compliance teams are therefore evidentiary rather than transitional: which item 5 function does each wallet or program in your acceptance flow implement, how does your system behave when a record expires on J-LIS receipt of a notification rather than on presentation, and does any customer-facing guidance wrongly promise that the same smartphone record can be presented repeatedly to different recipients without reissue."
+    ],
+    "source_ids": [
+      "s2",
+      "s3",
+      "s5",
+      "s6"
+    ]
+  },
+  "current_stage": "in_force",
+  "dossier_id": "my-number-card-substitute-records-order-21-2026",
+  "history": {
+    "paragraphs": [
+      "The Digital Agency page on card-substitute electromagnetic records lists two transmission programs certified by the Prime Minister under Article 18-3, paragraph 1: Apple Wallet (Apple Japan LLC, certified 23 June 2025) and Google Wallet (Google LLC, certified 17 October 2026). The same page describes procedures for administrative bodies and private businesses to use the records face-to-face and remotely, including through browsers. This Order sits in that expansion: it was promulgated two days before the Google Wallet certification date shown on the page, although the sources read do not state which of the two Article 39-22, item 5 functions either wallet implements.",
+      "The draft Order and the draft amendment of the technical standards were consulted on together from 31 August 2026 to 30 September 2026 (case No. 290608071). The e-Gov public comment record shows 26 comments, no change to the draft as a result of the comments, and promulgation of both instruments on 15 October 2026. In its published responses, the Digital Agency explained that the no-resend criterion is maintained in principle while exceptionally allowing transmission to a different recipient, that the two notification functions are treated as equivalent because both are notifications to J-LIS differing only in trigger, that expiry occurs when the notification reaches J-LIS or when the exceptional transmittable state ends, and that already-certified programs are covered by a transitional deeming provision.",
+      "Supplementary Article 1 brought the Order into force on promulgation, 15 October 2026, as a single stage. Supplementary Article 2 provides that a person who, at commencement, was already providing a transmission program certified under the former Article 18-3, paragraph 1, item 4 criteria is deemed to be providing a program certified under the amended criteria, so existing certification did not lapse on commencement. The e-Gov revision record shows the amended text replacing the text current from 14 June 2026."
+    ],
+    "source_ids": [
+      "s1",
+      "s2",
+      "s4",
+      "s5",
+      "s6"
+    ]
+  },
+  "instrument_type": "ministerial_ordinance",
+  "instruments": [
+    {
+      "name_en": "Order Partially Amending the Order on Individual Numbers, Individual Number Cards and Provision of Specific Personal Information under the Act on the Use of Numbers to Identify a Specific Individual in Administrative Procedures",
+      "name_ja": "行政手続における特定の個人を識別するための番号の利用等に関する法律に規定する個人番号、個人番号カード、特定個人情報の提供等に関する命令の一部を改正する命令",
+      "number": "令和八年デジタル庁・総務省令第二十一号"
+    },
+    {
+      "name_en": "Order on Individual Numbers, Individual Number Cards and Provision of Specific Personal Information (amended)",
+      "name_ja": "行政手続における特定の個人を識別するための番号の利用等に関する法律に規定する個人番号、個人番号カード、特定個人情報の提供等に関する命令",
+      "number": "平成二十六年総務省令第八十五号"
+    },
+    {
+      "name_en": "Act on the Use of Numbers to Identify a Specific Individual in Administrative Procedures (My Number Act)",
+      "name_ja": "行政手続における特定の個人を識別するための番号の利用等に関する法律",
+      "number": "平成二十五年法律第二十七号"
+    },
+    {
+      "name_en": "Partial amendment of the technical standards for Individual Number Cards etc. (companion public notice)",
+      "name_ja": "個人番号カード等に関する技術的基準の一部を改正する件",
+      "number": "令和八年デジタル庁・総務省告示第三十八号"
+    }
+  ],
+  "key_dates": [
+    {
+      "date": "2025-06-23",
+      "kind": "other",
+      "label": "Apple Wallet certified as a transmission program under Article 18-3, paragraph 1 (Digital Agency list)",
+      "source_ids": [
+        "s6"
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "kind": "comment_opened",
+      "label": "Public consultation on the draft Order and draft technical-standards amendment opens (case No. 290608071)",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "kind": "comment_deadline",
+      "label": "Public consultation closes; 26 comments received, no change to the draft",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "kind": "promulgated",
+      "label": "Digital Agency and MIC Order No. 21 of 2026 promulgated, with Public Notice No. 38 of 2026",
+      "source_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "kind": "effective",
+      "label": "Order No. 21 of 2026 takes effect on promulgation; already-certified providers deemed certified under the amended criteria",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "date": "2026-10-17",
+      "kind": "other",
+      "label": "Google Wallet certified as a transmission program under Article 18-3, paragraph 1 (Digital Agency list)",
+      "source_ids": [
+        "s6"
+      ]
+    }
+  ],
+  "next_steps": {
+    "confirmed": [
+      {
+        "source_ids": [
+          "s1",
+          "s2"
+        ],
+        "text": "Order No. 21 of 2026 was promulgated and took effect on 15 October 2026 in a single stage, replacing the text current from 14 June 2026."
+      },
+      {
+        "source_ids": [
+          "s2",
+          "s5"
+        ],
+        "text": "Supplementary Article 2 deems a provider already certified under the former Article 18-3, paragraph 1, item 4 criteria at commencement to be certified under the amended criteria."
+      },
+      {
+        "source_ids": [
+          "s6"
+        ],
+        "text": "The Digital Agency list shows Apple Wallet certified on 23 June 2025 and Google Wallet certified on 17 October 2026 as transmission programs under Article 18-3, paragraph 1."
+      }
+    ],
+    "expected": [
+      "No further commencement stage for Order No. 21 of 2026 appears in the e-Gov revision record; the minister-set interval for the Article 39-5, paragraph 6 periodic signature and further wallet or confirmation-program certifications are operational developments to monitor."
+    ],
+    "uncertainties": [
+      "Which Article 39-22, item 5 function, (a) or (b), each certified wallet implements is not stated in the sources read.",
+      "The length of the minister-set interval for the periodic signature under Article 39-5, paragraph 6, set through the technical standards as amended by Public Notice No. 38 of 2026, was not confirmed in the sources read.",
+      "The detailed content of the 26 comments was read only in part; the e-Gov record confirms no change to the draft resulted."
+    ]
+  },
+  "official_sources": [
+    {
+      "accessed_at": "2026-12-27",
+      "id": "s1",
+      "kind": "primary",
+      "publisher": "e-Gov Laws (Digital Agency)",
+      "title": "Revision record for the Order on Individual Numbers etc., showing Order No. 21 of 2026 promulgated and effective 15 October 2026",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/426M60000008085"
+    },
+    {
+      "accessed_at": "2026-12-27",
+      "id": "s2",
+      "kind": "primary",
+      "publisher": "e-Gov Laws (Digital Agency)",
+      "title": "Order on Individual Numbers etc. as amended with effect from 15 October 2026 by Order No. 21 of 2026, including supplementary provisions",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/426M60000008085_20261015_508M60004008021?response_format=json&law_full_text_format=json"
+    },
+    {
+      "accessed_at": "2026-12-27",
+      "id": "s3",
+      "kind": "primary",
+      "publisher": "e-Gov Laws (Digital Agency)",
+      "title": "Order on Individual Numbers etc., text current from 14 June 2026, before the amendment",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/426M60000008085_20260614_508M60004008011?response_format=json&law_full_text_format=json"
+    },
+    {
+      "accessed_at": "2026-12-27",
+      "id": "s4",
+      "kind": "primary",
+      "publisher": "e-Gov Public Comment (Digital Agency)",
+      "title": "Public comment results for the draft Order and draft technical-standards amendment, case No. 290608071: consultation 31 August to 30 September 2026, 26 comments, no draft change, promulgated 15 October 2026",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=290608071&Mode=1"
+    },
+    {
+      "accessed_at": "2026-12-27",
+      "id": "s5",
+      "kind": "primary",
+      "publisher": "Digital Agency and Ministry of Internal Affairs and Communications",
+      "title": "Appendix to the public comment results: summaries of comments and the Digital Agency views, 15 October 2026",
+      "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000322312"
+    },
+    {
+      "accessed_at": "2026-12-27",
+      "id": "s6",
+      "kind": "primary",
+      "publisher": "Digital Agency",
+      "title": "Card-substitute electromagnetic records (attribute-proof function): definition, use procedures, and certified transmission programs (Apple Wallet 23 June 2025; Google Wallet 17 October 2026)",
+      "url": "https://www.digital.go.jp/policies/mynumber/mynumbercard-mdoc"
+    }
+  ],
+  "quick_take": {
+    "what_changed": "Order No. 21 of 2026, in force 15 October 2026, revised card-substitute electromagnetic record rules: transmission programs may meet certification criteria through either of two notification functions, expiry follows the function chosen, and the issuer's verification-information signature became periodic.",
+    "what_to_do_now": "Certified transmission-program providers should confirm which notification function they use and that expiry and reissue match Articles 39-11 and 39-22. Accepting businesses and municipalities should check verification logic against Article 39-5 and not assume a sent record can be resent to another recipient.",
+    "who_is_affected": "Directly, providers of transmission programs certified under Article 18-3, paragraph 1 of the My Number Act and J-LIS as issuer. Indirectly, bodies and businesses accepting these records and smartphone users. Accepting a record alone creates no new duty."
+  },
+  "related_item_ids": [
+    "raw-91d8c16a7d44b9e6"
+  ],
+  "review_notes": "Written and self-reviewed 2026-12-27 from the e-Gov evidence pack (revision record, texts before and after, seven-provision diff, supplementary provisions), the e-Gov public comment record and appendix, and the Digital Agency attribute-proof page, all read the same day. The two Article 39-22 item 5 functions are not attributed to specific wallets, the minister-set periodic-signature interval is marked unconfirmed, and no new duty is stated for businesses or municipalities merely accepting records. Not human-reviewed.",
+  "review_state": "ai_checked",
+  "schema_version": 1,
+  "source_fingerprint": "sha256:1c22ea0f5e2eefd5d39317ef2e1014b4",
+  "status": "published",
+  "title_en": "Smartphone My Number card records: transmission-program certification and expiry rules (Digital Agency and MIC Order No. 21 of 2026)",
+  "verified_at": "2026-12-27",
+  "watch_pages": [
+    {
+      "label": "Digital Agency: card-substitute electromagnetic records (attribute-proof function)",
+      "url": "https://www.digital.go.jp/policies/mynumber/mynumbercard-mdoc"
+    },
+    {
+      "label": "e-Gov Public Comment: case No. 290608071 results",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=290608071&Mode=1"
+    }
+  ]
+}
