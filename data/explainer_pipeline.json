@@ -687,6 +687,74 @@
       "updated_at": "2026-12-26T06:49:18Z",
       "run_id": "51911401928"
     },
+    "cscl-pfas-class1-cabinet-order-171-2026": {
+      "dossier_id": "cscl-pfas-class1-cabinet-order-171-2026",
+      "kind": "new",
+      "queue_id": "instrument:令和八年政令第百七十一号",
+      "seed_item_id": "raw-97c9c7b9166bbaa9",
+      "related_item_ids": [
+        "raw-97c9c7b9166bbaa9",
+        "raw-c774005f8ac03a1d",
+        "raw-f4b15c6c1ef7b3bd"
+      ],
+      "source_fingerprint": "sha256:934bb8b5ee60b3e2dc9ba34dc15e286b",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:6318afadf791bc7f61ef46fab1a43577",
+        "pack": "data/explainer_evidence/raw-97c9c7b9166bbaa9.json"
+      },
+      "pr": 258,
+      "branch": "explainer/raw-adfa4f126ee9710e",
+      "head_sha": "c4cf44c541bdc97d5e44f953e019005df0001d11",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-27T08:18:51Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 52080445264,
+        "head_sha": "c4cf44c541bdc97d5e44f953e019005df0001d11",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-27T08:20:41Z",
+        "duration_s": 107
+      },
+      "merged_at": "2026-12-27T15:16:58Z",
+      "introduced": {
+        "pr": 258,
+        "drafted_at": "2026-12-27T08:18:51Z",
+        "ci_passed_at": "2026-12-27T08:20:41Z",
+        "merged_at": "2026-12-27T15:16:58Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-27T08:18:51Z",
+        "CI_PASSED": "2026-12-27T08:20:41Z",
+        "MERGED": "2026-12-27T15:16:58Z"
+      },
+      "sources": {
+        "fetched": 8,
+        "failed": 0,
+        "not_fetched": 3,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Whether comments on the October 2025 consultation changed the proposal, and the consultation deadline and comment count, not confirmed in sources read.",
+        "e-Gov diff lists Articles 1 and 7 only; exact amended table wording for the original supplementary paragraph 4 technical-standards designation (stated in ministry releases) not verified in the diff.",
+        "Whether METI has designated any excepted product under new Article 7 rows 24-27 not confirmed."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-27T15:17:42Z",
+      "run_id": "52128815677"
+    },
     "dc-pension-administrator-form-7-2026-ordinance-10": {
       "dossier_id": "dc-pension-administrator-form-7-2026-ordinance-10",
       "kind": "new",
@@ -921,6 +989,72 @@
       },
       "updated_at": "2026-12-15T20:55:46Z",
       "run_id": "49645107550"
+    },
+    "early-business-revitalization-debt-adjustment-rules-2026-meti-ordinance-58": {
+      "dossier_id": "early-business-revitalization-debt-adjustment-rules-2026-meti-ordinance-58",
+      "kind": "new",
+      "queue_id": "instrument:令和八年経済産業省令第五十八号",
+      "seed_item_id": "raw-adfa4f126ee9710e",
+      "related_item_ids": [
+        "raw-adfa4f126ee9710e"
+      ],
+      "source_fingerprint": "sha256:15f9ba15b39d15fa358cd9bd5d3564c3",
+      "evidence": {
+        "status": "partial",
+        "digest": "sha256:771a842bf75c6f6d69174aacac8f8c00",
+        "pack": "data/explainer_evidence/raw-adfa4f126ee9710e.json"
+      },
+      "pr": 258,
+      "branch": "explainer/raw-adfa4f126ee9710e",
+      "head_sha": "c4cf44c541bdc97d5e44f953e019005df0001d11",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-27T08:18:51Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 52080445264,
+        "head_sha": "c4cf44c541bdc97d5e44f953e019005df0001d11",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-27T08:20:41Z",
+        "duration_s": 107
+      },
+      "merged_at": "2026-12-27T15:16:58Z",
+      "introduced": {
+        "pr": 258,
+        "drafted_at": "2026-12-27T08:18:51Z",
+        "ci_passed_at": "2026-12-27T08:20:41Z",
+        "merged_at": "2026-12-27T15:16:58Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-27T08:18:51Z",
+        "CI_PASSED": "2026-12-27T08:20:41Z",
+        "MERGED": "2026-12-27T15:16:58Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 3,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Whether a public comment procedure was held for this Ordinance itself, and its dates, comment count and effect on text, not confirmed in sources read (related business-revitalization ADR rules consultation found is a different instrument).",
+        "METI Q&A and Article 15(5) asset-valuation public notice not read in full; detailed interpretation/valuation standards not stated.",
+        "Evidence pack status partial (Articles 1-40); Articles 41-46 and supplementary provision verified from full e-Gov text read 2026-12-27."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-27T15:17:42Z",
+      "run_id": "52128815677"
     },
     "election-online-ai-2026-amendment": {
       "dossier_id": "election-online-ai-2026-amendment",
@@ -1406,6 +1540,75 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-25T17:53:04Z",
       "run_id": "51824863817"
+    },
+    "fiea-surcharge-rules-2026-cabinet-office-ordinance-80": {
+      "dossier_id": "fiea-surcharge-rules-2026-cabinet-office-ordinance-80",
+      "kind": "new",
+      "queue_id": "instrument:令和八年内閣府令第八十号",
+      "seed_item_id": "raw-13e8ec9c622f3a8a",
+      "related_item_ids": [
+        "raw-13e8ec9c622f3a8a",
+        "raw-4730a508efd9151c",
+        "raw-d21fa189c65306ea",
+        "raw-ec6834401a286985"
+      ],
+      "source_fingerprint": "sha256:e475be5f0dea97682e5e315feee36a21",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:0bfbf587494f8ec947ca91d24b9e51e1",
+        "pack": "data/explainer_evidence/raw-13e8ec9c622f3a8a.json"
+      },
+      "pr": 258,
+      "branch": "explainer/raw-adfa4f126ee9710e",
+      "head_sha": "c4cf44c541bdc97d5e44f953e019005df0001d11",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-27T08:18:51Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 52080445264,
+        "head_sha": "c4cf44c541bdc97d5e44f953e019005df0001d11",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-27T08:20:41Z",
+        "duration_s": 107
+      },
+      "merged_at": "2026-12-27T15:16:58Z",
+      "introduced": {
+        "pr": 258,
+        "drafted_at": "2026-12-27T08:18:51Z",
+        "ci_passed_at": "2026-12-27T08:20:41Z",
+        "merged_at": "2026-12-27T15:16:58Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-27T08:18:51Z",
+        "CI_PASSED": "2026-12-27T08:20:41Z",
+        "MERGED": "2026-12-27T15:16:58Z"
+      },
+      "sources": {
+        "fetched": 11,
+        "failed": 0,
+        "not_fetched": 1,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Comment count discrepancy: FSA reports 8 comments, e-Gov public comment record shows 5 submitted opinions; reason not confirmed in sources read. e-Gov states no draft revision.",
+        "FSA Annex 2 comparison PDF text extraction garbled; used only for date/title corroboration, legal content from e-Gov texts.",
+        "Operational details of the electronic system and case-by-case remote-hearing/email practice not confirmed; FSA declined uniform guidelines in comment responses."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-27T15:17:42Z",
+      "run_id": "52128815677"
     },
     "financial-functions-strengthening-2026-cabinet-office-ordinance-57": {
       "dossier_id": "financial-functions-strengthening-2026-cabinet-office-ordinance-57",
@@ -2447,6 +2650,72 @@
       "updated_at": "2026-12-26T16:56:53Z",
       "run_id": "51978736664"
     },
+    "my-number-card-substitute-records-order-21-2026": {
+      "dossier_id": "my-number-card-substitute-records-order-21-2026",
+      "kind": "new",
+      "queue_id": "instrument:令和八年デジタル庁・総務省令第二十一号",
+      "seed_item_id": "raw-91d8c16a7d44b9e6",
+      "related_item_ids": [
+        "raw-91d8c16a7d44b9e6"
+      ],
+      "source_fingerprint": "sha256:1c22ea0f5e2eefd5d39317ef2e1014b4",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:72be8e0999aa576e1da0d70c7a3ee3b3",
+        "pack": "data/explainer_evidence/raw-91d8c16a7d44b9e6.json"
+      },
+      "pr": 258,
+      "branch": "explainer/raw-adfa4f126ee9710e",
+      "head_sha": "c4cf44c541bdc97d5e44f953e019005df0001d11",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-27T08:18:51Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 52080445264,
+        "head_sha": "c4cf44c541bdc97d5e44f953e019005df0001d11",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-27T08:20:41Z",
+        "duration_s": 107
+      },
+      "merged_at": "2026-12-27T15:16:58Z",
+      "introduced": {
+        "pr": 258,
+        "drafted_at": "2026-12-27T08:18:51Z",
+        "ci_passed_at": "2026-12-27T08:20:41Z",
+        "merged_at": "2026-12-27T15:16:58Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-27T08:18:51Z",
+        "CI_PASSED": "2026-12-27T08:20:41Z",
+        "MERGED": "2026-12-27T15:16:58Z"
+      },
+      "sources": {
+        "fetched": 4,
+        "failed": 0,
+        "not_fetched": 2,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Which Art.39-22 item 5 function (a) or (b) each certified wallet implements is not stated in sources read.",
+        "Length of the minister-set interval for the Art.39-5(6) periodic signature (technical standards as amended by Public Notice No.38 of 2026) not confirmed in sources read.",
+        "26 comments read only in part; e-Gov record confirms no draft change resulted."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-27T15:17:42Z",
+      "run_id": "52128815677"
+    },
     "national-pension-childcare-exemption-procedure-2026": {
       "dossier_id": "national-pension-childcare-exemption-procedure-2026",
       "kind": "new",
@@ -2755,6 +3024,76 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-23T01:40:00Z",
       "run_id": "51220436769"
+    },
+    "nickel-stainless-steel-anti-dumping-duty-2026-cabinet-order-340": {
+      "dossier_id": "nickel-stainless-steel-anti-dumping-duty-2026-cabinet-order-340",
+      "kind": "new",
+      "queue_id": "instrument:令和八年政令第三百四十号",
+      "seed_item_id": "raw-e42f860ab8299877",
+      "related_item_ids": [
+        "raw-010850cad625aa55",
+        "raw-1d73cbefe775848f",
+        "raw-e42f860ab8299877",
+        "raw-efe0c63ce6901a33"
+      ],
+      "source_fingerprint": "sha256:a960b7666eb28747ad5b2dd9281defbe",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:8c2dd8a51a456b75df6f220b554a887f",
+        "pack": "data/explainer_evidence/raw-e42f860ab8299877.json"
+      },
+      "pr": 258,
+      "branch": "explainer/raw-adfa4f126ee9710e",
+      "head_sha": "c4cf44c541bdc97d5e44f953e019005df0001d11",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2026-12-27T08:18:51Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 52080445264,
+        "head_sha": "c4cf44c541bdc97d5e44f953e019005df0001d11",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2026-12-27T08:20:41Z",
+        "duration_s": 107
+      },
+      "merged_at": "2026-12-27T15:16:58Z",
+      "introduced": {
+        "pr": 258,
+        "drafted_at": "2026-12-27T08:18:51Z",
+        "ci_passed_at": "2026-12-27T08:20:41Z",
+        "merged_at": "2026-12-27T15:16:58Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2026-12-27T08:18:51Z",
+        "CI_PASSED": "2026-12-27T08:20:41Z",
+        "MERGED": "2026-12-27T15:16:58Z"
+      },
+      "sources": {
+        "fetched": 13,
+        "failed": 0,
+        "not_fetched": 1,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Full investigation report published 2026-10-27 not read; dumping margins, injury indicators and individual exporter treatment beyond Article 2/appended-table rates unconfirmed.",
+        "Article 2 producer-rate parenthetical refers to specific goods (特定貨物); whether appended-table producer rates apply in terms to provisional-period goods (暫定不当廉売関税賦課貨物) unconfirmed beyond the identical provisional table.",
+        "Detailed content of consequential amendment to electronic export/import processing Cabinet Order appended table unconfirmed from truncated diff text.",
+        "No top-up/settlement procedure for provisional-period imports beyond Article 5 refund mechanism confirmed in sources read."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2026-12-27T15:17:42Z",
+      "run_id": "52128815677"
     },
     "noto-disaster-employment-secondment-2026": {
       "dossier_id": "noto-disaster-employment-secondment-2026",
@@ -4280,16 +4619,6 @@
     }
   },
   "daily": {
-    "2026-12-14": {
-      "new": {
-        "drafted": 1,
-        "ci_passed": 1,
-        "merged": 0,
-        "pages_deployed": 0,
-        "live_verified": 0
-      },
-      "updates_merged": 0
-    },
     "2026-12-15": {
       "new": {
         "drafted": 0,
@@ -4412,9 +4741,19 @@
     },
     "2026-12-27": {
       "new": {
+        "drafted": 5,
+        "ci_passed": 5,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
+      },
+      "updates_merged": 0
+    },
+    "2026-12-28": {
+      "new": {
         "drafted": 0,
         "ci_passed": 0,
-        "merged": 0,
+        "merged": 5,
         "pages_deployed": 0,
         "live_verified": 0
       },
