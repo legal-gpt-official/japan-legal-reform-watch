@@ -27,7 +27,13 @@
     "raw-d594da45fb7837e7",
     "raw-dd902e954270d870",
     "raw-f3ccb41bebec6710",
-    "raw-fb92b10519db6a61"
+    "raw-fb92b10519db6a61",
+    "raw-05666a4ee8b11f78",
+    "raw-2a171843e35af5fb",
+    "raw-46b1176f1b16c046",
+    "raw-7d2cf17dfd99fbf2",
+    "raw-d897860e869569ef",
+    "raw-e33447a5519178e1"
   ],
   "instruments": [
     {
@@ -71,20 +77,29 @@
   "history": {
     "paragraphs": [
       "The Cabinet approved the bill on 10 April 2026 following council deliberations. The Diet enacted the amendment, which was promulgated on 19 June 2026 as Act No. 43 of 2026. On 8 September, the Environment Ministry reported that implementing standards and local-government guidance for the new scrap-yard regime were still being developed.",
-      "On 11 September 2026 the Cabinet adopted orders relating to the disaster-waste provisions, and on 15 September the Environment Ministry promulgated implementing ministerial rules and published public-comment results. e-Gov records 16 September 2026 as the effective date for a group of related amendments. The separate scrap-yard licensing regime should not be described as having entered into force on that date."
+      "On 11 September 2026 the Cabinet adopted orders relating to the disaster-waste provisions, and on 15 September the Environment Ministry promulgated implementing ministerial rules and published public-comment results. e-Gov records 16 September 2026 as the effective date for a group of related amendments. The separate scrap-yard licensing regime should not be described as having entered into force on that date. On 30 November 2026 the Environment Ministry held the fourth meeting of its scrap-yard environmental measures technical committee, covering storage and recycling standards, technical points requiring clarification and a proposed municipal survey. The standards and guidance remain in preparation, and no commencement date for the scrap-yard licensing regime was appointed in the sources read."
     ],
     "source_ids": [
       "s1",
       "s2",
       "s3",
       "s4",
-      "s5"
+      "s5",
+      "s6"
     ]
   },
   "next_steps": {
-    "confirmed": [],
+    "confirmed": [
+      {
+        "date": "2026-11-30",
+        "text": "Fourth scrap-yard technical committee meeting held on storage and recycling standards; detailed standards and guidance still in preparation.",
+        "source_ids": [
+          "s6"
+        ]
+      }
+    ],
     "expected": [
-      "The Environment Ministry is expected to develop detailed scrap-yard storage and recycling standards and guidance for local authorities and businesses before the licensing regime commences.",
+      "The Environment Ministry is expected to finalise detailed scrap-yard storage and recycling standards and guidance for local authorities and businesses before the licensing regime commences; the 30 November 2026 technical committee was part of that preparation.",
       "A Cabinet Order normally specifies the commencement date of the scrap-yard provisions, which the enacted Act places within two years and six months after promulgation."
     ],
     "uncertainties": [
@@ -154,6 +169,14 @@
       "source_ids": [
         "s5"
       ]
+    },
+    {
+      "kind": "other",
+      "date": "2026-11-30",
+      "label": "Fourth scrap-yard environmental measures technical committee meeting",
+      "source_ids": [
+        "s6"
+      ]
     }
   ],
   "official_sources": [
@@ -196,10 +219,18 @@
       "title": "廃棄物の処理及び清掃に関する法律: revision by Act No. 43 of 2026, effective 16 September 2026",
       "url": "https://elaws.e-gov.go.jp/document?lawid=345AC0000000137_20260916_508AC0000000043",
       "accessed_at": "2026-10-21"
+    },
+    {
+      "id": "s6",
+      "kind": "primary",
+      "publisher": "Ministry of the Environment",
+      "title": "令和８年度スクラップヤード環境対策技術検討会（第４回）の開催について (24 November 2026; meeting 30 November 2026)",
+      "url": "https://www.env.go.jp/press/press_05790.html",
+      "accessed_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-10-21",
-  "source_fingerprint": "sha256:591f790e09b106006823e1a81e35f578",
+  "verified_at": "2026-12-28",
+  "source_fingerprint": "sha256:b2684aba5d2daaa5ec627350d6dbf47e",
   "author": "chatgpt",
-  "review_notes": "Primary sources and dashboard e-Gov amendment record checked 2026-10-21. Queue selection used the 2026-10-20 queue because the 2026-10-21 daily workflow had not yet completed. This dossier covers Act No. 43 of 2026 as a single amendment (16 linked official records). The e-Gov 2028 date on other target statutes is a placeholder for provisions requiring a Cabinet Order, not a confirmed effective date. The separate solar-panel recycling Act (Act No. 33 of 2026) has its own explainer. Awaiting independent human review."
+  "review_notes": "Re-checked 2026-12-28 (existing-article review, official records changed): MOE press release of 24 November 2026 confirms the fourth scrap-yard technical committee meeting on 30 November 2026 on storage/recycling standards, technical clarification points and a municipal survey; standards/guidance still in preparation and no licensing commencement date appointed in sources read. Disaster-waste partial commencement (16 September 2026) unchanged and not conflated with the scrap-yard regime. No human review claimed."
 }
