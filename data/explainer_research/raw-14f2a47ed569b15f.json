@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "notice": "Repository-derived context ONLY, not independently verified. Reopen and read original government/Diet/e-Gov sources, including later results and enforcement instruments. A truncated raw_summary is never evidence that its omitted portion is unimportant.",
+  "queue_id": "instrument:令和八年政令第三百十八号",
+  "kind": "new",
+  "priority": 5,
+  "first_queued_on": "2026-12-28",
+  "seed_item_id": "raw-14f2a47ed569b15f",
+  "related_item_ids": [
+    "raw-14f2a47ed569b15f"
+  ],
+  "record_count": 1,
+  "source_fingerprint": "sha256:0b30a6c93d8f1ba25b3c4a13ea1106ee",
+  "e_gov_law_api": [
+    "https://laws.e-gov.go.jp/api/2/law_revisions/350CO0000000025",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/508CO0000000318"
+  ],
+  "records": [
+    {
+      "id": "raw-14f2a47ed569b15f",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "雇用保険法施行令の一部を改正する政令",
+      "published_at": "2026-09-30",
+      "first_seen_at": "2026-10-14",
+      "stage_hint": "In Force",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=350CO0000000025_20260930_508CO0000000318",
+      "raw_summary": "更新一覧日: 20261013; 対象法令: 雇用保険法施行令; 法令番号: 昭和五十年政令第二十五号; 改正法令: 雇用保険法施行令の一部を改正する政令; 改正法令番号: 令和八年政令第三百十八号; 公布日: 2026-09-30; 施行日: 2026-09-30",
+      "raw_summary_truncated": false
+    }
+  ]
+}

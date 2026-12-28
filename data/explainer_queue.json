@@ -174,57 +174,6 @@
       "first_queued_on": "2026-11-05"
     },
     {
-      "queue_id": "explainer:waste-management-scrap-yards-2026",
-      "kind": "update",
-      "explainer_id": "waste-management-scrap-yards-2026",
-      "explainer_status": "published",
-      "priority": 60,
-      "reasons": [
-        "official_records_changed",
-        "scheduled_recheck"
-      ],
-      "errors": [],
-      "review": {
-        "facts": "ai_checked",
-        "procedure": "ai_checked",
-        "outlook": "ai_checked",
-        "assessment": "ai_checked"
-      },
-      "verified_at": "2026-10-21",
-      "watch_pages": [
-        "https://www.env.go.jp/recycle/waste/laws.html",
-        "https://www.env.go.jp/news/recycle/",
-        "https://www.env.go.jp/press/",
-        "https://laws.e-gov.go.jp/law/345AC0000000137",
-        "https://public-comment.e-gov.go.jp/pcm/list"
-      ],
-      "record_count": 22,
-      "item_ids": [
-        "raw-0489b13983f0d612",
-        "raw-05666a4ee8b11f78",
-        "raw-29a426c7a0785dab",
-        "raw-2a171843e35af5fb",
-        "raw-36416d3dba316184",
-        "raw-4037c23b6f27fd8a",
-        "raw-440dceb5328c648f",
-        "raw-46b1176f1b16c046",
-        "raw-490d2a4a4961bf18",
-        "raw-5c02100f63461b2c",
-        "raw-7d2cf17dfd99fbf2",
-        "raw-8b449ee4f515b733"
-      ],
-      "new_related_item_ids": [
-        "raw-05666a4ee8b11f78",
-        "raw-2a171843e35af5fb",
-        "raw-46b1176f1b16c046",
-        "raw-7d2cf17dfd99fbf2",
-        "raw-d897860e869569ef",
-        "raw-e33447a5519178e1"
-      ],
-      "current_fingerprint": "sha256:b2684aba5d2daaa5ec627350d6dbf47e",
-      "first_queued_on": "2026-11-05"
-    },
-    {
       "queue_id": "explainer:workers-compensation-2026-amendment",
       "kind": "update",
       "explainer_id": "workers-compensation-2026-amendment",
@@ -331,6 +280,39 @@
       "new_related_item_ids": [],
       "current_fingerprint": "sha256:01d19d0fcfe7e9facf254d10275e5a75",
       "first_queued_on": "2026-11-17"
+    },
+    {
+      "queue_id": "explainer:cscl-pfas-class1-cabinet-order-171-2026",
+      "kind": "update",
+      "explainer_id": "cscl-pfas-class1-cabinet-order-171-2026",
+      "explainer_status": "published",
+      "priority": 40,
+      "reasons": [
+        "official_records_changed"
+      ],
+      "errors": [],
+      "review": {
+        "facts": "ai_checked",
+        "procedure": "ai_checked",
+        "outlook": "ai_checked",
+        "assessment": "ai_checked"
+      },
+      "verified_at": "2026-12-27",
+      "watch_pages": [
+        "https://www.meti.go.jp/policy/chemical_management/kasinhou/information/class1_shitei.html",
+        "https://laws.e-gov.go.jp/law/349CO0000000202"
+      ],
+      "record_count": 3,
+      "item_ids": [
+        "raw-97c9c7b9166bbaa9",
+        "raw-c774005f8ac03a1d",
+        "raw-f4b15c6c1ef7b3bd"
+      ],
+      "new_related_item_ids": [
+        "raw-f4b15c6c1ef7b3bd"
+      ],
+      "current_fingerprint": "sha256:934bb8b5ee60b3e2dc9ba34dc15e286b",
+      "first_queued_on": "2026-12-28"
     },
     {
       "queue_id": "explainer:early-business-revitalization-act-2025",
@@ -440,6 +422,40 @@
       ],
       "current_fingerprint": "sha256:a26eb6c1288d7e12b27cf3d8485c5d95",
       "first_queued_on": "2026-12-24"
+    },
+    {
+      "queue_id": "explainer:nickel-stainless-steel-anti-dumping-duty-2026-cabinet-order-340",
+      "kind": "update",
+      "explainer_id": "nickel-stainless-steel-anti-dumping-duty-2026-cabinet-order-340",
+      "explainer_status": "published",
+      "priority": 40,
+      "reasons": [
+        "official_records_changed"
+      ],
+      "errors": [],
+      "review": {
+        "facts": "ai_checked",
+        "procedure": "ai_checked",
+        "outlook": "ai_checked",
+        "assessment": "ai_checked"
+      },
+      "verified_at": "2026-12-27",
+      "watch_pages": [
+        "https://www.meti.go.jp/policy/external_economy/trade_control/boekikanri/trade-remedy/investigation/stainless/index.html",
+        "https://laws.e-gov.go.jp/law/508CO0000000224"
+      ],
+      "record_count": 4,
+      "item_ids": [
+        "raw-010850cad625aa55",
+        "raw-1d73cbefe775848f",
+        "raw-e42f860ab8299877",
+        "raw-efe0c63ce6901a33"
+      ],
+      "new_related_item_ids": [
+        "raw-efe0c63ce6901a33"
+      ],
+      "current_fingerprint": "sha256:a960b7666eb28747ad5b2dd9281defbe",
+      "first_queued_on": "2026-12-28"
     },
     {
       "queue_id": "instrument:令和八年法律第六十四号",
@@ -957,36 +973,6 @@
       "first_queued_on": "2026-12-19"
     },
     {
-      "queue_id": "explainer:sme-subcontractor-support-2026-bill",
-      "kind": "update",
-      "explainer_id": "sme-subcontractor-support-2026-bill",
-      "explainer_status": "published",
-      "priority": 20,
-      "reasons": [
-        "scheduled_recheck"
-      ],
-      "errors": [],
-      "review": {
-        "facts": "ai_checked",
-        "procedure": "ai_checked",
-        "outlook": "ai_checked",
-        "assessment": "ai_checked"
-      },
-      "verified_at": "2026-10-30",
-      "watch_pages": [
-        "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE2DC6.htm",
-        "https://www.chusho.meti.go.jp/"
-      ],
-      "record_count": 2,
-      "item_ids": [
-        "raw-997dc603adb86181",
-        "raw-c58dade62c4a08eb"
-      ],
-      "new_related_item_ids": [],
-      "current_fingerprint": "sha256:322a5b232dcb88cd0134d7823653de1f",
-      "first_queued_on": "2026-11-14"
-    },
-    {
       "queue_id": "explainer:telecom-number-identity-verification-2026",
       "kind": "update",
       "explainer_id": "telecom-number-identity-verification-2026",
@@ -1378,7 +1364,7 @@
         "Finance / AML"
       ],
       "title_ja": "「金融庁関係国家戦略特別区域法第二十六条に規定する政令等規制事業に係る内閣府令の特例に関する措置を定める内閣府令の一部を改正する内閣府令（案）」に対するパブリックコメントの実施について",
-      "stage": "Public Comment Open",
+      "stage": "Public Comment Closed",
       "newest_record_first_seen": "2026-11-28",
       "suggested_seed_item_id": "raw-2b9e935fe1dbc7d5",
       "first_queued_on": "2026-11-28"
@@ -1803,27 +1789,6 @@
       "first_queued_on": "2026-12-16"
     },
     {
-      "queue_id": "instrument:令和八年経済産業省令第五十八号",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 5,
-      "reasons": [
-        "instrument_promulgated"
-      ],
-      "record_count": 1,
-      "item_ids": [
-        "raw-adfa4f126ee9710e"
-      ],
-      "areas": [
-        "Finance / AML"
-      ],
-      "title_ja": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律施行規則",
-      "stage": "In Force",
-      "newest_record_first_seen": "2026-12-12",
-      "suggested_seed_item_id": "raw-adfa4f126ee9710e",
-      "first_queued_on": "2026-12-12"
-    },
-    {
       "queue_id": "instrument:令和八年総務省令第三十号",
       "kind": "new",
       "explainer_id": null,
@@ -1887,95 +1852,6 @@
       "first_queued_on": "2026-12-22"
     },
     {
-      "queue_id": "instrument:令和八年内閣府令第八十号",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 5,
-      "reasons": [
-        "instrument_promulgated"
-      ],
-      "record_count": 4,
-      "item_ids": [
-        "raw-13e8ec9c622f3a8a",
-        "raw-4730a508efd9151c",
-        "raw-d21fa189c65306ea",
-        "raw-ec6834401a286985"
-      ],
-      "areas": [
-        "Antitrust / Fair Trade"
-      ],
-      "title_ja": "金融商品取引法第六章の二の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
-      "stage": "In Force",
-      "newest_record_first_seen": "2026-12-01",
-      "suggested_seed_item_id": "raw-13e8ec9c622f3a8a",
-      "first_queued_on": "2026-12-22"
-    },
-    {
-      "queue_id": "instrument:令和八年厚生労働省・経済産業省・環境省令第六号",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 5,
-      "reasons": [
-        "instrument_promulgated"
-      ],
-      "record_count": 2,
-      "item_ids": [
-        "raw-c774005f8ac03a1d",
-        "raw-f4b15c6c1ef7b3bd"
-      ],
-      "areas": [
-        "Energy / Environment"
-      ],
-      "title_ja": "化学物質の審査及び製造等の規制に関する法律施行令第一条第一項第四十二号の規定に基づき化学物質を定める省令",
-      "stage": "In Force",
-      "newest_record_first_seen": "2026-11-23",
-      "suggested_seed_item_id": "raw-c774005f8ac03a1d",
-      "first_queued_on": "2026-12-23"
-    },
-    {
-      "queue_id": "instrument:令和八年政令第百七十一号",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 5,
-      "reasons": [
-        "instrument_promulgated"
-      ],
-      "record_count": 1,
-      "item_ids": [
-        "raw-97c9c7b9166bbaa9"
-      ],
-      "areas": [
-        "Energy / Environment"
-      ],
-      "title_ja": "化学物質の審査及び製造等の規制に関する法律施行令の一部を改正する政令",
-      "stage": "In Force",
-      "newest_record_first_seen": "2026-11-23",
-      "suggested_seed_item_id": "raw-97c9c7b9166bbaa9",
-      "first_queued_on": "2026-12-23"
-    },
-    {
-      "queue_id": "instrument:令和八年政令第三百四十号",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 5,
-      "reasons": [
-        "instrument_promulgated"
-      ],
-      "record_count": 2,
-      "item_ids": [
-        "raw-e42f860ab8299877",
-        "raw-efe0c63ce6901a33"
-      ],
-      "areas": [
-        "Antitrust / Fair Trade"
-      ],
-      "title_ja": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する暫定的な不当廉売関税に関する政令の一部を改正する政令",
-      "stage": "In Force",
-      "newest_record_first_seen": "2026-11-14",
-      "suggested_seed_item_id": "raw-e42f860ab8299877",
-      "first_queued_on": "2026-12-23"
-    },
-    {
       "queue_id": "instrument:令和八年経済産業省令第七十七号",
       "kind": "new",
       "explainer_id": null,
@@ -1995,27 +1871,6 @@
       "stage": "In Force",
       "newest_record_first_seen": "2026-11-14",
       "suggested_seed_item_id": "raw-3271db4589e00248",
-      "first_queued_on": "2026-12-24"
-    },
-    {
-      "queue_id": "instrument:令和八年経済産業省令第七十八号",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 5,
-      "reasons": [
-        "instrument_promulgated"
-      ],
-      "record_count": 1,
-      "item_ids": [
-        "raw-1d73cbefe775848f"
-      ],
-      "areas": [
-        "Antitrust / Fair Trade"
-      ],
-      "title_ja": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する暫定的な不当廉売関税に関する政令第一条第二項に規定する特定国等において熱延鋼帯について冷間圧延をする工程を経て製造されていない旨の証明書の発給に関する省令の一部を改正する省令",
-      "stage": "In Force",
-      "newest_record_first_seen": "2026-11-13",
-      "suggested_seed_item_id": "raw-1d73cbefe775848f",
       "first_queued_on": "2026-12-24"
     },
     {
@@ -2041,27 +1896,6 @@
       "stage": "Scheduled to Take Effect",
       "newest_record_first_seen": "2026-11-12",
       "suggested_seed_item_id": "raw-12b66ec953087ab4",
-      "first_queued_on": "2026-12-24"
-    },
-    {
-      "queue_id": "instrument:令和八年財務省令第六十四号",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 5,
-      "reasons": [
-        "instrument_promulgated"
-      ],
-      "record_count": 1,
-      "item_ids": [
-        "raw-010850cad625aa55"
-      ],
-      "areas": [
-        "Antitrust / Fair Trade"
-      ],
-      "title_ja": "ニッケル系ステンレス冷延鋼帯及び冷延鋼板に対して課する暫定的な不当廉売関税に関する政令第一条第二項に規定する特定国等において熱延鋼帯について冷間圧延をする工程を経て製造されていない旨の証明書の提出に関する省令の一部を改正する省令",
-      "stage": "In Force",
-      "newest_record_first_seen": "2026-11-12",
-      "suggested_seed_item_id": "raw-010850cad625aa55",
       "first_queued_on": "2026-12-24"
     },
     {
@@ -2129,27 +1963,6 @@
       "stage": "In Force",
       "newest_record_first_seen": "2026-10-29",
       "suggested_seed_item_id": "raw-790b72c22426999c",
-      "first_queued_on": "2026-12-24"
-    },
-    {
-      "queue_id": "instrument:令和八年デジタル庁・総務省令第二十一号",
-      "kind": "new",
-      "explainer_id": null,
-      "priority": 5,
-      "reasons": [
-        "instrument_promulgated"
-      ],
-      "record_count": 1,
-      "item_ids": [
-        "raw-91d8c16a7d44b9e6"
-      ],
-      "areas": [
-        "Data / Privacy / AI"
-      ],
-      "title_ja": "行政手続における特定の個人を識別するための番号の利用等に関する法律に規定する個人番号、個人番号カード、特定個人情報の提供等に関する命令の一部を改正する命令",
-      "stage": "In Force",
-      "newest_record_first_seen": "2026-10-29",
-      "suggested_seed_item_id": "raw-91d8c16a7d44b9e6",
       "first_queued_on": "2026-12-24"
     },
     {
@@ -2548,6 +2361,186 @@
       "newest_record_first_seen": "2026-10-15",
       "suggested_seed_item_id": "raw-77cdf5e019ed038f",
       "first_queued_on": "2026-12-27"
+    },
+    {
+      "queue_id": "instrument:令和八年厚生労働省令第百四十一号",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 5,
+      "reasons": [
+        "instrument_promulgated"
+      ],
+      "record_count": 1,
+      "item_ids": [
+        "raw-a4fd687b51c483fa"
+      ],
+      "areas": [
+        "Labor / Employment"
+      ],
+      "title_ja": "労働保険事務組合に対する報奨金に関する省令の一部を改正する省令",
+      "stage": "In Force",
+      "newest_record_first_seen": "2026-10-14",
+      "suggested_seed_item_id": "raw-a4fd687b51c483fa",
+      "first_queued_on": "2026-12-28"
+    },
+    {
+      "queue_id": "instrument:令和八年政令第三百六号",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 5,
+      "reasons": [
+        "instrument_promulgated"
+      ],
+      "record_count": 1,
+      "item_ids": [
+        "raw-8223fab00f7a56fc"
+      ],
+      "areas": [
+        "Data / Privacy / AI"
+      ],
+      "title_ja": "サイバー通信情報監理委員会事務局組織令の一部を改正する政令",
+      "stage": "In Force",
+      "newest_record_first_seen": "2026-10-14",
+      "suggested_seed_item_id": "raw-8223fab00f7a56fc",
+      "first_queued_on": "2026-12-28"
+    },
+    {
+      "queue_id": "instrument:令和八年政令第三百十八号",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 5,
+      "reasons": [
+        "instrument_promulgated"
+      ],
+      "record_count": 1,
+      "item_ids": [
+        "raw-14f2a47ed569b15f"
+      ],
+      "areas": [
+        "Labor / Employment"
+      ],
+      "title_ja": "雇用保険法施行令の一部を改正する政令",
+      "stage": "In Force",
+      "newest_record_first_seen": "2026-10-14",
+      "suggested_seed_item_id": "raw-14f2a47ed569b15f",
+      "first_queued_on": "2026-12-28"
+    },
+    {
+      "queue_id": "instrument:令和八年財務省令第六十号",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 5,
+      "reasons": [
+        "instrument_promulgated"
+      ],
+      "record_count": 2,
+      "item_ids": [
+        "raw-4fd613a85e224838",
+        "raw-aa9e729caa474b45"
+      ],
+      "areas": [
+        "Economic Security / FDI"
+      ],
+      "title_ja": "外国為替に関する省令の一部を改正する省令",
+      "stage": "In Force",
+      "newest_record_first_seen": "2026-10-07",
+      "suggested_seed_item_id": "raw-4fd613a85e224838",
+      "first_queued_on": "2026-12-28"
+    },
+    {
+      "queue_id": "instrument:令和八年環境省令第二十五号",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 5,
+      "reasons": [
+        "instrument_promulgated"
+      ],
+      "record_count": 1,
+      "item_ids": [
+        "raw-d9c31ae680df33b8"
+      ],
+      "areas": [
+        "Energy / Environment"
+      ],
+      "title_ja": "廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令",
+      "stage": "In Force",
+      "newest_record_first_seen": "2026-10-03",
+      "suggested_seed_item_id": "raw-d9c31ae680df33b8",
+      "first_queued_on": "2026-12-28"
+    },
+    {
+      "queue_id": "instrument:令和八年環境省令第十号",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 5,
+      "reasons": [
+        "instrument_promulgated"
+      ],
+      "record_count": 1,
+      "item_ids": [
+        "raw-9bdbf36843e4acbe"
+      ],
+      "areas": [
+        "Energy / Environment"
+      ],
+      "title_ja": "廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令",
+      "stage": "Scheduled to Take Effect",
+      "newest_record_first_seen": "2026-10-03",
+      "suggested_seed_item_id": "raw-9bdbf36843e4acbe",
+      "first_queued_on": "2026-12-28"
+    },
+    {
+      "queue_id": "instrument:令和七年法律第六十三号",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 5,
+      "reasons": [
+        "statute_promulgated",
+        "older_instrument_taking_effect"
+      ],
+      "record_count": 10,
+      "item_ids": [
+        "raw-0720d3c34e686876",
+        "raw-3e196d428f157751",
+        "raw-870cc22e766ee280",
+        "raw-88006faccf5bf90a",
+        "raw-8c9031a977c3f738",
+        "raw-9016ecac8f0472e6",
+        "raw-9be953f8bed3bd34",
+        "raw-a27cda655a47ed44",
+        "raw-ceafebd9bb65d9f5",
+        "raw-ec379f7adcb79caa"
+      ],
+      "areas": [
+        "Labor / Employment"
+      ],
+      "title_ja": "労働施策の総合的な推進並びに労働者の雇用の安定及び職業生活の充実等に関する法律等の一部を改正する法律",
+      "stage": "In Force",
+      "newest_record_first_seen": "2026-10-02",
+      "suggested_seed_item_id": "raw-0720d3c34e686876",
+      "first_queued_on": "2026-12-28"
+    },
+    {
+      "queue_id": "instrument:令和八年厚生労働省令第八十七号",
+      "kind": "new",
+      "explainer_id": null,
+      "priority": 5,
+      "reasons": [
+        "instrument_promulgated"
+      ],
+      "record_count": 2,
+      "item_ids": [
+        "raw-3744a1fd8af4a918",
+        "raw-dfdb98625d00820f"
+      ],
+      "areas": [
+        "Labor / Employment"
+      ],
+      "title_ja": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律施行規則及び短時間労働者及び有期雇用労働者の雇用管理の改善等に関する法律施行規則の一部を改正する省令",
+      "stage": "In Force",
+      "newest_record_first_seen": "2026-10-02",
+      "suggested_seed_item_id": "raw-3744a1fd8af4a918",
+      "first_queued_on": "2026-12-28"
     },
     {
       "queue_id": "explainer:energy-cargo-marine-insurance-2026-bill",
