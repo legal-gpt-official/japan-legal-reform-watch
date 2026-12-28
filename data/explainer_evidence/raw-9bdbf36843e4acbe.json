@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "seed_item_id": "raw-9bdbf36843e4acbe",
+  "queue_id": "instrument:令和八年環境省令第十号",
+  "title_ja": "廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令",
+  "related_item_ids": [
+    "raw-9bdbf36843e4acbe"
+  ],
+  "source_fingerprint": "sha256:151fbcc0b4c2f86f7f712ddaada62d4f",
+  "status": "ready",
+  "instruments": [
+    {
+      "status": "ok",
+      "law_id": "346M50000100035",
+      "law_title": "廃棄物の処理及び清掃に関する法律施行規則",
+      "law_num": "昭和四十六年厚生省令第三十五号",
+      "revision_id": "346M50000100035_20270401_508M60001000010",
+      "previous_revision_id": "346M50000100035_20270401_507M60001000015",
+      "amendment_law_id": "508M60001000010",
+      "amendment_law_num": "令和八年環境省令第十号",
+      "amendment_law_title": "廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令",
+      "promulgation_date": "2026-03-30",
+      "effective_stages": [
+        {
+          "revision_id": "346M50000100035_20270401_508M60001000010",
+          "effective_date": "2027-04-01",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "UnEnforced"
+        },
+        {
+          "revision_id": "346M50000100035_20260401_508M60001000010",
+          "effective_date": "2026-04-01",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "PreviousEnforced"
+        },
+        {
+          "revision_id": "346M50000100035_20260330_508M60001000010",
+          "effective_date": "2026-03-30",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "PreviousEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "partially_in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/346M50000100035",
+        "sha256": "c082563533633a6a4b28caa022edeb2e19f7dd88e72590a3fef9ae9dc860aa5f",
+        "fetched_at": "2026-12-28T01:24:44Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000100035_20270401_508M60001000010?response_format=json&law_full_text_format=json",
+        "sha256": "a19725f25c14009e4dc9591ca328798669f5737e85d5cfefc7e37797030992d9",
+        "fetched_at": "2026-12-28T01:24:45Z"
+      },
+      "supplementary_provisions": "附 則この省令は、令和九年四月一日から施行する。ただし、次の各号に掲げる規定は、それぞれ当該各号に定める日から施行する。一 第二条の改正規定公布の日\n二 第八条の十九の改正規定令和八年四月一日",
+      "effective_sentences": [
+        "附 則この省令は、令和九年四月一日から施行する。",
+        "ただし、次の各号に掲げる規定は、それぞれ当該各号に定める日から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000100035_20270401_507M60001000015?response_format=json&law_full_text_format=json",
+        "sha256": "c282197b143e23e334c590c50ffc25b02f8dffb58037bae35de1273e3c2f2a61",
+        "fetched_at": "2026-12-28T01:24:46Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "本則/第6_18条",
+            "label": "第6条の18",
+            "old": "（広域的処理の認定の申請に係る書類） 第六条の十八 法第九条の九第二項の環境省令で定める書類は、次に掲げるとおりとする。一 次に掲げる事項を記載した事業計画イ 当該申請に係る処理を行う一般廃棄物の種類\nロ 当該申請に係る処理を行う区域\nハ 当該申請に係る処理を委託して行い、又は行おうとする場合にあつては、当該処理の受託者の氏名又は名称及び住所並びに法人にあつては、その代表者の氏名\nニ 当該申請に係る一般廃棄物について最終処分が終了するまでの一連の処理の行程\nホ 当該処理に伴い生ずる廃棄物（再生品を除く。）の種類、性状及び処理方法\nヘ 当該申請に係る処理を行い、又は行おうとする者（その委託を受けて当該処理を行い、又は行おうとする者を含む。）の事業の内容及び当該者に係る責任の範囲\nト 当該申請に係る処分（再生を含む。）の用に供する施設の種類、場所及び処理能力\nチ 次に掲げる一般廃棄物等の一年間の数量等（１） 当該申請に係る処理を行う一般廃棄物の種類ごとの数量\n（２） 当該申請に係る処理に伴い生ずる廃棄物（再生品を除く。）の種類ごとの数量\n（３） 再生を行う場合にあつては再生品の種類ごとの数量\n（４） 熱回収を行う場合にあつては当該熱回収により得ようとする熱量\nリ 再生品又は熱回収によつて得ようとする熱の利用方法並びにこれらを他人に売却する場合にあつては、その主な取引先及び価格の見込み\nヌ 当該申請に係る一連の処理の行程を申請者が統括して管理する体制\nル 法第九条の九第九項の規定の趣旨に照らして申請者が講ずることとする措置\nヲ 当該申請に係る処理の行程において一般廃棄物処理基準等に適合しない処理が行われた場合において、生活環境に係る被害を防止するために講ずることとする措置\nワ その他第六条の十三の規定により環境大臣が定める一般廃棄物ごとに環境大臣が定める事項\n二 申請者が法人である場合にあつては、定款又は寄附行為及び登記事項証明書\n三 申請者が個人である場合にあつては、住民票の写し\n四 申請者が第六条の十六各号に適合することを示す書類\n五 当該申請に係る処理を他人に委託して行い、又は行おうとする場合にあつては、次に掲げる書類イ 当該処理の受託者が第六条の十六第一号及び第二号に適合することを示す書類\nロ 当該処理の受託者が第六条の十六第三号から第五号までに適合すること及び当該受託者がこれらの規定に適合しないこととなつた場合にはその者に当該処理を委託しないこととすることを示す書類\n六 当該申請に係る処理の用に供する施設が一般廃棄物処理施設である場合にあつては、当該施設について法第八条第一項の許可（法第九条第一項の許可を受けた場合である場合にあつては、当該施設について同項の許可）を受けていることを証する書類\n七 当該申請に係る処理の用に供する施設が産業廃棄物処理施設である場合にあつては、法第十五条の二の五の規定により一般廃棄物処理施設として設置し得るものであることを示す書類\n八 前二号のほか、当該申請に係る処理の用に供する施設が前条各号に規定する基準に適合したものであることを示す書類\n九 その他第六条の十三の規定により環境大臣が定める一般廃棄物ごとに環境大臣が定める書類",
+            "new": "（広域的処理の認定の申請に係る書類） 第六条の十八 法第九条の九第二項の環境省令で定める書類は、次に掲げるとおりとする。一 次に掲げる事項を記載した事業計画イ 当該申請に係る処理を行う一般廃棄物の種類\nロ 当該申請に係る処理を行う区域\nハ 当該申請に係る処理を委託して行い、又は行おうとする場合にあつては、当該処理の受託者の氏名又は名称及び住所（法人にあつては、その名称、代表者の氏名及び住所又はその名称及び法人番号（行政手続における特定の個人を識別するための番号の利用等に関する法律（平成二十五年法律第二十七号）第二条第十六項に規定する法人番号をいう。以下同じ。））\nニ 当該申請に係る一般廃棄物について最終処分が終了するまでの一連の処理の行程\nホ 当該処理に伴い生ずる廃棄物（再生品を除く。）の種類、性状及び処理方法\nヘ 当該申請に係る処理を行い、又は行おうとする者（その委託を受けて当該処理を行い、又は行おうとする者を含む。）の事業の内容及び当該者に係る責任の範囲\nト 当該申請に係る処分（再生を含む。）の用に供する施設の種類、場所及び処理能力\nチ 次に掲げる一般廃棄物等の一年間の数量等（１） 当該申請に係る処理を行う一般廃棄物の種類ごとの数量\n（２） 当該申請に係る処理に伴い生ずる廃棄物（再生品を除く。）の種類ごとの数量\n（３） 再生を行う場合にあつては再生品の種類ごとの数量\n（４） 熱回収を行う場合にあつては当該熱回収により得ようとする熱量\nリ 再生品又は熱回収によつて得ようとする熱の利用方法並びにこれらを他人に売却する場合にあつては、その主な取引先及び価格の見込み\nヌ 当該申請に係る一連の処理の行程を申請者が統括して管理する体制\nル 法第九条の九第九項の規定の趣旨に照らして申請者が講ずることとする措置\nヲ 当該申請に係る処理の行程において一般廃棄物処理基準等に適合しない処理が行われた場合において、生活環境に係る被害を防止するために講ずることとする措置\nワ その他第六条の十三の規定により環境大臣が定める一般廃棄物ごとに環境大臣が定める事項\n二 申請者が法人である場合にあつては、定款又は寄附行為及び登記事項証明書\n三 申請者が個人である場合にあつては、住民票の写し\n四 申請者が第六条の十六各号に適合することを示す書類\n五 当該申請に係る処理を他人に委託して行い、又は行おうとする場合にあつては、次に掲げる書類イ 当該処理の受託者が第六条の十六第一号及び第二号に適合することを示す書類\nロ 当該処理の受託者が第六条の十六第三号から第五号までに適合すること及び当該受託者がこれらの規定に適合しないこととなつた場合にはその者に当該処理を委託しないこととすることを示す書類\n六 当該申請に係る処理の用に供する施設が一般廃棄物処理施設である場合にあつては、当該施設について法第八条第一項の許可（法第九条第一項の許可を受けた場合である場合にあつては、当該施設について同項の許可）を受けていることを証する書類\n七 当該申請に係る処理の用に供する施設が産業廃棄物処理施設である場合にあつては、法第十五条の二の五の規定により一般廃棄物処理施設として設置し得るものであることを示す書類\n八 前二号のほか、当該申請に係る処理の用に供する施設が前条各号に規定する基準に適合したものであることを示す書類\n九 その他第六条の十三の規定により環境大臣が定める一般廃棄物ごとに環境大臣が定める書類",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "replace",
+                "before": "るとおりとする。一 次に掲げる事項を記載した事業計画イ 当該申請に係る処理を行う一般廃棄物の種類\nロ 当該申請に係る処理を行う区域\nハ 当該申請に係る処理を委託して行い、又は行おうとする場合にあつては、当該処理の受託者の氏名又は名称及び住所",
+                "old": "並びに",
+                "new": "（",
+                "after": "法人にあつては、その名称、代表者の氏名及び住所又はその名称及び法人番号（行政手続における特定の個人を識別するための番号の利用等に関する法律（平成二十五年法律第二十七号）第二条第十六項に規定する法人番号をいう。以下同じ。））\nニ 当該申請に係",
+                "sentence": "ハ 当該申請に係る処理を委託して行い、又は行おうとする場合にあつては、当該処理の受託者の氏名又は名称及び住所（法人にあつては、その名称、代表者の氏名及び住所又はその名称及び法人番号（行政手続における特定の個人を識別するための番号の利用等に関する法律（平成二十五年法律第二十七号）第二条第十六項に規定する法人番号をいう。以下同じ。））"
+              },
+              {
+                "op": "insert",
+                "before": "げる事項を記載した事業計画イ 当該申請に係る処理を行う一般廃棄物の種類\nロ 当該申請に係る処理を行う区域\nハ 当該申請に係る処理を委託して行い、又は行おうとする場合にあつては、当該処理の受託者の氏名又は名称及び住所並びに法人にあつては、その",
+                "old": "",
+                "new": "名称、",
+                "after": "代表者の氏名及び住所又はその名称及び法人番号（行政手続における特定の個人を識別するための番号の利用等に関する法律（平成二十五年法律第二十七号）第二条第十六項に規定する法人番号をいう。以下同じ。））\nニ 当該申請に係る一般廃棄物について最終処",
+                "sentence": "ハ 当該申請に係る処理を委託して行い、又は行おうとする場合にあつては、当該処理の受託者の氏名又は名称及び住所（法人にあつては、その名称、代表者の氏名及び住所又はその名称及び法人番号（行政手続における特定の個人を識別するための番号の利用等に関する法律（平成二十五年法律第二十七号）第二条第十六項に規定する法人番号をいう。以下同じ。））"
+              },
+              {
+                "op": "insert",
+                "before": "載した事業計画イ 当該申請に係る処理を行う一般廃棄物の種類\nロ 当該申請に係る処理を行う区域\nハ 当該申請に係る処理を委託して行い、又は行おうとする場合にあつては、当該処理の受託者の氏名又は名称及び住所並びに法人にあつては、その代表者の氏名",
+                "old": "",
+                "new": "及び住所又はその名称及び法人番号（行政手続における特定の個人を識別するための番号の利用等に関する法律（平成二十五年法律第二十七号）第二条第十六項に規定する法人番号をいう。以下同じ。））",
+                "after": "\nニ 当該申請に係る一般廃棄物について最終処分が終了するまでの一連の処理の行程\nホ 当該処理に伴い生ずる廃棄物（再生品を除く。）の種類、性状及び処理方法\nヘ 当該申請に係る処理を行い、又は行おうとする者（その委託を受けて当該処理を行い、又は",
+                "sentence": "ハ 当該申請に係る処理を委託して行い、又は行おうとする場合にあつては、当該処理の受託者の氏名又は名称及び住所（法人にあつては、その名称、代表者の氏名及び住所又はその名称及び法人番号（行政手続における特定の個人を識別するための番号の利用等に関する法律（平成二十五年法律第二十七号）第二条第十六項に規定する法人番号をいう。以下同じ。））"
+              }
+            ],
+            "full_length": {
+              "old": 1353,
+              "new": 1446
+            }
+          },
+          {
+            "path": "本則/第6_22条",
+            "label": "第6条の22",
+            "old": "（一般廃棄物の広域的処理の認定証） 第六条の二十二 令第五条の九に規定する認定証は、次に掲げる事項を記載して交付するものとする。一 認定を受けた者（当該認定を受けた者の委託を受けて当該認定に係る処理を行う者を含む。第五号において同じ。）の氏名又は名称及び住所並びに法人にあつては、その代表者の氏名\n二 認定の年月日及び認定番号\n三 一般廃棄物の種類\n四 処理を行う区域\n五 認定を受けた者の事業の内容",
+            "new": "（一般廃棄物の広域的処理の認定証） 第六条の二十二 令第五条の九に規定する認定証は、次に掲げる事項を記載して交付するものとする。一 認定を受けた者の氏名又は名称及び住所並びに法人にあつては、その代表者の氏名\n二 当該認定に係る処理を委託して行う場合にあつては、当該処理の受託者の氏名及び住所（法人にあつては、その名称、住所及び代表者の氏名又はその名称及び法人番号）\n三 認定の年月日及び認定番号\n四 一般廃棄物の種類\n五 処理を行う区域\n六 認定を受けた者（当該認定を受けた者の委託を受けて当該認定に係る処理を行う者を含む。）の事業の内容",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "insert",
+                "before": "（一般廃棄物の広域的処理の認定証） 第六条の二十二 令第五条の九に規定する認定証は、次に掲げる事項を記載して交付するものとする。一 認定を受けた者",
+                "old": "",
+                "new": "の氏名又は名称及び住所並びに法人にあつては、その代表者の氏名\n二 当該認定に係る処理を委託して行う場合にあつては、当該処理の受託者の氏名及び住所（法人にあつては、その名称、住所及び代表者の氏名又はその名称及び法人番号）\n三 認定の年月日及び認定番号\n四 一般廃棄物の種類\n五 処理を行う区域\n六 認定を受けた者",
+                "after": "（当該認定を受けた者の委託を受けて当該認定に係る処理を行う者を含む。）の事業の内容",
+                "sentence": "一 認定を受けた者の氏名又は名称及び住所並びに法人にあつては、その代表者の氏名\n二 当該認定に係る処理を委託して行う場合にあつては、当該処理の受託者の氏名及び住所（法人にあつては、その名称、住所及び代表者の氏名又はその名称及び法人番号）\n三 認定の年月日及び認定番号\n四 一般廃棄物の種類\n五 処理を行う区域\n六 認定を受けた者（当該認定を受けた者の委託を受けて当該認定に係る処理を行う者を含む。）の事業の内容"
+              },
+              {
+                "op": "delete",
+                "before": "（一般廃棄物の広域的処理の認定証） 第六条の二十二 令第五条の九に規定する認定証は、次に掲げる事項を記載して交付するものとする。一 認定を受けた者（当該認定を受けた者の委託を受けて当該認定に係る処理を行う者を含む。",
+                "old": "第五号において同じ。",
+                "new": "",
+                "after": "）の事業の内容",
+                "sentence": "六 認定を受けた者（当該認定を受けた者の委託を受けて当該認定に係る処理を行う者を含む。）の事業の内容"
+              },
+              {
+                "op": "delete",
+                "before": "（一般廃棄物の広域的処理の認定証） 第六条の二十二 令第五条の九に規定する認定証は、次に掲げる事項を記載して交付するものとする。一 認定を受けた者（当該認定を受けた者の委託を受けて当該認定に係る処理を行う者を含む。第五号において同じ。）",
+                "old": "の氏名又は名称及び住所並びに法人にあつては、その代表者の氏名\n二 認定の年月日及び認定番号\n三 一般廃棄物の種類\n四 処理を行う区域\n五 認定を受けた者",
+                "new": "",
+                "after": "の事業の内容",
+                "sentence": "六 認定を受けた者（当該認定を受けた者の委託を受けて当該認定に係る処理を行う者を含む。）の事業の内容"
+              }
+            ],
+            "full_length": {
+              "old": 200,
+              "new": 269
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 2,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [
+        {
+          "label": "第6条の18",
+          "kind": "further",
+          "sentence": "（広域的処理の認定の申請に係る書類） 第六条の十八 法第九条の九第二項の環境省令で定める書類は、次に掲げるとおりとする。"
+        }
+      ],
+      "modality_sentences": [
+        {
+          "label": "第6条の18",
+          "kind": "exception",
+          "sentence": "ホ 当該処理に伴い生ずる廃棄物（再生品を除く。）の種類、性状及び処理方法"
+        },
+        {
+          "label": "第6条の18",
+          "kind": "exception",
+          "sentence": "（２） 当該申請に係る処理に伴い生ずる廃棄物（再生品を除く。）の種類ごとの数量"
+        },
+        {
+          "label": "第6条の22",
+          "kind": "obligation",
+          "sentence": "（一般廃棄物の広域的処理の認定証） 第六条の二十二 令第五条の九に規定する認定証は、次に掲げる事項を記載して交付するものとする。"
+        }
+      ],
+      "raw_id": "raw-9bdbf36843e4acbe"
+    }
+  ],
+  "drafts": [],
+  "fetch_errors": [],
+  "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+  "facts": {
+    "instrument_form": {
+      "status": "machine_confirmed",
+      "value": "in_force_instrument",
+      "stage": "partially_in_force",
+      "evidence": [
+        "346M50000100035_20270401_508M60001000010"
+      ]
+    },
+    "promulgation_date": {
+      "status": "machine_confirmed",
+      "value": "2026-03-30",
+      "evidence": [
+        "346M50000100035_20270401_508M60001000010"
+      ]
+    },
+    "effective_date": {
+      "status": "machine_confirmed",
+      "value": [
+        "2026-03-30",
+        "2026-04-01",
+        "2027-04-01"
+      ],
+      "delegated": [],
+      "evidence": [
+        "346M50000100035_20260330_508M60001000010",
+        "346M50000100035_20260401_508M60001000010",
+        "346M50000100035_20270401_508M60001000010"
+      ]
+    },
+    "partial_effective_date": {
+      "status": "machine_confirmed",
+      "value": [
+        "2026-03-30",
+        "2026-04-01",
+        "2027-04-01"
+      ],
+      "note": "several commencement stages"
+    },
+    "amended_provisions": {
+      "status": "machine_confirmed",
+      "value": [
+        "第6条の18",
+        "第6条の22"
+      ],
+      "evidence": [
+        "346M50000100035_20270401_508M60001000010"
+      ]
+    },
+    "old_vs_new": {
+      "status": "requires_ai",
+      "note": "diff below is exact; describe its legal effect from the quoted texts"
+    },
+    "transitional_measures": {
+      "status": "machine_confirmed",
+      "value": [],
+      "note": "the amending instrument's supplementary provisions contain no transitional sentence"
+    },
+    "delegation": {
+      "status": "requires_ai",
+      "value": [
+        {
+          "label": "第6条の18",
+          "kind": "further",
+          "sentence": "（広域的処理の認定の申請に係る書類） 第六条の十八 法第九条の九第二項の環境省令で定める書類は、次に掲げるとおりとする。"
+        }
+      ],
+      "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+    },
+    "scope": {
+      "status": "requires_ai"
+    },
+    "obligation_type": {
+      "status": "requires_ai",
+      "hints": [
+        {
+          "label": "第6条の18",
+          "kind": "exception",
+          "sentence": "ホ 当該処理に伴い生ずる廃棄物（再生品を除く。）の種類、性状及び処理方法"
+        },
+        {
+          "label": "第6条の18",
+          "kind": "exception",
+          "sentence": "（２） 当該申請に係る処理に伴い生ずる廃棄物（再生品を除く。）の種類ごとの数量"
+        },
+        {
+          "label": "第6条の22",
+          "kind": "obligation",
+          "sentence": "（一般廃棄物の広域的処理の認定証） 第六条の二十二 令第五条の九に規定する認定証は、次に掲げる事項を記載して交付するものとする。"
+        }
+      ]
+    },
+    "policy_background": {
+      "status": "requires_ai"
+    },
+    "business_impact": {
+      "status": "requires_ai"
+    }
+  },
+  "case_file_template": {
+    "schema_version": 1,
+    "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+    "kind": "new",
+    "queue_id": "instrument:令和八年環境省令第十号",
+    "seed_item_id": "raw-9bdbf36843e4acbe",
+    "hold": null,
+    "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+    "sources": [
+      {
+        "id": "s1",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/346M50000100035",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-28T01:24:44Z",
+        "sha256": "c082563533633a6a4b28caa022edeb2e19f7dd88e72590a3fef9ae9dc860aa5f",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-9bdbf36843e4acbe"
+      },
+      {
+        "id": "s2",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000100035_20270401_508M60001000010?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-28T01:24:45Z",
+        "sha256": "a19725f25c14009e4dc9591ca328798669f5737e85d5cfefc7e37797030992d9",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-9bdbf36843e4acbe"
+      },
+      {
+        "id": "s3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000100035_20270401_507M60001000015?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2026-12-28T01:24:46Z",
+        "sha256": "c282197b143e23e334c590c50ffc25b02f8dffb58037bae35de1273e3c2f2a61",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-9bdbf36843e4acbe"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "category": "instrument_form",
+        "status": "confirmed",
+        "statement": "e-Gov records the amendment as partially_in_force (in_force_instrument) as of the evidence date.",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-9bdbf36843e4acbe#instrument_form",
+        "value": "in_force_instrument"
+      },
+      {
+        "id": "f2",
+        "category": "promulgation_date",
+        "status": "confirmed",
+        "statement": "Promulgated 2026-03-30 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-9bdbf36843e4acbe#promulgation_date"
+      },
+      {
+        "id": "f3",
+        "category": "effective_date",
+        "status": "confirmed",
+        "statement": "Effective ['2026-03-30', '2026-04-01', '2027-04-01'] (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-9bdbf36843e4acbe#effective_date"
+      },
+      {
+        "id": "f4",
+        "category": "partial_effective_date",
+        "status": "confirmed",
+        "statement": "Several commencement stages: 2026-03-30, 2026-04-01, 2027-04-01",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-9bdbf36843e4acbe#partial_effective_date"
+      },
+      {
+        "id": "f5",
+        "category": "amended_provisions",
+        "status": "confirmed",
+        "statement": "Provisions changed (e-Gov old/new text): 第6条の18, 第6条の22",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-9bdbf36843e4acbe#amended_provisions"
+      },
+      {
+        "id": "f6",
+        "category": "old_vs_new",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f7",
+        "category": "scope",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f8",
+        "category": "obligation_type",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f9",
+        "category": "transitional_measures",
+        "status": "not_applicable",
+        "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-9bdbf36843e4acbe#transitional_measures"
+      },
+      {
+        "id": "f10",
+        "category": "delegation",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f11",
+        "category": "policy_background",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f12",
+        "category": "business_impact",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      }
+    ],
+    "unresolved": []
+  }
+}
