@@ -77,6 +77,7 @@ import alert_common
 import build_public_data as public_data
 import openai_provider
 import official_source_evidence as ose
+import authored_summaries
 import requeue
 from anthropic_batch import (
     DEFAULT_TIMEOUT_SECONDS,
@@ -1696,6 +1697,11 @@ def main(argv: list[str] | None = None) -> int:
     cache = load_json(CACHE_PATH, {})
     if not isinstance(cache, dict):
         cache = {}
+    # Texts written ahead of time against the official source (data/authored_summaries.json)
+    # become ordinary cache hits, and a requeue never pays to replace them.
+    authored_ids = authored_summaries.seed_summary_cache(
+        items, raw_by_id, cache, lambda it: cache_key(it, raw_by_id))
+    requeue_request = authored_summaries.without(requeue_request, authored_ids)
 
     original_by_id = {it.get("id"): {"id": it.get("id"), "source_url": it.get("source_url")} for it in items}
 
@@ -1912,7 +1918,10 @@ def main(argv: list[str] | None = None) -> int:
         if isinstance(cached, dict) and valid_result(cached):
             # The confidence cap also applies to summaries written before it
             # existed; it can only lower a value, and costs no API call.
-            calibrated = calibrate_confidence(cached, it, raw_by_id.get(it.get("id"), {}))
+            # An authored text was checked against the official document itself,
+            # so the title-only cap on generated text does not apply to it.
+            calibrated = cached if it.get("id") in authored_ids else calibrate_confidence(
+                cached, it, raw_by_id.get(it.get("id"), {}))
             apply_result(it, calibrated, cached.get("summarized_at", fetched_at), cached.get("summary_model", model))
             cache_hits += 1
             if args.english_only:
