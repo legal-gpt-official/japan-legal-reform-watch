@@ -62,3 +62,11 @@ jobs:
           set -o pipefail
           python scripts/explainers.py validate | tee explainer_validate.log
           { echo "### Reform explainers"; echo '```'; cat explainer_validate.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Rehearse Work publication on real records without keys or network
+        run: |
+          set -euo pipefail
+          python scripts/build_public_data.py
+          python scripts/work_editions.py --rehearse
+          python scripts/quality_gate.py --mode enforce
+          python scripts/work_editions.py --verify

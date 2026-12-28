@@ -353,13 +353,19 @@ def load_state(path: Path = STATE_PATH) -> set[str]:
     return set(ids)
 
 
+def digest_date(item: Mapping[str, Any]) -> date | None:
+    # Keep detection chronology for the dashboard. A pending Work draft has
+    # never been announced, even if its collection date is outside lookback.
+    return strict_iso_date(item.get("work_published_at")) or strict_iso_date(item.get("first_seen_at"))
+
+
 def next_state(
     items: Sequence[Mapping[str, Any]], processed: set[str], newly_processed: Iterable[str], today: date
 ) -> list[str]:
     """Keep only ids that can still fall inside a future lookback window."""
     cutoff = today - timedelta(days=STATE_RETENTION_DAYS)
     first_seen = {
-        item.get("id"): strict_iso_date(item.get("first_seen_at"))
+        item.get("id"): digest_date(item)
         for item in items
         if isinstance(item.get("id"), str)
     }
@@ -383,10 +389,11 @@ def select_new_items(
     selected = []
     for item in items:
         item_id = item.get("id")
-        seen = strict_iso_date(item.get("first_seen_at"))
+        seen = digest_date(item)
         if not isinstance(item_id, str) or item_id in processed or seen is None:
             continue
-        if earliest <= seen <= today:
+        cutoff = today - timedelta(days=6) if item.get("work_published_at") else earliest
+        if cutoff <= seen <= today:
             selected.append(item)
     return selected  # published array order = the build's relevance ranking
 

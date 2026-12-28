@@ -65,6 +65,8 @@ concurrency:
 
 jobs:
   canary:
+    # Work cutover. Requires a reviewed code change before any paid run.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:

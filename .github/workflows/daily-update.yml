@@ -7,8 +7,7 @@ on:
         description: "Guarded recovery only: current JST date (YYYY-MM-DD); blank = existing manual operation"
         required: false
         type: string
-  # Paid summary/translation stages run on the daily schedule or an explicit
-  # operator request, never merely because a maintenance PR was merged.
+  # Collect today and release previously reviewed Work editions only.
   schedule:
     # 06:17 JST; avoid the top-of-hour Actions scheduling load.
     - cron: "17 21 * * *"
@@ -43,7 +42,7 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
           persist-credentials: false
-      - name: Guard the daily paid worker before any network collection or AI
+      - name: Guard the daily collection worker before any network collection or AI
         id: claim
         env:
           GH_TOKEN: ${{ github.token }}
@@ -65,7 +64,7 @@ jobs:
         (needs.admission.result == 'skipped' && vars.JLRW_DAILY_CLAIM_ENABLED != 'true' && (inputs.recovery_date || '') == '')
       )
     runs-on: ubuntu-latest
-    # Direct OpenAI Flex calls are bounded by the existing per-stage caps.
+    # No provider steps are enabled. Retain their historical limits for rollback.
     # Keep the job ceiling for collection and recovery.
     timeout-minutes: 300
     outputs:
@@ -147,6 +146,10 @@ jobs:
       - name: Capture 20-item source-backed summary baseline
         run: python scripts/summary_value_audit.py --snapshot logs/summary_value_before.json --limit 20
 
+      - name: Apply reviewed Work editions and hold unfinished records
+        run: python scripts/work_editions.py
+
+      # Disabled legacy steps below retain their original budgets for rollback.
       # gpt-6.1-sol on OpenAI Flex since 2026-10-16, after the English prompt
       # gained deterministic law numbers and a confidence cap and a 54-item
       # re-evaluation found it equal to Sonnet 5.5 on law numbers, key dates,
@@ -161,6 +164,7 @@ jobs:
       # `--parallel 5`.
       - name: Maintain English summaries
         id: english_ai
+        if: ${{ false }}
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           # Pin the model explicitly: relying on DEFAULT_MODEL let a
@@ -200,7 +204,7 @@ jobs:
       # claude-sonnet-5-5 and `--batch` in place of `--parallel 5`.
       - name: Maintain Japanese summaries
         id: japanese_ai
-        if: steps.english_ai.outputs.billing_blocked != 'true'
+        if: ${{ false }}
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           AI_SUMMARY_MODEL: gpt-6.1-sol
@@ -272,7 +276,7 @@ jobs:
       # then the cap has to clear the inflated estimate or it silently trims.
       - name: Translate Simplified Chinese updates
         id: chinese_ai
-        if: steps.english_ai.outputs.billing_blocked != 'true' && steps.japanese_ai.outputs.billing_blocked != 'true'
+        if: ${{ false }}
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           # zh-Hans translation runs on gpt-6.1-sol via OpenAI Flex since
@@ -337,6 +341,9 @@ jobs:
           set -o pipefail
           python scripts/quality_gate.py --mode "$QUALITY_GATE_MODE" | tee quality_audit.log
           { echo "### Quality audit"; sed -n '1,240p' quality_audit.log | grep -v '^::warning::'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Verify final reviewed fields
+        run: python scripts/work_editions.py --verify
 
       # Compare exact before/after text for 20 reproducibly chosen items,
       # preferring recently enriched official-source records. No API or data
@@ -443,15 +450,52 @@ jobs:
           EXPLAINER_PUBLISH_POLICY: ${{ vars.EXPLAINER_PUBLISH_POLICY }}
         run: python scripts/build_public_pages.py
 
-      # Paid tier: the self-serve daily digest. Subscribers are read from Stripe
-      # at run time and never written to the repository or this public log.
-      # It runs BEFORE the commit so data/alert_digest_state.json (published item
-      # ids already announced) lands in the same commit as the data it describes.
-      # Scheduled runs only: a manual run must not mail subscribers; items it
-      # detects are picked up by the next scheduled run (3-day lookback).
-      # Mail delivery never blocks the data commit: every external failure
-      # (not configured, Stripe or Resend unavailable) exits 0 with a warning
-      # and leaves the items queued, and continue-on-error covers the rest.
+      - name: Check data changes
+        id: changes
+        run: |
+          if git diff --quiet -- data/raw_items.json data/official_source_evidence.json data/summary_cache.json data/translation_cache.json data/source_health_state.json data/alert_digest_state.json data/quality_state.json data/requeue_auto.json data/explainer_queue.json docs/data/legal_updates.json docs/data/legal_updates_manifest.json docs/data/archive docs/feeds docs/index.html docs/sitemap.xml docs/areas docs/public-comments docs/weekly docs/u && [ -z "$(git status --porcelain -- data/work_queue.json data/explainer_research)" ]; then
+            echo "data_changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "data_changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push updated data
+        id: data_commit
+        if: steps.changes.outputs.data_changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- data/work_queue.json data/explainer_research
+          git add data/raw_items.json data/official_source_evidence.json data/summary_cache.json data/translation_cache.json data/source_health_state.json data/alert_digest_state.json data/quality_state.json data/requeue_auto.json data/explainer_queue.json docs/data/legal_updates.json docs/data/legal_updates_manifest.json docs/data/archive docs/feeds docs/index.html docs/sitemap.xml docs/areas docs/public-comments docs/weekly docs/u
+          if git diff --cached --quiet; then
+            echo "No staged data changes to commit."
+            echo "committed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Daily update legal reform data"
+          # main may have moved while this job ran (an explainer PR merged by the
+          # scheduled writer, say). Rebase this commit onto it instead of losing
+          # the run; a real conflict aborts the rebase and fails loudly.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:"$(git branch --show-current)"; then break; fi
+            if [ "$attempt" = 3 ]; then echo "::error::push failed after 3 attempts"; exit 1; fi
+            git pull --rebase origin "$(git branch --show-current)" || { git rebase --abort; echo "::error::main changed generated files concurrently; rerun this workflow"; exit 1; }
+          done
+          echo "committed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Request Pages build for committed data
+        if: steps.data_commit.outputs.committed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/request_pages_deployment.py --reuse-current
+
+      - name: Confirm the public revision before scheduled delivery
+        if: github.event_name == 'schedule' && github.run_attempt == 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/work_live_gate.py
+
       - name: Prepare optional monthly report renderer
         if: github.event_name == 'schedule' && github.run_attempt == 1 && vars.ALERT_MONTHLY_REPORTS_ENABLED == 'true'
         continue-on-error: true
@@ -484,45 +528,21 @@ jobs:
             grep -E '^(status|new_items|upcoming_deadlines|subscribers|subscribers_unrecognized_channel|subscribers_without_email|emails_sent|emails_duplicate|emails_failed|emails_skipped_nothing_to_report|state_updated|missing_settings|stripe_error|monthly_status|monthly_channels_rendered|monthly_emails_sent|monthly_emails_failed|monthly_emails_skipped|milestone_status|milestone_notices|milestone_ambiguous_targets|explainer_status|explainer_features|daily_records_deferred)' alert_digest_run.log || true
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Check data changes
-        id: changes
+      - name: Save confirmed digest state
+        if: github.event_name == 'schedule' && github.run_attempt == 1
         run: |
-          if git diff --quiet -- data/raw_items.json data/official_source_evidence.json data/summary_cache.json data/translation_cache.json data/source_health_state.json data/alert_digest_state.json data/quality_state.json data/requeue_auto.json data/explainer_queue.json docs/data/legal_updates.json docs/data/legal_updates_manifest.json docs/data/archive docs/feeds docs/index.html docs/sitemap.xml docs/areas docs/public-comments docs/weekly docs/u && [ -z "$(git status --porcelain -- data/explainer_research)" ]; then
-            echo "data_changed=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "data_changed=true" >> "$GITHUB_OUTPUT"
+          set -euo pipefail
+          git add data/alert_digest_state.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Record digest processing after Pages confirmation"
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then exit 0; fi
+              if [ "$attempt" = 3 ]; then exit 1; fi
+              git pull --rebase origin main
+            done
           fi
-
-      - name: Commit and push updated data
-        id: data_commit
-        if: steps.changes.outputs.data_changed == 'true'
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- data/explainer_research
-          git add data/raw_items.json data/official_source_evidence.json data/summary_cache.json data/translation_cache.json data/source_health_state.json data/alert_digest_state.json data/quality_state.json data/requeue_auto.json data/explainer_queue.json docs/data/legal_updates.json docs/data/legal_updates_manifest.json docs/data/archive docs/feeds docs/index.html docs/sitemap.xml docs/areas docs/public-comments docs/weekly docs/u
-          if git diff --cached --quiet; then
-            echo "No staged data changes to commit."
-            echo "committed=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          git commit -m "Daily update legal reform data"
-          # main may have moved while this job ran (an explainer PR merged by the
-          # scheduled writer, say). Rebase this commit onto it instead of losing
-          # the run; a real conflict aborts the rebase and fails loudly.
-          for attempt in 1 2 3; do
-            if git push origin HEAD:"$(git branch --show-current)"; then break; fi
-            if [ "$attempt" = 3 ]; then echo "::error::push failed after 3 attempts"; exit 1; fi
-            git pull --rebase origin "$(git branch --show-current)" || { git rebase --abort; echo "::error::main changed generated files concurrently; rerun this workflow"; exit 1; }
-          done
-          echo "committed=true" >> "$GITHUB_OUTPUT"
-
-      - name: Request Pages build for committed data
-        if: steps.data_commit.outputs.committed == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          python scripts/request_pages_deployment.py --reuse-current
 
       - name: Report explainer data readiness
         if: always()
