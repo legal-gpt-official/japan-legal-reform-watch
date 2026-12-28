@@ -54,6 +54,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
+import authored_summaries
 import evaluate_summary_model as ev
 import evaluate_translation_model as et
 import summarize_updates as su
@@ -229,7 +230,8 @@ def audit(items: list[dict], raw_by_id: dict, cache: dict) -> dict:
                 hit("en_target_law_number")
             if s["key_dates_kept"] < s["key_dates_expected"]:
                 hit("en_key_date")
-            if s["model_overconfident"]:
+            # An authored text was written from the official document, not the metadata.
+            if s["model_overconfident"] and item.get("summary_model") != authored_summaries.AUTHORED_MODEL:
                 hit("confidence_over_evidence")
             by_number = collections.defaultdict(set)
             for ident in su.legal_identifiers(item, raw):

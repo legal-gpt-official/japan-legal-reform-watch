@@ -73,6 +73,7 @@ from pathlib import Path
 
 import alert_common
 import openai_provider
+import authored_summaries
 import requeue
 from anthropic_batch import (
     DEFAULT_TIMEOUT_SECONDS,
@@ -971,6 +972,44 @@ def align_stage_prefix(fields: dict, stage: str) -> dict:
 # Ids taken as "requeued" candidates in the current run (see requeue.due); their
 # fresh translation overwrites the field cache. Reset at the start of each run.
 REQUEUED_THIS_RUN: set[str] = set()
+# Ids whose Chinese comes from data/authored_summaries.json in the current run.
+AUTHORED_THIS_RUN: set[str] = set()
+
+
+def seed_authored_entries(items: list[dict], entries: dict, locale: str) -> set:
+    """Store authored Chinese (data/authored_summaries.json) as current item entries.
+
+    Rebuilt every run, so a stage change (which moves the source hash) keeps the
+    authored text and only realigns the title prefix. A text that fails the same
+    checks as a generated one is skipped with a warning.
+    """
+    authored = authored_summaries.load() if locale == "zh-Hans" else {}
+    active = set()
+    for item in items:
+        item_id = item.get("id") or ""
+        fields = authored_summaries.chinese_for(item, authored)
+        if fields is None:
+            continue
+        try:
+            fields = align_stage_prefix(normalized_fields(fields), item.get("stage") or "")
+            problems = title_quality_errors(fields["title"])
+        except ValueError as exc:
+            problems = [str(exc)]
+        if problems:
+            print(f"::warning::Authored Chinese for {item_id} not applied: {'; '.join(problems)}")
+            continue
+        entries[item_id] = cache_entry(
+            compute_source_hash(item, locale, PROMPT_VERSION), PROMPT_VERSION,
+            authored_summaries.written_at(authored[item_id]), authored_summaries.AUTHORED_MODEL, fields)
+        active.add(item_id)
+    AUTHORED_THIS_RUN.clear()
+    AUTHORED_THIS_RUN.update(active)
+    return active
+
+
+def requeue_request_now() -> dict:
+    """The regeneration request, minus items whose Chinese is authored."""
+    return authored_summaries.without(requeue.load(), AUTHORED_THIS_RUN)
 
 
 def sync_field_cache_from_entries(items: list[dict], entries: dict, field_entries: dict,
@@ -2011,7 +2050,7 @@ def process_translation_batch(
 
     started_at = time.monotonic()
     candidates: list[tuple[dict, str, bool, dict, tuple, dict]] = []
-    requeue_request = requeue.load()
+    requeue_request = requeue_request_now()
 
     for it in items:
         item_id = it.get("id") or ""
@@ -2522,6 +2561,10 @@ def main(argv: list[str] | None = None) -> int:
         if published_signature(it, locale) is not None
     }
 
+    authored_ids = seed_authored_entries(items, entries, locale)
+    if authored_ids:
+        logger.info("AUTHORED %d Chinese texts applied without an API call", len(authored_ids))
+
     model = resolve_model(args.model)
     # The Batch path (recovery, interlock, pre-flight count_tokens) is Anthropic-
     # only; refuse rather than silently run a different provider.
@@ -2645,7 +2688,7 @@ def main(argv: list[str] | None = None) -> int:
         loop_items = items
 
     pending_direct: list[tuple[dict, str, bool, str, dict, tuple, dict]] = []
-    requeue_request = requeue.load()
+    requeue_request = requeue_request_now()
     requeued_items = 0
 
     for it in loop_items:
