@@ -8,6 +8,10 @@ A free, browser-based dashboard that surfaces Japanese legal, regulatory, public
 
 The audience cannot read Japanese fluently and is using this tool to triage which Japanese-language source documents deserve closer attention. Treat that audience expectation as load-bearing: this is a triage layer, not a substitute for primary sources or qualified counsel.
 
+## Next-day Work editions (effective 2026-12-28)
+
+Follow operations/WORK_EDITIONS.md for publication. This supersedes the historical provider instructions below. Paid provider jobs and steps are disabled, including backfills and evaluation. Do not enable them or manually dispatch a release. Daily collection at 06:17 JST stages new candidates in data/work_queue.json. Only reviewed, source-matched editions from a later JST day enter the public set. The 15:47 JST catch-up has no email step. Preserve the separate 50 authored records and all existing explainer ownership and review rules.
+
 ## Current scope (this iteration)
 
 - Static browser dashboard, no backend, no build step.

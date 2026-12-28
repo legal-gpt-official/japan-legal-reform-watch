@@ -1,0 +1,68 @@
+name: Release late Work editions
+on:
+  schedule:
+    - cron: "47 6 * * *" # 15:47 JST. Only publish ready articles missed by the morning cut.
+permissions:
+  contents: write
+  pages: write
+  actions: write
+concurrency:
+  group: japan-legal-reform-data-writer
+  cancel-in-progress: false
+  queue: max
+jobs:
+  release:
+    if: github.repository == 'legal-gpt-official/japan-legal-reform-watch' && github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Check for reviewed backlog
+        id: batch
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          queue = Path("data/work_queue.json")
+          waiting = {r["id"] for r in json.loads(queue.read_text())["items"] if r.get("reason") == "awaiting_review"} if queue.exists() else set()
+          ready = any(waiting.intersection(json.loads(p.read_text())) for p in Path("data/work_editions").glob("*.json"))
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              print("ready=" + str(ready).lower(), file=f)
+          PY
+      - uses: actions/setup-python@v6
+        if: steps.batch.outputs.ready == 'true'
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Rebuild with the same checks, no collection, no provider and no email
+        if: steps.batch.outputs.ready == 'true'
+        env:
+          JLRW_LIVE_EXPLAINER_STATE: report
+          EXPLAINER_PUBLISH_POLICY: ${{ vars.EXPLAINER_PUBLISH_POLICY }}
+        run: |
+          set -euo pipefail
+          python -m pip install -r requirements.txt
+          python -m unittest discover -s tests
+          python scripts/build_public_data.py
+          python scripts/work_editions.py
+          python scripts/quality_gate.py --mode enforce
+          python scripts/work_editions.py --verify
+          python scripts/build_public_archives.py
+          python scripts/build_public_feeds.py
+          python scripts/build_public_pages.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/work_queue.json data/summary_cache.json data/translation_cache.json data/quality_state.json data/requeue_auto.json docs/data/legal_updates.json docs/data/legal_updates_manifest.json docs/data/archive docs/feeds docs/index.html docs/sitemap.xml docs/areas docs/public-comments docs/weekly docs/u
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish reviewed Work catch-up editions"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Deploy and verify catch-up
+        if: steps.batch.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/request_pages_deployment.py --reuse-current
+          python scripts/work_live_gate.py

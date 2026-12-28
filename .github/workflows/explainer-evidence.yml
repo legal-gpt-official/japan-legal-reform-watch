@@ -32,7 +32,7 @@ concurrency:
 jobs:
   evidence:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - name: Check out latest main
         uses: actions/checkout@v5
@@ -77,12 +77,23 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Prepare next-day Work evidence separately from the dossier budget
+        if: github.event_name != 'workflow_dispatch' && github.ref == 'refs/heads/main'
+        continue-on-error: true
+        run: timeout 480 python scripts/work_research.py
+
       - name: Commit packs when they changed
         id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A -- data/explainer_evidence
+          if ! git diff --cached --quiet -- data/explainer_evidence; then
+            echo "dossiers_changed=true" >> "$GITHUB_OUTPUT"
+          fi
+          if [ -d data/work_research ]; then
+            git add -A -- 'data/work_research/*.json' || test -z "$(git status --porcelain -- data/work_research)"
+          fi
           if git diff --cached --quiet; then
             echo "Evidence unchanged."
             exit 0
@@ -97,7 +108,7 @@ jobs:
       # The ledger plans the next slot from the packs (ready candidates first, holds released
       # by new evidence), so refresh it when they changed.
       - name: Refresh the pipeline ledger
-        if: steps.commit.outputs.committed == 'true'
+        if: steps.commit.outputs.committed == 'true' && steps.commit.outputs.dossiers_changed == 'true'
         uses: actions/github-script@v7
         with:
           script: |

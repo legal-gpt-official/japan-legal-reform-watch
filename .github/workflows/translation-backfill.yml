@@ -37,7 +37,8 @@ concurrency:
 
 jobs:
   backfill:
-    if: github.ref == 'refs/heads/main'
+    # Work cutover. Requires a reviewed code change before any paid run.
+    if: ${{ false }}
     runs-on: ubuntu-latest
 
     steps:
