@@ -6,6 +6,7 @@ Chinese texts that were written and checked against the official source:
     {
       "raw-...": {
         "raw_content_hash": "...",   # the source record the text was written for
+        "title_ja": "...法律",         # optional, enacted bills only: the source title without 案
         "written_at": "2026-12-28",
         "sources": ["https://..."], "provisions": "...", "unverified": "...",
         "confidence": "high",
@@ -21,6 +22,10 @@ it, and no later run can overwrite it with generated text. An entry applies only
 while the item's raw_content_hash is the one it was written for. When the source
 record changes, the entry is ignored with a warning and normal generation takes
 over, because the text may no longer describe the source.
+
+The Diet page keeps the bill name (…法律案) after enactment. `title_ja` shows the
+enacted name instead; it can only drop that final 案. data/raw_items.json keeps
+the source title, which the law timeline and the explainers match on.
 """
 
 from __future__ import annotations
@@ -35,6 +40,7 @@ AUTHORED_MODEL = "authored"
 
 EN_FIELDS = ("title_en", "summary_en", "business_impact_en", "recommended_action_en")
 JA_FIELDS = ("summary_ja", "business_impact_ja", "recommended_action_ja")
+ENACTED_STAGES = ("Enacted", "Promulgated", "Scheduled to Take Effect", "In Force")
 ZH_FIELDS = ("title", "summary", "business_impact", "recommended_action")
 
 logger = logging.getLogger("summarize")
@@ -57,6 +63,8 @@ def _well_formed(entry) -> bool:
     if not entry.get("raw_content_hash") or not entry.get("written_at"):
         return False
     if entry.get("confidence") not in ("high", "medium", "low"):
+        return False
+    if "title_ja" in entry and not str(entry["title_ja"]).endswith("法律"):
         return False
     return all(
         isinstance(entry.get(block), dict)
@@ -84,6 +92,8 @@ def seed_summary_cache(items: list[dict], raw_by_id: dict, cache: dict, key_for,
             print(f"::warning::Authored summary for {item_id} was written for an earlier version of its source; "
                   "not applied. Rewrite or remove it in data/authored_summaries.json.")
             continue
+        if item.get("stage") in ENACTED_STAGES and item.get("title_ja") == f"{entry.get('title_ja')}案":
+            item["title_ja"] = entry["title_ja"]
         when = written_at(entry)
         cache[key_for(item)] = {
             **{f: entry["en"][f].strip() for f in EN_FIELDS},

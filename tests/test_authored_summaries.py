@@ -144,6 +144,21 @@ class PipelineTests(unittest.TestCase):
         self.assertIsNone(tu.candidate_reason(
             entries[ITEM_ID], tu.compute_source_hash(item, "zh-Hans", tu.PROMPT_VERSION), tu.PROMPT_VERSION))
 
+    def test_an_enacted_bill_shows_the_name_of_the_law(self):
+        self.write("authored.json", {ITEM_ID: {**ENTRY, "title_ja": "試験法の一部を改正する法律"}})
+        self.run_daily()
+        self.assertEqual(self.item()["title_ja"], RAW["title_ja"], "a bill that has not passed keeps its name")
+        self.write("legal_updates.json", [published_item(stage="Enacted")])
+        self.run_daily()
+        self.assertEqual(self.item()["title_ja"], "試験法の一部を改正する法律")
+        self.assertEqual(self.item()["summary_ja"], ENTRY["ja"]["summary_ja"])
+        self.assertIn("zh-Hans", self.item()["translations"])
+        # Stage 2 rebuilds the item from the source title every day.
+        self.write("legal_updates.json", [published_item(stage="Enacted")])
+        self.run_daily()
+        self.assertEqual(self.item()["title_ja"], "試験法の一部を改正する法律")
+        self.forbidden.assert_not_called()
+
     def test_malformed_entries_are_ignored(self):
         broken = copy.deepcopy(ENTRY)
         del broken["zh"]["title"]
@@ -159,11 +174,15 @@ class CommittedTextTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.data = json.loads((ROOT / "data" / "authored_summaries.json").read_text(encoding="utf-8"))
+        cls.source_titles = {r["id"]: r["title_ja"] for r in json.loads(
+            (ROOT / "data" / "raw_items.json").read_text(encoding="utf-8"))}
 
     def test_every_entry_is_well_formed_and_within_the_limits(self):
         self.assertEqual(set(au.load()), set(self.data))
         for item_id, entry in self.data.items():
             with self.subTest(item_id):
+                if "title_ja" in entry:
+                    self.assertEqual(entry["title_ja"] + "案", self.source_titles[item_id])
                 self.assertTrue(entry["sources"])
                 self.assertTrue(all(u.startswith("https://") for u in entry["sources"]))
                 self.assertTrue(su.valid_result({**entry["en"], "confidence": entry["confidence"], "ai_notes": ""}))
