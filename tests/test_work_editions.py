@@ -114,3 +114,28 @@ class Release(unittest.TestCase):
             reply.iter_content.return_value=[content]
             with patch.object(Path,'read_bytes',return_value=b'new'):
                 self.assertEqual(live.matches('data/example.json',lambda *a,**kw:reply),expected)
+
+    def test_peak_day_holds_today_and_releases_only_reviewed(self):
+        import translate_updates as tu
+        raw = {}
+        rows = []
+        entries = {}
+        today = DAY + timedelta(days=1)
+        for n in range(150):
+            i = f"raw-{n:016x}"
+            r = dict(RAW, id=i, first_seen_at=str(today if n>=120 else DAY))
+            raw[i] = r
+            rows.append(w.build.build_public_item(r,str(today),45,str(today)))
+            if n < 110:
+                entries[i] = E
+        public, q = w.assemble(rows,{},raw,{},entries,today,{},tu.default_cache(),True)
+        self.assertEqual(set(w.index(public)),set(entries))
+        self.assertEqual(set(w.index(q)),set(raw)-set(entries))
+        self.assertEqual(len(q),40)
+        w.verify(public,{},entries,raw,q)
+
+    def test_mail_checkpoint_is_isolated(self):
+        s=(ROOT/'.github/workflows/daily-update.yml').read_text().split('name: Save confirmed digest state')[1].split('- name:')[0]
+        self.assertIn('git commit --only',s)
+        self.assertIn('-- data/alert_digest_state.json',s)
+        self.assertNotIn('git add',s)
