@@ -1555,7 +1555,12 @@ def render_item_page(
 
     published = strict_iso_date(item.get("published_at"))
     impact = clean_text(item.get("impact_level"))
-    deadline = comment_deadline_display(item.get("comment_deadline"))
+    # A correction can cover several related records. Only amend the cited record.
+    override = update.get("deadline_override") if update else None
+    value = item.get("comment_deadline")
+    if override and item.get("id") == override[0]:
+        value = override[1]
+    deadline = comment_deadline_display(value)
     first_seen = strict_iso_date(item.get("first_seen_at"))
 
     def facts_text(code: str) -> str:

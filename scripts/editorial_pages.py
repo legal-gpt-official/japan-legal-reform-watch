@@ -86,8 +86,10 @@ def provenance(entry, lang):
     if states and states <= {"ai_checked", "human_reviewed"}:
         kind = "mixed" if len(states) > 1 else ("ai" if "ai_checked" in states else "human")
         details.append(f'{copy["review"]} · {copy[kind]}')
-    if correction(entry.dossier_id, entry.data):
-        details.append(f'{copy["added"]} <time datetime="2026-12-23">2026-12-23</time>')
+    change = correction(entry.dossier_id, entry.data)
+    if change:
+        stamp = escape(change.get("date", "2026-12-23"))
+        details.append(f'{copy["added"]} <time datetime="{stamp}">{stamp}</time>')
     prefix = "../../" if lang == "en" else "../../../"
     details.append(f'<a href="{prefix}{DIRECTORIES[lang]}#editorial-policy">{copy["policy"]}</a>')
     if ex.DOSSIER_ID_PATTERN.fullmatch(entry.dossier_id):
@@ -156,6 +158,12 @@ INSTRUMENTS = {
 
 # Only shown when the dated correction for the same article version is active.
 CORRECTED_HEADLINES = {
+    "dc-pension-digital-procedures-2026": (
+        "Japan’s defined contribution pensions — ordinance promulgated, consultation deadline corrected",
+        "日本确定缴费养老金电子手续｜修订省令公布及意见征集截止时间更正"),
+    "national-health-insurance-child-levy-2026-draft": (
+        "Japan’s National Health Insurance — ordinance promulgated, consultation deadline corrected",
+        "日本国民健康保险儿童均等分摊额减免等｜省令公布及意见征集截止时间更正"),
     "working-tax-social-insurance-relief-2026-bill": (
         "Japan’s worker tax relief bill rejected — separate benefit law promulgated",
         "日本参议院否决就业者减负法案，另有补助金相关法律公布"),
