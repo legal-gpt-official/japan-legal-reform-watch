@@ -139,3 +139,35 @@ class Release(unittest.TestCase):
         self.assertIn('git commit --only',s)
         self.assertIn('-- data/alert_digest_state.json',s)
         self.assertNotIn('git add',s)
+
+    def test_research_is_version_bound_and_separate(self):
+        import work_research as research
+        import official_source_evidence as source
+        law = dict(RAW,id="raw-0000000000000002",source_type="law_api")
+        cache = {I:dict(source_url=RAW["source_url"],raw_hash=RAW["raw_content_hash"],
+                        extraction_version=source.EXTRACTION_VERSION,documents=[{"excerpt":"old"}])}
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            self.assertEqual(research.prepare([law, RAW],cache,str(DAY),folder),([law["id"]],[]))
+            path = folder / (I+".json")
+            self.assertTrue(w.read(path)["documents"])
+            newer = dict(RAW,raw_content_hash="d"*64)
+            self.assertEqual(research.prepare([newer],cache,str(DAY),folder),([],[I]))
+            self.assertNotIn("documents",w.read(path))
+            self.assertFalse((folder/(law["id"]+".json")).exists())
+            with self.assertRaises(ValueError):
+                research.prepare([dict(RAW,id="../invalid")],cache,str(DAY),folder)
+
+    def test_expired_text_does_not_block_other_editions_or_go_to_mail(self):
+        from send_alert_digests import select_new_items
+        import quality_audit as qa
+        old = w.index(self.produce({I:E})[0])
+        with patch.object(qa,"audit",return_value={"found":{"ja_stale_open":[I]}}):
+            with self.assertRaises(ValueError):
+                self.produce({I:E},old,2,strict={I})
+            public, queue = self.produce({I:E},old,2,strict=set())
+        self.assertTrue(public[0]["work_withheld"])
+        self.assertNotIn("summary_ja", public[0])
+        self.assertNotIn("translations", public[0])
+        self.assertEqual(queue[0]["reason"],"audit:ja_stale_open")
+        self.assertEqual(select_new_items(public,set(),DAY+timedelta(days=2)),[])

@@ -26,7 +26,7 @@ jobs:
           import json, os
           from pathlib import Path
           queue = Path("data/work_queue.json")
-          waiting = {r["id"] for r in json.loads(queue.read_text())["items"]} if queue.exists() else set()
+          waiting = {r["id"] for r in json.loads(queue.read_text())["items"] if r.get("reason") == "awaiting_review"} if queue.exists() else set()
           ready = any(waiting.intersection(json.loads(p.read_text())) for p in Path("data/work_editions").glob("*.json"))
           with open(os.environ["GITHUB_OUTPUT"],"a") as f:
               print("ready=" + str(ready).lower(), file=f)

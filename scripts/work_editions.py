@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import subprocess
 from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -77,6 +78,8 @@ def validate(i, e, raw):
     for field in ("provisions", "impact_reason", "review_note"):
         if not isinstance(e.get(field), str) or len(e[field].strip()) < 5:
             raise ValueError(f"{i}: missing {field}")
+    if not isinstance(e.get("unverified"), str) or not e["unverified"].strip():
+        raise ValueError(f"{i}: state residual uncertainties explicitly")
     if e.get("impact_level") not in ("High", "Medium", "Low") or e["confidence"] == "low":
         raise ValueError(f"{i}: invalid impact or inadequate evidence")
     if e["impact_level"] == "High" and e["confidence"] != "high":
@@ -116,7 +119,10 @@ def assemble(rows, old, raw, legacy, editions, today, summary, translations, str
     missing = set(old) - set(by_id)
     if missing:
         raise ValueError(f"would drop {len(missing)} existing public IDs")
-    if strict and set(editions) - set(by_id):
+    # Existing, time-expired editions go into quarantine, without breaking
+    # unrelated PRs. A newly submitted edition must pass every check.
+    required = set(editions) if strict is True else set(strict or ())
+    if required - set(by_id):
         raise ValueError("unknown or excluded item in edition")
     pending, published, applied = [], [], set()
     zh_cache = translations["entries"][LOCALE]
@@ -130,7 +136,7 @@ def assemble(rows, old, raw, legacy, editions, today, summary, translations, str
             if existing and not existing.get("work_published_at"):
                 raise ValueError(f"{i}: cannot replace legacy content")
             if not eligible(r, work, today):
-                if strict:
+                if i in required:
                     raise ValueError(f"{i}: source or edition date mismatch")
                 reason = "source_or_date_mismatch"
                 entry = None
@@ -155,11 +161,17 @@ def assemble(rows, old, raw, legacy, editions, today, summary, translations, str
                     findings = qa.audit([item], raw, {"entries": {LOCALE: {i: zh}}})["found"]
                     errors = sorted(k for k in qa.HIGH if findings.get(k))
                     if errors:
-                        if strict:
+                        if i in required:
                             raise ValueError(f"{i}: {errors}")
                         pending.append(packet(item, r, "audit:" + ",".join(errors)))
                         if existing:
-                            published.append(existing)
+                            # Do not republish advice that has become misleading,
+                            # e.g. an invitation to submit after a comment period.
+                            su.restore_rule_based_english_preview(item)
+                            su.remove_japanese_result(item)
+                            tu.remove_translation(item, LOCALE)
+                            item["work_withheld"] = True
+                            published.append(item)
                         continue
                 summary[key] = c
                 zh_cache[i] = zh
@@ -175,6 +187,7 @@ def assemble(rows, old, raw, legacy, editions, today, summary, translations, str
                 tu.remove_translation(item, LOCALE)
                 if existing.get("work_published_at"):
                     item["work_published_at"] = existing["work_published_at"]
+                    item["work_withheld"] = True
                 reason = "stale_override"
                 pending.append(packet(item, r, reason))
             published.append(item)
@@ -216,6 +229,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--rehearse", action="store_true")
     parser.add_argument("--verify", action="store_true")
+    parser.add_argument("--pr-changes", action="store_true")
     args = parser.parse_args()
     today = datetime.now(JST).date()
     raw = index(read(build.RAW_PATH))
@@ -232,8 +246,16 @@ def main():
     su.attach_official_documents(raw, read(su.EVIDENCE_PATH))
     cache = read(su.CACHE_PATH)
     translations = tu.ensure_cache_shape(read(tu.CACHE_PATH), LOCALE)
+    required = args.rehearse
+    if args.pr_changes:
+        paths = subprocess.check_output(
+            ["git", "diff", "--name-only", "-z", "--diff-filter=AM", "HEAD^1", "HEAD", "--", "data/work_editions"],
+            cwd=ROOT).decode().split("\x00")
+        required = {i for path in paths if path.endswith(".json") for i in read(ROOT / path)}
+        if not required <= set(entries):
+            raise ValueError("edition not loaded")
     public, queue = assemble(read(build.OUTPUT_PATH), old, raw, legacy, entries, today,
-                              cache, translations, args.rehearse)
+                              cache, translations, required)
     if args.rehearse:
         # Offline regression on the actual checkout, no network or writes to main.
         assert set(old) <= set(index(public))

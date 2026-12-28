@@ -390,7 +390,7 @@ def select_new_items(
     for item in items:
         item_id = item.get("id")
         seen = digest_date(item)
-        if not isinstance(item_id, str) or item_id in processed or seen is None:
+        if not isinstance(item_id, str) or item_id in processed or seen is None or item.get("work_withheld"):
             continue
         cutoff = today - timedelta(days=6) if item.get("work_published_at") else earliest
         if cutoff <= seen <= today:
