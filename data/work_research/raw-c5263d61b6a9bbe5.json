@@ -1,0 +1,436 @@
+{
+  "record": {
+    "id": "raw-c5263d61b6a9bbe5",
+    "first_seen_at": "2026-12-29",
+    "source_url": "https://elaws.e-gov.go.jp/document?lawid=328M50000040011_20261217_508M60000040067",
+    "title_ja": "酒税の保全及び酒類業組合等に関する法律施行規則の一部を改正する省令",
+    "stage": "In Force",
+    "published_at": "2026-12-17",
+    "area": "Other",
+    "comment_deadline": "",
+    "relevance_score": 35.0,
+    "raw_content_hash": "80144ae408c6eccffcfac73e63a9311ddc8285f3f638ca907163b078d91456df",
+    "source_type": "law_api",
+    "raw_summary": "更新一覧日: 20261228; 対象法令: 酒税の保全及び酒類業組合等に関する法律施行規則; 法令番号: 昭和二十八年大蔵省令第十一号; 改正法令: 酒税の保全及び酒類業組合等に関する法律施行規則の一部を改正する省令; 改正法令番号: 令和八年財務省令第六十七号; 公布日: 2026-12-17; 施行日: 2026-12-17",
+    "reason": "awaiting_review"
+  },
+  "law": {
+    "schema_version": 1,
+    "seed_item_id": "raw-c5263d61b6a9bbe5",
+    "queue_id": null,
+    "title_ja": "酒税の保全及び酒類業組合等に関する法律施行規則の一部を改正する省令",
+    "related_item_ids": [
+      "raw-c5263d61b6a9bbe5"
+    ],
+    "source_fingerprint": "sha256:d9db23ef7d9692b8777806fa15bf7b34",
+    "status": "ready",
+    "instruments": [
+      {
+        "status": "ok",
+        "law_id": "328M50000040011",
+        "law_title": "酒税の保全及び酒類業組合等に関する法律施行規則",
+        "law_num": "昭和二十八年大蔵省令第十一号",
+        "revision_id": "328M50000040011_20261217_508M60000040067",
+        "previous_revision_id": "328M50000040011_20260901_506M60000040032",
+        "amendment_law_id": "508M60000040067",
+        "amendment_law_num": "令和八年財務省令第六十七号",
+        "amendment_law_title": "酒税の保全及び酒類業組合等に関する法律施行規則の一部を改正する省令",
+        "promulgation_date": "2026-12-17",
+        "effective_stages": [
+          {
+            "revision_id": "328M50000040011_20261217_508M60000040067",
+            "effective_date": "2026-12-17",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/328M50000040011",
+          "sha256": "b04e38a71b65c973bd5a04a961f245bfd9c690bd24e3b5853cacd29457cc76ee",
+          "fetched_at": "2026-12-29T03:53:06Z"
+        },
+        "law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/328M50000040011_20261217_508M60000040067?response_format=json&law_full_text_format=json",
+          "sha256": "fe9b69731c28eeb928077e5edab413acd400ed99f44d29dfad43e761fe23658c",
+          "fetched_at": "2026-12-29T03:53:06Z"
+        },
+        "supplementary_provisions": "附 則（施行期日） １ この省令は、公布の日から施行する。\n（品目の例外表示に関する経過措置） ２ この省令の施行の際現に酒税の保全及び酒類業組合等に関する法律施行令（次項において「令」という。）第八条の三第四項の規定により、改正前の酒税の保全及び酒類業組合等に関する法律施行規則第十一条の五の表単式蒸留焼酎の項の中欄に掲げる酒税法第三条第十号イからホまでに掲げるものに係る同項の下欄に定める呼称（次項において「旧呼称」という。）を表示している単式蒸留焼酎（酒税法（昭和二十八年法律第六号）第三条第十号に規定する単式蒸留焼酎をいう。同項において同じ。）については、なお従前の例による。\n３ この省令の施行の日から起算して五年を経過する日までの間における酒類製造業者（酒税法第七条第一項の規定により酒類の製造免許を受けて酒類の製造を業とする者及び同法第二十八条第六項又は第二十八条の三第四項の規定により酒類製造者とみなされた者をいう。以下同じ。）がその製造場（同法第二十八条第六項又は第二十八条の三第四項の規定により酒類の製造免許を受けた製造場とみなされた場所を含む。以下同じ。）から移出し、又は酒類販売業者（酒税の保全及び酒類業組合等に関する法律（昭和二十八年法律第七号。以下「法」という。）第二条第三項に規定する酒類販売業者をいう。以下同じ。）が保税地域（令第一条第二項に規定する保税地域をいう。以下同じ。）から引き取り、若しくは詰め替えて販売場から搬出する単式蒸留焼酎（前項の規定が適用されるものを除くものとし、この省令の施行の日前において酒類（法第二条第一項に規定する酒類をいう。）の容器又は包装（令第八条の三第三項に規定する包装をいう。）に旧呼称を表示して酒類製造業者がその製造場から移出し、又は酒類販売業者が保税地域から引き取り、若しくは詰め替えて販売場から搬出した単式蒸留焼酎と同一の商標を表示するものに限る。）の旧呼称の表示については、なお従前の例による。",
+        "effective_sentences": [
+          "附 則（施行期日） １ この省令は、公布の日から施行する。"
+        ],
+        "transitional_sentences": [
+          "（品目の例外表示に関する経過措置） ２ この省令の施行の際現に酒税の保全及び酒類業組合等に関する法律施行令（次項において「令」という。）第八条の三第四項の規定により、改正前の酒税の保全及び酒類業組合等に関する法律施行規則第十一条の五の表単式蒸留焼酎の項の中欄に掲げる酒税法第三条第十号イからホまでに掲げるものに係る同項の下欄に定める呼称（次項において「旧呼称」という。）を表示している単式蒸留焼酎（酒税法（昭和二十八年法律第六号）第三条第十号に規定する単式蒸留焼酎をいう。同項において同じ。）については、なお従前の例による。",
+          "３ この省令の施行の日から起算して五年を経過する日までの間における酒類製造業者（酒税法第七条第一項の規定により酒類の製造免許を受けて酒類の製造を業とする者及び同法第二十八条第六項又は第二十八条の三第四項の規定により酒類製造者とみなされた者をいう。以下同じ。）がその製造場（同法第二十八条第六項又は第二十八条の三第四項の規定により酒類の製造免許を受けた製造場とみなされた場所を含む。以下同じ。）から移出し、又は酒類販売業者（酒税の保全及び酒類業組合等に関する法律（昭和二十八年法律第七号。以下「法」という。）第二条第三項に規定する酒類販売業者をいう。以下同じ。）が保税地域（令第一条第二項に規定する保税地域をいう。以下同じ。）から引き取り、若しくは詰め替えて販売場から搬出する単式蒸留焼酎（前項の規定が適用されるものを除くものとし、この省令の施行の日前において酒類（法第二条第一項に規定する酒類をいう。）の容器又は包装（令第八条の三第三項に規定する包装をいう。）に旧呼称を表示して酒類製造業者がその製造場から移出し、又は酒類販売業者が保税地域から引き取り、若しくは詰め替えて販売場から搬出した単式蒸留焼酎と同一の商標を表示するものに限る。）の旧呼称の表示については、なお従前の例による。"
+        ],
+        "previous_law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/328M50000040011_20260901_506M60000040032?response_format=json&law_full_text_format=json",
+          "sha256": "9bad720ed345961fc51a55eb293ab493df5516ae892709b11fa49fc5ae3ef873",
+          "fetched_at": "2026-12-29T03:53:07Z"
+        },
+        "diff": {
+          "added": [],
+          "changed": [
+            {
+              "path": "本則/第11_5条",
+              "label": "第11条の5",
+              "old": "（品目の例外表示） 第十一条の五 令第八条の三第四項に規定する財務省令で定める酒類は、次の表の上欄に掲げる品目の酒類とし、同項に規定する財務省令で定める呼称は、当該酒類のうち、同表の当該中欄に掲げるものにつき、同表の当該下欄に定める呼称とする。上欄中欄下欄\n清酒法第八十六条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した日本酒の表示を使用することができるもの日本酒\n連続式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎甲類\n単式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎乙類\n 酒税法第三条第十号イからホまでに掲げるもの本格焼酎\n 米こうじ（黒こうじ菌を用いたものに限る。）及び水を原料として発酵させたアルコール含有物を単式蒸留機（酒税法第三条第十号イに規定する単式蒸留機をいう。以下この条において同じ。）により蒸留したもの（水以外の物品を加えたものを除く。）泡盛\nみりん当該品目に属する酒類の全てのもの本みりん\n甘味果実酒強壮剤、栄養剤その他の薬剤又はこれらの浸出液を原料の一部としたもの薬剤甘味果実酒又は薬用甘味果実酒\nウイスキーアルコール分（酒税法第三条第一号に規定するアルコール分をいう。以下この条において同じ。）が十三度未満のもの水割りウイスキー\nブランデーアルコール分が十三度未満のもの水割りブランデー\n原料用アルコール米こうじ（黒こうじ菌を用いたものに限る。）及び水を原料として発酵させたアルコール含有物を単式蒸留機により蒸留したもの（水以外の物品を加えたものを除く。）泡盛\nリキュール強壮剤、栄養剤その他の薬剤又はこれらの浸出液を原料の一部としたもの薬味酒又は薬用酒\n酒税法施行令（昭和三十七年政令第九十七号）第五条第二項第二号に掲げるもの白酒\nその他の醸造酒米、米こうじ及び水を原料として発酵させたもので、こさないもの濁酒",
+              "new": "（品目の例外表示） 第十一条の五 令第八条の三第四項に規定する財務省令で定める酒類は、次の表の上欄に掲げる品目の酒類とし、同項に規定する財務省令で定める呼称は、当該酒類のうち、同表の当該中欄に掲げるものにつき、同表の当該下欄に定める呼称とする。上欄中欄下欄\n清酒法第八十六条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した日本酒の表示を使用することができるもの日本酒\n連続式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎甲類\n単式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎乙類\n 法第八十六条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した本格焼酎の表示を使用することができるもの本格焼酎\n 米こうじ（黒こうじ菌を用いたものに限る。）及び水を原料として発酵させたアルコール含有物を単式蒸留機（酒税法第三条第十号イに規定する単式蒸留機をいう。以下この条において同じ。）により蒸留したもの（水以外の物品を加えたものを除く。）泡盛\nみりん当該品目に属する酒類の全てのもの本みりん\n甘味果実酒強壮剤、栄養剤その他の薬剤又はこれらの浸出液を原料の一部としたもの薬剤甘味果実酒又は薬用甘味果実酒\nウイスキーアルコール分（酒税法第三条第一号に規定するアルコール分をいう。以下この条において同じ。）が十三度未満のもの水割りウイスキー\nブランデーアルコール分が十三度未満のもの水割りブランデー\n原料用アルコール米こうじ（黒こうじ菌を用いたものに限る。）及び水を原料として発酵させたアルコール含有物を単式蒸留機により蒸留したもの（水以外の物品を加えたものを除く。）泡盛\nリキュール強壮剤、栄養剤その他の薬剤又はこれらの浸出液を原料の一部としたもの薬味酒又は薬用酒\n酒税法施行令（昭和三十七年政令第九十七号）第五条第二項第二号に掲げるもの白酒\nその他の醸造酒米、米こうじ及び水を原料として発酵させたもので、こさないもの濁酒",
+              "citation_only": false,
+              "spans": [
+                {
+                  "op": "delete",
+                  "before": "準によつて国税庁長官が地理的表示として指定した日本酒の表示を使用することができるもの日本酒\n連続式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎甲類\n単式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎乙類\n ",
+                  "old": "酒税",
+                  "new": "",
+                  "after": "法第八十六条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した本格焼酎の表示を使用することができるもの本格焼酎\n 米こうじ（黒こうじ菌を用いたものに限る。）及び水を原料として発酵させたアルコール含有",
+                  "sentence": "法第八十六条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した本格焼酎の表示を使用することができるもの本格焼酎"
+                },
+                {
+                  "op": "replace",
+                  "before": "て国税庁長官が地理的表示として指定した日本酒の表示を使用することができるもの日本酒\n連続式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎甲類\n単式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎乙類\n 酒税法第",
+                  "old": "三",
+                  "new": "八十六",
+                  "after": "条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した本格焼酎の表示を使用することができるもの本格焼酎\n 米こうじ（黒こうじ菌を用いたものに限る。）及び水を原料として発酵させたアルコール含有物を単式蒸",
+                  "sentence": "法第八十六条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した本格焼酎の表示を使用することができるもの本格焼酎"
+                },
+                {
+                  "op": "insert",
+                  "before": "税庁長官が地理的表示として指定した日本酒の表示を使用することができるもの日本酒\n連続式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎甲類\n単式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎乙類\n 酒税法第三条",
+                  "old": "",
+                  "new": "の六",
+                  "after": "第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した本格焼酎の表示を使用することができるもの本格焼酎\n 米こうじ（黒こうじ菌を用いたものに限る。）及び水を原料として発酵させたアルコール含有物を単式蒸留機（",
+                  "sentence": "法第八十六条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した本格焼酎の表示を使用することができるもの本格焼酎"
+                },
+                {
+                  "op": "replace",
+                  "before": "庁長官が地理的表示として指定した日本酒の表示を使用することができるもの日本酒\n連続式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎甲類\n単式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎乙類\n 酒税法第三条第",
+                  "old": "十号イか",
+                  "new": "一項の規定により定め",
+                  "after": "られた酒類の表示の基準によつて国税庁長官が地理的表示として指定した本格焼酎の表示を使用することができるもの本格焼酎\n 米こうじ（黒こうじ菌を用いたものに限る。）及び水を原料として発酵させたアルコール含有物を単式蒸留機（酒税法第三条第十号イに",
+                  "sentence": "法第八十六条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した本格焼酎の表示を使用することができるもの本格焼酎"
+                },
+                {
+                  "op": "replace",
+                  "before": "理的表示として指定した日本酒の表示を使用することができるもの日本酒\n連続式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎甲類\n単式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎乙類\n 酒税法第三条第十号イから",
+                  "old": "ホま",
+                  "new": "れた酒類の表示の基準によつて国税庁長官が地理的表示として指定した本格焼酎の表示を使用することが",
+                  "after": "できるもの本格焼酎\n 米こうじ（黒こうじ菌を用いたものに限る。）及び水を原料として発酵させたアルコール含有物を単式蒸留機（酒税法第三条第十号イに規定する単式蒸留機をいう。以下この条において同じ。）により蒸留したもの（水以外の物品を加えたもの",
+                  "sentence": "法第八十六条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した本格焼酎の表示を使用することができるもの本格焼酎"
+                },
+                {
+                  "op": "replace",
+                  "before": "示として指定した日本酒の表示を使用することができるもの日本酒\n連続式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎甲類\n単式蒸留焼酎当該品目に属する酒類の全てのものホワイトリカー又は焼酎乙類\n 酒税法第三条第十号イからホまで",
+                  "old": "に掲げ",
+                  "new": "き",
+                  "after": "るもの本格焼酎\n 米こうじ（黒こうじ菌を用いたものに限る。）及び水を原料として発酵させたアルコール含有物を単式蒸留機（酒税法第三条第十号イに規定する単式蒸留機をいう。以下この条において同じ。）により蒸留したもの（水以外の物品を加えたものを除",
+                  "sentence": "法第八十六条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した本格焼酎の表示を使用することができるもの本格焼酎"
+                }
+              ],
+              "full_length": {
+                "old": 811,
+                "new": 862
+              }
+            }
+          ],
+          "removed": [],
+          "counts": {
+            "added": 0,
+            "changed": 1,
+            "citation_only": 0,
+            "removed": 0
+          }
+        },
+        "text_status": "ok",
+        "delegation_sentences": [
+          {
+            "label": "第11条の5",
+            "kind": "implements",
+            "sentence": "（品目の例外表示） 第十一条の五 令第八条の三第四項に規定する財務省令で定める酒類は、次の表の上欄に掲げる品目の酒類とし、同項に規定する財務省令で定める呼称は、当該酒類のうち、同表の当該中欄に掲げるものにつき、同表の当該下欄に定める呼称とする。"
+          }
+        ],
+        "modality_sentences": [
+          {
+            "label": "第11条の5",
+            "kind": "permission",
+            "sentence": "清酒法第八十六条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した日本酒の表示を使用することができるもの日本酒"
+          },
+          {
+            "label": "第11条の5",
+            "kind": "permission",
+            "sentence": "法第八十六条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した本格焼酎の表示を使用することができるもの本格焼酎"
+          },
+          {
+            "label": "第11条の5",
+            "kind": "exception",
+            "sentence": "米こうじ（黒こうじ菌を用いたものに限る。）及び水を原料として発酵させたアルコール含有物を単式蒸留機（酒税法第三条第十号イに規定する単式蒸留機をいう。以下この条において同じ。）により蒸留したもの（水以外の物品を加えたものを除く。）泡盛"
+          },
+          {
+            "label": "第11条の5",
+            "kind": "exception",
+            "sentence": "原料用アルコール米こうじ（黒こうじ菌を用いたものに限る。）及び水を原料として発酵させたアルコール含有物を単式蒸留機により蒸留したもの（水以外の物品を加えたものを除く。）泡盛"
+          }
+        ],
+        "raw_id": "raw-c5263d61b6a9bbe5"
+      }
+    ],
+    "drafts": [],
+    "fetch_errors": [],
+    "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+    "facts": {
+      "instrument_form": {
+        "status": "machine_confirmed",
+        "value": "in_force_instrument",
+        "stage": "in_force",
+        "evidence": [
+          "328M50000040011_20261217_508M60000040067"
+        ]
+      },
+      "promulgation_date": {
+        "status": "machine_confirmed",
+        "value": "2026-12-17",
+        "evidence": [
+          "328M50000040011_20261217_508M60000040067"
+        ]
+      },
+      "effective_date": {
+        "status": "machine_confirmed",
+        "value": "2026-12-17",
+        "delegated": [],
+        "evidence": [
+          "328M50000040011_20261217_508M60000040067"
+        ]
+      },
+      "partial_effective_date": {
+        "status": "machine_confirmed",
+        "value": null,
+        "note": "single commencement stage"
+      },
+      "amended_provisions": {
+        "status": "machine_confirmed",
+        "value": [
+          "第11条の5"
+        ],
+        "evidence": [
+          "328M50000040011_20261217_508M60000040067"
+        ]
+      },
+      "old_vs_new": {
+        "status": "requires_ai",
+        "note": "diff below is exact; describe its legal effect from the quoted texts"
+      },
+      "transitional_measures": {
+        "status": "requires_ai",
+        "value": [
+          "（品目の例外表示に関する経過措置） ２ この省令の施行の際現に酒税の保全及び酒類業組合等に関する法律施行令（次項において「令」という。）第八条の三第四項の規定により、改正前の酒税の保全及び酒類業組合等に関する法律施行規則第十一条の五の表単式蒸留焼酎の項の中欄に掲げる酒税法第三条第十号イからホまでに掲げるものに係る同項の下欄に定める呼称（次項において「旧呼称」という。）を表示している単式蒸留焼酎（酒税法（昭和二十八年法律第六号）第三条第十号に規定する単式蒸留焼酎をいう。同項において同じ。）については、なお従前の例による。",
+          "３ この省令の施行の日から起算して五年を経過する日までの間における酒類製造業者（酒税法第七条第一項の規定により酒類の製造免許を受けて酒類の製造を業とする者及び同法第二十八条第六項又は第二十八条の三第四項の規定により酒類製造者とみなされた者をいう。以下同じ。）がその製造場（同法第二十八条第六項又は第二十八条の三第四項の規定により酒類の製造免許を受けた製造場とみなされた場所を含む。以下同じ。）から移出し、又は酒類販売業者（酒税の保全及び酒類業組合等に関する法律（昭和二十八年法律第七号。以下「法」という。）第二条第三項に規定する酒類販売業者をいう。以下同じ。）が保税地域（令第一条第二項に規定する保税地域をいう。以下同じ。）から引き取り、若しくは詰め替えて販売場から搬出する単式蒸留焼酎（前項の規定が適用されるものを除くものとし、この省令の施行の日前において酒類（法第二条第一項に規定する酒類をいう。）の容器又は包装（令第八条の三第三項に規定する包装をいう。）に旧呼称を表示して酒類製造業者がその製造場から移出し、又は酒類販売業者が保税地域から引き取り、若しくは詰め替えて販売場から搬出した単式蒸留焼酎と同一の商標を表示するものに限る。）の旧呼称の表示については、なお従前の例による。"
+        ],
+        "note": "transitional sentences found in the amending instrument's supplementary provisions"
+      },
+      "delegation": {
+        "status": "requires_ai",
+        "value": [
+          {
+            "label": "第11条の5",
+            "kind": "implements",
+            "sentence": "（品目の例外表示） 第十一条の五 令第八条の三第四項に規定する財務省令で定める酒類は、次の表の上欄に掲げる品目の酒類とし、同項に規定する財務省令で定める呼称は、当該酒類のうち、同表の当該中欄に掲げるものにつき、同表の当該下欄に定める呼称とする。"
+          }
+        ],
+        "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+      },
+      "scope": {
+        "status": "requires_ai"
+      },
+      "obligation_type": {
+        "status": "requires_ai",
+        "hints": [
+          {
+            "label": "第11条の5",
+            "kind": "permission",
+            "sentence": "清酒法第八十六条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した日本酒の表示を使用することができるもの日本酒"
+          },
+          {
+            "label": "第11条の5",
+            "kind": "permission",
+            "sentence": "法第八十六条の六第一項の規定により定められた酒類の表示の基準によつて国税庁長官が地理的表示として指定した本格焼酎の表示を使用することができるもの本格焼酎"
+          },
+          {
+            "label": "第11条の5",
+            "kind": "exception",
+            "sentence": "米こうじ（黒こうじ菌を用いたものに限る。）及び水を原料として発酵させたアルコール含有物を単式蒸留機（酒税法第三条第十号イに規定する単式蒸留機をいう。以下この条において同じ。）により蒸留したもの（水以外の物品を加えたものを除く。）泡盛"
+          },
+          {
+            "label": "第11条の5",
+            "kind": "exception",
+            "sentence": "原料用アルコール米こうじ（黒こうじ菌を用いたものに限る。）及び水を原料として発酵させたアルコール含有物を単式蒸留機により蒸留したもの（水以外の物品を加えたものを除く。）泡盛"
+          }
+        ]
+      },
+      "policy_background": {
+        "status": "requires_ai"
+      },
+      "business_impact": {
+        "status": "requires_ai"
+      }
+    },
+    "case_file_template": {
+      "schema_version": 1,
+      "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+      "kind": "new",
+      "queue_id": null,
+      "seed_item_id": "raw-c5263d61b6a9bbe5",
+      "hold": null,
+      "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/328M50000040011",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-29T03:53:06Z",
+          "sha256": "b04e38a71b65c973bd5a04a961f245bfd9c690bd24e3b5853cacd29457cc76ee",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-c5263d61b6a9bbe5"
+        },
+        {
+          "id": "s2",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/328M50000040011_20261217_508M60000040067?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-29T03:53:06Z",
+          "sha256": "fe9b69731c28eeb928077e5edab413acd400ed99f44d29dfad43e761fe23658c",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-c5263d61b6a9bbe5"
+        },
+        {
+          "id": "s3",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/328M50000040011_20260901_506M60000040032?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-29T03:53:07Z",
+          "sha256": "9bad720ed345961fc51a55eb293ab493df5516ae892709b11fa49fc5ae3ef873",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-c5263d61b6a9bbe5"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f1",
+          "category": "instrument_form",
+          "status": "confirmed",
+          "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-c5263d61b6a9bbe5#instrument_form",
+          "value": "in_force_instrument"
+        },
+        {
+          "id": "f2",
+          "category": "promulgation_date",
+          "status": "confirmed",
+          "statement": "Promulgated 2026-12-17 (e-Gov revision record).",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-c5263d61b6a9bbe5#promulgation_date"
+        },
+        {
+          "id": "f3",
+          "category": "effective_date",
+          "status": "confirmed",
+          "statement": "Effective 2026-12-17 (e-Gov revision record).",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-c5263d61b6a9bbe5#effective_date"
+        },
+        {
+          "id": "f4",
+          "category": "partial_effective_date",
+          "status": "not_applicable",
+          "statement": "Single commencement stage.",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-c5263d61b6a9bbe5#partial_effective_date"
+        },
+        {
+          "id": "f5",
+          "category": "amended_provisions",
+          "status": "confirmed",
+          "statement": "Provisions changed (e-Gov old/new text): 第11条の5",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-c5263d61b6a9bbe5#amended_provisions"
+        },
+        {
+          "id": "f6",
+          "category": "old_vs_new",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f7",
+          "category": "scope",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f8",
+          "category": "obligation_type",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f9",
+          "category": "transitional_measures",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f10",
+          "category": "delegation",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f11",
+          "category": "policy_background",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f12",
+          "category": "business_impact",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        }
+      ],
+      "unresolved": []
+    }
+  },
+  "attempt": "2026-12-29"
+}

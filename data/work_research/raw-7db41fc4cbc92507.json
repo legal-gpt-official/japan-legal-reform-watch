@@ -1,0 +1,372 @@
+{
+  "record": {
+    "id": "raw-7db41fc4cbc92507",
+    "first_seen_at": "2026-12-29",
+    "source_url": "https://elaws.e-gov.go.jp/document?lawid=417CO0000000146_20270529_508CO0000000378",
+    "title_ja": "公益通報者保護法別表第八号の法律を定める政令の一部を改正する政令",
+    "stage": "Promulgated",
+    "published_at": "2026-12-16",
+    "area": "Corporate / Governance",
+    "comment_deadline": "",
+    "relevance_score": 22.0,
+    "raw_content_hash": "31954afc2510d11a4c0715dde4abf1525d02cc3b0dcc02a51fc1d8a2cd87bccc",
+    "source_type": "law_api",
+    "raw_summary": "更新一覧日: 20261228; 対象法令: 公益通報者保護法別表第八号の法律を定める政令; 法令番号: 平成十七年政令第百四十六号; 改正法令: 公益通報者保護法別表第八号の法律を定める政令の一部を改正する政令; 改正法令番号: 令和八年政令第三百七十八号; 公布日: 2026-12-16",
+    "reason": "awaiting_review"
+  },
+  "law": {
+    "schema_version": 1,
+    "seed_item_id": "raw-7db41fc4cbc92507",
+    "queue_id": null,
+    "title_ja": "公益通報者保護法別表第八号の法律を定める政令の一部を改正する政令",
+    "related_item_ids": [
+      "raw-7db41fc4cbc92507"
+    ],
+    "source_fingerprint": "sha256:adbf670a0a37888641bc9756314d8774",
+    "status": "ready",
+    "instruments": [
+      {
+        "status": "ok",
+        "law_id": "417CO0000000146",
+        "law_title": "公益通報者保護法別表第八号の法律を定める政令",
+        "law_num": "平成十七年政令第百四十六号",
+        "revision_id": "417CO0000000146_20270529_508CO0000000378",
+        "previous_revision_id": "417CO0000000146_20270401_507CO0000000341",
+        "amendment_law_id": "508CO0000000378",
+        "amendment_law_num": "令和八年政令第三百七十八号",
+        "amendment_law_title": "公益通報者保護法別表第八号の法律を定める政令の一部を改正する政令",
+        "promulgation_date": "2026-12-16",
+        "effective_stages": [
+          {
+            "revision_id": "417CO0000000146_20270529_508CO0000000378",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "民事裁判情報の活用の促進に関する法律（令和七年法律第四十九号）附則第一条ただし書に規定する規定の施行の日",
+            "outer_limit": "2027-05-29",
+            "status": "UnEnforced"
+          }
+        ],
+        "instrument_form": "promulgated_instrument",
+        "stage": "promulgated",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/417CO0000000146",
+          "sha256": "1fc8de95b2cdb8f15cf922e4cb8e79e60d1603369c34cdf570372d142eba30ad",
+          "fetched_at": "2026-12-29T03:54:11Z"
+        },
+        "law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/417CO0000000146_20270529_508CO0000000378?response_format=json&law_full_text_format=json",
+          "sha256": "9542cd18534623816feb20d57dfe4b60eeee912e3fac307a18f704819d2ce27c",
+          "fetched_at": "2026-12-29T03:54:12Z"
+        },
+        "supplementary_provisions": "附 則この政令は、民事裁判情報の活用の促進に関する法律（令和七年法律第四十九号）附則第一条ただし書に規定する規定の施行の日から施行する。",
+        "effective_sentences": [
+          "附 則この政令は、民事裁判情報の活用の促進に関する法律（令和七年法律第四十九号）附則第一条ただし書に規定する規定の施行の日から施行する。"
+        ],
+        "transitional_sentences": [],
+        "previous_law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/417CO0000000146_20270401_507CO0000000341?response_format=json&law_full_text_format=json",
+          "sha256": "cc6d16905f562c253328b34f8c9cf3f5f6fc11bc3bddc80800495f48cb0f9416",
+          "fetched_at": "2026-12-29T03:54:12Z"
+        },
+        "diff": {
+          "added": [],
+          "changed": [
+            {
+              "path": "本則/項1",
+              "label": "項1",
+              "old": "公益通報者保護法別表第八号の政令で定める法律は、次のとおりとする。一 爆発物取締罰則（明治十七年太政官布告第三十二号）\n二 削除\n三 二十歳未満ノ者ノ喫煙ノ禁止ニ関スル法律（明治三十三年法律第三十三号）\n四 鉄道営業法（明治三十三年法律第六十五号）\n五 担保付社債信託法（明治三十八年法律第五十二号）\n六 軌道法（大正十年法律第七十六号）\n七 二十歳未満ノ者ノ飲酒ノ禁止ニ関スル法律（大正十一年法律第二十号）\n八 健康保険法（大正十一年法律第七十号）\n九 暴力行為等処罰に関する法律（大正十五年法律第六十号）\n十 無尽業法（昭和六年法律第四十二号）\n十一 船舶安全法（昭和八年法律第十一号）\n十二 森林保険法（昭和十二年法律第二十五号）\n十三 船員保険法（昭和十四年法律第七十三号）\n十四 金融機関の信託業務の兼営等に関する法律（昭和十八年法律第四十三号）\n十五 労働関係調整法（昭和二十一年法律第二十五号）\n十六 物価統制令（昭和二十一年勅令第百十八号）\n十七 学校教育法（昭和二十二年法律第二十六号）\n十八 労働基準法（昭和二十二年法律第四十九号）\n十九 労働者災害補償保険法（昭和二十二年法律第五十号）\n二十 私的独占の禁止及び公正取引の確保に関する法律（昭和二十二年法律第五十四号）\n二十一 船員法（昭和二十二年法律第百号）\n二十二 災害救助法（昭和二十二年法律第百十八号）\n二十三 農業協同組合法（昭和二十二年法律第百三十二号）\n二十四 職業安定法（昭和二十二年法律第百四十一号）\n二十五 児童福祉法（昭和二十二年法律第百六十四号）\n二十六 郵便法（昭和二十二年法律第百六十五号）\n二十七 農業保険法（昭和二十二年法律第百八十五号）\n二十八 あん摩マツサージ指圧師、はり師、きゆう師等に関する法律（昭和二十二年法律第二百十七号）\n二十九 理容師法（昭和二十二年法律第二百三十四号）\n三十 栄養士法（昭和二十二年法律第二百四十五号）\n三十一 墓地、埋葬等に関する法律（昭和二十三年法律第四十八号）\n三十二 農薬取締法（昭和二十三年法律第八十二号）\n三十三 公認会計士法（昭和二十三年法律第百三号）\n三十四 風俗営業等の規制及び業務の適正化等に関する法律（昭和二十三年法律第百二十二号）\n三十五 大麻草の栽培の規制に関する法律（昭和二十三年法律第百二十四号）\n三十六 温泉法（昭和二十三年法律第百二十五号）\n三十七 船員職業安定法（昭和二十三年法律第百三十号）\n三十八 興行場法（昭和二十三年法律第百三十七号）\n三十九 旅館業法（昭和二十三年法律第百三十八号）\n四十 公衆浴場法（昭和二十三年法律第百三十九号）\n四十一 化製場等に関する法律（昭和二十三年法律第百四十号）\n四十二 母体保護法（昭和二十三年法律第百五十六号）\n四十三 港則法（昭和二十三年法律第百七十四号）\n四十四 消防法（昭和二十三年法律第百八十六号）\n四十五 消費生活協同組合法（昭和二十三年法律第二百号）\n四十六 医師法（昭和二十三年法律第二百一号）\n四十七 歯科医師法（昭和二十三年法律第二百二号）\n四十八 保健師助産師看護師法（昭和二十三年法律第二百三号）\n四十九 歯科衛生士法（昭和二十三年法律第二百四号）\n五十 医療法（昭和二十三年法律第二百五号）\n五十一 水産業協同組合法（昭和二十三年法律第二百四十二号）\n五十二 鉱山保安法（昭和二十四年法律第七十号）\n五十二の二 郵便切手類販売所等に関する法律（昭和二十四年法律第九十一号）\n五十三 航路標識法（昭和二十四年法律第九十九号）\n五十四 建設業法（昭和二十四年法律",
+              "new": "公益通報者保護法別表第八号の政令で定める法律は、次のとおりとする。一 爆発物取締罰則（明治十七年太政官布告第三十二号）\n二 削除\n三 二十歳未満ノ者ノ喫煙ノ禁止ニ関スル法律（明治三十三年法律第三十三号）\n四 鉄道営業法（明治三十三年法律第六十五号）\n五 担保付社債信託法（明治三十八年法律第五十二号）\n六 軌道法（大正十年法律第七十六号）\n七 二十歳未満ノ者ノ飲酒ノ禁止ニ関スル法律（大正十一年法律第二十号）\n八 健康保険法（大正十一年法律第七十号）\n九 暴力行為等処罰に関する法律（大正十五年法律第六十号）\n十 無尽業法（昭和六年法律第四十二号）\n十一 船舶安全法（昭和八年法律第十一号）\n十二 森林保険法（昭和十二年法律第二十五号）\n十三 船員保険法（昭和十四年法律第七十三号）\n十四 金融機関の信託業務の兼営等に関する法律（昭和十八年法律第四十三号）\n十五 労働関係調整法（昭和二十一年法律第二十五号）\n十六 物価統制令（昭和二十一年勅令第百十八号）\n十七 学校教育法（昭和二十二年法律第二十六号）\n十八 労働基準法（昭和二十二年法律第四十九号）\n十九 労働者災害補償保険法（昭和二十二年法律第五十号）\n二十 私的独占の禁止及び公正取引の確保に関する法律（昭和二十二年法律第五十四号）\n二十一 船員法（昭和二十二年法律第百号）\n二十二 災害救助法（昭和二十二年法律第百十八号）\n二十三 農業協同組合法（昭和二十二年法律第百三十二号）\n二十四 職業安定法（昭和二十二年法律第百四十一号）\n二十五 児童福祉法（昭和二十二年法律第百六十四号）\n二十六 郵便法（昭和二十二年法律第百六十五号）\n二十七 農業保険法（昭和二十二年法律第百八十五号）\n二十八 あん摩マツサージ指圧師、はり師、きゆう師等に関する法律（昭和二十二年法律第二百十七号）\n二十九 理容師法（昭和二十二年法律第二百三十四号）\n三十 栄養士法（昭和二十二年法律第二百四十五号）\n三十一 墓地、埋葬等に関する法律（昭和二十三年法律第四十八号）\n三十二 農薬取締法（昭和二十三年法律第八十二号）\n三十三 公認会計士法（昭和二十三年法律第百三号）\n三十四 風俗営業等の規制及び業務の適正化等に関する法律（昭和二十三年法律第百二十二号）\n三十五 大麻草の栽培の規制に関する法律（昭和二十三年法律第百二十四号）\n三十六 温泉法（昭和二十三年法律第百二十五号）\n三十七 船員職業安定法（昭和二十三年法律第百三十号）\n三十八 興行場法（昭和二十三年法律第百三十七号）\n三十九 旅館業法（昭和二十三年法律第百三十八号）\n四十 公衆浴場法（昭和二十三年法律第百三十九号）\n四十一 化製場等に関する法律（昭和二十三年法律第百四十号）\n四十二 母体保護法（昭和二十三年法律第百五十六号）\n四十三 港則法（昭和二十三年法律第百七十四号）\n四十四 消防法（昭和二十三年法律第百八十六号）\n四十五 消費生活協同組合法（昭和二十三年法律第二百号）\n四十六 医師法（昭和二十三年法律第二百一号）\n四十七 歯科医師法（昭和二十三年法律第二百二号）\n四十八 保健師助産師看護師法（昭和二十三年法律第二百三号）\n四十九 歯科衛生士法（昭和二十三年法律第二百四号）\n五十 医療法（昭和二十三年法律第二百五号）\n五十一 水産業協同組合法（昭和二十三年法律第二百四十二号）\n五十二 鉱山保安法（昭和二十四年法律第七十号）\n五十二の二 郵便切手類販売所等に関する法律（昭和二十四年法律第九十一号）\n五十三 航路標識法（昭和二十四年法律第九十九号）\n五十四 建設業法（昭和二十四年法律",
+              "citation_only": false,
+              "spans": [
+                {
+                  "op": "insert",
+                  "before": "百七十六 学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律（令和六年法律第六十九号）\n四百七十七 重要電子計算機に対する不正な行為による被害の防止に関する法律（令和七年法律第四十二号）\n四百七十八 ",
+                  "old": "",
+                  "new": "民事裁判情報の活用の促進に関する法律（令和七年法律第四十九号）\n四百七十九 ",
+                  "after": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）\n四百八十 盗難特定金属製物品の処分の防止等に関する法律（令和七年法律第七十五号）",
+                  "sentence": "四百七十八 民事裁判情報の活用の促進に関する法律（令和七年法律第四十九号）\n四百七十九 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）"
+                },
+                {
+                  "op": "replace",
+                  "before": "第六十九号）\n四百七十七 重要電子計算機に対する不正な行為による被害の防止に関する法律（令和七年法律第四十二号）\n四百七十八 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）\n四百",
+                  "old": "七",
+                  "new": "八",
+                  "after": "十 盗難特定金属製物品の処分の防止等に関する法律（令和七年法律第七十五号）",
+                  "sentence": "四百八十 盗難特定金属製物品の処分の防止等に関する法律（令和七年法律第七十五号）"
+                },
+                {
+                  "op": "delete",
+                  "before": "十九号）\n四百七十七 重要電子計算機に対する不正な行為による被害の防止に関する法律（令和七年法律第四十二号）\n四百七十八 円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律（令和七年法律第六十七号）\n四百七十",
+                  "old": "九",
+                  "new": "",
+                  "after": " 盗難特定金属製物品の処分の防止等に関する法律（令和七年法律第七十五号）",
+                  "sentence": "四百八十 盗難特定金属製物品の処分の防止等に関する法律（令和七年法律第七十五号）"
+                }
+              ],
+              "full_length": {
+                "old": 18113,
+                "new": 18150
+              }
+            }
+          ],
+          "removed": [],
+          "counts": {
+            "added": 0,
+            "changed": 1,
+            "citation_only": 0,
+            "removed": 0
+          }
+        },
+        "text_status": "ok",
+        "delegation_sentences": [
+          {
+            "label": "項1",
+            "kind": "further",
+            "sentence": "公益通報者保護法別表第八号の政令で定める法律は、次のとおりとする。"
+          }
+        ],
+        "modality_sentences": [],
+        "raw_id": "raw-7db41fc4cbc92507"
+      }
+    ],
+    "drafts": [],
+    "fetch_errors": [],
+    "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+    "facts": {
+      "instrument_form": {
+        "status": "machine_confirmed",
+        "value": "promulgated_instrument",
+        "stage": "promulgated",
+        "evidence": [
+          "417CO0000000146_20270529_508CO0000000378"
+        ]
+      },
+      "promulgation_date": {
+        "status": "machine_confirmed",
+        "value": "2026-12-16",
+        "evidence": [
+          "417CO0000000146_20270529_508CO0000000378"
+        ]
+      },
+      "effective_date": {
+        "status": "machine_confirmed",
+        "value": [],
+        "delegated": [
+          {
+            "enforcement_comment": "民事裁判情報の活用の促進に関する法律（令和七年法律第四十九号）附則第一条ただし書に規定する規定の施行の日",
+            "outer_limit": "2027-05-29"
+          }
+        ],
+        "evidence": [
+          "417CO0000000146_20270529_508CO0000000378"
+        ]
+      },
+      "partial_effective_date": {
+        "status": "machine_confirmed",
+        "value": null,
+        "note": "single commencement stage"
+      },
+      "amended_provisions": {
+        "status": "machine_confirmed",
+        "value": [
+          "項1"
+        ],
+        "evidence": [
+          "417CO0000000146_20270529_508CO0000000378"
+        ]
+      },
+      "old_vs_new": {
+        "status": "requires_ai",
+        "note": "diff below is exact; describe its legal effect from the quoted texts"
+      },
+      "transitional_measures": {
+        "status": "machine_confirmed",
+        "value": [],
+        "note": "the amending instrument's supplementary provisions contain no transitional sentence"
+      },
+      "delegation": {
+        "status": "requires_ai",
+        "value": [
+          {
+            "label": "項1",
+            "kind": "further",
+            "sentence": "公益通報者保護法別表第八号の政令で定める法律は、次のとおりとする。"
+          }
+        ],
+        "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+      },
+      "scope": {
+        "status": "requires_ai"
+      },
+      "obligation_type": {
+        "status": "requires_ai",
+        "hints": []
+      },
+      "policy_background": {
+        "status": "requires_ai"
+      },
+      "business_impact": {
+        "status": "requires_ai"
+      }
+    },
+    "case_file_template": {
+      "schema_version": 1,
+      "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+      "kind": "new",
+      "queue_id": null,
+      "seed_item_id": "raw-7db41fc4cbc92507",
+      "hold": null,
+      "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/417CO0000000146",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-29T03:54:11Z",
+          "sha256": "1fc8de95b2cdb8f15cf922e4cb8e79e60d1603369c34cdf570372d142eba30ad",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-7db41fc4cbc92507"
+        },
+        {
+          "id": "s2",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/417CO0000000146_20270529_508CO0000000378?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-29T03:54:12Z",
+          "sha256": "9542cd18534623816feb20d57dfe4b60eeee912e3fac307a18f704819d2ce27c",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-7db41fc4cbc92507"
+        },
+        {
+          "id": "s3",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/417CO0000000146_20270401_507CO0000000341?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-29T03:54:12Z",
+          "sha256": "cc6d16905f562c253328b34f8c9cf3f5f6fc11bc3bddc80800495f48cb0f9416",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-7db41fc4cbc92507"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f1",
+          "category": "instrument_form",
+          "status": "confirmed",
+          "statement": "e-Gov records the amendment as promulgated (promulgated_instrument) as of the evidence date.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-7db41fc4cbc92507#instrument_form",
+          "value": "promulgated_instrument"
+        },
+        {
+          "id": "f2",
+          "category": "promulgation_date",
+          "status": "confirmed",
+          "statement": "Promulgated 2026-12-16 (e-Gov revision record).",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-7db41fc4cbc92507#promulgation_date"
+        },
+        {
+          "id": "f3",
+          "category": "effective_date",
+          "status": "not_applicable",
+          "statement": "No fixed effective date; a stage is left to a Cabinet Order (outer limit 2027-05-29, not a fixed date) (e-Gov revision record).",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-7db41fc4cbc92507#effective_date"
+        },
+        {
+          "id": "f4",
+          "category": "partial_effective_date",
+          "status": "not_applicable",
+          "statement": "Single commencement stage.",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-7db41fc4cbc92507#partial_effective_date"
+        },
+        {
+          "id": "f5",
+          "category": "amended_provisions",
+          "status": "confirmed",
+          "statement": "Provisions changed (e-Gov old/new text): 項1",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-7db41fc4cbc92507#amended_provisions"
+        },
+        {
+          "id": "f6",
+          "category": "old_vs_new",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f7",
+          "category": "scope",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f8",
+          "category": "obligation_type",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f9",
+          "category": "transitional_measures",
+          "status": "not_applicable",
+          "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-7db41fc4cbc92507#transitional_measures"
+        },
+        {
+          "id": "f10",
+          "category": "delegation",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f11",
+          "category": "policy_background",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f12",
+          "category": "business_impact",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        }
+      ],
+      "unresolved": []
+    }
+  },
+  "attempt": "2026-12-29"
+}

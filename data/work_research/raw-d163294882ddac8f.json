@@ -1,0 +1,420 @@
+{
+  "record": {
+    "id": "raw-d163294882ddac8f",
+    "first_seen_at": "2026-12-29",
+    "source_url": "https://elaws.e-gov.go.jp/document?lawid=410M50000100099_20270401_508M60000100163",
+    "title_ja": "感染症の予防及び感染症の患者に対する医療に関する法律施行規則の一部を改正する省令",
+    "stage": "Scheduled to Take Effect",
+    "published_at": "2026-12-16",
+    "area": "Healthcare / Pharmaceuticals",
+    "comment_deadline": "",
+    "relevance_score": 35.0,
+    "raw_content_hash": "c730958339590e1499546d84fe4e4a48aad13622fa8a3355b6eec7d812c71cc9",
+    "source_type": "law_api",
+    "raw_summary": "更新一覧日: 20261228; 対象法令: 感染症の予防及び感染症の患者に対する医療に関する法律施行規則; 法令番号: 平成十年厚生省令第九十九号; 改正法令: 感染症の予防及び感染症の患者に対する医療に関する法律施行規則の一部を改正する省令; 改正法令番号: 令和八年厚生労働省令第百六十三号; 公布日: 2026-12-16; 施行日: 2027-04-01",
+    "reason": "awaiting_review"
+  },
+  "law": {
+    "schema_version": 1,
+    "seed_item_id": "raw-d163294882ddac8f",
+    "queue_id": null,
+    "title_ja": "感染症の予防及び感染症の患者に対する医療に関する法律施行規則の一部を改正する省令",
+    "related_item_ids": [
+      "raw-b957e08ccb143bf2",
+      "raw-d163294882ddac8f"
+    ],
+    "source_fingerprint": "sha256:6f363504642ef044bd5e8fa2166a24d6",
+    "status": "ready",
+    "instruments": [
+      {
+        "status": "ok",
+        "law_id": "410M50000100099",
+        "law_title": "感染症の予防及び感染症の患者に対する医療に関する法律施行規則",
+        "law_num": "平成十年厚生省令第九十九号",
+        "revision_id": "410M50000100099_20270401_508M60000100163",
+        "previous_revision_id": "410M50000100099_20261001_508M60000100144",
+        "amendment_law_id": "508M60000100163",
+        "amendment_law_num": "令和八年厚生労働省令第百六十三号",
+        "amendment_law_title": "感染症の予防及び感染症の患者に対する医療に関する法律施行規則の一部を改正する省令",
+        "promulgation_date": "2026-12-16",
+        "effective_stages": [
+          {
+            "revision_id": "410M50000100099_20270401_508M60000100163",
+            "effective_date": "2027-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          }
+        ],
+        "instrument_form": "promulgated_instrument",
+        "stage": "promulgated",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/410M50000100099",
+          "sha256": "34099d42da66ca56755c61a74f77da2ac9b79074c32eb2880ede4d64fe51638a",
+          "fetched_at": "2026-12-29T03:53:07Z"
+        },
+        "law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/410M50000100099_20270401_508M60000100163?response_format=json&law_full_text_format=json",
+          "sha256": "c742c7d91cc216286499772198a92c4e19d8f3ad7ac44bbff73cefe9ec6b85ad",
+          "fetched_at": "2026-12-29T03:53:08Z"
+        },
+        "supplementary_provisions": "附 則この省令は、令和九年四月一日から施行する。",
+        "effective_sentences": [
+          "附 則この省令は、令和九年四月一日から施行する。"
+        ],
+        "transitional_sentences": [],
+        "previous_law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/410M50000100099_20261001_508M60000100144?response_format=json&law_full_text_format=json",
+          "sha256": "419172a0bab058ce30af8283cdde51a6e2e1284f36ed788c57a1ed4b1df55f56",
+          "fetched_at": "2026-12-29T03:53:08Z"
+        },
+        "diff": {
+          "added": [],
+          "changed": [
+            {
+              "path": "本則/第27_2_2条",
+              "label": "第27条の2の2",
+              "old": "（健康診断の方法） 第二十七条の二の二 法第九章の規定によって行うべき健康診断の方法は、喀痰かくたん検査、胸部エックス線検査、聴診、打診その他必要な検査とする。\n２ 前項の規定は、法第十七条第一項及び第二項の規定によって行うべき結核にかかっているかどうかに関する医師の健康診断について準用する。",
+              "new": "（健康診断の方法） 第二十七条の二の二 法第九章の規定によって行うべき健康診断の方法は、胸部エックス線検査その他の必要な検査とする。\n２ 前項の規定は、法第十七条第一項及び第二項の規定によって行うべき結核にかかっているかどうかに関する医師の健康診断について準用する。",
+              "citation_only": false,
+              "spans": [
+                {
+                  "op": "delete",
+                  "before": "（健康診断の方法） 第二十七条の二の二 法第九章の規定によって行うべき健康診断の方法は、",
+                  "old": "喀痰かくたん検査、",
+                  "new": "",
+                  "after": "胸部エックス線検査その他の必要な検査とする。\n２ 前項の規定は、法第十七条第一項及び第二項の規定によって行うべき結核にかかっているかどうかに関する医師の健康診断について準用する。",
+                  "sentence": "（健康診断の方法） 第二十七条の二の二 法第九章の規定によって行うべき健康診断の方法は、胸部エックス線検査その他の必要な検査とする。"
+                },
+                {
+                  "op": "delete",
+                  "before": "（健康診断の方法） 第二十七条の二の二 法第九章の規定によって行うべき健康診断の方法は、喀痰かくたん検査、胸部エックス線検査",
+                  "old": "、聴診、打診",
+                  "new": "",
+                  "after": "その他の必要な検査とする。\n２ 前項の規定は、法第十七条第一項及び第二項の規定によって行うべき結核にかかっているかどうかに関する医師の健康診断について準用する。",
+                  "sentence": "（健康診断の方法） 第二十七条の二の二 法第九章の規定によって行うべき健康診断の方法は、胸部エックス線検査その他の必要な検査とする。"
+                },
+                {
+                  "op": "insert",
+                  "before": "（健康診断の方法） 第二十七条の二の二 法第九章の規定によって行うべき健康診断の方法は、喀痰かくたん検査、胸部エックス線検査、聴診、打診その他",
+                  "old": "",
+                  "new": "の",
+                  "after": "必要な検査とする。\n２ 前項の規定は、法第十七条第一項及び第二項の規定によって行うべき結核にかかっているかどうかに関する医師の健康診断について準用する。",
+                  "sentence": "（健康診断の方法） 第二十七条の二の二 法第九章の規定によって行うべき健康診断の方法は、胸部エックス線検査その他の必要な検査とする。"
+                }
+              ],
+              "full_length": {
+                "old": 147,
+                "new": 133
+              }
+            },
+            {
+              "path": "本則/第27_9条",
+              "label": "第27条の9",
+              "old": "（精密検査の方法） 第二十七条の九 法第五十三条の十三に規定する厚生労働省令で定める精密検査の方法は、結核菌検査、聴診、打診その他必要な検査とする。",
+              "new": "（精密検査の方法） 第二十七条の九 法第五十三条の十三に規定する厚生労働省令で定める精密検査の方法は、結核菌検査その他の必要な検査とする。",
+              "citation_only": false,
+              "spans": [
+                {
+                  "op": "delete",
+                  "before": "（精密検査の方法） 第二十七条の九 法第五十三条の十三に規定する厚生労働省令で定める精密検査の方法は、結核菌検査",
+                  "old": "、聴診、打診",
+                  "new": "",
+                  "after": "その他の必要な検査とする。",
+                  "sentence": "（精密検査の方法） 第二十七条の九 法第五十三条の十三に規定する厚生労働省令で定める精密検査の方法は、結核菌検査その他の必要な検査とする。"
+                },
+                {
+                  "op": "insert",
+                  "before": "（精密検査の方法） 第二十七条の九 法第五十三条の十三に規定する厚生労働省令で定める精密検査の方法は、結核菌検査、聴診、打診その他",
+                  "old": "",
+                  "new": "の",
+                  "after": "必要な検査とする。",
+                  "sentence": "（精密検査の方法） 第二十七条の九 法第五十三条の十三に規定する厚生労働省令で定める精密検査の方法は、結核菌検査その他の必要な検査とする。"
+                }
+              ],
+              "full_length": {
+                "old": 74,
+                "new": 69
+              }
+            }
+          ],
+          "removed": [],
+          "counts": {
+            "added": 0,
+            "changed": 2,
+            "citation_only": 0,
+            "removed": 0
+          }
+        },
+        "text_status": "ok",
+        "delegation_sentences": [
+          {
+            "label": "第27条の9",
+            "kind": "implements",
+            "sentence": "（精密検査の方法） 第二十七条の九 法第五十三条の十三に規定する厚生労働省令で定める精密検査の方法は、結核菌検査その他の必要な検査とする。"
+          }
+        ],
+        "modality_sentences": [],
+        "raw_id": "raw-d163294882ddac8f"
+      }
+    ],
+    "drafts": [
+      {
+        "raw_id": "raw-b957e08ccb143bf2",
+        "title": "感染症の予防及び感染症の患者に対する医療に関する法律施行規則の一部を改正する省令案に関する御意見の募集について",
+        "draft_name": "感染症の予防及び感染症の患者に対する医療に関する法律施行規則の一部を改正する省令",
+        "source_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260216&Mode=0",
+        "published": "2026-10-10",
+        "deadline": "2026-11-09",
+        "resolution": {
+          "status": "resolved",
+          "method": "repository_egov_history_exact_title",
+          "candidates": [
+            {
+              "revision_id": "410M50000100099_20270401_508M60000100163",
+              "amendment_law_num": "令和八年厚生労働省令第百六十三号",
+              "law_title": "感染症の予防及び感染症の患者に対する医療に関する法律施行規則"
+            }
+          ],
+          "candidate_count": 1
+        },
+        "documents_status": "not_requested"
+      }
+    ],
+    "fetch_errors": [],
+    "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+    "facts": {
+      "instrument_form": {
+        "status": "machine_confirmed",
+        "value": "promulgated_instrument",
+        "stage": "promulgated",
+        "evidence": [
+          "410M50000100099_20270401_508M60000100163"
+        ]
+      },
+      "promulgation_date": {
+        "status": "machine_confirmed",
+        "value": "2026-12-16",
+        "evidence": [
+          "410M50000100099_20270401_508M60000100163"
+        ]
+      },
+      "effective_date": {
+        "status": "machine_confirmed",
+        "value": "2027-04-01",
+        "delegated": [],
+        "evidence": [
+          "410M50000100099_20270401_508M60000100163"
+        ]
+      },
+      "partial_effective_date": {
+        "status": "machine_confirmed",
+        "value": null,
+        "note": "single commencement stage"
+      },
+      "amended_provisions": {
+        "status": "machine_confirmed",
+        "value": [
+          "第27条の2の2",
+          "第27条の9"
+        ],
+        "evidence": [
+          "410M50000100099_20270401_508M60000100163"
+        ]
+      },
+      "old_vs_new": {
+        "status": "requires_ai",
+        "note": "diff below is exact; describe its legal effect from the quoted texts"
+      },
+      "transitional_measures": {
+        "status": "machine_confirmed",
+        "value": [],
+        "note": "the amending instrument's supplementary provisions contain no transitional sentence"
+      },
+      "delegation": {
+        "status": "requires_ai",
+        "value": [
+          {
+            "label": "第27条の9",
+            "kind": "implements",
+            "sentence": "（精密検査の方法） 第二十七条の九 法第五十三条の十三に規定する厚生労働省令で定める精密検査の方法は、結核菌検査その他の必要な検査とする。"
+          }
+        ],
+        "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+      },
+      "scope": {
+        "status": "requires_ai"
+      },
+      "obligation_type": {
+        "status": "requires_ai",
+        "hints": []
+      },
+      "policy_background": {
+        "status": "requires_ai"
+      },
+      "business_impact": {
+        "status": "requires_ai"
+      }
+    },
+    "case_file_template": {
+      "schema_version": 1,
+      "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+      "kind": "new",
+      "queue_id": null,
+      "seed_item_id": "raw-d163294882ddac8f",
+      "hold": null,
+      "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/410M50000100099",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-29T03:53:07Z",
+          "sha256": "34099d42da66ca56755c61a74f77da2ac9b79074c32eb2880ede4d64fe51638a",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-d163294882ddac8f"
+        },
+        {
+          "id": "s2",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/410M50000100099_20270401_508M60000100163?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-29T03:53:08Z",
+          "sha256": "c742c7d91cc216286499772198a92c4e19d8f3ad7ac44bbff73cefe9ec6b85ad",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-d163294882ddac8f"
+        },
+        {
+          "id": "s3",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/410M50000100099_20261001_508M60000100144?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-29T03:53:08Z",
+          "sha256": "419172a0bab058ce30af8283cdde51a6e2e1284f36ed788c57a1ed4b1df55f56",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-d163294882ddac8f"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f1",
+          "category": "instrument_form",
+          "status": "confirmed",
+          "statement": "e-Gov records the amendment as promulgated (promulgated_instrument) as of the evidence date.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-d163294882ddac8f#instrument_form",
+          "value": "promulgated_instrument"
+        },
+        {
+          "id": "f2",
+          "category": "promulgation_date",
+          "status": "confirmed",
+          "statement": "Promulgated 2026-12-16 (e-Gov revision record).",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-d163294882ddac8f#promulgation_date"
+        },
+        {
+          "id": "f3",
+          "category": "effective_date",
+          "status": "confirmed",
+          "statement": "Effective 2027-04-01 (e-Gov revision record).",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-d163294882ddac8f#effective_date"
+        },
+        {
+          "id": "f4",
+          "category": "partial_effective_date",
+          "status": "not_applicable",
+          "statement": "Single commencement stage.",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-d163294882ddac8f#partial_effective_date"
+        },
+        {
+          "id": "f5",
+          "category": "amended_provisions",
+          "status": "confirmed",
+          "statement": "Provisions changed (e-Gov old/new text): 第27条の2の2, 第27条の9",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-d163294882ddac8f#amended_provisions"
+        },
+        {
+          "id": "f6",
+          "category": "old_vs_new",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f7",
+          "category": "scope",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f8",
+          "category": "obligation_type",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f9",
+          "category": "transitional_measures",
+          "status": "not_applicable",
+          "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-d163294882ddac8f#transitional_measures"
+        },
+        {
+          "id": "f10",
+          "category": "delegation",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f11",
+          "category": "policy_background",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f12",
+          "category": "business_impact",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        }
+      ],
+      "unresolved": []
+    }
+  },
+  "attempt": "2026-12-29"
+}

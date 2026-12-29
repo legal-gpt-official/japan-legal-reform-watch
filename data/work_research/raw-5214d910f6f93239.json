@@ -1,0 +1,363 @@
+{
+  "record": {
+    "id": "raw-5214d910f6f93239",
+    "first_seen_at": "2026-12-29",
+    "source_url": "https://elaws.e-gov.go.jp/document?lawid=417M60001000022_20270112_508M60001000031",
+    "title_ja": "下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令の一部を改正する省令",
+    "stage": "Scheduled to Take Effect",
+    "published_at": "2026-12-16",
+    "area": "Energy / Environment",
+    "comment_deadline": "",
+    "relevance_score": 22.0,
+    "raw_content_hash": "088e28a10bbc44b68642821fce63258f2e2c815de08df7fdef0fe7ed8d635432",
+    "source_type": "law_api",
+    "raw_summary": "更新一覧日: 20261228; 対象法令: 下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令; 法令番号: 平成十七年環境省令第二十二号; 改正法令: 下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令の一部を改正する省令; 改正法令番号: 令和八年環境省令第三十一号; 公布日: 2026-12-16; 施行日: 2027-01-12",
+    "reason": "awaiting_review"
+  },
+  "law": {
+    "schema_version": 1,
+    "seed_item_id": "raw-5214d910f6f93239",
+    "queue_id": null,
+    "title_ja": "下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令の一部を改正する省令",
+    "related_item_ids": [
+      "raw-5214d910f6f93239"
+    ],
+    "source_fingerprint": "sha256:f03d7c28b4fce0af4e67adfb611136d9",
+    "status": "ready",
+    "instruments": [
+      {
+        "status": "ok",
+        "law_id": "417M60001000022",
+        "law_title": "下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令",
+        "law_num": "平成十七年環境省令第二十二号",
+        "revision_id": "417M60001000022_20270112_508M60001000031",
+        "previous_revision_id": "417M60001000022_20261216_508M60001000032",
+        "amendment_law_id": "508M60001000031",
+        "amendment_law_num": "令和八年環境省令第三十一号",
+        "amendment_law_title": "下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令の一部を改正する省令",
+        "promulgation_date": "2026-12-16",
+        "effective_stages": [
+          {
+            "revision_id": "417M60001000022_20270112_508M60001000031",
+            "effective_date": "2027-01-12",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          }
+        ],
+        "instrument_form": "promulgated_instrument",
+        "stage": "promulgated",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/417M60001000022",
+          "sha256": "9d314d9fb115deb3da5a574711941640845b2a8134214352e16336401613a84b",
+          "fetched_at": "2026-12-29T03:54:11Z"
+        },
+        "law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/417M60001000022_20270112_508M60001000031?response_format=json&law_full_text_format=json",
+          "sha256": "40650871e9f51b7fd17d71f5314c7fcecb06cfa85d09eb2f77897a494020c5b3",
+          "fetched_at": "2026-12-29T03:54:11Z"
+        },
+        "supplementary_provisions": "附 則この省令は、下水道法等の一部を改正する法律の施行の日（令和九年一月十二日）から施行する。",
+        "effective_sentences": [
+          "附 則この省令は、下水道法等の一部を改正する法律の施行の日（令和九年一月十二日）から施行する。"
+        ],
+        "transitional_sentences": [],
+        "previous_law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/417M60001000022_20261216_508M60001000032?response_format=json&law_full_text_format=json",
+          "sha256": "677a6fa785aa72302b3f2d62729eed5ebdee1ba82b2d103a5bc21dbd88d66bd0",
+          "fetched_at": "2026-12-29T03:54:11Z"
+        },
+        "diff": {
+          "added": [],
+          "changed": [
+            {
+              "path": "本則/項1",
+              "label": "項1",
+              "old": "下水道法（以下「法」という。）に規定する環境大臣の権限のうち、次に掲げるものは、地方環境局長に委任する。ただし、第五号に掲げる権限については、環境大臣が自ら行うことを妨げない。一 法第四条第三項（同条第六項において準用する場合を含む。）の規定により国土交通大臣に意見を述べること。\n二 法第四条第五項（同条第六項において準用する場合を含む。）の規定による通知を受理すること。\n三 法第二十五条の二十三第四項（同条第七項において準用する場合を含む。）の規定により国土交通大臣に意見を述べること。\n四 法第二十五条の二十三第六項（同条第七項において準用する場合を含む。）の規定による通知を受理すること。\n五 法第三十九条第二項の規定により必要な報告を徴すること。",
+              "new": "下水道法（以下「法」という。）に規定する環境大臣の権限のうち、次に掲げるものは、地方環境局長に委任する。ただし、第五号に掲げる権限については、環境大臣が自ら行うことを妨げない。一 法第四条第三項（同条第七項において準用する場合を含む。）の規定により国土交通大臣に意見を述べること。\n二 法第四条第五項（同条第七項において準用する場合を含む。）の規定による通知を受理すること。\n三 法第二十五条の二十三第四項（同条第八項において準用する場合を含む。）の規定により国土交通大臣に意見を述べること。\n四 法第二十五条の二十三第六項（同条第八項において準用する場合を含む。）の規定による通知を受理すること。\n五 法第三十九条第二項の規定により必要な報告を徴すること。",
+              "citation_only": false,
+              "spans": [
+                {
+                  "op": "replace",
+                  "before": "下水道法（以下「法」という。）に規定する環境大臣の権限のうち、次に掲げるものは、地方環境局長に委任する。ただし、第五号に掲げる権限については、環境大臣が自ら行うことを妨げない。一 法第四条第三項（同条第",
+                  "old": "六",
+                  "new": "七",
+                  "after": "項において準用する場合を含む。）の規定により国土交通大臣に意見を述べること。\n二 法第四条第五項（同条第七項において準用する場合を含む。）の規定による通知を受理すること。\n三 法第二十五条の二十三第四項（同条第八項において準用する場合を含む",
+                  "sentence": "一 法第四条第三項（同条第七項において準用する場合を含む。）の規定により国土交通大臣に意見を述べること。"
+                },
+                {
+                  "op": "replace",
+                  "before": "げるものは、地方環境局長に委任する。ただし、第五号に掲げる権限については、環境大臣が自ら行うことを妨げない。一 法第四条第三項（同条第六項において準用する場合を含む。）の規定により国土交通大臣に意見を述べること。\n二 法第四条第五項（同条第",
+                  "old": "六",
+                  "new": "七",
+                  "after": "項において準用する場合を含む。）の規定による通知を受理すること。\n三 法第二十五条の二十三第四項（同条第八項において準用する場合を含む。）の規定により国土交通大臣に意見を述べること。\n四 法第二十五条の二十三第六項（同条第八項において準用す",
+                  "sentence": "二 法第四条第五項（同条第七項において準用する場合を含む。）の規定による通知を受理すること。"
+                },
+                {
+                  "op": "replace",
+                  "before": "。一 法第四条第三項（同条第六項において準用する場合を含む。）の規定により国土交通大臣に意見を述べること。\n二 法第四条第五項（同条第六項において準用する場合を含む。）の規定による通知を受理すること。\n三 法第二十五条の二十三第四項（同条第",
+                  "old": "七",
+                  "new": "八",
+                  "after": "項において準用する場合を含む。）の規定により国土交通大臣に意見を述べること。\n四 法第二十五条の二十三第六項（同条第八項において準用する場合を含む。）の規定による通知を受理すること。\n五 法第三十九条第二項の規定により必要な報告を徴すること",
+                  "sentence": "三 法第二十五条の二十三第四項（同条第八項において準用する場合を含む。）の規定により国土交通大臣に意見を述べること。"
+                },
+                {
+                  "op": "replace",
+                  "before": "条第五項（同条第六項において準用する場合を含む。）の規定による通知を受理すること。\n三 法第二十五条の二十三第四項（同条第七項において準用する場合を含む。）の規定により国土交通大臣に意見を述べること。\n四 法第二十五条の二十三第六項（同条第",
+                  "old": "七",
+                  "new": "八",
+                  "after": "項において準用する場合を含む。）の規定による通知を受理すること。\n五 法第三十九条第二項の規定により必要な報告を徴すること。",
+                  "sentence": "四 法第二十五条の二十三第六項（同条第八項において準用する場合を含む。）の規定による通知を受理すること。"
+                }
+              ],
+              "full_length": {
+                "old": 329,
+                "new": 329
+              }
+            }
+          ],
+          "removed": [],
+          "counts": {
+            "added": 0,
+            "changed": 1,
+            "citation_only": 0,
+            "removed": 0
+          }
+        },
+        "text_status": "ok",
+        "delegation_sentences": [],
+        "modality_sentences": [],
+        "raw_id": "raw-5214d910f6f93239"
+      }
+    ],
+    "drafts": [],
+    "fetch_errors": [],
+    "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+    "facts": {
+      "instrument_form": {
+        "status": "machine_confirmed",
+        "value": "promulgated_instrument",
+        "stage": "promulgated",
+        "evidence": [
+          "417M60001000022_20270112_508M60001000031"
+        ]
+      },
+      "promulgation_date": {
+        "status": "machine_confirmed",
+        "value": "2026-12-16",
+        "evidence": [
+          "417M60001000022_20270112_508M60001000031"
+        ]
+      },
+      "effective_date": {
+        "status": "machine_confirmed",
+        "value": "2027-01-12",
+        "delegated": [],
+        "evidence": [
+          "417M60001000022_20270112_508M60001000031"
+        ]
+      },
+      "partial_effective_date": {
+        "status": "machine_confirmed",
+        "value": null,
+        "note": "single commencement stage"
+      },
+      "amended_provisions": {
+        "status": "machine_confirmed",
+        "value": [
+          "項1"
+        ],
+        "evidence": [
+          "417M60001000022_20270112_508M60001000031"
+        ]
+      },
+      "old_vs_new": {
+        "status": "requires_ai",
+        "note": "diff below is exact; describe its legal effect from the quoted texts"
+      },
+      "transitional_measures": {
+        "status": "machine_confirmed",
+        "value": [],
+        "note": "the amending instrument's supplementary provisions contain no transitional sentence"
+      },
+      "delegation": {
+        "status": "requires_ai",
+        "value": [],
+        "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+      },
+      "scope": {
+        "status": "requires_ai"
+      },
+      "obligation_type": {
+        "status": "requires_ai",
+        "hints": []
+      },
+      "policy_background": {
+        "status": "requires_ai"
+      },
+      "business_impact": {
+        "status": "requires_ai"
+      }
+    },
+    "case_file_template": {
+      "schema_version": 1,
+      "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+      "kind": "new",
+      "queue_id": null,
+      "seed_item_id": "raw-5214d910f6f93239",
+      "hold": null,
+      "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/417M60001000022",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-29T03:54:11Z",
+          "sha256": "9d314d9fb115deb3da5a574711941640845b2a8134214352e16336401613a84b",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-5214d910f6f93239"
+        },
+        {
+          "id": "s2",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/417M60001000022_20270112_508M60001000031?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-29T03:54:11Z",
+          "sha256": "40650871e9f51b7fd17d71f5314c7fcecb06cfa85d09eb2f77897a494020c5b3",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-5214d910f6f93239"
+        },
+        {
+          "id": "s3",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/417M60001000022_20261216_508M60001000032?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-29T03:54:11Z",
+          "sha256": "677a6fa785aa72302b3f2d62729eed5ebdee1ba82b2d103a5bc21dbd88d66bd0",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-5214d910f6f93239"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f1",
+          "category": "instrument_form",
+          "status": "confirmed",
+          "statement": "e-Gov records the amendment as promulgated (promulgated_instrument) as of the evidence date.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-5214d910f6f93239#instrument_form",
+          "value": "promulgated_instrument"
+        },
+        {
+          "id": "f2",
+          "category": "promulgation_date",
+          "status": "confirmed",
+          "statement": "Promulgated 2026-12-16 (e-Gov revision record).",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-5214d910f6f93239#promulgation_date"
+        },
+        {
+          "id": "f3",
+          "category": "effective_date",
+          "status": "confirmed",
+          "statement": "Effective 2027-01-12 (e-Gov revision record).",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-5214d910f6f93239#effective_date"
+        },
+        {
+          "id": "f4",
+          "category": "partial_effective_date",
+          "status": "not_applicable",
+          "statement": "Single commencement stage.",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-5214d910f6f93239#partial_effective_date"
+        },
+        {
+          "id": "f5",
+          "category": "amended_provisions",
+          "status": "confirmed",
+          "statement": "Provisions changed (e-Gov old/new text): 項1",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-5214d910f6f93239#amended_provisions"
+        },
+        {
+          "id": "f6",
+          "category": "old_vs_new",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f7",
+          "category": "scope",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f8",
+          "category": "obligation_type",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f9",
+          "category": "transitional_measures",
+          "status": "not_applicable",
+          "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-5214d910f6f93239#transitional_measures"
+        },
+        {
+          "id": "f10",
+          "category": "delegation",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f11",
+          "category": "policy_background",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f12",
+          "category": "business_impact",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        }
+      ],
+      "unresolved": []
+    }
+  },
+  "attempt": "2026-12-29"
+}
