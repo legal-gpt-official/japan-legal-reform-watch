@@ -77,3 +77,4 @@ jobs:
           python scripts/build_public_pages.py
           test -s docs/data/archive/preview.json
           test -s docs/u/raw-9bb5dae558f73e5a/index.html
+          python tests/test_record_briefs.py
