@@ -38,6 +38,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import html
+from html.parser import HTMLParser
 import json
 import logging
 import re
@@ -713,6 +714,86 @@ def _parse_jftc_dated_links(text: str, base_url: str) -> list[dict]:
         rows.append({"title": dated.group("title").strip(), "link": canonical_url,
                      "summary": "報道発表", "published_iso": published})
     return rows
+
+
+EGOV_OPEN_LIST = "https://public-comment.e-gov.go.jp/pcm/list?indexType=1"
+EGOV_OPEN_CASE = "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id={}&Mode=0"
+
+
+class _Consultations(HTMLParser):
+    """Read visible heading/metadata blocks, ignoring links and executable content."""
+    def __init__(self):
+        super().__init__()
+        self.blocks = []
+        self.ignore = 0
+        self.heading = False
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style", "template", "noscript"):
+            self.ignore += 1
+        if not self.ignore and tag in ("h2", "h3"):
+            self.blocks.append(([], []))
+            self.heading = True
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "template", "noscript"):
+            self.ignore = max(0, self.ignore - 1)
+        if not self.ignore and tag in ("h2", "h3"):
+            self.heading = False
+
+    def handle_data(self, text):
+        if self.blocks and not self.ignore:
+            self.blocks[-1][0 if self.heading else 1].append(text.strip())
+
+
+def parse_open_cases(content, today):
+    """Partial first-page coverage only. Preserve the RSS URL identity and JST cutoff."""
+    if len(content) > 5_000_000 or is_maintenance_page(content):
+        raise ValueError("unusable consultation listing")
+    page = _Consultations()
+    page.feed(content.decode("utf-8-sig"))
+    page.close()
+    rows = {}
+    ambiguous = set()
+    for heading, fields in page.blocks:
+        title = clean_text("".join(heading))
+        info = re.sub(r"[\s：:]", "", "".join(fields))
+        ids = re.findall(r"案件番号([0-9]{9})(?![0-9])", info)
+        starts = re.findall(r"案の公示日([0-9]{4}年[0-9]{1,2}月[0-9]{1,2}日)", info)
+        ends = re.findall(r"受付締切日時([0-9]{4}年[0-9]{1,2}月[0-9]{1,2}日[0-9]{1,2}時[0-9]{1,2}分)", info)
+        if (not title or not info.startswith("募集中案件番号") or len(ids) != 1
+                or len(starts) != 1 or len(ends) != 1):
+            continue
+        try:
+            start = datetime.strptime(starts[0], "%Y年%m月%d日").date()
+            end = datetime.strptime(ends[0], "%Y年%m月%d日%H時%M分").replace(tzinfo=ZoneInfo("Asia/Tokyo"))
+        except ValueError:
+            continue
+        if not start.isoformat() <= today <= end.date().isoformat():
+            continue
+        case = ids[0]
+        row = dict(title=title, link=EGOV_OPEN_CASE.format(case),
+                   summary=f"案件番号：{case} 案の公示日：{starts[0]} 受付締切日時：{ends[0]}",
+                   comment_deadline=end.isoformat(), published_iso=start.isoformat())
+        if case in rows and rows[case] != row:
+            ambiguous.add(case)
+        rows[case] = row
+    return [v for k, v in rows.items() if k not in ambiguous]
+
+
+def open_case_number(url):
+    try:
+        parts = urllib.parse.urlsplit(url)
+    except ValueError:
+        return None
+    if parts.hostname != "public-comment.e-gov.go.jp" or parts.path != "/servlet/Public":
+        return None
+    params = {k.lower(): v for k, v in urllib.parse.parse_qs(parts.query).items()}
+    ids = params.get("id", [])
+    if (params.get("classname") == ["PCMMSTDETAIL"] and params.get("mode") == ["0"]
+            and len(ids) == 1 and re.fullmatch("[0-9]{9}", ids[0])):
+        return ids[0]
+    return None
 
 
 def fetch_source_entries(source: dict, timeout: int) -> tuple[list[dict], str]:
@@ -2001,6 +2082,7 @@ def run(timeout: int, dry_run: bool, first_seen_date: str | None = None,
     seen_ids = {it["id"] for it in existing if it.get("id")}
     seen_urls = {it["source_url"] for it in existing if it.get("source_url")}
 
+    existing_cases = {open_case_number(url) for url in seen_urls} - {None}
     checked_sources = 0
     fetched_items = 0
     failed_sources: list[dict] = []
@@ -2014,7 +2096,26 @@ def run(timeout: int, dry_run: bool, first_seen_date: str | None = None,
         try:
             partial_error = None
             try:
-                entries, effective_url = fetch_source_entries(source, timeout)
+                try:
+                    entries, effective_url = fetch_source_entries(source, timeout)
+                    if source.get("key") == "egov" and source["source_type"] == "public_comment_rss" and not entries:
+                        raise ValueError("empty e-Gov RSS")
+                except Exception as feed_error:
+                    if source.get("key") != "egov" or source["source_type"] != "public_comment_rss":
+                        raise
+                    # Never retry a forbidden feed or mask its outage with a short HTML page.
+                    try:
+                        listing = http_get(EGOV_OPEN_LIST, timeout, accept_html=True)
+                        entries = parse_open_cases(listing, detected_date)
+                        if not entries:
+                            raise ValueError("no validated open consultations")
+                    except Exception as failure:
+                        logger.warning("e-Gov open listing unavailable: %s", sanitize_error_message(failure))
+                        raise feed_error from failure
+                    effective_url = EGOV_OPEN_LIST
+                    partial_error = f"{_fetch_error_label(feed_error)} on e-Gov RSS; partial first-page coverage only"
+                    failed_sources.append({"name": name, "url": url, "reason": partial_error})
+                    logger.warning("%s", partial_error)
             except Exception as primary:
                 if source.get("key") != "nta" or _http_status_from_exception(primary) != 403:
                     raise
@@ -2050,6 +2151,12 @@ def run(timeout: int, dry_run: bool, first_seen_date: str | None = None,
                 dedupe_by_url = bool(source.get("dedupe_by_url", True))
                 if dedupe_by_url and item["source_url"] and item["source_url"] in seen_urls:
                     continue
+                if source.get("key") == "egov":
+                    case = open_case_number(item["source_url"])
+                    if case in existing_cases:
+                        continue
+                    if case:
+                        existing_cases.add(case)
                 seen_ids.add(item["id"])
                 if dedupe_by_url and item["source_url"]:
                     seen_urls.add(item["source_url"])
