@@ -1497,6 +1497,35 @@ def render_related(rows, locale, prefix):
     return parts + ['</section>']
 
 
+def translated_record_brief(item: Mapping[str, Any], locale: str) -> list[str]:
+    """Show the originating record separately from the evolving explainer."""
+    if item.get("work_withheld") or locale not in ("ja", "zh-Hans"):
+        return []
+    if locale == "ja":
+        title = "この公表資料の短報"
+        note = "個別の公表資料に基づく参考情報です。最新の状況は下の詳細解説と公式資料でご確認ください。"
+        labels = ("要約", "事業への影響", "推奨対応")
+        fields = ("summary_ja", "business_impact_ja", "recommended_action_ja")
+        source = item
+    else:
+        title = "本条记录的简报"
+        note = "以下内容仅供参考，针对本条记录。最新进展请参阅下方的详细解读和官方资料。"
+        labels = ("摘要", "对企业的影响", "建议采取的措施")
+        fields = ("summary", "business_impact", "recommended_action")
+        source = (item.get("translations") or {}).get(locale)
+    if not isinstance(source, Mapping) or not all(clean_text(source.get(k)) for k in fields):
+        return []
+    if locale == "zh-Hans" and not clean_text(source.get("title")):
+        return []
+    # Keep the current analysis and any dated correction visible on arrival.
+    parts = [f'<details class="area-page-section" id="record-brief-{locale}" lang="{locale}">',
+             f'<summary><strong>{title}</strong></summary>',
+             f'<p class="static-latest-note">{note}</p>']
+    for label, key in zip(labels, fields):
+        parts.extend([f'<h3>{label}</h3>', f'<p class="area-page-intro">{escape(clean_text(source[key]))}</p>'])
+    return parts + ["</details>"]
+
+
 def render_item_page(
     item: Mapping[str, Any],
     dossier: Dossier | None = None,
@@ -1727,6 +1756,8 @@ def render_item_page(
                 f'{l10n_attrs({code: pl.text("summary_missing", code) for code in pl.LOCALES})} hidden></p>'
             )
 
+    if translated:
+        parts += translated_record_brief(item, locale)
     if not translated:
         parts.append('    <section id="item-english-summary" class="area-page-section" aria-labelledby="item-summary-title">')
     if ai and not translated:
