@@ -1,0 +1,359 @@
+{
+  "raw-8da8f1aa6e2c73d8": {
+    "raw_content_hash": "8db11074e92a465301a11dd625a07e417500b1612a41199d88688b06b8838831",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/345M50000400097_20251225_507M60000400006?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/345M50000400097_20261214_508M60000400090?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "第210条の2及び第210条の3・旧第210条の2、新第210条の4、附則（345M50000400097_20251225_507M60000400006 → 345M50000400097_20261214_508M60000400090）",
+    "unverified": "なし",
+    "review_note": "調査の要請の移動と特例の対象事業場、解任時の記載範囲、保存起算日を確認。",
+    "impact_level": "Medium",
+    "impact_reason": "認定を受けたガス小売・一般又は特定ガス導管・ガス製造事業者が対象。通常の選任手順と記録の管理を区別する必要がある。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月14日公布の令和八年経済産業省令第九十号によるガス事業法施行規則（昭和四十五年通商産業省令第九十七号）の改正のうち、第210条の2及び第210条の3は2026年12月14日施行。認定高度保安実施事業者は第26条第1項表第1・2号の事業場で、ガス主任技術者を非駐在又は複数事業場兼任とすることができる。特例利用時は選解任記録を作成し、作成日から7年間保存する。電磁的保存の規定も準用する。",
+      "business_impact_ja": "認定を受けたガス小売・一般又は特定ガス導管・ガス製造事業者が対象。通常の選任手順と記録の管理を区別する必要がある。",
+      "recommended_action_ja": "保安担当は特例利用前に認定と事業場区分を確認し、選任時の9項目と解任時の第1～4号を区別した記録様式を用意する。"
+    },
+    "en": {
+      "title_en": "Certified gas operators gain staffing flexibility (Ministerial Ordinance No. 90 of 2026)",
+      "summary_en": "Ministerial Ordinance No. 90 of 2026 (promulgated 2026-12-14) amends Ministerial Ordinance No. 97 of 1970. As of 2026-12-14, new Articles 210-2 and 210-3 of the Gas Business Act regulations allow certified operators to appoint off-site or shared chief gas engineers at sites under Article 26(1), table items 1 and 2. Appointment and removal records must be kept for seven years from creation. Electronic storage rules apply.",
+      "business_impact_en": "The exception covers certified retailers, general or specified pipeline operators and gas manufacturers. Separate its records from routine appointments.",
+      "recommended_action_en": "Before use, safety teams should check certification and site type and prepare forms covering nine items for appointment and items 1 to 4 for removal."
+    },
+    "zh": {
+      "title": "获认证燃气企业可在指定场所灵活配置主任技术人员",
+      "summary": "2026年第90号省令于2026年12月14日公布，修订1970年第97号省令。相关规定已于2026年12月14日施行。《燃气事业法施行规则》新增第210条之2及之3，允许获认证企业在第26条第1款表第1、2项所列场所选任非常驻或跨场所兼任的燃气主任技术人员。须制作任免记录，自制作日起保存7年，电子保存规则也适用。",
+      "business_impact": "特例涉及获认证的燃气零售、一般或特定管道及燃气制造企业，需与常规任命区分管理。",
+      "recommended_action": "安全部门宜在采用特例前核实认证及场所类别，按任命时9项、免职时第1至4项准备表格。"
+    }
+  },
+  "raw-6af8346ce0f42f75": {
+    "raw_content_hash": "ca59df4169ab3a17daa0984f654cf9b4193c5684f463ce3a5e94b77a315f81a2",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/341M50000400051_20260612_508M60000400056?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/341M50000400051_20261217_508M60000400092?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "第17条第1項第7号・附則第2条、附則（341M50000400051_20260612_508M60000400056 → 341M50000400051_20261217_508M60000400092）",
+    "unverified": "個別工事の該当性",
+    "review_note": "新設号の主体、補修の目的、大臣の認定及び附則の読替対象を照合。",
+    "impact_level": "Medium",
+    "impact_reason": "冷凍設備の仮補修全般は対象外。令和4年法律第74号附則第1条第4号の施行日から起算して3年6か月を経過する日までは、同附則所定の認定完成検査実施者・認定保安検査実施者も含む。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月16日公布の令和八年経済産業省令第九十二号による冷凍保安規則（昭和四十一年通商産業省令第五十一号）の改正のうち、第17条第1項第7号は2026年12月17日施行。第一種製造者の軽微な変更工事に、認定高度保安実施者が行う高圧ガスの噴出・漏えい防止設備の補修で、一時的な補修として経済産業大臣が軽微と認めた工事を追加した。",
+      "business_impact_ja": "冷凍設備の仮補修全般は対象外。令和4年法律第74号附則第1条第4号の施行日から起算して3年6か月を経過する日までは、同附則所定の認定完成検査実施者・認定保安検査実施者も含む。",
+      "recommended_action_ja": "工事前に保安部門が認定区分、経過措置の期間、大臣が軽微と認めた工事への該当性を確認する。"
+    },
+    "en": {
+      "title_en": "Refrigeration rules add limited temporary repairs (Ministerial Ordinance No. 92 of 2026)",
+      "summary_en": "Ministerial Ordinance No. 92 of 2026 (promulgated 2026-12-16) amends Ministerial Ordinance No. 51 of 1966. As of 2026-12-17, refrigeration safety rule 17(1)(7) adds temporary repairs by certified advanced safety operators to equipment preventing high-pressure gas discharge or leakage, only where the METI minister recognizes the work as minor for Class I producers.",
+      "business_impact_en": "Not all temporary repairs qualify. Specified certified completion or safety inspectors are included until three years and six months have elapsed from commencement under supplementary Article 1(iv) of Act No. 74 of 2022.",
+      "recommended_action_en": "Before work, safety managers should check certification, transitional coverage and ministerial recognition."
+    },
+    "zh": {
+      "title": "制冷安全规则将特定临时维修列入轻微变更",
+      "summary": "2026年第92号省令于2026年12月16日公布，修订1966年第51号省令。相关规定已于2026年12月17日施行。《制冷安全规则》第17条第1款第7项将获高级安全认证者对防止高压气体喷出或泄漏设备实施的临时维修纳入第一类制造者的轻微变更，仅限经济产业大臣认定为轻微的工程。",
+      "business_impact": "并非所有临时维修都适用。自2022年第74号法律附则第1条第4项规定的施行日起至满3年6个月之日，还包括该附则指定的获认证竣工检查及安全检查实施者。",
+      "recommended_action": "安全部门宜在施工前核实认证类别、过渡期及工程是否属于大臣认可的范围。"
+    }
+  },
+  "raw-1b0188f866bd6ad0": {
+    "raw_content_hash": "d78e2e599ae787c29c4ad18f7ac9dc97cdd568884c4290b8c20eaef350d45fe8",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/341M50000400052_20251001_507M60000400065?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/341M50000400052_20261217_508M60000400092?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "第92条の7の2、同6及び同8・法39条の13、18、19第2項、附則（341M50000400052_20251001_507M60000400065 → 341M50000400052_20261217_508M60000400092）",
+    "unverified": "設備工事の判断は本稿の対象外",
+    "review_note": "認定申請、認定内容の変更及び承継の各経由規定の削除を確認。附則第2条の読替えは軽微変更工事に関するもの。",
+    "impact_level": "Medium",
+    "impact_reason": "液化石油ガス保安規則の適用事業所では、認定申請（様式54-7-2）や合併等による承継届の提出経路が変わる。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月16日公布の令和八年経済産業省令第九十二号による液化石油ガス保安規則（昭和四十一年通商産業省令第五十二号）の改正のうち、第92条の7の2、同6及び同8は2026年12月17日施行。第一種製造者による認定高度保安実施者の認定申請と、認定内容の変更・地位承継の届出から、所在地を管轄する産業保安監督部長を経由する規定を削除。経済産業大臣への提出と添付書類は引き続き必要。",
+      "business_impact_ja": "液化石油ガス保安規則の適用事業所では、認定申請（様式54-7-2）や合併等による承継届の提出経路が変わる。",
+      "recommended_action_ja": "保安・法務担当は次回提出前に経由先の記載を改め、変更内容又は承継事実の証明書類と提出窓口を確認する。"
+    },
+    "en": {
+      "title_en": "LPG safety certification filing route changes (Ministerial Ordinance No. 92 of 2026)",
+      "summary_en": "Ministerial Ordinance No. 92 of 2026 (promulgated 2026-12-16) amends Ministerial Ordinance No. 52 of 1966. As of 2026-12-17, Articles 92-7-2, 92-7-6 and 92-7-8 of the LPG safety rules remove regional bureau routing for advanced safety certification applications by Class I producers, change notices and succession filings. Submission to the METI minister with supporting documents remains mandatory.",
+      "business_impact_en": "Affected sites need to revise filing routes for applications (Form 54-7-2) and succession after mergers, among other filings.",
+      "recommended_action_en": "Before filing, safety and legal teams should update routing instructions and check the intake office and evidence of change or succession."
+    },
+    "zh": {
+      "title": "液化石油气安全认证调整申报途径",
+      "summary": "2026年第92号省令于2026年12月16日公布，修订1966年第52号省令。相关规定已于2026年12月17日施行。《液化石油气安全规则》第92-7-2、92-7-6和92-7-8条取消了第一类制造者申请高级安全认证以及认证内容变更和资格承继备案须经所在地产业安全监督部门负责人的规定。仍须向经济产业大臣提交材料并附证明文件。",
+      "business_impact": "相关场所办理认证申请（表54-7-2）和合并等引起的承继备案时，提交途径有变。",
+      "recommended_action": "安全和法务部门宜在下次申报前更新流程，核实受理窗口及变更或承继证明。"
+    }
+  },
+  "raw-dd1663beea6d8677": {
+    "raw_content_hash": "131572dfea46dba900d4bacd00ef4705866e93985032f3a06a0460fe0aeed70a",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/361M50000400088_20260612_508M60000400056?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/361M50000400088_20261217_508M60000400092?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "第49条の7の2、同6及び同8・法39条の13、18、19第2項、附則（361M50000400088_20260612_508M60000400056 → 361M50000400088_20261217_508M60000400092）",
+    "unverified": "設備工事の判断は本稿の対象外",
+    "review_note": "認定申請、認定内容の変更及び承継の各経由規定の削除を確認。附則第2条の読替えは軽微変更工事に関するもの。",
+    "impact_level": "Medium",
+    "impact_reason": "コンビナート等保安規則の適用事業所では、認定申請（様式34-7-2）や合併等による承継届の提出経路が変わる。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月16日公布の令和八年経済産業省令第九十二号によるコンビナート等保安規則（昭和六十一年通商産業省令第八十八号）の改正のうち、第49条の7の2、同6及び同8は2026年12月17日施行。特定製造者による認定高度保安実施者の認定申請と、認定内容の変更・地位承継の届出から、所在地を管轄する産業保安監督部長を経由する規定を削除。経済産業大臣への提出と添付書類は引き続き必要。",
+      "business_impact_ja": "コンビナート等保安規則の適用事業所では、認定申請（様式34-7-2）や合併等による承継届の提出経路が変わる。",
+      "recommended_action_ja": "保安・法務担当は次回提出前に経由先の記載を改め、変更内容又は承継事実の証明書類と提出窓口を確認する。"
+    },
+    "en": {
+      "title_en": "Industrial complex safety certification filing route changes (Ministerial Ordinance No. 92 of 2026)",
+      "summary_en": "Ministerial Ordinance No. 92 of 2026 (promulgated 2026-12-16) amends Ministerial Ordinance No. 88 of 1986. As of 2026-12-17, Articles 49-7-2, 49-7-6 and 49-7-8 of the industrial complex safety rules remove regional bureau routing for advanced safety certification applications by specified producers, change notices and succession filings. Submission to the METI minister with supporting documents remains mandatory.",
+      "business_impact_en": "Affected sites need to revise filing routes for applications (Form 34-7-2) and succession after mergers, among other filings.",
+      "recommended_action_en": "Before filing, safety and legal teams should update routing instructions and check the intake office and evidence of change or succession."
+    },
+    "zh": {
+      "title": "联合企业等安全认证调整申报途径",
+      "summary": "2026年第92号省令于2026年12月16日公布，修订1986年第88号省令。相关规定已于2026年12月17日施行。《联合企业等安全规则》第49-7-2、49-7-6和49-7-8条取消了特定制造者申请高级安全认证以及认证内容变更和资格承继备案须经所在地产业安全监督部门负责人的规定。仍须向经济产业大臣提交材料并附证明文件。",
+      "business_impact": "相关场所办理认证申请（表34-7-2）和合并等引起的承继备案时，提交途径有变。",
+      "recommended_action": "安全和法务部门宜在下次申报前更新流程，核实受理窗口及变更或承继证明。"
+    }
+  },
+  "raw-fe5badba2e199f26": {
+    "raw_content_hash": "a09c045fd1b2a40965126d58f8f14be1f0718dc4ca56c2520aaf135d5dcad778",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/352CO0000000033_20200901_502CO0000000219?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/352CO0000000033_20270401_508CO0000000376?response_format=json&law_full_text_format=json",
+      "https://www.mhlw.go.jp/content/11200000/001725427.pdf",
+      "https://www.mhlw.go.jp/content/11200000/001778857.pdf"
+    ],
+    "evidence": "old_new",
+    "provisions": "第2条及び第3条・法38条1項、42条1項、令和8年法律第60号附則第5条、附則（352CO0000000033_20200901_502CO0000000219 → 352CO0000000033_20270401_508CO0000000376）",
+    "unverified": "省令指定の個別疾病と各請求の起算日",
+    "review_note": "旧第2・3条の率・額の規定の移動と新たな事業・疾病の指定を区分。二次健康診断等給付の除外と経過措置を確認。",
+    "impact_level": "Medium",
+    "impact_reason": "被災労働者の請求支援では、施行日前に生じた対象相当疾病による事故に旧時効が適用される点に注意が必要。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月11日公布の令和八年政令第三百七十六号による労働者災害補償保険法施行令（昭和五十二年政令第三十三号）の改正のうち、第2条及び第3条は2027年4月1日施行予定。義肢の購入・修理費支給等の対象事業と、時効特例の対象疾病を規定。厚生労働省令指定の脳血管・心臓疾患、精神疾患、石綿吸入による疾病に係る療養補償給付等の請求権は時効期間が2年から5年に延びる。二次健康診断等給付は除く。",
+      "business_impact_ja": "被災労働者の請求支援では、施行日前に生じた対象相当疾病による事故に旧時効が適用される点に注意が必要。",
+      "recommended_action_ja": "労務担当は施行前に給付種別、疾病の発生経緯と請求権を行使できる時を別々に記録し、省令指定を確認する。"
+    },
+    "en": {
+      "title_en": "Workers’ compensation order defines diseases for longer claims (Cabinet Order No. 376 of 2026)",
+      "summary_en": "Cabinet Order No. 376 of 2026 (promulgated 2026-12-11) amends Cabinet Order No. 33 of 1977. From 2027-04-01, Articles 2 and 3 of the workers’ compensation order specify programs such as prosthesis purchase and repair support and diseases covered by the extension from two to five years for medical compensation and similar claims. These include ministry-designated cerebrovascular, cardiac, mental and asbestos-inhalation diseases. Secondary health check benefits are excluded.",
+      "business_impact_en": "When assisting workers, distinguish accidents due to corresponding diseases arising before commencement, for which prior limitation rules remain.",
+      "recommended_action_en": "Before commencement, HR should check ministry designations and separately record benefit type, disease history and when the right can be exercised."
+    },
+    "zh": {
+      "title": "工伤保险政令明确延长请求时效涉及的疾病",
+      "summary": "2026年第376号政令于2026年12月11日公布，修订1977年第33号政令。相关规定定于2027年4月1日施行。工伤保险施行令第2、3条规定假肢购置和修理费用补助等项目及适用时效特例的疾病。厚生劳动省令指定的脑血管、心脏、精神疾病及吸入石棉所致疾病涉及的医疗补偿等请求时效从2年延至5年，二次健康检查等给付除外。",
+      "business_impact": "协助受伤劳动者时需注意，施行前发生的相应疾病所致事故仍适用原时效规定。",
+      "recommended_action": "人事部门宜在施行前核对省令指定范围，分别记录给付类别、发病经过及可行使权利的时间。"
+    }
+  },
+  "raw-d08e379da565575b": {
+    "raw_content_hash": "f3d554fd5fcc0be7a5723bd7d7b11a1a6904cd9461885a83960bb8bdcab15dec",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/328CO0000000240_20260801_508CO0000000240?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/328CO0000000240_20270401_508CO0000000376?response_format=json&law_full_text_format=json",
+      "https://www.mhlw.go.jp/content/11200000/001725427.pdf",
+      "https://www.mhlw.go.jp/content/11200000/001778857.pdf"
+    ],
+    "evidence": "old_new",
+    "provisions": "第33条の2・第14～16条、船員保険法142条1項、令和8年法律第60号附則第7条、附則（328CO0000000240_20260801_508CO0000000240 → 328CO0000000240_20270401_508CO0000000376）",
+    "unverified": "省令指定の個別疾病と各請求の起算日",
+    "review_note": "年金の参照条項の移動と休業手当金の時効特例を区分し、改正法附則も照合。",
+    "impact_level": "Medium",
+    "impact_reason": "船員と船舶所有者が請求を確認する際、施行日前に生じた対象相当疾病による事故は旧時効のまま。全給付の一律延長ではない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月11日公布の令和八年政令第三百七十六号による船員保険法施行令（昭和二十八年政令第二百四十号）の改正のうち、第33条の2は2027年4月1日施行予定。船員保険の休業手当金の時効特例の対象に、厚生労働省令で定める脳血管・心臓疾患、精神疾患、石綿吸入による疾病を指定。該当する休業手当金の時効期間は2年から5年となる。",
+      "business_impact_ja": "船員と船舶所有者が請求を確認する際、施行日前に生じた対象相当疾病による事故は旧時効のまま。全給付の一律延長ではない。",
+      "recommended_action_ja": "船員労務担当は施行前に疾病の発生経緯、給付の種類、権利行使可能日を確認し、対象省令と照合する。"
+    },
+    "en": {
+      "title_en": "Seafarers’ insurance specifies diseases for longer claims (Cabinet Order No. 376 of 2026)",
+      "summary_en": "Cabinet Order No. 376 of 2026 (promulgated 2026-12-11) amends Cabinet Order No. 240 of 1953. From 2027-04-01, new Article 33-2 of the seafarers’ insurance order covers ministry-designated cerebrovascular, cardiac, mental and asbestos-inhalation diseases. The limitation period for qualifying absence allowance claims rises from two to five years.",
+      "business_impact_en": "Seafarers and shipowners should distinguish accidents due to corresponding diseases arising before commencement, which retain prior rules. The extension is not universal.",
+      "recommended_action_en": "Before commencement, crewing staff should check disease history, benefit type and when the right can be exercised against the ministerial rules."
+    },
+    "zh": {
+      "title": "船员保险明确停工津贴时效特例涉及的疾病",
+      "summary": "2026年第376号政令于2026年12月11日公布，修订1953年第240号政令。相关规定定于2027年4月1日施行。船员保险施行令新增第33条之2，指定厚生劳动省令规定的脑血管、心脏、精神疾病及吸入石棉所致疾病。相关停工津贴请求时效由2年延至5年。",
+      "business_impact": "船员和船东需注意，施行前发生的相应疾病所致事故仍适用原规定。并非所有给付均延长时效。",
+      "recommended_action": "船员管理部门宜在施行前核实发病经过、给付类别和权利可行使日，并核对省令。"
+    }
+  },
+  "raw-c5263d61b6a9bbe5": {
+    "raw_content_hash": "80144ae408c6eccffcfac73e63a9311ddc8285f3f638ca907163b078d91456df",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/328M50000040011_20260901_506M60000040032?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/328M50000040011_20261217_508M60000040067?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "第11条の5の表・附則第2項及び第3項、附則（328M50000040011_20260901_506M60000040032 → 328M50000040011_20261217_508M60000040067）",
+    "unverified": "個別銘柄の地理的表示使用資格",
+    "review_note": "例外表示の要件、施行時の現物と同一商標の移出等に係る経過措置を区別。",
+    "impact_level": "Medium",
+    "impact_reason": "施行時に旧呼称を表示済みの対象品は従前どおり。施行前の旧表示での移出等と同一商標などの条件を満たす移出・保税地域からの引取り・詰替搬出には、施行日から起算して5年を経過する日まで別の経過措置がある。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月17日公布の令和八年財務省令第六十七号による酒税の保全及び酒類業組合等に関する法律施行規則（昭和二十八年大蔵省令第十一号）の改正のうち、第11条の5の表は2026年12月17日施行。単式蒸留焼酎の品目に代えて「本格焼酎」と表示できる範囲を、酒税法第3条第10号イ～ホから、国税庁長官指定の地理的表示「本格焼酎」を使用できるものへ変更した。",
+      "business_impact_ja": "施行時に旧呼称を表示済みの対象品は従前どおり。施行前の旧表示での移出等と同一商標などの条件を満たす移出・保税地域からの引取り・詰替搬出には、施行日から起算して5年を経過する日まで別の経過措置がある。",
+      "recommended_action_ja": "製造・販売側の表示担当は次回出荷前に使用資格と旧ラベル、商標、移出等の日付を銘柄別に照合する。"
+    },
+    "en": {
+      "title_en": "Honkaku shochu labeling linked to geographical indication (Ministerial Ordinance No. 67 of 2026)",
+      "summary_en": "Ministerial Ordinance No. 67 of 2026 (promulgated 2026-12-17) amends Ministerial Ordinance No. 11 of 1953. As of 2026-12-17, Article 11-5 of the liquor labeling regulations replaces the Liquor Tax Act Article 3(10)(a)-(e) test for using Honkaku Shochu instead of the single-distilled shochu category with eligibility to use the geographical indication designated by the National Tax Agency Commissioner.",
+      "business_impact_en": "Qualifying goods already labeled retain prior treatment. A separate five-year transition from commencement covers qualifying releases, bonded withdrawals and dispatch after repacking under the same trademark as qualifying pre-change goods.",
+      "recommended_action_en": "Before shipment, producer and dealer labeling teams should check eligibility, old labels, trademarks and movement dates by brand."
+    },
+    "zh": {
+      "title": "本格烧酒品类替代标示改按地理标志资格判断",
+      "summary": "2026年第67号省令于2026年12月17日公布，修订1953年第11号省令。相关规定已于2026年12月17日施行。酒类标示规则第11条之5将单式蒸馏烧酒以“本格烧酒”代替品类名称的条件，从酒税法第3条第10项前五类改为可使用国税厅长官指定的该地理标志。",
+      "business_impact": "施行时已按规定标示的产品沿用旧规。自施行日起满5年之日前，符合与施行前相关产品商标相同等条件的出厂、保税区提货及重新分装后运出另有过渡安排。",
+      "recommended_action": "生产及销售方宜在下次发货前按品牌核实使用资格、旧标签、商标和出货等日期。"
+    }
+  },
+  "raw-66348a3096f01e46": {
+    "raw_content_hash": "992863e92661f01a6229a9f85cdcae5c4e3eaf88f67dd9c616b7580a343cbb92",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/409CO0000000020_20231221_505CO0000000276?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/409CO0000000020_20261211_508CO0000000375?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "第7条第2項の表・附則ただし書、附則（409CO0000000020_20231221_505CO0000000276 → 409CO0000000020_20261211_508CO0000000375）",
+    "unverified": "なし",
+    "review_note": "第22条用の略称削除を数値変更と区別。公布日施行の例外を確認。",
+    "impact_level": "Low",
+    "impact_reason": "一般消費者分の除外、3,000kg及び特定の貯蔵設備の10,000kgという数量はこの表の改正では変わらない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月11日公布の令和八年政令第三百七十五号による高圧ガス保安法施行令（平成九年政令第二十号）の改正のうち、第7条第2項の表は2026年12月11日施行。液化石油ガスの欄から第22条用の略称の定義を削除した。政令の原則施行日である12月21日と異なり、この表は公布日施行。",
+      "business_impact_ja": "一般消費者分の除外、3,000kg及び特定の貯蔵設備の10,000kgという数量はこの表の改正では変わらない。",
+      "recommended_action_ja": "保安担当は次回の規程改訂時に引用を確認する。この文言整理だけを理由とする数量判定の変更は不要。"
+    },
+    "en": {
+      "title_en": "High-pressure gas order retains LPG quantities (Cabinet Order No. 375 of 2026)",
+      "summary_en": "Cabinet Order No. 375 of 2026 (promulgated 2026-12-11) amends Cabinet Order No. 20 of 1997. As of 2026-12-11, the LPG row in Article 7(2) of the High Pressure Gas Safety Act order drops a short title for Article 22. This took effect on promulgation, ahead of the general December 21 commencement.",
+      "business_impact_en": "The general consumer exclusion and quantities of 3,000 kg and 10,000 kg for specified storage remain unchanged in this table.",
+      "recommended_action_en": "Safety staff can check citations at the next manual update. This edit alone requires no change in quantity assessment."
+    },
+    "zh": {
+      "title": "高压气体政令调整液化石油气表述，数量不变",
+      "summary": "2026年第375号政令于2026年12月11日公布，修订1997年第20号政令。相关规定已于2026年12月11日施行。《高压气体安全法施行令》第7条第2款表中液化石油气一栏删除供第22条使用的简称定义。该表自公布日施行，早于一般施行日12月21日。",
+      "business_impact": "一般消费者用气的排除规定、3000公斤及特定储存设备的10000公斤标准均未因本表修订而变动。",
+      "recommended_action": "安全人员可在下次修订手册时核对引用，无需仅据此次文字调整改变数量判断。"
+    }
+  },
+  "raw-723ffc7c4cdf6bce": {
+    "raw_content_hash": "64cf2a1839a98cbf72c2f240362cc3907848d9feb83e5c046237fe71d90fb5e4",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/342CO0000000146_20261120_508CO0000000353?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/342CO0000000146_20261221_508CO0000000375?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "第17条及び第30条・法別表第一第102号、附則（342CO0000000146_20261120_508CO0000000353 → 342CO0000000146_20261221_508CO0000000375）",
+    "unverified": "なし",
+    "review_note": "課税対象の定義と除外の引用を新旧照合。地方処理事務に係る除外を確認。",
+    "impact_level": "Low",
+    "impact_reason": "高圧ガス保安法第49条第1項の登録のうち同法施行令第18条第2項第5号に係る知事・指定都市の長の処理事務を除く構造は維持。引用変更自体は税率改定ではない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月11日公布の令和八年政令第三百七十五号による登録免許税法施行令（昭和四十二年政令第百四十六号）の改正のうち、第17条及び第30条は2026年12月21日施行。容器検査所の登録について、法別表第一第102号（四）への参照を（二）に改め、第30条の除外箇所も合わせた。",
+      "business_impact_ja": "高圧ガス保安法第49条第1項の登録のうち同法施行令第18条第2項第5号に係る知事・指定都市の長の処理事務を除く構造は維持。引用変更自体は税率改定ではない。",
+      "recommended_action_ja": "税務担当は次の登録手続前に処理主体を確認し、課税判定表の参照番号を更新する。"
+    },
+    "en": {
+      "title_en": "Container inspection station tax references updated (Cabinet Order No. 375 of 2026)",
+      "summary_en": "Cabinet Order No. 375 of 2026 (promulgated 2026-12-11) amends Cabinet Order No. 146 of 1967. As of 2026-12-21, Articles 17 and 30 of the registration and license tax order switch the container inspection station reference and corresponding exclusion from Schedule I, item 102(iv) to 102(ii).",
+      "business_impact_en": "Article 49(1) registrations handled by governors or designated city mayors under Article 18(2)(v) of the high-pressure gas order remain excluded. The citation change does not revise rates.",
+      "recommended_action_en": "Before the next registration, tax staff should verify the handling authority and update checklist references."
+    },
+    "zh": {
+      "title": "容器检查站登记许可税条文编号调整",
+      "summary": "2026年第375号政令于2026年12月11日公布，修订1967年第146号政令。相关规定已于2026年12月21日施行。《登记许可税法施行令》第17、30条将容器检查站登记及相应排除条款所引的附表一第102项（四）改为（二）。",
+      "business_impact": "依高压气体安全法施行令第18条第2款第5项由知事或指定城市市长办理的该法第49条第1款登记仍被排除。引用调整本身不改变税率。",
+      "recommended_action": "税务人员宜在下次登记前核实办理机关并更新计税核对表。"
+    }
+  },
+  "raw-5214d910f6f93239": {
+    "raw_content_hash": "088e28a10bbc44b68642821fce63258f2e2c815de08df7fdef0fe7ed8d635432",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/417M60001000022_20261216_508M60001000032?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/417M60001000022_20270112_508M60001000031?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "本則第1号から第4号・下水道法第4条、第25条の23、附則（417M60001000022_20261216_508M60001000032 → 417M60001000022_20270112_508M60001000031）",
+    "unverified": "なし",
+    "review_note": "意見、通知受理の準用項と第5号の報告徴収を区分。",
+    "impact_level": "Low",
+    "impact_reason": "下水道計画の協議資料で参照項が変わる。第5号の報告徴収権限はそのままで、この変更だけで民間に新たな報告は生じない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月16日公布の令和八年環境省令第三十一号による下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令（平成十七年環境省令第二十二号）の改正のうち、本則第1号から第4号は2027年1月12日施行予定。地方環境局長への意見表明・通知受理の委任について、準用箇所を下水道法第4条第6項から第7項へ、第25条の23第7項から第8項へ移す。",
+      "business_impact_ja": "下水道計画の協議資料で参照項が変わる。第5号の報告徴収権限はそのままで、この変更だけで民間に新たな報告は生じない。",
+      "recommended_action_ja": "計画担当者は施行に合わせて協議・通知様式の引用を点検する。"
+    },
+    "en": {
+      "title_en": "Sewerage delegation references shift (Ministerial Ordinance No. 31 of 2026)",
+      "summary_en": "Ministerial Ordinance No. 31 of 2026 (promulgated 2026-12-16) amends Ministerial Ordinance No. 22 of 2005. From 2027-01-12, items 1 to 4 of the sewerage delegation ordinance move cross-references for regional environment directors giving opinions and receiving notices from Article 4(6) to (7) and Article 25-23(7) to (8).",
+      "business_impact_en": "Planning paperwork is affected. Item 5 reporting powers remain intact and this edit alone creates no new private reporting duty.",
+      "recommended_action_en": "Planning staff should check consultation and notice templates by commencement."
+    },
+    "zh": {
+      "title": "下水道事务授权更新援引条款",
+      "summary": "2026年第31号省令于2026年12月16日公布，修订2005年第22号省令。相关规定定于2027年1月12日施行。下水道授权省令第1至4项将地方环境局局长发表意见和接收通知所涉准用条款从第4条第6款移至第7款、第25条之23第7款移至第8款。",
+      "business_impact": "规划协商材料需注意引用变化。第5项要求报告的权限未变，该调整本身未新增企业报告义务。",
+      "recommended_action": "规划部门宜在施行时核对协商及通知模板所引条款。"
+    }
+  },
+  "raw-c03ced2e25bca74c": {
+    "raw_content_hash": "e9597eb611b68a24d7c1f44785bf73dab7ac0ddf8fb5cdeb663ee7f66bb2b86e",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/406CO0000000265_20270401_507CO0000000341?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/406CO0000000265_20270401_508CO0000000376?response_format=json&law_full_text_format=json",
+      "https://www.mhlw.go.jp/content/11200000/001778857.pdf"
+    ],
+    "evidence": "old_new",
+    "provisions": "第4条第1項第4号・行政手続法39条4項4号、改正政令第5条、附則（406CO0000000265_20270401_507CO0000000341 → 406CO0000000265_20270401_508CO0000000376）",
+    "unverified": "なし",
+    "review_note": "改正政令本文で別表第一の参照範囲まで確認。",
+    "impact_level": "Low",
+    "impact_reason": "手続の名宛人は命令等を定める行政機関。企業が意見募集だけを追うと対象事業や時効関連の規定を見落とし得る。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月11日公布の令和八年政令第三百七十六号による行政手続法施行令（平成六年政令第二百六十五号）の改正のうち、第4条第1項第4号は2027年4月1日施行予定。意見公募手続を要しない命令等に労災保険法第38条第1項・第42条第1項に基づくものを追加し、同法別表第一各号への参照を第1～3号に改める。",
+      "business_impact_ja": "手続の名宛人は命令等を定める行政機関。企業が意見募集だけを追うと対象事業や時効関連の規定を見落とし得る。",
+      "recommended_action_ja": "法務担当は施行までに官報・厚生労働省の公布資料を確認先に加える。この変更で企業の意見提出義務は生じない。"
+    },
+    "en": {
+      "title_en": "Public comment exemptions updated for workers’ compensation (Cabinet Order No. 376 of 2026)",
+      "summary_en": "Cabinet Order No. 376 of 2026 (promulgated 2026-12-11) amends Cabinet Order No. 265 of 1994. From 2027-04-01, Article 4(1)(iv) of the Administrative Procedure Act order adds instruments under workers’ compensation Articles 38(1) and 42(1) to public comment exemptions and changes the Schedule I reference to items 1 through 3.",
+      "business_impact_en": "The rule concerns agencies. Firms tracking consultations alone could miss program and limitation rules.",
+      "recommended_action_en": "Legal teams should monitor the official gazette and ministry releases by commencement. No new duty to comment arises."
+    },
+    "zh": {
+      "title": "工伤保险相关命令调整公开征求意见例外",
+      "summary": "2026年第376号政令于2026年12月11日公布，修订1994年第265号政令。相关规定定于2027年4月1日施行。《行政程序法施行令》第4条第1款第4项将工伤保险法第38条第1款及第42条第1款所涉命令等加入无需征求意见的范围，附表一引用改为第1至3项。",
+      "business_impact": "规则针对行政机关。企业仅跟踪征求意见可能遗漏相关项目和时效规定。",
+      "recommended_action": "法务部门宜在施行前增加对官报及厚生劳动省公布材料的跟踪。企业没有新增提交意见义务。"
+    }
+  }
+}
