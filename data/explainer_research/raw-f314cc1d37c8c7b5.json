@@ -7,15 +7,54 @@
   "first_queued_on": "2026-12-26",
   "seed_item_id": "raw-f314cc1d37c8c7b5",
   "related_item_ids": [
+    "raw-360aecd358586de3",
+    "raw-4937fbe08ea41f10",
+    "raw-94fb11d6358d4224",
     "raw-f314cc1d37c8c7b5"
   ],
-  "record_count": 1,
-  "source_fingerprint": "sha256:6493bb20a43864ef037d8b787c609726",
+  "record_count": 4,
+  "source_fingerprint": "sha256:904d60ab69ad92293593106aa721fd18",
   "e_gov_law_api": [
+    "https://laws.e-gov.go.jp/api/2/law_revisions/322IO0000000165",
     "https://laws.e-gov.go.jp/api/2/law_revisions/347CO0000000047",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/347CO0000000156",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/419CO0000000124",
     "https://laws.e-gov.go.jp/api/2/law_revisions/508CO0000000380"
   ],
   "records": [
+    {
+      "id": "raw-360aecd358586de3",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令",
+      "published_at": "2026-12-16",
+      "first_seen_at": "2026-12-29",
+      "stage_hint": "Scheduled to Take Effect",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=347CO0000000156_20310401_508CO0000000380",
+      "raw_summary": "更新一覧日: 20261228; 対象法令: 沖縄の復帰に伴う労働省関係法令の適用の特別措置等に関する政令; 法令番号: 昭和四十七年政令第百五十六号; 改正法令: 労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令; 改正法令番号: 令和八年政令第三百八十号; 公布日: 2026-12-16; 施行日: 2031-04-01",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-4937fbe08ea41f10",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令",
+      "published_at": "2026-12-16",
+      "first_seen_at": "2026-12-29",
+      "stage_hint": "Scheduled to Take Effect",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=419CO0000000124_20310401_508CO0000000380",
+      "raw_summary": "更新一覧日: 20261228; 対象法令: 特別会計に関する法律施行令; 法令番号: 平成十九年政令第百二十四号; 改正法令: 労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令; 改正法令番号: 令和八年政令第三百八十号; 公布日: 2026-12-16; 施行日: 2031-04-01",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-94fb11d6358d4224",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令",
+      "published_at": "2026-12-16",
+      "first_seen_at": "2026-12-29",
+      "stage_hint": "Scheduled to Take Effect",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=322IO0000000165_20310401_508CO0000000380",
+      "raw_summary": "更新一覧日: 20261228; 対象法令: 予算決算及び会計令; 法令番号: 昭和二十二年勅令第百六十五号; 改正法令: 労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令; 改正法令番号: 令和八年政令第三百八十号; 公布日: 2026-12-16; 施行日: 2031-04-01",
+      "raw_summary_truncated": false
+    },
     {
       "id": "raw-f314cc1d37c8c7b5",
       "source_name": "e-Gov Law Search (法令更新一覧)",

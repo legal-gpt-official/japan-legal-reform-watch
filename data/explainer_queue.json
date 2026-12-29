@@ -351,6 +351,38 @@
       "first_queued_on": "2026-12-16"
     },
     {
+      "queue_id": "explainer:gas-safety-shutoff-advanced-operator-2026",
+      "kind": "update",
+      "explainer_id": "gas-safety-shutoff-advanced-operator-2026",
+      "explainer_status": "published",
+      "priority": 40,
+      "reasons": [
+        "official_records_changed"
+      ],
+      "errors": [],
+      "review": {
+        "facts": "ai_checked",
+        "procedure": "ai_checked",
+        "outlook": "ai_checked",
+        "assessment": "ai_checked"
+      },
+      "verified_at": "2026-12-25",
+      "watch_pages": [
+        "https://www.meti.go.jp/press/index.html",
+        "https://public-comment.e-gov.go.jp/pcm/list"
+      ],
+      "record_count": 2,
+      "item_ids": [
+        "raw-8da8f1aa6e2c73d8",
+        "raw-d388e6a8b2ad9674"
+      ],
+      "new_related_item_ids": [
+        "raw-8da8f1aa6e2c73d8"
+      ],
+      "current_fingerprint": "sha256:884c81cc75e419cb1f91a0f0892f51e3",
+      "first_queued_on": "2026-12-29"
+    },
+    {
       "queue_id": "explainer:jogmec-2026-october-bill",
       "kind": "update",
       "explainer_id": "jogmec-2026-october-bill",
@@ -1692,8 +1724,11 @@
       "reasons": [
         "instrument_promulgated"
       ],
-      "record_count": 1,
+      "record_count": 4,
       "item_ids": [
+        "raw-360aecd358586de3",
+        "raw-4937fbe08ea41f10",
+        "raw-94fb11d6358d4224",
         "raw-f314cc1d37c8c7b5"
       ],
       "areas": [
@@ -1701,7 +1736,7 @@
       ],
       "title_ja": "労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令",
       "stage": "Scheduled to Take Effect",
-      "newest_record_first_seen": "2026-12-26",
+      "newest_record_first_seen": "2026-12-29",
       "suggested_seed_item_id": "raw-f314cc1d37c8c7b5",
       "first_queued_on": "2026-12-26"
     },

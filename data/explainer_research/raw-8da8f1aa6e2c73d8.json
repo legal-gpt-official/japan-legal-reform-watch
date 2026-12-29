@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "notice": "Repository-derived context ONLY, not independently verified. Reopen and read original government/Diet/e-Gov sources, including later results and enforcement instruments. A truncated raw_summary is never evidence that its omitted portion is unimportant.",
+  "queue_id": "explainer:gas-safety-shutoff-advanced-operator-2026",
+  "kind": "update",
+  "priority": 40,
+  "first_queued_on": "2026-12-29",
+  "seed_item_id": "raw-8da8f1aa6e2c73d8",
+  "related_item_ids": [
+    "raw-8da8f1aa6e2c73d8",
+    "raw-d388e6a8b2ad9674"
+  ],
+  "record_count": 2,
+  "source_fingerprint": "sha256:884c81cc75e419cb1f91a0f0892f51e3",
+  "e_gov_law_api": [
+    "https://laws.e-gov.go.jp/api/2/law_revisions/345M50000400097",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/508M60000400090"
+  ],
+  "records": [
+    {
+      "id": "raw-8da8f1aa6e2c73d8",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "ガス事業法施行規則の一部を改正する省令",
+      "published_at": "2026-12-14",
+      "first_seen_at": "2026-12-29",
+      "stage_hint": "In Force",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=345M50000400097_20261214_508M60000400090",
+      "raw_summary": "更新一覧日: 20261228; 対象法令: ガス事業法施行規則; 法令番号: 昭和四十五年通商産業省令第九十七号; 改正法令: ガス事業法施行規則の一部を改正する省令; 改正法令番号: 令和八年経済産業省令第九十号; 公布日: 2026-12-14; 施行日: 2026-12-14",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-d388e6a8b2ad9674",
+      "source_name": "e-Gov Public Comment (意見募集案件一覧)",
+      "title_ja": "ガス事業法施行規則の一部を改正する省令（案）等に対する意見募集について",
+      "published_at": "2026-09-17T15:00:00Z",
+      "first_seen_at": "2026-09-20",
+      "stage_hint": null,
+      "source_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320032&Mode=0",
+      "raw_summary": "案の公示日：2026/09/18 受付締切日時：2026/10/19 23:59 カテゴリー：国民生活の安全・安心の確保 問合せ先（所管省庁・部局名等）：経済産業省産業保安・安全グループ ガス安全室",
+      "raw_summary_truncated": false
+    }
+  ]
+}
