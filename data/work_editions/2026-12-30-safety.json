@@ -43,17 +43,17 @@
     "unverified": "個別工事の該当性",
     "review_note": "新設号の主体、補修の目的、大臣の認定及び附則の読替対象を照合。",
     "impact_level": "Medium",
-    "impact_reason": "冷凍設備の仮補修全般は対象外。令和4年法律第74号附則第1条第4号の施行日から起算して3年6か月を経過する日までは、同附則所定の認定完成検査実施者・認定保安検査実施者も含む。",
+    "impact_reason": "冷凍設備の仮補修がすべて軽微な変更工事に該当するわけではない。令和4年法律第74号附則第1条第4号の施行日から起算して3年6か月を経過する日までは、同附則所定の認定完成検査実施者・認定保安検査実施者も含む。",
     "confidence": "high",
     "ja": {
       "summary_ja": "2026年12月16日公布の令和八年経済産業省令第九十二号による冷凍保安規則（昭和四十一年通商産業省令第五十一号）の改正のうち、第17条第1項第7号は2026年12月17日施行。第一種製造者の軽微な変更工事に、認定高度保安実施者が行う高圧ガスの噴出・漏えい防止設備の補修で、一時的な補修として経済産業大臣が軽微と認めた工事を追加した。",
-      "business_impact_ja": "冷凍設備の仮補修全般は対象外。令和4年法律第74号附則第1条第4号の施行日から起算して3年6か月を経過する日までは、同附則所定の認定完成検査実施者・認定保安検査実施者も含む。",
+      "business_impact_ja": "冷凍設備の仮補修がすべて軽微な変更工事に該当するわけではない。令和4年法律第74号附則第1条第4号の施行日から起算して3年6か月を経過する日までは、同附則所定の認定完成検査実施者・認定保安検査実施者も含む。",
       "recommended_action_ja": "工事前に保安部門が認定区分、経過措置の期間、大臣が軽微と認めた工事への該当性を確認する。"
     },
     "en": {
       "title_en": "Refrigeration rules add limited temporary repairs (Ministerial Ordinance No. 92 of 2026)",
       "summary_en": "Ministerial Ordinance No. 92 of 2026 (promulgated 2026-12-16) amends Ministerial Ordinance No. 51 of 1966. As of 2026-12-17, refrigeration safety rule 17(1)(7) adds temporary repairs by certified advanced safety operators to equipment preventing high-pressure gas discharge or leakage, only where the METI minister recognizes the work as minor for Class I producers.",
-      "business_impact_en": "Not all temporary repairs qualify. Specified certified completion or safety inspectors are included until three years and six months have elapsed from commencement under supplementary Article 1(iv) of Act No. 74 of 2022.",
+      "business_impact_en": "Not all temporary repairs qualify. Specified operators certified to conduct completion or safety inspections are included until three years and six months have elapsed from commencement under supplementary Article 1(iv) of Act No. 74 of 2022.",
       "recommended_action_en": "Before work, safety managers should check certification, transitional coverage and ministerial recognition."
     },
     "zh": {
@@ -223,7 +223,7 @@
     "zh": {
       "title": "本格烧酒品类替代标示改按地理标志资格判断",
       "summary": "2026年第67号省令于2026年12月17日公布，修订1953年第11号省令。相关规定已于2026年12月17日施行。酒类标示规则第11条之5将单式蒸馏烧酒以“本格烧酒”代替品类名称的条件，从酒税法第3条第10项前五类改为可使用国税厅长官指定的该地理标志。",
-      "business_impact": "施行时已按规定标示的产品沿用旧规。自施行日起满5年之日前，符合与施行前相关产品商标相同等条件的出厂、保税区提货及重新分装后运出另有过渡安排。",
+      "business_impact": "施行时已按规定标示的产品沿用旧规。自施行日起至满5年之日（含当日），其他产品如与施行前按旧称出厂、从保税区提取或重新分装后运出的产品使用同一商标且符合其余条件，在上述环节仍可按原规定标示旧称。",
       "recommended_action": "生产及销售方宜在下次发货前按品牌核实使用资格、旧标签、商标和出货等日期。"
     }
   },
