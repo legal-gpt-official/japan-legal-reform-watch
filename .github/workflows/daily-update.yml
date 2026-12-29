@@ -448,12 +448,14 @@ jobs:
       - name: Build public pages
         env:
           EXPLAINER_PUBLISH_POLICY: ${{ vars.EXPLAINER_PUBLISH_POLICY }}
-        run: python scripts/build_public_pages.py
+        run: |
+          python scripts/build_public_pages.py
+          python tests/test_record_briefs.py
 
       - name: Check data changes
         id: changes
         run: |
-          if git diff --quiet -- data/raw_items.json data/official_source_evidence.json data/summary_cache.json data/translation_cache.json data/source_health_state.json data/alert_digest_state.json data/quality_state.json data/requeue_auto.json data/explainer_queue.json docs/data/legal_updates.json docs/data/legal_updates_manifest.json docs/data/archive docs/feeds docs/index.html docs/sitemap.xml docs/areas docs/public-comments docs/weekly docs/u && [ -z "$(git status --porcelain -- data/work_queue.json data/explainer_research)" ]; then
+          if git diff --quiet -- data/raw_items.json data/official_source_evidence.json data/summary_cache.json data/translation_cache.json data/source_health_state.json data/alert_digest_state.json data/quality_state.json data/requeue_auto.json data/explainer_queue.json docs/data/legal_updates.json docs/data/legal_updates_manifest.json docs/data/archive docs/feeds docs/index.html docs/sitemap.xml docs/areas docs/public-comments docs/weekly docs/u && [ -z "$(git status --porcelain -- data/work_queue.json data/work_review_queue.json data/work_handoff.json data/explainer_research)" ]; then
             echo "data_changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "data_changed=true" >> "$GITHUB_OUTPUT"
@@ -465,7 +467,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- data/work_queue.json data/explainer_research
+          git add -A -- data/work_queue.json data/work_review_queue.json data/work_handoff.json data/explainer_research
           git add data/raw_items.json data/official_source_evidence.json data/summary_cache.json data/translation_cache.json data/source_health_state.json data/alert_digest_state.json data/quality_state.json data/requeue_auto.json data/explainer_queue.json docs/data/legal_updates.json docs/data/legal_updates_manifest.json docs/data/archive docs/feeds docs/index.html docs/sitemap.xml docs/areas docs/public-comments docs/weekly docs/u
           if git diff --cached --quiet; then
             echo "No staged data changes to commit."

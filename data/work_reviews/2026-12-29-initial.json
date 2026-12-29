@@ -1,0 +1,33 @@
+{
+  "raw-9bb5dae558f73e5a": {
+    "kind": "impact",
+    "written_at": "2026-12-29",
+    "confidence": "high",
+    "evidence": "official_text",
+    "raw_content_hash": "783a6e240c14ee241cbeb313c779b0e9aa6a42c111694dd0c195f50682601cc5",
+    "sources": [
+      "https://laws.e-gov.go.jp/law/508AC0000000097/20311217_000000000000000"
+    ],
+    "provisions": "2条、3条、5条、6条、25条、27条、附則1条・2条",
+    "impact_level": "High",
+    "impact_reason": "対象法人等に実質的支配者情報の把握と期限付き届出を求めるため。施行準備には出資構造の確認と社内の変更管理が必要。",
+    "review_note": "第5条の届出期限と第27条の不届出に関する過料を照合。施行済みとは扱わない。",
+    "unverified": "施行日を定める政令、届出様式の省令"
+  },
+  "raw-9bcb81bc2cfd1231": {
+    "kind": "impact",
+    "written_at": "2026-12-29",
+    "confidence": "high",
+    "evidence": "official_text",
+    "raw_content_hash": "1eeb3c5747868430e772eeaa950eeef611eed1decec479b5429455371878aeb9",
+    "sources": [
+      "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_mhi.html"
+    ],
+    "provisions": "改正前下請法4条2項3号・7条3項、取適法2条8項・5条2項2号",
+    "impact_level": "Medium",
+    "impact_reason": "特定の事業者への勧告。発注が途絶えた治具等の無償保管が問題となり、同様の委託管理を行う企業に点検の必要性がある。",
+    "review_note": "公取委の勧告日・名宛人と違反事実を照合。第三者への直接の命令ではない。",
+    "unverified": "なし",
+    "stage_override": "Enforcement Action"
+  }
+}
