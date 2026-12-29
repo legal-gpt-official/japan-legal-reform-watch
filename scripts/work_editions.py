@@ -15,6 +15,7 @@ from zoneinfo import ZoneInfo
 
 import authored_summaries as au
 import build_public_data as build
+import work_reviews as reviews
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -108,7 +109,7 @@ def packet(row, raw, reason):
     return info
 
 
-def assemble(rows, old, raw, legacy, editions, today, summary, translations, strict=False):
+def assemble(rows, old, raw, legacy, editions, today, summary, translations, strict=False, historical=()):
     import quality_audit as qa
     import summarize_updates as su
     import translate_updates as tu
@@ -133,9 +134,10 @@ def assemble(rows, old, raw, legacy, editions, today, summary, translations, str
         entry = work if work is not None else legacy.get(i)
         reason = "awaiting_review"
         if work is not None:
-            if existing and not existing.get("work_published_at"):
+            if existing and i not in historical and not existing.get("work_published_at"):
                 raise ValueError(f"{i}: cannot replace legacy content")
-            if not eligible(r, work, today):
+            # Historical IDs have already passed source, date and publication checks.
+            if i not in historical and not eligible(r, work, today):
                 if i in required:
                     raise ValueError(f"{i}: source or edition date mismatch")
                 reason = "source_or_date_mismatch"
@@ -157,7 +159,8 @@ def assemble(rows, old, raw, legacy, editions, today, summary, translations, str
                                     tu.PROMPT_VERSION, au.written_at(entry), au.AUTHORED_MODEL, fields)
                 if work is not None:
                     item["impact_level"] = work["impact_level"]
-                    item["work_published_at"] = (existing or {}).get("work_published_at") or today.isoformat()
+                    if i not in historical:
+                        item["work_published_at"] = (existing or {}).get("work_published_at") or today.isoformat()
                     findings = qa.audit([item], raw, {"entries": {LOCALE: {i: zh}}})["found"]
                     errors = sorted(k for k in qa.HIGH if findings.get(k))
                     if errors:
@@ -197,7 +200,8 @@ def assemble(rows, old, raw, legacy, editions, today, summary, translations, str
     n = len(applied & set(legacy))
     print(f"AUTHORED {n} summaries applied from authored_summaries.json")
     print(f"AUTHORED {n} Chinese texts applied without an API call")
-    print(f"WORK accepted={len(applied)-n} queued={len(pending)} published={len(published)} api_calls=0")
+    print(f"Historical rewrites applied={len(applied.intersection(historical))}")
+    print(f"WORK accepted={len(applied-set(historical))-n} queued={len(pending)} published={len(published)} api_calls=0")
     return published, pending
 
 
@@ -240,22 +244,41 @@ def main():
     legacy = read(au.AUTHORED_PATH)
     if not legacy or any(not au._well_formed(e) for e in legacy.values()):
         raise ValueError("invalid authored content")
-    if args.verify:
-        verify(read(build.OUTPUT_PATH), legacy, entries, raw, read(QUEUE)["items"])
-        return
-    su.attach_official_documents(raw, read(su.EVIDENCE_PATH))
-    cache = read(su.CACHE_PATH)
-    translations = tu.ensure_cache_shape(read(tu.CACHE_PATH), LOCALE)
-    required = args.rehearse
+    historical = edition_files(reviews.REVIEWS)
+    changed = set(entries) | set(historical) if args.rehearse else set()
     if args.pr_changes:
         paths = subprocess.check_output(
-            ["git", "diff", "--name-only", "-z", "--diff-filter=AM", "HEAD^1", "HEAD", "--", "data/work_editions"],
-            cwd=ROOT).decode().split("\x00")
-        required = {i for path in paths if path.endswith(".json") for i in read(ROOT / path)}
-        if not required <= set(entries):
+            ["git", "diff", "--name-only", "-z", "--diff-filter=AM", "HEAD^1", "HEAD", "--",
+             "data/work_editions", "data/work_reviews"], cwd=ROOT).decode().split("\x00")
+        changed = {i for path in paths if path.endswith(".json") for i in read(ROOT / path)}
+        if not changed <= set(entries) | set(historical):
             raise ValueError("edition not loaded")
-    public, queue = assemble(read(build.OUTPUT_PATH), old, raw, legacy, entries, today,
-                              cache, translations, required)
+    metadata, rewrites = reviews.screen(historical, old, raw, legacy, entries, today, changed)
+    approved = entries | rewrites
+    su.attach_official_documents(raw, read(su.EVIDENCE_PATH))
+    translations = tu.ensure_cache_shape(read(tu.CACHE_PATH), LOCALE)
+    rows = read(build.OUTPUT_PATH)
+    if args.verify:
+        import quality_audit as qa
+        queue = read(QUEUE)["items"]
+        public = index(rows)
+        waiting = set(index(queue))
+        verify(rows, legacy, approved, raw, queue)
+        reviews.verify_reviews(public, metadata, {i:e for i,e in rewrites.items() if i not in waiting})
+        screen, handoff = reviews.build_lists(public, raw, legacy, entries, metadata, rewrites,
+                                              qa.audit(rows, raw, translations)["found"], waiting, today)
+        su.save_json(reviews.REVIEW_QUEUE, screen)
+        su.save_json(reviews.HANDOFF, handoff)
+        return
+    cache = read(su.CACHE_PATH)
+    for row in rows:
+        review = metadata.get(row["id"])
+        if review:
+            row["impact_level"] = review["impact_level"]
+            if "stage_override" in review:
+                row["stage"] = review["stage_override"]
+    public, queue = assemble(rows, old, raw, legacy, approved, today, cache, translations,
+                             changed - set(metadata), set(rewrites))
     if args.rehearse:
         # Offline regression on the actual checkout, no network or writes to main.
         assert set(old) <= set(index(public))
