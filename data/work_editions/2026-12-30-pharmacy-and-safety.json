@@ -1,0 +1,393 @@
+{
+  "raw-c1ead9dbe9af85f2": {
+    "raw_content_hash": "e3e741e64df6a54894b504cacbec17198d82ae5957b1ede10a4bc82186de0b41",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/336M50000100001_20270520_508M60000100142?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/336M50000100001_20270520_508M60000100162?response_format=json&law_full_text_format=json",
+      "https://www.mhlw.go.jp/content/11120000/001781375.pdf"
+    ],
+    "evidence": "old_new",
+    "provisions": "第158条の7から第158条の7の3・法36条の3第2項第2号、厚労省通知Ⅰ(1)、附則（336M50000100001_20270520_508M60000100142 → 336M50000100001_20270520_508M60000100162）",
+    "unverified": "個別医薬品の指定状況",
+    "review_note": "処方箋なしの例外要件が累積であること、薬剤師の確認と開設者の数量制限・記録義務を確認。",
+    "impact_level": "High",
+    "impact_reason": "この例外で扱う薬局開設者は必要数量に限って薬剤師に販売・授与させ、事由を記録して2年間保存しなければならない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月15日公布の令和八年厚生労働省令第百六十二号による医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則（昭和三十六年厚生省令第一号）の改正のうち、第158条の7から第158条の7の3は2027年5月20日施行予定。処方箋なしで指定医療用医薬品をやむを得ず販売・授与する例外を具体化。医師・歯科医師の処方箋で使用中で、特別な事情で処方箋による入手が一時困難であり、薬局製造販売品・要指導薬・一般用薬での代替も勧めにくいと薬剤師がすべて認める場合に限る。",
+      "business_impact_ja": "この例外で扱う薬局開設者は必要数量に限って薬剤師に販売・授与させ、事由を記録して2年間保存しなければならない。",
+      "recommended_action_ja": "施行前に薬局管理者は本人使用、正当な理由、他店での入手状況、説明の理解と質問の有無を確認できる手順と保存台帳を整える。"
+    },
+    "en": {
+      "title_en": "Pharmacy safeguards for supply without prescriptions (Ministerial Ordinance No. 162 of 2026)",
+      "summary_en": "Ministerial Ordinance No. 162 of 2026 (promulgated 2026-12-15) amends Ministerial Ordinance No. 1 of 1961. From 2027-05-20, pharmaceutical rules 158-7 to 158-7-3 specify an unavoidable-case exception for designated medicines without a prescription. Pharmacists must find current use on medical or dental prescription, temporary difficulty obtaining prescribed supply due to special circumstances and difficulty recommending pharmacy-made, guidance-required or OTC alternatives.",
+      "business_impact_en": "Under this exception pharmacy operators must limit supply by pharmacists to necessary quantities and record and retain the reasons for two years.",
+      "recommended_action_en": "Before commencement, managers should prepare logs and checks for personal use, justification, other purchases, understanding and outstanding questions."
+    },
+    "zh": {
+      "title": "药店无处方特殊供药须核实三项条件",
+      "summary": "2026年第162号省令于2026年12月15日公布，修订1961年第1号省令。相关规定定于2027年5月20日施行。药品管理施行规则第158条之7至之7之3明确指定医疗用药品无处方销售或交付的不得已情形。药师须同时认定使用者正凭医生或牙医处方用药、因特殊情况暂难凭处方取得，且难以推荐药店制剂、须指导用药或非处方药替代。",
+      "business_impact": "适用该例外时，药店开办者须限药师按必要数量供应，记录事由并保存2年。",
+      "recommended_action": "管理人员宜在施行前设置台账，核实本人使用、正当理由、其他药店购药情况、是否理解说明及有无疑问。"
+    }
+  },
+  "raw-f2a86d1ace4ff5e1": {
+    "raw_content_hash": "780c878a7661452ff2dd5631cbffc06ed3cdd26f6d53600cb40d55fc74ad5de8",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/417M60000100044_20270520_508M60000100142?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/417M60000100044_20270520_508M60000100162?response_format=json&law_full_text_format=json",
+      "https://www.mhlw.go.jp/content/11120000/001781375.pdf"
+    ],
+    "evidence": "old_new",
+    "provisions": "別表第四の表1・厚労省通知Ⅱ①～⑤、Ⅴ、附則（417M60000100044_20270520_508M60000100142 → 417M60000100044_20270520_508M60000100162）",
+    "unverified": "なし",
+    "review_note": "文書を要する指示と報告を区別し、電子化が任意であることを確認。",
+    "impact_level": "Medium",
+    "impact_reason": "薬局開設者や該当する店舗販売業者、登録受渡業者は電子化を選べる。指示や報告自体を省略できるわけではない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月15日公布の令和八年厚生労働省令第百六十二号による厚生労働省の所管する法令の規定に基づく民間事業者等が行う書面の保存等における情報通信の技術の利用に関する省令（平成十七年厚生労働省令第四十四号）の改正のうち、別表第四の表1は2027年5月20日施行予定。特定調剤業務の改善指示や登録受渡店舗への指示、業務記録・確認結果の報告、受渡業者への改善指示、委託した一般用医薬品の受渡記録の報告を、紙に代えて電磁的記録で交付等できる対象に追加。",
+      "business_impact_ja": "薬局開設者や該当する店舗販売業者、登録受渡業者は電子化を選べる。指示や報告自体を省略できるわけではない。",
+      "recommended_action_ja": "導入前に業務担当は委託元別に品名、数量、受渡日時を追えるよう報告書と送受信手順を点検する。"
+    },
+    "en": {
+      "title_en": "Electronic records for pharmacy handover workflows (Ministerial Ordinance No. 162 of 2026)",
+      "summary_en": "Ministerial Ordinance No. 162 of 2026 (promulgated 2026-12-15) amends Ministerial Ordinance No. 44 of 2005. From 2027-05-20, Table 1 of Schedule IV of the health ministry electronic records ordinance adds specified dispensing improvement instructions, handover store instructions, operational and verification reports, corrective instructions and outsourced OTC handover reports to permitted electronic exchanges.",
+      "business_impact_en": "Pharmacies, covered retailers and registered handover operators may go digital. Instructions and reporting still apply.",
+      "recommended_action_en": "Before adoption, operations teams should test reporting and transmission by commissioning party, product, quantity and handover time."
+    },
+    "zh": {
+      "title": "药店部分委托调剂及交付业务可改用电子记录",
+      "summary": "2026年第162号省令于2026年12月15日公布，修订2005年第44号省令。相关规定定于2027年5月20日施行。厚生劳动省电子记录省令附表四表1新增特定调剂整改指示、登记交付门店指示、业务记录与核实结果报告、交付经营者整改指示及非处方药委托交付记录报告，可用电子记录替代纸质文件。",
+      "business_impact": "药店开办者、相关零售商和登记交付经营者可选择电子化，指示和报告本身仍须履行。",
+      "recommended_action": "采用前业务部门宜核查收发流程和报表，确保能按委托方追溯品名、数量和交付时间。"
+    }
+  },
+  "raw-7bb500a8e688d5cf": {
+    "raw_content_hash": "f3d8456053842b51d25e671e047afe224ad75ebaa61c392010efc6e5f84b52fa",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/336M50000100001_20261116_508M60000100156?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/336M50000100001_20261215_508M60000100162?response_format=json&law_full_text_format=json",
+      "https://www.mhlw.go.jp/content/11120000/001781375.pdf"
+    ],
+    "evidence": "old_new",
+    "provisions": "第284条第1項の引用改正部分・附則第1項ただし書、厚労省通知Ⅰ(3)②・Ⅴ、附則（336M50000100001_20261116_508M60000100156 → 336M50000100001_20261215_508M60000100162）",
+    "unverified": "なし",
+    "review_note": "公布日施行の対象語句を官報新旧対照・附則で確認し、翌年施行分と区別。",
+    "impact_level": "Low",
+    "impact_reason": "医療機器の申請担当者が確認する根拠条項が変わる。この修正だけで全面的な電子申請義務は生じない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月15日公布の令和八年厚生労働省令第百六十二号による医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則（昭和三十六年厚生省令第一号）の改正のうち、第284条第1項の引用改正部分は2026年12月15日施行。外国製造医療機器等の承認手続で電磁的記録媒体等により代替できる申請書に関し、第114条の36の2への引用を第114条の36の3第1項に修正。この部分のみ公布日施行で、原則施行日は2027年5月20日。",
+      "business_impact_ja": "医療機器の申請担当者が確認する根拠条項が変わる。この修正だけで全面的な電子申請義務は生じない。",
+      "recommended_action_ja": "次回の申請前に薬事担当は対象書類の対応表を直し、翌年施行分と区別する。"
+    },
+    "en": {
+      "title_en": "Foreign medical device filing reference corrected (Ministerial Ordinance No. 162 of 2026)",
+      "summary_en": "Ministerial Ordinance No. 162 of 2026 (promulgated 2026-12-15) amends Ministerial Ordinance No. 1 of 1961. As of 2026-12-15, Article 284(1) of the pharmaceutical rules corrects the reference for replacing application documents with electronic media for foreign-made devices and related products from Article 114-36-2 to 114-36-3(1). Only this correction applies on promulgation. General commencement is 2027-05-20.",
+      "business_impact_en": "Device applicants need the updated reference. This correction alone does not mandate electronic filing across the board.",
+      "recommended_action_en": "Regulatory staff should update document mappings before filing and separate the later changes."
+    },
+    "zh": {
+      "title": "境外制造医疗器械申请条文引用更正",
+      "summary": "2026年第162号省令于2026年12月15日公布，修订1961年第1号省令。相关规定已于2026年12月15日施行。药品管理施行规则第284条第1款就境外制造医疗器械等审批中可用电子记录介质等替代的申请文件，将第114条之36之2改引为第114条之36之3第1款。仅此部分于公布日施行，原则施行日为2027年5月20日。",
+      "business_impact": "申请人员需核对新条款，此项更正本身不要求一律电子申报。",
+      "recommended_action": "注册部门宜在下次申报前更新文件对照表，并区分次年施行的变动。"
+    }
+  },
+  "raw-0227478ef72de119": {
+    "raw_content_hash": "e4dbe6cdc71af92088746ba8ac8d07d66a90ad80f2c40899b32c030d26f4f5b6",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/416M60000100051_20260528_508M60000100094?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/416M60000100051_20270520_508M60000100162?response_format=json&law_full_text_format=json",
+      "https://www.mhlw.go.jp/content/11120000/001781375.pdf"
+    ],
+    "evidence": "old_new",
+    "provisions": "第23条第1号・薬機法第36条の3第2項、整備省令附則第1項、附則（416M60000100051_20260528_508M60000100094 → 416M60000100051_20270520_508M60000100162）",
+    "unverified": "個別品目の指定該当性",
+    "review_note": "副作用拠出金の出荷額集計と指定医薬品の参照先を新旧対照で確認。",
+    "impact_level": "Low",
+    "impact_reason": "拠出金の算定担当は品目区分の根拠を見直す。品目別出荷額を区分別に集計して係数を掛ける構造は維持される。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月15日公布の令和八年厚生労働省令第百六十二号による独立行政法人医薬品医療機器総合機構法施行規則（平成十六年厚生労働省令第五十一号）の改正のうち、第23条第1号は2027年5月20日施行予定。副作用拠出金の算定基礎取引額に用いる医療用医薬品を、厚生労働大臣が医療用として定めるものという表現から、薬機法第36条の3第2項に基づく大臣指定品に改める。",
+      "business_impact_ja": "拠出金の算定担当は品目区分の根拠を見直す。品目別出荷額を区分別に集計して係数を掛ける構造は維持される。",
+      "recommended_action_ja": "施行前に薬事・経理担当は品目マスターの区分と指定品を照合し、判定根拠を残す。"
+    },
+    "en": {
+      "title_en": "PMDA contribution rule aligns medicine classification (Ministerial Ordinance No. 162 of 2026)",
+      "summary_en": "Ministerial Ordinance No. 162 of 2026 (promulgated 2026-12-15) amends Ministerial Ordinance No. 51 of 2004. From 2027-05-20, Article 23(i) of the PMDA regulations replaces a general ministerial definition of medical-use drugs with the designation under pharmaceutical law Article 36-3(2) for adverse reaction contribution calculations.",
+      "business_impact_en": "Contributors should check product classifications. Shipment values remain grouped by category and weighted by coefficients.",
+      "recommended_action_en": "Before commencement, regulatory and finance staff should match product records to designations and document classification decisions."
+    },
+    "zh": {
+      "title": "药品不良反应救济缴款调整药品分类依据",
+      "summary": "2026年第162号省令于2026年12月15日公布，修订2004年第51号省令。相关规定定于2027年5月20日施行。医药品医疗器械综合机构施行规则第23条第1项将不良反应救济缴款计算中由厚生劳动大臣规定的医疗用药品改为依据药品管理法第36条之3第2款指定的药品。",
+      "business_impact": "缴款方需关注分类依据，按品种出货金额分组汇总再乘系数的结构保留。",
+      "recommended_action": "药事和财务部门宜在施行前对照指定范围核实产品分类并留存依据。"
+    }
+  },
+  "raw-33b032ec3e83efbc": {
+    "raw_content_hash": "a712d5bec2f5a63764dabb73e9b19b1809ce1f8b9863565384af16617330aec1",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/409CO0000000020_20261211_508CO0000000375?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/409CO0000000020_20261221_508CO0000000375?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "第10条・旧第10条の2、附則本文、附則（409CO0000000020_20261211_508CO0000000375 → 409CO0000000020_20261221_508CO0000000375）",
+    "unverified": "個別事業所の高度要件の認定状況",
+    "review_note": "旧第10条の2と新第10条で期間と例外要件を対照。第7条の先行施行と区別。",
+    "impact_level": "Low",
+    "impact_reason": "認定事業者の有効期間は条番号の移動だけで7年に延長されない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月11日公布の令和八年政令第三百七十五号による高圧ガス保安法施行令（平成九年政令第二十号）の改正のうち、第10条は2026年12月21日施行。認定高度保安実施者の認定有効期間を旧第10条の2から第10条に移し、法第39条の17第1項から第39条の6第1項に参照を変更。原則5年、所定の特に高度な組織的仕組みと情報通信技術の双方を認められた場合は7年という期間を維持した。",
+      "business_impact_ja": "認定事業者の有効期間は条番号の移動だけで7年に延長されない。",
+      "recommended_action_ja": "保安担当は次回の更新準備時に認定・更新時の判断記録と満了日を照合する。"
+    },
+    "en": {
+      "title_en": "High-pressure gas certification terms retained (Cabinet Order No. 375 of 2026)",
+      "summary_en": "Cabinet Order No. 375 of 2026 (promulgated 2026-12-11) amends Cabinet Order No. 20 of 1997. As of 2026-12-21, the advanced safety certification period moves from Article 10-2 to 10 of the high-pressure gas order, citing Article 39-6(1) instead of 39-17(1). It remains five years, or seven if both exceptional organizational systems and information technology are recognized under ministerial criteria.",
+      "business_impact_en": "Renumbering alone does not give certified operators seven years.",
+      "recommended_action_en": "When preparing renewal, safety staff should check the certification or renewal decision and expiry date."
+    },
+    "zh": {
+      "title": "高压气体高级安全认证保留原有效期",
+      "summary": "2026年第375号政令于2026年12月11日公布，修订1997年第20号政令。相关规定已于2026年12月21日施行。高压气体安全施行令将认证期限从第10条之2移至第10条，所引法律第39条之17第1款改为第39条之6第1款。原则上仍为5年，组织机制与信息通信技术均获认定符合省令特别高级标准的为7年。",
+      "business_impact": "不能仅凭条号调整将有效期延长至7年。",
+      "recommended_action": "安全部门宜在准备续期时核实认证或续期决定及届满日。"
+    }
+  },
+  "raw-0a3335c4ff3edfa2": {
+    "raw_content_hash": "8038f67ce1ffbd85fe2e871d158b70d429c8dfbec602eadc80ba244e3723318f",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/334CO0000000306_20260404_508CO0000000115?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/334CO0000000306_20261221_508CO0000000375?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "第13条第1項第6号・地下貯蔵タンクの水圧試験、附則（334CO0000000306_20260404_508CO0000000115 → 334CO0000000306_20261221_508CO0000000375）",
+    "unverified": "第11条の変更箇所は原典抜粋の範囲外",
+    "review_note": "水圧試験の括弧書きの新旧引用を対照。試験免除と解さない。",
+    "impact_level": "Low",
+    "impact_reason": "該当施設の検査担当者は試験方法の適用根拠を読み替える。引用変更は水圧試験の免除を意味しない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月11日公布の令和八年政令第三百七十五号による危険物の規制に関する政令（昭和三十四年政令第三百六号）の改正のうち、第13条第1項第6号は2026年12月21日施行。地下貯蔵タンクのうち総務省令に従って水圧試験を行う圧力タンクに関し、高圧ガス製造施設の参照先を高圧ガス保安法第39条の22第1項から第39条の11第1項に更新した。",
+      "business_impact_ja": "該当施設の検査担当者は試験方法の適用根拠を読み替える。引用変更は水圧試験の免除を意味しない。",
+      "recommended_action_ja": "次回試験前に設備担当は対象タンクの区分と総務省令の試験方法を照合する。"
+    },
+    "en": {
+      "title_en": "Underground tank testing reference updated (Cabinet Order No. 375 of 2026)",
+      "summary_en": "Cabinet Order No. 375 of 2026 (promulgated 2026-12-11) amends Cabinet Order No. 306 of 1959. As of 2026-12-21, Article 13(1)(vi) of the hazardous materials order switches the high-pressure gas production facility citation from Article 39-22(1) to 39-11(1) for underground pressure tanks tested under internal affairs ministry rules.",
+      "business_impact_en": "Inspectors need the current reference. The change does not waive hydrostatic testing.",
+      "recommended_action_en": "Before testing, engineers should verify tank classification and the prescribed test method."
+    },
+    "zh": {
+      "title": "地下储罐水压试验引用条款更新",
+      "summary": "2026年第375号政令于2026年12月11日公布，修订1959年第306号政令。相关规定已于2026年12月21日施行。危险品管理政令第13条第1款第6项对按总务省令进行水压试验的地下压力罐，将高压气体生产设施所涉安全法第39条之22第1款改引为第39条之11第1款。",
+      "business_impact": "检查人员需更新试验依据，引用变动不免除水压试验。",
+      "recommended_action": "设备部门宜在下次试验前核实储罐类别和省令规定的方法。"
+    }
+  },
+  "raw-76c4c6f33d9c470b": {
+    "raw_content_hash": "ce745e97cfaa40868c28176d82af582bc723259cba28aca19d84933bfed7945f",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/353CO0000000132_20250401_507CO0000000006?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/353CO0000000132_20261221_508CO0000000375?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "第16条第1項・法15条1項の申告特例、附則（353CO0000000132_20250401_507CO0000000006 → 353CO0000000132_20261221_508CO0000000375）",
+    "unverified": "なし",
+    "review_note": "引取実績の対象月、除外事由と保安検査の参照先を対照。",
+    "impact_level": "Low",
+    "impact_reason": "申請月の前月末までの6か月間、対象原油等を毎月1回以上保税地域から引き取る要件では、所定の検査で引取りがなかった月を除く。単なる休業月とは区別が必要。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月11日公布の令和八年政令第三百七十五号による石油石炭税法施行令（昭和五十三年政令第百三十二号）の改正のうち、第16条第1項は2026年12月21日施行。原油等の引取りに係る申告特例で、高圧ガス保安法の保安検査等の特例の引用を第39条の27第1項後段から第39条の16第1項後段へ改めた。",
+      "business_impact_ja": "申請月の前月末までの6か月間、対象原油等を毎月1回以上保税地域から引き取る要件では、所定の検査で引取りがなかった月を除く。単なる休業月とは区別が必要。",
+      "recommended_action_ja": "税務担当は申請前に月別の引取記録と検査による停止の記録を照合する。"
+    },
+    "en": {
+      "title_en": "Petroleum tax filing exception updates inspection citation (Cabinet Order No. 375 of 2026)",
+      "summary_en": "Cabinet Order No. 375 of 2026 (promulgated 2026-12-11) amends Cabinet Order No. 132 of 1978. As of 2026-12-21, Article 16(1) of the petroleum and coal tax order switches the safety inspection citation from the latter part of high-pressure gas Article 39-27(1) to that of 39-16(1).",
+      "business_impact_en": "The test generally requires a qualifying bonded withdrawal each month in the six months ending before the application month. Months missed because of specified inspections are excluded, unlike mere shutdowns.",
+      "recommended_action_en": "Tax staff should match withdrawals to inspection records before applying."
+    },
+    "zh": {
+      "title": "石油煤炭税申报特例更新安全检查依据",
+      "summary": "2026年第375号政令于2026年12月11日公布，修订1978年第132号政令。相关规定已于2026年12月21日施行。石油煤炭税施行令第16条第1款将高压气体安全检查特例引用从第39条之27第1款后段改为第39条之16第1款后段。",
+      "business_impact": "申请月上月底前6个月内原则上每月须从保税区提取相关原油等至少一次。因规定检查未提取的月份可排除，应与一般停工区分。",
+      "recommended_action": "税务部门宜在申请前核对各月提货和因检查停工的记录。"
+    }
+  },
+  "raw-a571e5b4bb233bde": {
+    "raw_content_hash": "17859aed2fb30f56c5cc6329bad5da8a332cd57b6c800c6bb1b9b9dca56b85e8",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/409CO0000000021_20250401_506CO0000000306?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/409CO0000000021_20261221_508CO0000000375?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "第1条及び別表第一・旧第2条、旧別表第二、附則（409CO0000000021_20250401_506CO0000000306 → 409CO0000000021_20261221_508CO0000000375）",
+    "unverified": "認定手数料全体の比較は対象外",
+    "review_note": "試験3区分の金額及び電子申請額を新旧別表で確認。",
+    "impact_level": "Low",
+    "impact_reason": "受験費用を負担する事業者はこの3区分の予算を変更する必要はない。認定手数料とは別の表になる。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月11日公布の令和八年政令第三百七十五号による高圧ガス保安法関係手数料令（平成九年政令第二十一号）の改正のうち、第1条及び別表第一は2026年12月21日施行。製造保安責任者試験等の手数料は旧第2条・別表第二から第1条・別表第一へ移った。甲種化学・甲種機械・第一種冷凍機械の各試験は17,800円、電子申請等は17,300円で据え置き。",
+      "business_impact_ja": "受験費用を負担する事業者はこの3区分の予算を変更する必要はない。認定手数料とは別の表になる。",
+      "recommended_action_ja": "資格担当は次回申請前に参照表と申請方法別の金額を照合する。"
+    },
+    "en": {
+      "title_en": "High-pressure gas exam fees move to Schedule I (Cabinet Order No. 375 of 2026)",
+      "summary_en": "Cabinet Order No. 375 of 2026 (promulgated 2026-12-11) amends Cabinet Order No. 21 of 1997. As of 2026-12-21, the high-pressure gas fee order moves exam fees from Article 2 and Schedule II to Article 1 and Schedule I. Class A chemical, Class A mechanical and first-class refrigeration exams each remain JPY 17,800 or JPY 17,300 for electronic applications and equivalents.",
+      "business_impact_en": "Sponsors need no budget increase for these three exams. Operator certification uses a separate table.",
+      "recommended_action_en": "Training staff should check the table and filing method before applying."
+    },
+    "zh": {
+      "title": "高压气体生产安全负责人考试费用移至附表一",
+      "summary": "2026年第375号政令于2026年12月11日公布，修订1997年第21号政令。相关规定已于2026年12月21日施行。高压气体收费政令将考试费从第2条附表二移至第1条附表一。甲类化学、甲类机械及第一类制冷机械考试每项仍为17800日元，电子申请等为17300日元。",
+      "business_impact": "承担这三类考试费用的企业无需增加预算，经营者认证另表规定。",
+      "recommended_action": "资格管理人员宜在下次报名时按申请方式核对附表及金额。"
+    }
+  },
+  "raw-f81f03682e1ca2d8": {
+    "raw_content_hash": "f2c8b5c8734178009815e5e80cec8dccf94c7ebbcb43da2fefe3b6123ec00ea8",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/351CO0000000129_20261114_508CO0000000350?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/351CO0000000129_20261221_508CO0000000375?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "第39条第2項・法41条2項、附則（351CO0000000129_20261114_508CO0000000350 → 351CO0000000129_20261221_508CO0000000375）",
+    "unverified": "なし",
+    "review_note": "届出の受理と省令上の軽易事項の除外に絞って対照。",
+    "impact_level": "Low",
+    "impact_reason": "石油コンビナート等の事業所では行政機関間の連絡対象を確認する条文が変わる。この引用変更自体は事業者に二重の届出を求めない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月11日公布の令和八年政令第三百七十五号による石油コンビナート等災害防止法施行令（昭和五十一年政令第百二十九号）の改正のうち、第39条第2項は2026年12月21日施行。関係行政機関の連絡対象となる届出の受理について、高圧ガス保安法第39条の21第1項への参照を第39条の10第1項に改めた。経済産業省令で定める軽易な事項は引き続き除く。",
+      "business_impact_ja": "石油コンビナート等の事業所では行政機関間の連絡対象を確認する条文が変わる。この引用変更自体は事業者に二重の届出を求めない。",
+      "recommended_action_ja": "防災担当は次回の変更届の準備時に対象と軽易事項の区分を確認し、手順書の引用を改める。"
+    },
+    "en": {
+      "title_en": "Petroleum complex notification reference updated (Cabinet Order No. 375 of 2026)",
+      "summary_en": "Cabinet Order No. 375 of 2026 (promulgated 2026-12-11) amends Cabinet Order No. 129 of 1976. As of 2026-12-21, Article 39(2) of the petroleum complex disaster prevention order updates the reference for receipt of filings covered by interagency communication from high-pressure gas Article 39-21(1) to 39-10(1). Minor matters specified by METI remain excluded.",
+      "business_impact_en": "The reference for complex sites changes without itself requiring duplicate filings by operators.",
+      "recommended_action_en": "When preparing the next change filing, safety staff should check minor matters and update manual references."
+    },
+    "zh": {
+      "title": "石油联合企业防灾政令更新备案受理条款",
+      "summary": "2026年第375号政令于2026年12月11日公布，修订1976年第129号政令。相关规定已于2026年12月21日施行。石油联合企业等防灾施行令第39条第2款将行政机关间通报涉及的备案受理依据从高压气体安全法第39条之21第1款改为第39条之10第1款。经济产业省令规定的轻微事项仍排除。",
+      "business_impact": "相关场所的引用依据有变，此次调整本身不要求经营者重复备案。",
+      "recommended_action": "防灾部门宜在下次准备变更备案时核实轻微事项范围并更新手册。"
+    }
+  },
+  "raw-4937fbe08ea41f10": {
+    "raw_content_hash": "2478d0700ebe11cdebc5f3523d1ace93523ca4f289d85853f8ffd64789ba1335",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000124_20261202_508CO0000000363?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000124_20310401_508CO0000000380?response_format=json&law_full_text_format=json",
+      "https://www.mhlw.go.jp/content/11200000/001781190.pdf"
+    ],
+    "evidence": "old_new",
+    "provisions": "第55条及び第56条・改正政令第4条の条文参照、附則（419CO0000000124_20261202_508CO0000000363 → 419CO0000000124_20310401_508CO0000000380）",
+    "unverified": "なし",
+    "review_note": "勘定間繰入れと積立金補足の算定に関する特別保険料の明示部分の削除を確認。",
+    "impact_level": "Low",
+    "impact_reason": "国の会計計算に係る変更で、この2条から企業の一般保険料率の変更は導けない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月16日公布の令和八年政令第三百八十号による特別会計に関する法律施行令（平成十九年政令第百二十四号）の改正のうち、第55条及び第56条は2031年4月1日施行予定。労働保険特別会計の勘定間繰入れの算定から労災保険の特別保険料の明記を削り、積立金からの補足でも未経過特別保険料を含むとの注記を削る。",
+      "business_impact_ja": "国の会計計算に係る変更で、この2条から企業の一般保険料率の変更は導けない。",
+      "recommended_action_ja": "会計担当は施行年度の集計基準を確認する。企業は本改正だけで給与計算を変更する必要はない。"
+    },
+    "en": {
+      "title_en": "Labor insurance special account calculations updated (Cabinet Order No. 380 of 2026)",
+      "summary_en": "Cabinet Order No. 380 of 2026 (promulgated 2026-12-16) amends Cabinet Order No. 124 of 2007. From 2031-04-01, Articles 55 and 56 of the special accounts order remove explicit references to special accident insurance premiums in account transfers and unearned special premiums in reserve calculations.",
+      "business_impact_en": "These are government accounting rules. They do not establish a general employer rate change.",
+      "recommended_action_en": "Account managers should check fiscal year calculations. Employers need no payroll change on this basis alone."
+    },
+    "zh": {
+      "title": "劳动保险特别会计调整计算条文",
+      "summary": "2026年第380号政令于2026年12月16日公布，修订2007年第124号政令。相关规定定于2031年4月1日施行。特别会计施行令第55、56条删除账户间划转中明列的工伤特别保险费以及动用储备金时包含未到期特别保险费的注记。",
+      "business_impact": "调整涉及政府会计，不能据此认定企业一般费率变动。",
+      "recommended_action": "会计人员宜核实施行年度的计算标准，企业无需仅据此调整工资计算。"
+    }
+  },
+  "raw-94fb11d6358d4224": {
+    "raw_content_hash": "b1f2f0d027dea5d391094575eb580ed521960a31c8639a8790f8f3a5056d21ac",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/322IO0000000165_20260801_508CO0000000150?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/322IO0000000165_20310401_508CO0000000380?response_format=json&law_full_text_format=json",
+      "https://www.mhlw.go.jp/content/11200000/001781190.pdf"
+    ],
+    "evidence": "old_new",
+    "provisions": "第28条の2第2号・改正政令第1条、令和8年法律第60号附則第19条、附則（322IO0000000165_20260801_508CO0000000150 → 322IO0000000165_20310401_508CO0000000380）",
+    "unverified": "なし",
+    "review_note": "申告納付と通知納付の区分、なお効力を有する旧整備法の準用を照合。",
+    "impact_level": "Low",
+    "impact_reason": "経過案件で国の納入告知が必要かを判断するための整理。納入告知が不要でも保険料の納付免除にはならない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月16日公布の令和八年政令第三百八十号による予算決算及び会計令（昭和二十二年勅令第百六十五号）の改正のうち、第28条の2第2号は2031年4月1日施行予定。納入の告知を要しない労働保険料等について、整備法第19条第3項の引用を経過措置で効力が残る旧整備法に切り替え、申告に関する準用から徴収法第15条・第19条の各第1項及び第2項の第2・3号を除く。",
+      "business_impact_ja": "経過案件で国の納入告知が必要かを判断するための整理。納入告知が不要でも保険料の納付免除にはならない。",
+      "recommended_action_ja": "該当案件の経理担当は施行後の納付前に旧法の適用と申告・通知の別を確認する。"
+    },
+    "en": {
+      "title_en": "Labor premium payment notices clarified (Cabinet Order No. 380 of 2026)",
+      "summary_en": "Cabinet Order No. 380 of 2026 (promulgated 2026-12-16) amends Imperial Order No. 165 of 1947. From 2031-04-01, Article 28-2(ii) of the budget and accounting order cites preserved former Article 19(3) for labor premiums requiring no government demand. For declarations, items 2 and 3 of paragraphs 1 and 2 of Collection Act Articles 15 and 19 are excluded from that cross-application.",
+      "business_impact_en": "Transitional cases need classification. Absence of a demand does not waive premiums.",
+      "recommended_action_en": "Before payment after commencement, accounting staff should check prior-law coverage and whether payment follows a declaration or notice."
+    },
+    "zh": {
+      "title": "劳动保险费缴款告知规则明确过渡引用",
+      "summary": "2026年第380号政令于2026年12月16日公布，修订1947年第165号敕令。相关规定定于2031年4月1日施行。预算决算及会计令第28条之2第2项对无需缴款告知的保险费改引继续有效的旧整备法第19条第3款。申报准用排除征收法第15、19条各第1、2款的第2、3项。",
+      "business_impact": "过渡案件须区分是否需要告知，无需告知不等于免缴。",
+      "recommended_action": "财务人员宜在施行后缴款前核对旧法适用及申报或通知缴款方式。"
+    }
+  },
+  "raw-360aecd358586de3": {
+    "raw_content_hash": "79c469eccce90819f4f1437bd088d98a4fff1897cd633cfa4d45382440965015",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/347CO0000000156_20250601_507CO0000000193?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/347CO0000000156_20310401_508CO0000000380?response_format=json&law_full_text_format=json",
+      "https://www.mhlw.go.jp/content/11200000/001781190.pdf"
+    ],
+    "evidence": "old_new",
+    "provisions": "第22条第1項第2号・令和8年法律第60号附則第18、19条、附則（347CO0000000156_20250601_507CO0000000193 → 347CO0000000156_20310401_508CO0000000380）",
+    "unverified": "個別受給者の該当性",
+    "review_note": "沖縄復帰時の旧給付と旧整備法第18条の読替え部分を対照。",
+    "impact_level": "Low",
+    "impact_reason": "当時の給付記録に係る取扱いで、現在の沖縄の事業者全般への新規届出ではない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年12月16日公布の令和八年政令第三百八十号による沖縄の復帰に伴う労働省関係法令の適用の特別措置等に関する政令（昭和四十七年政令第百五十六号）の改正のうち、第22条第1項第2号は2031年4月1日施行予定。沖縄復帰時に沖縄労災法第45条第1項・第2項の保険給付又は長期傷病補償給付を受けていた労働者について、整備法第18条の参照を経過措置により効力を保つ旧整備法第18条に改める。",
+      "business_impact_ja": "当時の給付記録に係る取扱いで、現在の沖縄の事業者全般への新規届出ではない。",
+      "recommended_action_ja": "該当する旧給付を扱う担当者は施行後の照会時に当時の給付記録と適用条文を突合する。"
+    },
+    "en": {
+      "title_en": "Okinawa legacy accident benefits retain former law reference (Cabinet Order No. 380 of 2026)",
+      "summary_en": "Cabinet Order No. 380 of 2026 (promulgated 2026-12-16) amends Cabinet Order No. 156 of 1972. From 2031-04-01, Article 22(1)(ii) of the Okinawa reversion labor order switches to preserved former Article 18 of the adjustment act for workers receiving insurance or long-term injury and illness compensation benefits under Okinawa accident insurance Article 45(1) or (2) at reversion.",
+      "business_impact_en": "The change concerns historical benefits and creates no general filing for current Okinawa employers.",
+      "recommended_action_en": "For inquiries after commencement, claims staff should match historical benefit records to the applicable provisions."
+    },
+    "zh": {
+      "title": "冲绳回归时工伤待遇改引继续有效的旧法",
+      "summary": "2026年第380号政令于2026年12月16日公布，修订1972年第156号政令。相关规定定于2031年4月1日施行。冲绳回归劳动特别措施政令第22条第1款第2项对回归时依冲绳工伤保险法第45条第1或2款领取保险给付或长期伤病补偿的劳动者，改引继续有效的旧整备法第18条。",
+      "business_impact": "涉及历史给付，未对现有冲绳企业普遍增设备案。",
+      "recommended_action": "经办人员宜在施行后处理查询时核对当年给付记录与适用条文。"
+    }
+  }
+}
