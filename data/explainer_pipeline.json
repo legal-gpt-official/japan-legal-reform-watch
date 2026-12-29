@@ -937,15 +937,7 @@
       "pr_created_at": "2026-12-14T00:10:37Z",
       "automerge_eligible_files": true,
       "ci": {
-        "failed_runs": 0,
-        "run_id": 49183895813,
-        "head_sha": "d82314df1882c97d5e0d830ad9d4df14268cce20",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-14T00:17:58Z",
-        "duration_s": 94
+        "failed_runs": 0
       },
       "merged_at": "2026-12-15T04:59:32Z",
       "publish": {
@@ -995,8 +987,8 @@
         "publish": 2,
         "live": 1
       },
-      "updated_at": "2026-12-15T20:55:46Z",
-      "run_id": "49645107550"
+      "updated_at": "2026-12-29T04:57:54Z",
+      "run_id": "52452613916"
     },
     "early-business-revitalization-debt-adjustment-rules-2026-meti-ordinance-58": {
       "dossier_id": "early-business-revitalization-debt-adjustment-rules-2026-meti-ordinance-58",
@@ -1937,9 +1929,10 @@
       "queue_id": null,
       "seed_item_id": "raw-d388e6a8b2ad9674",
       "related_item_ids": [
+        "raw-8da8f1aa6e2c73d8",
         "raw-d388e6a8b2ad9674"
       ],
-      "source_fingerprint": "sha256:61978f51db25a8512b633eec3a514da3",
+      "source_fingerprint": "sha256:884c81cc75e419cb1f91a0f0892f51e3",
       "pr": 254,
       "branch": "explainer/raw-01e68fae9a6a2a17",
       "head_sha": "28b020272a29deba6fef26de5478f3f6b213d99c",
@@ -5341,6 +5334,30 @@
     }
   },
   "live_report_index": {
+    "52392041940:1": {
+      "dossiers": [
+        "cscl-pfas-class1-cabinet-order-171-2026",
+        "early-business-revitalization-debt-adjustment-rules-2026-meti-ordinance-58",
+        "fiea-surcharge-rules-2026-cabinet-office-ordinance-80",
+        "my-number-card-substitute-records-order-21-2026",
+        "nickel-stainless-steel-anti-dumping-duty-2026-cabinet-order-340",
+        "sme-subcontractor-support-2026-bill",
+        "waste-management-scrap-yards-2026"
+      ],
+      "dossier_versions": {
+        "cscl-pfas-class1-cabinet-order-171-2026": "8aa270e20f2c16e7adc2e1eabfac0c145a08ffbc786d8dc51cd9b718b2568fe6",
+        "early-business-revitalization-debt-adjustment-rules-2026-meti-ordinance-58": "78578a43dbbb983c2a791d74b68450fe8c0af6d1271cd1db1c0beb8b3f848411",
+        "fiea-surcharge-rules-2026-cabinet-office-ordinance-80": "02624aa82cfd5b496e0b65135869c2eb099f3093f1b2131c7305524fbd579926",
+        "my-number-card-substitute-records-order-21-2026": "2a5344194f1c53b2c97c37f73af951cf17e874fbd07be757fff11db9f2169f84",
+        "nickel-stainless-steel-anti-dumping-duty-2026-cabinet-order-340": "fee1bae3722b1de032fe5a62398bfac158456fd583277213049b3901afa0e5b3",
+        "sme-subcontractor-support-2026-bill": "5d87cfc5d974bc5a38f6b1d7713403d902bf41c740df9485057ec36e9b221658",
+        "waste-management-scrap-yards-2026": "fc1db2641f4313f0c063ec194aa28d4066e182434751782aff86a01a0d9c88a5"
+      },
+      "checked_started_at": "2026-12-28T21:44:57.898047+00:00",
+      "source_sha": "d6be91c585f111f70564903fa4ad8e886fcd8cb7",
+      "publish_run_id": "52391356542",
+      "pages_run_id": "52391709174"
+    },
     "52391703671:1": {
       "dossiers": [
         "cscl-pfas-class1-cabinet-order-171-2026",
@@ -7093,31 +7110,7 @@
       "publish_run_id": null,
       "pages_run_id": null
     },
-    "49206540997:1": {
-      "dossiers": [],
-      "dossier_versions": {},
-      "checked_started_at": "2026-12-14T03:37:11.841137+00:00",
-      "source_sha": "85fbfd7d84a2b23a82f5e5000254a5b0ad03e13a",
-      "publish_run_id": "49206127211",
-      "pages_run_id": "49206314903"
-    },
-    "49200215525:1": {
-      "dossiers": [],
-      "dossier_versions": {},
-      "checked_started_at": "2026-12-14T02:42:30.704058+00:00",
-      "source_sha": "7173464fa7210b9ffbacbc0207078ce6daf1e2d3",
-      "publish_run_id": "49199787230",
-      "pages_run_id": "49200000699"
-    },
-    "49200112868:1": {
-      "dossiers": [],
-      "dossier_versions": {},
-      "checked_started_at": "2026-12-14T02:41:32.273388+00:00",
-      "source_sha": "7173464fa7210b9ffbacbc0207078ce6daf1e2d3",
-      "publish_run_id": null,
-      "pages_run_id": null
-    },
-    "52392041940:1": {
+    "52447356562:1": {
       "dossiers": [
         "cscl-pfas-class1-cabinet-order-171-2026",
         "early-business-revitalization-debt-adjustment-rules-2026-meti-ordinance-58",
@@ -7136,10 +7129,10 @@
         "sme-subcontractor-support-2026-bill": "5d87cfc5d974bc5a38f6b1d7713403d902bf41c740df9485057ec36e9b221658",
         "waste-management-scrap-yards-2026": "fc1db2641f4313f0c063ec194aa28d4066e182434751782aff86a01a0d9c88a5"
       },
-      "checked_started_at": "2026-12-28T21:44:57.898047+00:00",
-      "source_sha": "d6be91c585f111f70564903fa4ad8e886fcd8cb7",
-      "publish_run_id": "52391356542",
-      "pages_run_id": "52391709174"
+      "checked_started_at": "2026-12-29T04:16:25.953400+00:00",
+      "source_sha": "100425a1952145dd78a3bf93b706ddee9415a196",
+      "publish_run_id": "52446812744",
+      "pages_run_id": "52447096555"
     }
   }
 }
