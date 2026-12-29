@@ -4782,16 +4782,6 @@
     }
   },
   "daily": {
-    "2026-12-16": {
-      "new": {
-        "drafted": 0,
-        "ci_passed": 0,
-        "merged": 0,
-        "pages_deployed": 0,
-        "live_verified": 0
-      },
-      "updates_merged": 0
-    },
     "2026-12-17": {
       "new": {
         "drafted": 5,
@@ -4913,6 +4903,16 @@
       "updates_merged": 2
     },
     "2026-12-29": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
+      },
+      "updates_merged": 0
+    },
+    "2026-12-30": {
       "new": {
         "drafted": 0,
         "ci_passed": 0,
@@ -5060,7 +5060,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:6dbf1f89df9d21629e6b6d25efc9d7c6",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-39b0ed31d6d84d82": {
       "status": "ready",
@@ -5180,7 +5180,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:cebe6091f3536e68fb1d3a18d2d2c5c4",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-852a6c961679e093": {
       "status": "ready",
@@ -5276,7 +5276,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:8e5ed59eaca80d6b22259cd9bd85c770",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-d27cba12376a209e": {
       "status": "draft_only",
@@ -5318,7 +5318,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:3e7100dee0ba4ca265f7cd8359fac872",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-febdb260b98391b1": {
       "status": "draft_only",
