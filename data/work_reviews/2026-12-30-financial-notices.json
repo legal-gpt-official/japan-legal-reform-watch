@@ -1,0 +1,104 @@
+{
+  "raw-12b87ace6de9e15e": {
+    "kind": "rewrite",
+    "raw_content_hash": "a8c2d918543be057fe62320c967a4eed0a612c134920328639e576a7007b14d1",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://www.fsa.go.jp/news/r8/hoken/20261224/20261224.html",
+      "https://www.fsa.go.jp/news/r8/hoken/20261224/01.pdf",
+      "https://www.fsa.go.jp/news/r8/hoken/20261224/02.pdf",
+      "https://www.fsa.go.jp/news/r8/hoken/20261224/03.pdf"
+    ],
+    "evidence": "old_new",
+    "confidence": "high",
+    "impact_level": "Medium",
+    "unverified": "個別代理店の該当性は未判定。",
+    "provisions": "公表資料２、別紙２のⅡ－4－2－2(6)②（新旧対照表8～9頁）、別紙３の特定契約比率規制の見直し",
+    "review_note": "意見募集の終了と監督指針の適用日を区別。概要の概算年数を新旧対照表の事業年度基準で具体化。",
+    "impact_reason": "損保会社と代理店の特定契約管理に段階的な変更があり、事業年度別の準備が必要となる。",
+    "ja": {
+      "summary_ja": "金融庁は2026年12月24日、保険会社向け監督指針の改正と意見募集結果を公表し、同日から改正指針を適用した。損害保険代理店の特定契約比率については、2030年4月1日以後に開始する事業年度から、計算対象を火災・自動車・傷害保険に限る経過措置を撤廃し、全種目を対象とする。2032年4月1日以後に開始する事業年度からは、特定者の範囲を企業グループに広げる。",
+      "business_impact_ja": "企業内代理店などでは、種目と関係先の変更で比率が変わり得る。手数料による実質的な保険料割引の防止、実務能力や親会社等からの自立などの要件を全て満たす代理店には適用除外の仕組みがある。",
+      "recommended_action_ja": "損保会社と代理店の管理担当は、各段階の対象事業年度が始まる前に、種目別保険料と資本関係を基に比率を再計算し、適用除外の要件を確認するとよい。"
+    },
+    "en": {
+      "title_en": "Japan sets phased changes to the specified-contract ratio for non-life insurance agencies",
+      "summary_en": "On 24 December 2026 the FSA published consultation results and revised insurance supervision guidelines applicable that day. For non-life agencies, the specified-contract ratio calculation expands from fire, motor and accident insurance to all lines for fiscal years starting on or after 1 April 2030. The scope of related parties expands to the corporate group for fiscal years starting on or after 1 April 2032.",
+      "business_impact_en": "Both changes can affect in-house agencies’ ratios. An exemption is available to agencies meeting all conditions, including safeguards against effective premium discounts through commissions, operational competence and independence from parent companies.",
+      "recommended_action_en": "Before each relevant agency fiscal year begins, insurers and agencies should model the ratio using premiums by line and ownership links and check eligibility for the exemption."
+    },
+    "zh": {
+      "title": "日本分阶段调整非寿险代理机构特定合同比率规则",
+      "summary": "日本金融厅于2026年12月24日公布保险公司监管指引修订内容及征求意见结果，修订指引当日适用。自2030年4月1日及以后开始的会计年度起，非寿险代理机构计算特定合同比率时，险种从火灾险、车险和意外伤害险扩大到全部险种。自2032年4月1日及以后开始的会计年度起，特定关系人的范围扩大至企业集团。",
+      "business_impact": "企业内部代理机构的比率可能发生变化。满足防止通过佣金变相减免保费、具备实务能力、独立于母公司等全部条件的代理机构可适用豁免。",
+      "recommended_action": "建议非寿险公司与代理机构的管理部门在各阶段适用的会计年度开始前，按险种保费及股权关系重新测算比率并核对豁免条件。"
+    }
+  },
+  "raw-1487203f8a19cd86": {
+    "kind": "impact",
+    "raw_content_hash": "79af411188631963d717da32294f865cf536c25f1e9b4b4cdc86b314c9c9845f",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://www.fsa.go.jp/news/r8/sonota/20261106-2/20261106-2.html",
+      "https://www.fsa.go.jp/news/r8/sonota/20261106-2/01.pdf",
+      "https://www.fsa.go.jp/news/r8/sonota/20261106-2/02.pdf"
+    ],
+    "evidence": "old_new",
+    "confidence": "high",
+    "impact_level": "Medium",
+    "unverified": "個別サービスの許可要否は未判定。",
+    "provisions": "公表資料２、別紙１回答1・2、別紙２のⅢ－３－４－１－２及び銀行代理業の媒介に係る新旧対照部分",
+    "review_note": "三言語とも結果公表・即日適用を記載。適切に改善中の場合の取扱いは一律の猶予期間ではない。",
+    "impact_reason": "銀行と連携先による顧客説明や媒介該当性の確認に影響。全サービスが許可対象となるものではない。"
+  },
+  "raw-d710df92d57ce856": {
+    "kind": "rewrite",
+    "raw_content_hash": "0e228e760cdd81e292e2de40e3f9c96bcbdbbdeb3df9efc242fd3c56c4ba5440",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://www.fsa.go.jp/news/r8/shouken/20261223/20261223.html",
+      "https://lfb.mof.go.jp/kantou/kinyuu/pagekt_cnt_20261211002.html",
+      "https://lfb.mof.go.jp/kantou/kinyuu/pagekt_cnt_20261211003.html"
+    ],
+    "evidence": "official_text",
+    "confidence": "high",
+    "impact_level": "High",
+    "unverified": "各社の命令履行状況と個別の返還額は未確認。",
+    "provisions": "両処分書の２、金融商品取引法第63条の5第3項・第1項、業務改善命令(1)～(5)",
+    "review_note": "関東財務局の２件を個別に照合。特例業務の廃止と法人の解散を区別し、返還方針と報告の時期を明記。",
+    "impact_reason": "名宛人２社には特例業務の廃止と速やかな出資者対応が命じられ、事業継続と財産管理に直接影響する。",
+    "ja": {
+      "summary_ja": "2026年12月23日、関東財務局長は金融商品取引法第63条の5第3項と第1項に基づき、合同会社メロンアセットアドバイザーズと合同会社ライチアセットアドバイザーズのそれぞれに、適格機関投資家等特例業務の廃止と業務改善を命じた。",
+      "business_impact_ja": "両社は関与した全対象ファンドの出資者に処分の事実・理由と財産の運用・管理状況等を速やかに説明し、出資者の意向を踏まえて返還等の方針を速やかに策定・実施する必要がある。命令の名宛人は両社に限られる。",
+      "recommended_action_ja": "両社は出資者間の公平に配慮して財産管理を徹底し、完了まで改善策の策定・実施に応じて随時書面で報告する。出資者は説明を受けた際に保有記録と返還方針を照合するとよい。"
+    },
+    "en": {
+      "title_en": "Kanto bureau orders two fund operators to cease special business and improve operations",
+      "summary_en": "On 23 December 2026, under Article 63-5(3) and (1) of the Financial Instruments and Exchange Act, the Kanto Local Finance Bureau chief ordered Melon Asset Advisors GK and Lychee Asset Advisors GK each to discontinue specially permitted business for qualified institutional investors and others and to improve operations.",
+      "business_impact_en": "Only the two firms are subject to the orders. Each must promptly explain the action, reasons and asset management to investors in all affected funds and promptly develop and implement a plan for returning assets or taking other measures in light of investors’ wishes.",
+      "recommended_action_en": "Both firms must safeguard assets fairly across investors and report in writing as measures are developed and implemented until completion. Investors should compare their records with the return policy when briefed."
+    },
+    "zh": {
+      "title": "日本关东财务局责令两家基金运营商废止特例业务并改善业务",
+      "summary": "2026年12月23日，关东财务局长依据《金融商品交易法》第63条之5第3款和第1款，分别责令Melon Asset Advisors合同公司和Lychee Asset Advisors合同公司废止面向合格机构投资者等的特例业务并改善业务。",
+      "business_impact": "命令仅针对这两家公司。两家公司须尽快向涉及的所有相关基金的出资人说明处分事实、理由及财产运用和管理情况等，并根据出资人意愿尽快制定和实施财产返还等方案。",
+      "recommended_action": "两家公司须公平对待各出资人，严格管理财产，并在制定和实施改善措施时随时提交书面报告，直至完成。建议出资人在收到说明时核对持有记录及返还方案。"
+    }
+  },
+  "raw-d9cf547dbee92f41": {
+    "kind": "impact",
+    "raw_content_hash": "000c056fffc97647d8a87dcf4fbc44baad8ac97b5198107f1f04f7de116ed452",
+    "written_at": "2026-12-30",
+    "sources": [
+      "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-03.html",
+      "https://www.fsa.go.jp/policy/kachoukin/05/2026/8.pdf"
+    ],
+    "evidence": "official_attachment",
+    "confidence": "high",
+    "impact_level": "Medium",
+    "unverified": "納付の履行状況は未確認。",
+    "provisions": "決定要旨主文１、別紙１～３、金融商品取引法第167条第1項第6号・第4号、第175条第2項第2号、第176条第2項",
+    "review_note": "三言語と決定要旨を照合。12月9日決定、10日公表。187万円の納付期限は被審人に限られる。",
+    "impact_reason": "被審人個人への課徴金納付命令。契約交渉に関わる企業には未公表情報の管理と売買管理を点検する具体的な参考事例となる。"
+  }
+}
