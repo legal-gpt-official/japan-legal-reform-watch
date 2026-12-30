@@ -2,6 +2,32 @@
   "as_of_jst": "2026-12-30",
   "recent_reviewed": [
     {
+      "id": "raw-c1ead9dbe9af85f2",
+      "title_ja": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令",
+      "impact_level": "High",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/336M50000100001_20270520_508M60000100142?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/336M50000100001_20270520_508M60000100162?response_format=json&law_full_text_format=json",
+        "https://www.mhlw.go.jp/content/11120000/001781375.pdf"
+      ],
+      "provisions": "第158条の7から第158条の7の3・法36条の3第2項第2号、厚労省通知Ⅰ(1)、附則（336M50000100001_20270520_508M60000100142 → 336M50000100001_20270520_508M60000100162）",
+      "impact_reason": "この例外で扱う薬局開設者は必要数量に限って薬剤師に販売・授与させ、事由を記録して2年間保存しなければならない。",
+      "raw_content_hash": "e3e741e64df6a54894b504cacbec17198d82ae5957b1ede10a4bc82186de0b41"
+    },
+    {
+      "id": "raw-6e78ba90855c85f9",
+      "title_ja": "マイナポータルの一部機能停止に伴う各種申請・届出等への対応について",
+      "impact_level": "High",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://www.digital.go.jp/press/20261228_01"
+      ],
+      "provisions": "デジタル庁発表1・3、年末年始のシステム停止期間",
+      "impact_reason": "年末年始に申請・届出期限を迎える企業は、オンライン提出ができず期限を徒過するおそれがある。関係機関への柔軟な運用の要請で期限が一律に延びるわけではない。",
+      "raw_content_hash": "f4cdce9daeff71508f885ea6d958a16d9dcef24fd0a174330266e42d724eeaef"
+    },
+    {
       "id": "raw-9bb5dae558f73e5a",
       "title_ja": "法人等の実質的支配者に係る情報の把握等に関する法律",
       "impact_level": "High",
@@ -14,6 +40,218 @@
       "raw_content_hash": "783a6e240c14ee241cbeb313c779b0e9aa6a42c111694dd0c195f50682601cc5"
     },
     {
+      "id": "raw-fe5badba2e199f26",
+      "title_ja": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/352CO0000000033_20200901_502CO0000000219?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/352CO0000000033_20270401_508CO0000000376?response_format=json&law_full_text_format=json",
+        "https://www.mhlw.go.jp/content/11200000/001725427.pdf",
+        "https://www.mhlw.go.jp/content/11200000/001778857.pdf"
+      ],
+      "provisions": "第2条及び第3条・法38条1項、42条1項、令和8年法律第60号附則第5条、附則（352CO0000000033_20200901_502CO0000000219 → 352CO0000000033_20270401_508CO0000000376）",
+      "impact_reason": "被災労働者の請求支援では、施行日前に生じた対象相当疾病による事故に旧時効が適用される点に注意が必要。",
+      "raw_content_hash": "a09c045fd1b2a40965126d58f8f14be1f0718dc4ca56c2520aaf135d5dcad778"
+    },
+    {
+      "id": "raw-fb56e720408a9547",
+      "title_ja": "豪雪地帯対策特別措置法の一部を改正する法律",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/337AC1000000073_20220331_504AC1000000008?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/337AC1000000073_20261216_508AC1000000095?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第13条の4の4・新設、附則2項、附則（337AC1000000073_20220331_504AC1000000008 → 337AC1000000073_20261216_508AC1000000095）",
+      "impact_reason": "自治体の除排雪財源の選択肢が広がる。受託事業者に補助金の請求権が生じる規定ではない。",
+      "raw_content_hash": "c22b447701321a3cb122b18f1fa787be75bb2243806639468cb2ce5471d0a35e"
+    },
+    {
+      "id": "raw-f2b058d7fe639f2e",
+      "title_ja": "地域における医療及び介護の総合的な確保の促進に関する法律施行令の一部を改正する政令",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/401CO0000000205_20261001_508CO0000000274?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/401CO0000000205_20270401_508CO0000000381?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第5条・附則2項、法12条1項及び3項、附則（401CO0000000205_20261001_508CO0000000274 → 401CO0000000205_20270401_508CO0000000381）",
+      "impact_reason": "対象の医療・介護情報を照会する機関では、同じ件数でも請求時期で費用が変わる。",
+      "raw_content_hash": "c1ab94937832077f1e6e980f7b32b674c6a8d02c713e00b7f81a1b5b38cc3a3d"
+    },
+    {
+      "id": "raw-f2a86d1ace4ff5e1",
+      "title_ja": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/417M60000100044_20270520_508M60000100142?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/417M60000100044_20270520_508M60000100162?response_format=json&law_full_text_format=json",
+        "https://www.mhlw.go.jp/content/11120000/001781375.pdf"
+      ],
+      "provisions": "別表第四の表1・厚労省通知Ⅱ①～⑤、Ⅴ、附則（417M60000100044_20270520_508M60000100142 → 417M60000100044_20270520_508M60000100162）",
+      "impact_reason": "薬局開設者や該当する店舗販売業者、登録受渡業者は電子化を選べる。指示や報告自体を省略できるわけではない。",
+      "raw_content_hash": "780c878a7661452ff2dd5631cbffc06ed3cdd26f6d53600cb40d55fc74ad5de8"
+    },
+    {
+      "id": "raw-e14e1abd0ca1c153",
+      "title_ja": "「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html",
+        "https://www.fsa.go.jp/news/r8/ginkou/20261228-2/01.pdf"
+      ],
+      "provisions": "金融庁公表資料1～3、別紙1第1頁・銀行法施行規則第18条第1項関係別紙様式第1号",
+      "impact_reason": "銀行では帳票の科目対応を確認する必要が生じ得る。意見募集後に所要の手続を経て公布・施行予定で、現時点で新様式への切替義務はない。",
+      "raw_content_hash": "55b2480dff5fce7b8fcfe09041f0d0c60cb7af9d297f2b12f956049a74b1fcab"
+    },
+    {
+      "id": "raw-dd1663beea6d8677",
+      "title_ja": "冷凍保安規則等の一部を改正する省令",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/361M50000400088_20260612_508M60000400056?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/361M50000400088_20261217_508M60000400092?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第49条の7の2、同6及び同8・法39条の13、18、19第2項、附則（361M50000400088_20260612_508M60000400056 → 361M50000400088_20261217_508M60000400092）",
+      "impact_reason": "コンビナート等保安規則の適用事業所では、認定申請（様式34-7-2）や合併等による承継届の提出経路が変わる。",
+      "raw_content_hash": "131572dfea46dba900d4bacd00ef4705866e93985032f3a06a0460fe0aeed70a"
+    },
+    {
+      "id": "raw-d163294882ddac8f",
+      "title_ja": "感染症の予防及び感染症の患者に対する医療に関する法律施行規則の一部を改正する省令",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/410M50000100099_20261001_508M60000100144?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/410M50000100099_20270401_508M60000100163?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第27条の2の2及び第27条の9・法第9章、17条、53条の13、附則（410M50000100099_20261001_508M60000100144 → 410M50000100099_20270401_508M60000100163）",
+      "impact_reason": "対象健診を実施する機関では検査仕様の確認が必要。列挙から外れた検査が禁止されるわけではない。",
+      "raw_content_hash": "c730958339590e1499546d84fe4e4a48aad13622fa8a3355b6eec7d812c71cc9"
+    },
+    {
+      "id": "raw-d08e379da565575b",
+      "title_ja": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/328CO0000000240_20260801_508CO0000000240?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/328CO0000000240_20270401_508CO0000000376?response_format=json&law_full_text_format=json",
+        "https://www.mhlw.go.jp/content/11200000/001725427.pdf",
+        "https://www.mhlw.go.jp/content/11200000/001778857.pdf"
+      ],
+      "provisions": "第33条の2・第14～16条、船員保険法142条1項、令和8年法律第60号附則第7条、附則（328CO0000000240_20260801_508CO0000000240 → 328CO0000000240_20270401_508CO0000000376）",
+      "impact_reason": "船員と船舶所有者が請求を確認する際、施行日前に生じた対象相当疾病による事故は旧時効のまま。全給付の一律延長ではない。",
+      "raw_content_hash": "f3d554fd5fcc0be7a5723bd7d7b11a1a6904cd9461885a83960bb8bdcab15dec"
+    },
+    {
+      "id": "raw-c5263d61b6a9bbe5",
+      "title_ja": "酒税の保全及び酒類業組合等に関する法律施行規則の一部を改正する省令",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/328M50000040011_20260901_506M60000040032?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/328M50000040011_20261217_508M60000040067?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第11条の5の表・附則第2項及び第3項、附則（328M50000040011_20260901_506M60000040032 → 328M50000040011_20261217_508M60000040067）",
+      "impact_reason": "施行時に旧呼称を表示済みの対象品は従前どおり。施行前の旧表示での移出等と同一商標などの条件を満たす移出・保税地域からの引取り・詰替搬出には、施行日から起算して5年を経過する日まで別の経過措置がある。",
+      "raw_content_hash": "80144ae408c6eccffcfac73e63a9311ddc8285f3f638ca907163b078d91456df"
+    },
+    {
+      "id": "raw-afeeb6a9f94afa52",
+      "title_ja": "年末年始期間中の回収情報臨時ページを開設しました",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://www.pmda.go.jp/safety/page002-15-000008.html",
+        "https://www.pmda.go.jp/about-pmda/news-release/0110.pdf"
+      ],
+      "provisions": "PMDA臨時ページ及びお知らせ1、2・3頁の回収情報の閲覧方法",
+      "impact_reason": "医療機関や販売業者の安全管理担当者は通常の検索だけでは回収情報を把握できない。特定製品の回収命令を告知したものではない。",
+      "raw_content_hash": "cc2aea0b586cbdff9c2277f23d90c4bee1f6283ed1e2a321bbdaccb3e5c0a96a"
+    },
+    {
+      "id": "raw-a5a4ec17a2871213",
+      "title_ja": "経済産業省関係産業競争力強化法施行規則の一部を改正する省令",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/426M60000400001_20261120_508M60000400083?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/426M60000400001_20261211_508M60000400089?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第33条・旧第1項第2号、現第1～3項、附則（426M60000400001_20261120_508M60000400083 → 426M60000400001_20261211_508M60000400089）",
+      "impact_reason": "再生手続中の債務者は短期借入れも検討し得る。債権者会議での確認や適合時の通知は残り、自動承認ではない。",
+      "raw_content_hash": "f495d42e1e6e6950d006040ae9b1cc8040600f4bb702f63cab8e732db47d05e4"
+    },
+    {
+      "id": "raw-8da8f1aa6e2c73d8",
+      "title_ja": "ガス事業法施行規則の一部を改正する省令",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/345M50000400097_20251225_507M60000400006?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/345M50000400097_20261214_508M60000400090?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第210条の2及び第210条の3・旧第210条の2、新第210条の4、附則（345M50000400097_20251225_507M60000400006 → 345M50000400097_20261214_508M60000400090）",
+      "impact_reason": "認定を受けたガス小売・一般又は特定ガス導管・ガス製造事業者が対象。通常の選任手順と記録の管理を区別する必要がある。",
+      "raw_content_hash": "8db11074e92a465301a11dd625a07e417500b1612a41199d88688b06b8838831"
+    },
+    {
+      "id": "raw-6af8346ce0f42f75",
+      "title_ja": "冷凍保安規則等の一部を改正する省令",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/341M50000400051_20260612_508M60000400056?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/341M50000400051_20261217_508M60000400092?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第17条第1項第7号・附則第2条、附則（341M50000400051_20260612_508M60000400056 → 341M50000400051_20261217_508M60000400092）",
+      "impact_reason": "冷凍設備の仮補修がすべて軽微な変更工事に該当するわけではない。令和4年法律第74号附則第1条第4号の施行日から起算して3年6か月を経過する日までは、同附則所定の認定完成検査実施者・認定保安検査実施者も含む。",
+      "raw_content_hash": "ca59df4169ab3a17daa0984f654cf9b4193c5684f463ce3a5e94b77a315f81a2"
+    },
+    {
+      "id": "raw-5b12696ca78ceb6a",
+      "title_ja": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/406CO0000000005_20010106_412CO0000000309?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/406CO0000000005_20270401_508CO0000000376?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第1条・新設第2条、旧単項、労基法115条2項ただし書、附則（406CO0000000005_20010106_412CO0000000309 → 406CO0000000005_20270401_508CO0000000376）",
+      "impact_reason": "使用者は対象となり得る災害補償案件の時効を一律に判断できない。この改正で割増率は変わらない。",
+      "raw_content_hash": "e9ad483bd63299f8017ef85d59a5a82a22d86b30e2ca3913d595b0e02577fd46"
+    },
+    {
+      "id": "raw-506c96788e4f95c3",
+      "title_ja": "ガバメントソリューションサービスで提供しているファイル共有サービス上のファイルの漏えいの可能性について（続報）",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315"
+      ],
+      "provisions": "デジタル庁12月28日続報1～3",
+      "impact_reason": "利用機関の業務に携わった事業者も対象になり得る。続報時点で二次被害は確認されていない。",
+      "raw_content_hash": "084d60a581279dd0a14c5a335e148f4649b546c203396b1b90b729a97145e6fe"
+    },
+    {
+      "id": "raw-1b0188f866bd6ad0",
+      "title_ja": "冷凍保安規則等の一部を改正する省令",
+      "impact_level": "Medium",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/341M50000400052_20251001_507M60000400065?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/341M50000400052_20261217_508M60000400092?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第92条の7の2、同6及び同8・法39条の13、18、19第2項、附則（341M50000400052_20251001_507M60000400065 → 341M50000400052_20261217_508M60000400092）",
+      "impact_reason": "液化石油ガス保安規則の適用事業所では、認定申請（様式54-7-2）や合併等による承継届の提出経路が変わる。",
+      "raw_content_hash": "d78e2e599ae787c29c4ad18f7ac9dc97cdd568884c4290b8c20eaef350d45fe8"
+    },
+    {
       "id": "raw-9bcb81bc2cfd1231",
       "title_ja": "三菱重工業株式会社に対する勧告について",
       "impact_level": "Medium",
@@ -24,6 +262,232 @@
       "provisions": "改正前下請法4条2項3号・7条3項、取適法2条8項・5条2項2号",
       "impact_reason": "特定の事業者への勧告。発注が途絶えた治具等の無償保管が問題となり、同様の委託管理を行う企業に点検の必要性がある。",
       "raw_content_hash": "1eeb3c5747868430e772eeaa950eeef611eed1decec479b5429455371878aeb9"
+    },
+    {
+      "id": "raw-f81f03682e1ca2d8",
+      "title_ja": "高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/351CO0000000129_20261114_508CO0000000350?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/351CO0000000129_20261221_508CO0000000375?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第39条第2項・法41条2項、附則（351CO0000000129_20261114_508CO0000000350 → 351CO0000000129_20261221_508CO0000000375）",
+      "impact_reason": "石油コンビナート等の事業所では行政機関間の連絡対象を確認する条文が変わる。この引用変更自体は事業者に二重の届出を求めない。",
+      "raw_content_hash": "f2c8b5c8734178009815e5e80cec8dccf94c7ebbcb43da2fefe3b6123ec00ea8"
+    },
+    {
+      "id": "raw-d91d3340ab8efade",
+      "title_ja": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/331CO0000000248_20260521_508CO0000000009?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/331CO0000000248_20270401_508CO0000000376?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第17条の2・法20条3項、労災保険法38条1項、附則（331CO0000000248_20260521_508CO0000000009 → 331CO0000000248_20270401_508CO0000000376）",
+      "impact_reason": "審査請求人は原処分庁により確認先が異なる。雇用保険の公共職業安定所の規定は変わらない。",
+      "raw_content_hash": "862ac126d27544da1744fcc79dafa9373bd416b19d2f44b65e3ababff2dee63f"
+    },
+    {
+      "id": "raw-c03ced2e25bca74c",
+      "title_ja": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/406CO0000000265_20270401_507CO0000000341?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/406CO0000000265_20270401_508CO0000000376?response_format=json&law_full_text_format=json",
+        "https://www.mhlw.go.jp/content/11200000/001778857.pdf"
+      ],
+      "provisions": "第4条第1項第4号・行政手続法39条4項4号、改正政令第5条、附則（406CO0000000265_20270401_507CO0000000341 → 406CO0000000265_20270401_508CO0000000376）",
+      "impact_reason": "手続の名宛人は命令等を定める行政機関。企業が意見募集だけを追うと対象事業や時効関連の規定を見落とし得る。",
+      "raw_content_hash": "e9597eb611b68a24d7c1f44785bf73dab7ac0ddf8fb5cdeb663ee7f66bb2b86e"
+    },
+    {
+      "id": "raw-a571e5b4bb233bde",
+      "title_ja": "高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/409CO0000000021_20250401_506CO0000000306?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/409CO0000000021_20261221_508CO0000000375?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第1条及び別表第一・旧第2条、旧別表第二、附則（409CO0000000021_20250401_506CO0000000306 → 409CO0000000021_20261221_508CO0000000375）",
+      "impact_reason": "受験費用を負担する事業者はこの3区分の予算を変更する必要はない。認定手数料とは別の表になる。",
+      "raw_content_hash": "17859aed2fb30f56c5cc6329bad5da8a332cd57b6c800c6bb1b9b9dca56b85e8"
+    },
+    {
+      "id": "raw-94fb11d6358d4224",
+      "title_ja": "労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/322IO0000000165_20260801_508CO0000000150?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/322IO0000000165_20310401_508CO0000000380?response_format=json&law_full_text_format=json",
+        "https://www.mhlw.go.jp/content/11200000/001781190.pdf"
+      ],
+      "provisions": "第28条の2第2号・改正政令第1条、令和8年法律第60号附則第19条、附則（322IO0000000165_20260801_508CO0000000150 → 322IO0000000165_20310401_508CO0000000380）",
+      "impact_reason": "経過案件で国の納入告知が必要かを判断するための整理。納入告知が不要でも保険料の納付免除にはならない。",
+      "raw_content_hash": "b1f2f0d027dea5d391094575eb580ed521960a31c8639a8790f8f3a5056d21ac"
+    },
+    {
+      "id": "raw-7bb500a8e688d5cf",
+      "title_ja": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/336M50000100001_20261116_508M60000100156?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/336M50000100001_20261215_508M60000100162?response_format=json&law_full_text_format=json",
+        "https://www.mhlw.go.jp/content/11120000/001781375.pdf"
+      ],
+      "provisions": "第284条第1項の引用改正部分・附則第1項ただし書、厚労省通知Ⅰ(3)②・Ⅴ、附則（336M50000100001_20261116_508M60000100156 → 336M50000100001_20261215_508M60000100162）",
+      "impact_reason": "医療機器の申請担当者が確認する根拠条項が変わる。この修正だけで全面的な電子申請義務は生じない。",
+      "raw_content_hash": "f3d8456053842b51d25e671e047afe224ad75ebaa61c392010efc6e5f84b52fa"
+    },
+    {
+      "id": "raw-76c4c6f33d9c470b",
+      "title_ja": "高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/353CO0000000132_20250401_507CO0000000006?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/353CO0000000132_20261221_508CO0000000375?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第16条第1項・法15条1項の申告特例、附則（353CO0000000132_20250401_507CO0000000006 → 353CO0000000132_20261221_508CO0000000375）",
+      "impact_reason": "申請月の前月末までの6か月間、対象原油等を毎月1回以上保税地域から引き取る要件では、所定の検査で引取りがなかった月を除く。単なる休業月とは区別が必要。",
+      "raw_content_hash": "ce745e97cfaa40868c28176d82af582bc723259cba28aca19d84933bfed7945f"
+    },
+    {
+      "id": "raw-723ffc7c4cdf6bce",
+      "title_ja": "高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/342CO0000000146_20261120_508CO0000000353?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/342CO0000000146_20261221_508CO0000000375?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第17条及び第30条・法別表第一第102号、附則（342CO0000000146_20261120_508CO0000000353 → 342CO0000000146_20261221_508CO0000000375）",
+      "impact_reason": "高圧ガス保安法第49条第1項の登録のうち同法施行令第18条第2項第5号に係る知事・指定都市の長の処理事務を除く構造は維持。引用変更自体は税率改定ではない。",
+      "raw_content_hash": "64cf2a1839a98cbf72c2f240362cc3907848d9feb83e5c046237fe71d90fb5e4"
+    },
+    {
+      "id": "raw-66348a3096f01e46",
+      "title_ja": "高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/409CO0000000020_20231221_505CO0000000276?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/409CO0000000020_20261211_508CO0000000375?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第7条第2項の表・附則ただし書、附則（409CO0000000020_20231221_505CO0000000276 → 409CO0000000020_20261211_508CO0000000375）",
+      "impact_reason": "一般消費者分の除外、3,000kg及び特定の貯蔵設備の10,000kgという数量はこの表の改正では変わらない。",
+      "raw_content_hash": "992863e92661f01a6229a9f85cdcae5c4e3eaf88f67dd9c616b7580a343cbb92"
+    },
+    {
+      "id": "raw-5214d910f6f93239",
+      "title_ja": "下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令の一部を改正する省令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/417M60001000022_20261216_508M60001000032?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/417M60001000022_20270112_508M60001000031?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "本則第1号から第4号・下水道法第4条、第25条の23、附則（417M60001000022_20261216_508M60001000032 → 417M60001000022_20270112_508M60001000031）",
+      "impact_reason": "下水道計画の協議資料で参照項が変わる。第5号の報告徴収権限はそのままで、この変更だけで民間に新たな報告は生じない。",
+      "raw_content_hash": "088e28a10bbc44b68642821fce63258f2e2c815de08df7fdef0fe7ed8d635432"
+    },
+    {
+      "id": "raw-4937fbe08ea41f10",
+      "title_ja": "労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000124_20261202_508CO0000000363?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000124_20310401_508CO0000000380?response_format=json&law_full_text_format=json",
+        "https://www.mhlw.go.jp/content/11200000/001781190.pdf"
+      ],
+      "provisions": "第55条及び第56条・改正政令第4条の条文参照、附則（419CO0000000124_20261202_508CO0000000363 → 419CO0000000124_20310401_508CO0000000380）",
+      "impact_reason": "国の会計計算に係る変更で、この2条から企業の一般保険料率の変更は導けない。",
+      "raw_content_hash": "2478d0700ebe11cdebc5f3523d1ace93523ca4f289d85853f8ffd64789ba1335"
+    },
+    {
+      "id": "raw-3fb6731545e7ae06",
+      "title_ja": "「経営者保証に関するガイドライン」等の活用実績（令和８年４月～令和８年９月末）について公表しました。",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://www.fsa.go.jp/news/r8/ginkou/20261225-2/20261225.html",
+        "https://www.fsa.go.jp/news/r8/ginkou/20261225-2/2609.pdf"
+      ],
+      "provisions": "金融庁集計表①～④、注記※1～3",
+      "impact_reason": "資金調達の参考統計であり、個々の借り手について保証が免除されるものではない。",
+      "raw_content_hash": "f3e452da20649316bf465132bc3c07564b70d987523fe62bf726e0c94347159e"
+    },
+    {
+      "id": "raw-360aecd358586de3",
+      "title_ja": "労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/347CO0000000156_20250601_507CO0000000193?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/347CO0000000156_20310401_508CO0000000380?response_format=json&law_full_text_format=json",
+        "https://www.mhlw.go.jp/content/11200000/001781190.pdf"
+      ],
+      "provisions": "第22条第1項第2号・令和8年法律第60号附則第18、19条、附則（347CO0000000156_20250601_507CO0000000193 → 347CO0000000156_20310401_508CO0000000380）",
+      "impact_reason": "当時の給付記録に係る取扱いで、現在の沖縄の事業者全般への新規届出ではない。",
+      "raw_content_hash": "79c469eccce90819f4f1437bd088d98a4fff1897cd633cfa4d45382440965015"
+    },
+    {
+      "id": "raw-33b032ec3e83efbc",
+      "title_ja": "高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/409CO0000000020_20261211_508CO0000000375?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/409CO0000000020_20261221_508CO0000000375?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第10条・旧第10条の2、附則本文、附則（409CO0000000020_20261211_508CO0000000375 → 409CO0000000020_20261221_508CO0000000375）",
+      "impact_reason": "認定事業者の有効期間は条番号の移動だけで7年に延長されない。",
+      "raw_content_hash": "a712d5bec2f5a63764dabb73e9b19b1809ce1f8b9863565384af16617330aec1"
+    },
+    {
+      "id": "raw-253d8dafdd55aceb",
+      "title_ja": "外国監査法人等の廃業等の届出について公表しました。",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://www.fsa.go.jp/news/r8/sonota/20261228/20261228.html"
+      ],
+      "provisions": "公認会計士法34条の39第1・2項、金融庁公表の理由・年月日",
+      "impact_reason": "同支店に対象業務を委託している場合は監査体制に関係する。他の拠点を含む一律の業務停止ではない。",
+      "raw_content_hash": "abc00022660c0f1c6b0d3893837c0cd72a1e7c3d9af923f9efbc1242a43e0bda"
+    },
+    {
+      "id": "raw-0a3335c4ff3edfa2",
+      "title_ja": "高圧ガス保安法等の一部を改正する法律の一部の施行に伴う関係政令の整理等に関する政令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/334CO0000000306_20260404_508CO0000000115?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/334CO0000000306_20261221_508CO0000000375?response_format=json&law_full_text_format=json"
+      ],
+      "provisions": "第13条第1項第6号・地下貯蔵タンクの水圧試験、附則（334CO0000000306_20260404_508CO0000000115 → 334CO0000000306_20261221_508CO0000000375）",
+      "impact_reason": "該当施設の検査担当者は試験方法の適用根拠を読み替える。引用変更は水圧試験の免除を意味しない。",
+      "raw_content_hash": "8038f67ce1ffbd85fe2e871d158b70d429c8dfbec602eadc80ba244e3723318f"
+    },
+    {
+      "id": "raw-0227478ef72de119",
+      "title_ja": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令",
+      "impact_level": "Low",
+      "written_at": "2026-12-30",
+      "sources": [
+        "https://laws.e-gov.go.jp/api/2/law_data/416M60000100051_20260528_508M60000100094?response_format=json&law_full_text_format=json",
+        "https://laws.e-gov.go.jp/api/2/law_data/416M60000100051_20270520_508M60000100162?response_format=json&law_full_text_format=json",
+        "https://www.mhlw.go.jp/content/11120000/001781375.pdf"
+      ],
+      "provisions": "第23条第1号・薬機法第36条の3第2項、整備省令附則第1項、附則（416M60000100051_20260528_508M60000100094 → 416M60000100051_20270520_508M60000100162）",
+      "impact_reason": "拠出金の算定担当は品目区分の根拠を見直す。品目別出荷額を区分別に集計して係数を掛ける構造は維持される。",
+      "raw_content_hash": "e4dbe6cdc71af92088746ba8ac8d07d66a90ad80f2c40899b32c030d26f4f5b6"
     }
   ]
 }
