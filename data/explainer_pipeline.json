@@ -4701,16 +4701,6 @@
     }
   },
   "daily": {
-    "2026-12-17": {
-      "new": {
-        "drafted": 5,
-        "ci_passed": 5,
-        "merged": 5,
-        "pages_deployed": 5,
-        "live_verified": 5
-      },
-      "updates_merged": 0
-    },
     "2026-12-18": {
       "new": {
         "drafted": 5,
@@ -4832,6 +4822,16 @@
       "updates_merged": 0
     },
     "2026-12-30": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
+      },
+      "updates_merged": 0
+    },
+    "2026-12-31": {
       "new": {
         "drafted": 0,
         "ci_passed": 0,
@@ -7058,6 +7058,14 @@
       "source_sha": "23f656a3cff6394c825f0cf68b91101389b6aea3",
       "publish_run_id": "49700823214",
       "pages_run_id": "49701010234"
+    },
+    "52816120850:1": {
+      "dossiers": [],
+      "dossier_versions": {},
+      "checked_started_at": "2026-12-30T18:45:27.630812+00:00",
+      "source_sha": "9a4a6c2be62e91eba7abb20dc62689c3a3cd31b3",
+      "publish_run_id": null,
+      "pages_run_id": null
     }
   }
 }
