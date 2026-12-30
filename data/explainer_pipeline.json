@@ -914,82 +914,6 @@
       "updated_at": "2026-12-21T02:40:48Z",
       "run_id": "50715866129"
     },
-    "early-business-revitalization-act-2025": {
-      "dossier_id": "early-business-revitalization-act-2025",
-      "kind": "new",
-      "queue_id": "instrument:令和七年法律第六十七号",
-      "seed_item_id": "raw-6097f52c39a317ea",
-      "related_item_ids": [
-        "raw-311e490b308fa22c",
-        "raw-6097f52c39a317ea",
-        "raw-6a3662f743178f58",
-        "raw-6fddc8b532f4f425"
-      ],
-      "source_fingerprint": "sha256:4ad41146bcfc3e6b9a7abae5a827b0e3",
-      "pr": 216,
-      "branch": "explainer/raw-6097f52c39a317ea",
-      "head_sha": "d82314df1882c97d5e0d830ad9d4df14268cce20",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-14T00:10:37Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0
-      },
-      "merged_at": "2026-12-15T04:59:32Z",
-      "publish": {
-        "run_id": 49577342385,
-        "completed_at": "2026-12-15T15:36:56Z"
-      },
-      "live": {
-        "run_id": 49639719378,
-        "completed_at": "2026-12-15T20:28:08Z",
-        "version": "40c03d45a997de3d51f2f09bed0a9932d452be789378b2daf98307b930a38765"
-      },
-      "introduced": {
-        "pr": 216,
-        "drafted_at": "2026-12-14T00:10:37Z",
-        "ci_passed_at": "2026-12-14T00:17:58Z",
-        "merged_at": "2026-12-15T04:59:32Z",
-        "pages_at": "2026-12-15T15:36:56Z",
-        "live_at": "2026-12-15T20:28:08Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-14T00:10:37Z",
-        "RESEARCH_REQUIRED": "2026-12-14T00:10:37Z",
-        "SOURCES_VERIFIED": "2026-12-14T02:42:47Z",
-        "EN_READY": "2026-12-14T02:42:47Z",
-        "JA_ZH_READY": "2026-12-14T02:42:47Z",
-        "CI_PASSED": "2026-12-14T00:17:58Z",
-        "MERGED": "2026-12-15T04:59:32Z",
-        "PAGES_DEPLOYED": "2026-12-15T15:36:56Z",
-        "LIVE_VERIFIED": "2026-12-15T20:28:08Z"
-      },
-      "sources": {
-        "fetched": 7,
-        "failed": 0,
-        "not_fetched": 1,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "Ordinance number of the enforcement ordinance promulgated 2026-06-30 not confirmed in sources read; not stated.",
-        "Practical uptake, designated-body practice and court approval practice after commencement are not yet observable."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "dispatches": {
-        "publish": 2,
-        "live": 1
-      },
-      "updated_at": "2026-12-29T04:57:54Z",
-      "run_id": "52452613916"
-    },
     "early-business-revitalization-debt-adjustment-rules-2026-meti-ordinance-58": {
       "dossier_id": "early-business-revitalization-debt-adjustment-rules-2026-meti-ordinance-58",
       "kind": "new",
@@ -4954,6 +4878,12 @@
       "instruments": 3,
       "draft_documents": false
     },
+    "raw-01529799cc421710": {
+      "status": "ready",
+      "source_fingerprint": "sha256:99ca32b9d38522dad2d4ef652bfa3f75",
+      "instruments": 5,
+      "draft_documents": false
+    },
     "raw-01e874c0c36e00be": {
       "status": "partial",
       "source_fingerprint": "sha256:3154c5274b76f3d098b6d2367db813c0",
@@ -5252,7 +5182,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:697bff06d44e9e37f27185952fccc546",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-c8d78951b3642645": {
       "status": "draft_only",
@@ -7133,34 +7063,6 @@
       "source_sha": "23f656a3cff6394c825f0cf68b91101389b6aea3",
       "publish_run_id": "49700823214",
       "pages_run_id": "49701010234"
-    },
-    "49639719378:1": {
-      "dossiers": [
-        "early-business-revitalization-act-2025"
-      ],
-      "dossier_versions": {
-        "early-business-revitalization-act-2025": "40c03d45a997de3d51f2f09bed0a9932d452be789378b2daf98307b930a38765"
-      },
-      "checked_started_at": "2026-12-15T20:28:03.908247+00:00",
-      "source_sha": "dace10973880a44ea73bf16fb22b0426cb88c341",
-      "publish_run_id": null,
-      "pages_run_id": null
-    },
-    "49578196304:1": {
-      "dossiers": [],
-      "dossier_versions": {},
-      "checked_started_at": "2026-12-15T15:37:12.771883+00:00",
-      "source_sha": "373a3678e009fb219d5b244b0f3c33f91f12b942",
-      "publish_run_id": "49577342385",
-      "pages_run_id": "49577723584"
-    },
-    "49502615497:1": {
-      "dossiers": [],
-      "dossier_versions": {},
-      "checked_started_at": "2026-12-15T08:58:07.249599+00:00",
-      "source_sha": "10423700e873e3c7978572ef88d7a4c4b2cda9cc",
-      "publish_run_id": null,
-      "pages_run_id": null
     }
   }
 }
