@@ -1,0 +1,183 @@
+{
+ "dossier_id": "waste-management-rules-2026-moe-ordinance-10",
+ "facts": [
+  {
+   "category": "instrument_form",
+   "evidence_ref": "raw-9bdbf36843e4acbe#instrument_form",
+   "id": "f1",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "e-Gov records the amendment as partially_in_force (in_force_instrument) as of the evidence date.",
+   "status": "confirmed",
+   "value": "in_force_instrument"
+  },
+  {
+   "category": "promulgation_date",
+   "evidence_ref": "raw-9bdbf36843e4acbe#promulgation_date",
+   "id": "f2",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Promulgated 2026-03-30 (e-Gov revision record).",
+   "status": "confirmed"
+  },
+  {
+   "category": "effective_date",
+   "evidence_ref": "raw-9bdbf36843e4acbe#effective_date",
+   "id": "f3",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Effective ['2026-03-30', '2026-04-01', '2027-04-01'] (e-Gov revision record).",
+   "status": "confirmed"
+  },
+  {
+   "category": "partial_effective_date",
+   "evidence_ref": "raw-9bdbf36843e4acbe#partial_effective_date",
+   "id": "f4",
+   "source_ids": [
+    "s1"
+   ],
+   "statement": "Several commencement stages: 2026-03-30, 2026-04-01, 2027-04-01",
+   "status": "confirmed"
+  },
+  {
+   "category": "amended_provisions",
+   "evidence_ref": "raw-9bdbf36843e4acbe#amended_provisions",
+   "id": "f5",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Main-stage provisions changed (e-Gov old/new text for 2027-04-01): Article 6-18 and Article 6-22. Supplementary provisions also stage an Article 2 amendment from promulgation (2026-03-30) and an Article 8-19 amendment from 2026-04-01.",
+   "status": "confirmed"
+  },
+  {
+   "category": "old_vs_new",
+   "id": "f6",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Old vs new (main stage, 2027-04-01): Article 6-18 business plan contractor identification changes from name/address plus representative for a corporation to name, representative and address OR name and corporate number (Act No. 27 of 2013, Article 2(16)). Article 6-22 certificate restructured from 5 items to 6: item 1 certified person (unchanged wording), new item 2 contractor where treatment is entrusted (name and address; for a corporation name, address and representative OR name and corporate number), items 3-6 certification date/number, waste type, area, business content including contractor. Article 8-19 (2026-04-01) item 13: no industrial waste manifest required when entrusting certified industrial waste transport/disposal to a person certified under Article 54(1) of the Act on Promotion of Effective Utilization of Resources, including its subcontractor within Article 54(2)(vii). Article 2 amendment content unconfirmed.",
+   "status": "confirmed"
+  },
+  {
+   "category": "scope",
+   "id": "f7",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Scope: applicants/holders of wide-area general-waste certification under Act Article 9-9 and their corporate contractors (Articles 6-18/6-22); businesses entrusting industrial waste to Article 54(1) Resource Act certified persons (Article 8-19 item 13). No new duty for waste generators generally.",
+   "status": "confirmed"
+  },
+  {
+   "category": "obligation_type",
+   "id": "f8",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Obligation type: identification alternative (permission to use corporate number instead of representative/address for a corporate contractor) and manifest-issuance exemption (Article 8-19 item 13). No new substantive waste-treatment duty in the confirmed provisions.",
+   "status": "confirmed",
+   "value": [
+    "obligation"
+   ]
+  },
+  {
+   "category": "transitional_measures",
+   "evidence_ref": "raw-9bdbf36843e4acbe#transitional_measures",
+   "id": "f9",
+   "source_ids": [
+    "s1"
+   ],
+   "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+   "status": "not_applicable"
+  },
+  {
+   "category": "delegation",
+   "id": "f10",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Delegation: Article 6-18 implements Act Article 9-9(2) documents; Article 6-22 prescribes certificate matters under Enforcement Order Article 5-9; Article 8-19 implements Act Article 12-3(1) manifest-exemption cases.",
+   "status": "confirmed"
+  },
+  {
+   "category": "policy_background",
+   "id": "f11",
+   "source_ids": [
+    "s1"
+   ],
+   "statement": "Policy background: MOE wide-area certification page records guide updates including electronic procedures from 2025-10-01. Official reason for corporate-number alternative not confirmed in sources read; analysis in dossier attributes no official purpose.",
+   "status": "inference"
+  },
+  {
+   "category": "business_impact",
+   "id": "f12",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Business impact: align contractor records and choose identification form before 2027-04-01; Article 8-19 item 13 exemption already applies from 2026-04-01. Pending applications/issued certificates handling at changeover unconfirmed.",
+   "status": "inference"
+  }
+ ],
+ "hold": null,
+ "kind": "new",
+ "next_action": "2026-12-29: dossier written and self-reviewed in staging; parent to submit for CI, then Draft release, legal-content-verified label, merge, Publish and LIVE verification. Locale english_file_sha is the git blob SHA of staging en.json; re-sync if en.json changes. Article 2 amendment content remains unconfirmed (see unresolved).",
+ "queue_id": "instrument:令和八年環境省令第十号",
+ "schema_version": 1,
+ "seed_item_id": "raw-9bdbf36843e4acbe",
+ "sources": [
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-9bdbf36843e4acbe",
+   "fetched_at": "2026-12-28T01:24:44Z",
+   "id": "s1",
+   "kind": "egov_law",
+   "sha256": "c082563533633a6a4b28caa022edeb2e19f7dd88e72590a3fef9ae9dc860aa5f",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/346M50000100035"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-9bdbf36843e4acbe",
+   "fetched_at": "2026-12-28T01:24:45Z",
+   "id": "s2",
+   "kind": "egov_law",
+   "sha256": "a19725f25c14009e4dc9591ca328798669f5737e85d5cfefc7e37797030992d9",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000100035_20270401_508M60001000010?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-9bdbf36843e4acbe",
+   "fetched_at": "2026-12-28T01:24:46Z",
+   "id": "s3",
+   "kind": "egov_law",
+   "sha256": "c282197b143e23e334c590c50ffc25b02f8dffb58037bae35de1273e3c2f2a61",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000100035_20270401_507M60001000015?response_format=json&law_full_text_format=json"
+  }
+ ],
+ "unresolved": [
+  "Article 2 amendment effective 2026-03-30: content not confirmed from evidence-pack diff (Articles 6-18/6-22 only) and no MOE summary of Ordinance No. 10 of 2026 found in sources read.",
+  "Official reason for the corporate-number alternative not confirmed; MOE guide/form alignment before 2027-04-01 not confirmed.",
+  "Handling of pending applications and already issued certificates at 2027-04-01 unconfirmed; supplementary provisions contain no transitional sentence in evidence pack."
+ ]
+}

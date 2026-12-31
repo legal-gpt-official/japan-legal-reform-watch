@@ -1,0 +1,333 @@
+{
+ "dossier_id": "telecom-business-rules-2026-mic-ordinance-120",
+ "facts": [
+  {
+   "category": "instrument_form",
+   "evidence_ref": "raw-3c2ea02bc7c5b1ab#instrument_form",
+   "id": "f1",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+   "status": "confirmed",
+   "value": "in_force_instrument"
+  },
+  {
+   "category": "promulgation_date",
+   "evidence_ref": "raw-3c2ea02bc7c5b1ab#promulgation_date",
+   "id": "f2",
+   "source_ids": [
+    "s1",
+    "s10",
+    "s11",
+    "s12",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ],
+   "statement": "Promulgated 2026-10-22 (e-Gov revision record).",
+   "status": "confirmed"
+  },
+  {
+   "category": "effective_date",
+   "evidence_ref": "raw-3c2ea02bc7c5b1ab#effective_date",
+   "id": "f3",
+   "source_ids": [
+    "s1",
+    "s10",
+    "s11",
+    "s12",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ],
+   "statement": "Effective 2026-11-01 (e-Gov revision record).",
+   "status": "confirmed"
+  },
+  {
+   "category": "partial_effective_date",
+   "evidence_ref": "raw-3c2ea02bc7c5b1ab#partial_effective_date",
+   "id": "f4",
+   "source_ids": [
+    "s1"
+   ],
+   "statement": "Single commencement stage.",
+   "status": "not_applicable"
+  },
+  {
+   "category": "amended_provisions",
+   "evidence_ref": "raw-3c2ea02bc7c5b1ab#amended_provisions",
+   "id": "f5",
+   "source_ids": [
+    "s1",
+    "s10",
+    "s11",
+    "s12",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8",
+    "s9"
+   ],
+   "statement": "Provisions changed (e-Gov old/new text): 別表等[様式第５の３], 第14条, 第14条の2, 第1条, 第27条の5, 第2条, 第2条の2, 第35条の24, 第35条の25, 第35条の26, 第35条の27, 第36条, 第3条, 第40条の4の2, 第44条の2, 第45条の8, 第4条",
+   "status": "confirmed"
+  },
+  {
+   "category": "old_vs_new",
+   "id": "f6",
+   "source_ids": [
+    "s2",
+    "s5",
+    "s8",
+    "s11"
+   ],
+   "statement": "Old vs new: Enforcement Regulation Art.14 adds item 5 mobile-network fixed telephone (IP + mobile equipment, terminal line end at specific place, aggregated basic charge at/below residential/business analogue ceiling, emergency calls included); Art.4(2)-(3) registration categories extended; Art.14-2 report extended items 3-4 to 3-5; Art.27-5 item 8-2 self-confirmation docs; Art.40-4-2 emergency counts adds item 5(b). Equipment Regulation Art.3(2)(ix) definition, new Arts.35-24 to 35-27, Art.36 exclusion, Art.44-2(3) exclusion and (6) application, Art.45-8(8) application. Reporting Regulation Art.1(2)(iv)-3 definition, Art.2 table + Form 5-3 quarterly. NTT Act Regulation Art.2-2 extended from wireless to wireless/mobile with optical-area policy conditions.",
+   "status": "confirmed"
+  },
+  {
+   "category": "scope",
+   "id": "f7",
+   "source_ids": [
+    "s8",
+    "s11"
+   ],
+   "statement": "Scope: only carriers providing a service meeting Art.14 item 5 (and NTT East/West using other carriers' equipment under Art.2-2 policy conditions). Not mobile carriers generally, not telephone users/businesses generally. Price ceiling is category condition, not general price control.",
+   "status": "confirmed"
+  },
+  {
+   "category": "obligation_type",
+   "id": "f8",
+   "source_ids": [
+    "s2",
+    "s5",
+    "s11"
+   ],
+   "statement": "Obligation type: Act universal-service duties for qualifying providers (Arts.19, 25, 26-4 per MIC); mandatory quality-standard notification before use/change (Equipment Reg Art.35-26(2)), self-confirmation docs (Art.27-5 item 8-2), Art.14-2 report 30 days before, quarterly Form 5-3 within 1 month; endeavour obligation only to maintain overall-quality standard (Art.35-26(1)); definitions/forms/category conditions are not free-standing duties; Art.40-4-2 is Minister's power, not carrier filing.",
+   "status": "confirmed",
+   "value": [
+    "obligation",
+    "effort_duty"
+   ]
+  },
+  {
+   "category": "transitional_measures",
+   "id": "f9",
+   "source_ids": [
+    "s11"
+   ],
+   "statement": "Transitional: Supp. Art.1 effective 2026-11-01. Art.2: pre-effective contract-terms filing permitted (Act Art.19(1), new Art.15). Art.3: pre-effective self-confirmation filing permitted (Act Art.42(3) incl. (4) application, new Art.27-5 item 8-2) and quality standard may be set/notified pre-effective (Equipment Reg Art.35-26 incl. via 44-2(6)/45-8(8)). Art.4 mandatory: existing qualifying providers submit Art.7(2) and Art.8(1) forms within 3 months from effective date.",
+   "status": "confirmed"
+  },
+  {
+   "category": "delegation",
+   "id": "f10",
+   "source_ids": [
+    "s2"
+   ],
+   "statement": "Delegation: implements Telecommunications Business Act Arts.7(1), 10(1)(iii)(a), 41(1)-(3),(5), 50(2), 176-2 and NTT Act Art.2(5) proviso (per public comment record); Art.35-26(1) further delegates overall-quality standard content to separate Ministerial notice (final thresholds not confirmed).",
+   "status": "confirmed"
+  },
+  {
+   "category": "policy_background",
+   "id": "f11",
+   "source_ids": [
+    "s13",
+    "s14"
+   ],
+   "statement": "Policy background: MIC states MNOs already provide mobile-network fixed services and NTT East/West want wholesale supply as metal substitute during migration to optical/mobile; proposal 2026-06-17, comment 2026-06-18 to 2026-07-17, 11 opinions, formal-only revisions, promulgated 2026-10-22.",
+   "status": "inference"
+  },
+  {
+   "category": "business_impact",
+   "id": "f12",
+   "source_ids": [
+    "s5",
+    "s8",
+    "s11",
+    "s14"
+   ],
+   "statement": "Business impact: qualifying providers take universal-service, quality-notification, self-confirmation, Art.14-2 and quarterly reporting duties; NTT East/West wholesale route conditioned on optical-area policy. No new duty for users/businesses generally.",
+   "status": "inference"
+  }
+ ],
+ "hold": null,
+ "kind": "new",
+ "next_action": "2026-12-29: dossier written and self-reviewed in staging; parent to sync english_file_sha stamps, submit for CI, then Draft release, legal-content-verified label, merge, Publish and LIVE verification.",
+ "queue_id": "instrument:令和八年総務省令第百二十号",
+ "schema_version": 1,
+ "seed_item_id": "raw-3c2ea02bc7c5b1ab",
+ "sources": [
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-3c2ea02bc7c5b1ab",
+   "fetched_at": "2026-12-24T01:47:47Z",
+   "id": "s1",
+   "kind": "egov_law",
+   "sha256": "35cfee6c565963b47072b4e6157e2ad6c7768497d30235fa937c66b7b7c882bc",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/360M50001000030"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-3c2ea02bc7c5b1ab",
+   "fetched_at": "2026-12-24T01:47:47Z",
+   "id": "s2",
+   "kind": "egov_law",
+   "sha256": "1e48fc408b16e531badb85a8b8a27326d7cb3557a4819298461a350230746583",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/360M50001000030_20261101_508M60000008120?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-3c2ea02bc7c5b1ab",
+   "fetched_at": "2026-12-24T01:47:47Z",
+   "id": "s3",
+   "kind": "egov_law",
+   "sha256": "0b772cc6ad8f0f5d2f1141e31afc2c440dd4b4039759300b9df05be0a3dc7c29",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/360M50001000030_20251001_507M60000008054?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-3c2ea02bc7c5b1ab",
+   "fetched_at": "2026-12-24T01:48:03Z",
+   "id": "s4",
+   "kind": "egov_law",
+   "sha256": "76b0ae2fd93530ea9cc96262952098103eb26cad798d8d7ab394880f0d07a82b",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/363M50001000046"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-3c2ea02bc7c5b1ab",
+   "fetched_at": "2026-12-24T01:48:04Z",
+   "id": "s5",
+   "kind": "egov_law",
+   "sha256": "6dd53b364cdc941160c62377bf90a9c792eb7e5dd0e8e24b01a005653236eb8d",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/363M50001000046_20261101_508M60000008120?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-3c2ea02bc7c5b1ab",
+   "fetched_at": "2026-12-24T01:48:04Z",
+   "id": "s6",
+   "kind": "egov_law",
+   "sha256": "e4af82d1b5baee35a09609de3d6688923cfd6c2bd8a8826315a3580e2bd09723",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/363M50001000046_20260810_508M60000008107?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-3c2ea02bc7c5b1ab",
+   "fetched_at": "2026-12-24T01:48:06Z",
+   "id": "s7",
+   "kind": "egov_law",
+   "sha256": "2deb78214386a9cf824a7e29db4f5bba2f98c84e047d8e0fdc1330c8db9026c5",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/360M50001000023"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-3c2ea02bc7c5b1ab",
+   "fetched_at": "2026-12-24T01:48:06Z",
+   "id": "s8",
+   "kind": "egov_law",
+   "sha256": "cc15e39e02b23c27723faa9cb660610d9dc30a4578811a0ff66f4ff967cf1653",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/360M50001000023_20261101_508M60000008120?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-3c2ea02bc7c5b1ab",
+   "fetched_at": "2026-12-24T01:48:06Z",
+   "id": "s9",
+   "kind": "egov_law",
+   "sha256": "916e49f6dd4367eba83e43ea3fb512e633bc3b67ba8246757400532a6d06ff97",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/360M50001000023_20260527_508M60000008070?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-3c2ea02bc7c5b1ab",
+   "fetched_at": "2026-12-24T01:48:08Z",
+   "id": "s10",
+   "kind": "egov_law",
+   "sha256": "89819bd1e58d91fc2223a96f55b4de4ba5984efbc6e5336af3f317479c99d2fe",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/360M50001000025"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-3c2ea02bc7c5b1ab",
+   "fetched_at": "2026-12-24T01:48:08Z",
+   "id": "s11",
+   "kind": "egov_law",
+   "sha256": "ff4315fd2c58d4aa3d02013a46526138a5361ac4d159b4f3a37cf75c7d0b6a23",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/360M50001000025_20261101_508M60000008120?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-3c2ea02bc7c5b1ab",
+   "fetched_at": "2026-12-24T01:48:08Z",
+   "id": "s12",
+   "kind": "egov_law",
+   "sha256": "85b3d1cb8afba9ccbcda3d10fed74b7602650ea710b0fa3feebd162c05c49f55",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/360M50001000025_20260810_508M60000008107?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 0,
+   "error_class": null,
+   "excerpt": "Case 145210727: draft published 2026-06-18, deadline 2026-07-17, results and promulgation 2026-10-22, 11 opinions, draft revised only formally; lists Ordinance No.120, Notices No.386/387 and 2 guidelines.",
+   "id": "s13",
+   "kind": "egov_public_comment",
+   "note": "Read by the writer on 2026-12-29 via browser; not fetched through the official source-fetch tool, so no content hash is recorded.",
+   "status": "not_fetched",
+   "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&id=145210727&Mode=1"
+  },
+  {
+   "attempts": 0,
+   "error_class": null,
+   "excerpt": "MIC proposal 2026-06-17: MNO mobile-network fixed services, NTT East/West wholesale wish, Art.14 item 5 conditions incl. 2,090/3,080 yen ceilings, quality POLQA proposal, NTT optical-area conditions, reporting.",
+   "id": "s14",
+   "kind": "ministry",
+   "note": "Read by the writer on 2026-12-29 via browser; not fetched through the official source-fetch tool, so no content hash is recorded.",
+   "status": "not_fetched",
+   "url": "https://www.soumu.go.jp/main_content/001078223.pdf"
+  }
+ ],
+ "unresolved": [
+  "Final overall-quality thresholds in Ministerial notice under Equipment Reg Art.35-26 and content of accompanying MIC Notices No.386/387 of 2026 and 2 guidelines not confirmed in sources read.",
+  "Whether specific existing commercial services meet all Art.14 item 5 elements not confirmed carrier by carrier.",
+  "Locale english_file_sha left blank for parent stamp sync; no hash fabricated."
+ ]
+}

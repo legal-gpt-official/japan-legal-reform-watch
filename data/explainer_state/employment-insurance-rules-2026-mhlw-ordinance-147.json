@@ -1,0 +1,200 @@
+{
+ "dossier_id": "employment-insurance-rules-2026-mhlw-ordinance-147",
+ "facts": [
+  {
+   "category": "instrument_form",
+   "evidence_ref": "raw-f07cac35ba5d4dd2#instrument_form",
+   "id": "f1",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+   "status": "confirmed",
+   "value": "in_force_instrument"
+  },
+  {
+   "category": "promulgation_date",
+   "evidence_ref": "raw-f07cac35ba5d4dd2#promulgation_date",
+   "id": "f2",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Promulgated 2026-10-01 (e-Gov revision record).",
+   "status": "confirmed"
+  },
+  {
+   "category": "effective_date",
+   "evidence_ref": "raw-f07cac35ba5d4dd2#effective_date",
+   "id": "f3",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Effective 2026-10-01 (e-Gov revision record).",
+   "status": "confirmed"
+  },
+  {
+   "category": "partial_effective_date",
+   "evidence_ref": "raw-f07cac35ba5d4dd2#partial_effective_date",
+   "id": "f4",
+   "source_ids": [
+    "s1"
+   ],
+   "statement": "Single commencement stage.",
+   "status": "not_applicable"
+  },
+  {
+   "category": "amended_provisions",
+   "evidence_ref": "raw-f07cac35ba5d4dd2#amended_provisions",
+   "id": "f5",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Provisions changed (e-Gov old/new text): 第118条",
+   "status": "confirmed"
+  },
+  {
+   "category": "old_vs_new",
+   "id": "f6",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Old vs new: former Art.118(2)(i)(c)(1)-(6) required officer+multilingual documents plus one of complaint system / temporary-return paid leave / multilingual manuals, JPY 200,000 per measure up to JPY 800,000, turnover item (6) gated by certificate+prior separation and 6 months from implementation. New (c)(1)-(5): tier (i) officer (publicising appointment and complaint handling)+multilingual documents = JPY 200,000; tier (ii) plus temporary-return paid leave = JPY 250,000; turnover (5) for all, 6 months from day after plan end, 15% or less per MHLW.",
+   "status": "confirmed"
+  },
+  {
+   "category": "scope",
+   "id": "f7",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Scope: employers who filed the Art.28(1) foreign-worker hiring notification and seek the subsidy, applying measures to currently employed foreign workers covered by the notification; certified plan, no-dismissal and document requirements in (2)-(4).",
+   "status": "confirmed"
+  },
+  {
+   "category": "obligation_type",
+   "id": "f8",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Obligation type: subsidy eligibility conditions only; Article 118 imposes no general duty on employers to appoint an officer, multilingualise documents or grant temporary-return leave.",
+   "status": "confirmed",
+   "value": [
+    "none"
+   ]
+  },
+  {
+   "category": "transitional_measures",
+   "id": "f9",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Transitional: supplementary para.2, former rules for employers who submitted former (c)(3) plan to prefectural labour bureau director before 2026-10-01.",
+   "status": "confirmed"
+  },
+  {
+   "category": "delegation",
+   "id": "f10",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Delegation: Employment Insurance Act Art.62(1)(vi) and (2) per MHLW outline; documents/target specified by Director-General of Employment Security Bureau; guideline details (interviews every 3 months, officer course, 3 document categories) in payment guidelines revised 2026-10-01.",
+   "status": "confirmed"
+  },
+  {
+   "category": "policy_background",
+   "id": "f11",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Policy background: MHLW states purpose is more employers improving foreign-worker employment environment and promoting retention, reviewing amount/requirements (25 Sep 2026 outline).",
+   "status": "inference"
+  },
+  {
+   "category": "business_impact",
+   "id": "f12",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Business impact: lower maximum (JPY 800,000 to JPY 250,000), clearer core package, complaint/manuals folded in, turnover test now universal with plan-end base; plan submission date determines regime.",
+   "status": "inference"
+  }
+ ],
+ "hold": null,
+ "kind": "new",
+ "next_action": "2026-12-29: dossier written and self-reviewed in staging; parent to submit for CI, then Draft release, legal-content-verified label, merge, Publish and LIVE verification. Locale english_file_sha is the git blob SHA of staging en.json; re-sync if en.json changes.",
+ "queue_id": "instrument:令和八年厚生労働省令第百四十七号",
+ "schema_version": 1,
+ "seed_item_id": "raw-f07cac35ba5d4dd2",
+ "sources": [
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-f07cac35ba5d4dd2",
+   "fetched_at": "2026-12-25T17:50:26Z",
+   "id": "s1",
+   "kind": "egov_law",
+   "sha256": "53a875830e416a3bfc194f78879017b9b2e469df62cae1f6f5b86326b7d81668",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/350M50002000003"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-f07cac35ba5d4dd2",
+   "fetched_at": "2026-12-25T17:50:27Z",
+   "id": "s2",
+   "kind": "egov_law",
+   "sha256": "a95e0d1fd2fb2ed73089c5fe6b1f18d7b4e5382ba8b2bf2886cad33a7833218e",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/350M50002000003_20261001_508M60000100147?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-f07cac35ba5d4dd2",
+   "fetched_at": "2026-12-25T17:50:28Z",
+   "id": "s3",
+   "kind": "egov_law",
+   "sha256": "b159a6e56e67272ab41244f96c9a8a2f4e3c7af604b0b60a072daf13ffa33bef",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/350M50002000003_20260930_508M60000100145?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 0,
+   "error_class": null,
+   "id": "s4",
+   "kind": "ministry",
+   "note": "Read by the writer on 2026-12-29 via browser; not fetched through the official source-fetch tool, so no content hash is recorded.",
+   "status": "not_fetched",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/gaikokujin.html"
+  },
+  {
+   "attempts": 0,
+   "error_class": null,
+   "id": "s5",
+   "kind": "ministry",
+   "note": "Read by the writer on 2026-12-29 via browser; not fetched through the official source-fetch tool, so no content hash is recorded.",
+   "status": "not_fetched",
+   "url": "https://www.mhlw.go.jp/content/11601000/001752572.pdf"
+  }
+ ],
+ "unresolved": [
+  "Full payment guidelines/guidebook/Q&A PDFs not read in full; guideline details beyond MHLW page summary not stated.",
+  "Later amendments after 2026-10-01 not confirmed beyond e-Gov revision record read."
+ ]
+}
