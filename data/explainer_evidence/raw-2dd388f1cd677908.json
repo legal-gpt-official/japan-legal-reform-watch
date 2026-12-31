@@ -48,8 +48,8 @@
       "stage": "promulgated",
       "revisions_source": {
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/322AC0000000067",
-        "sha256": "d849675d147d8182b0513340118e26aaabd2d2d6e6b52d4bd8226a3902ee7d05",
-        "fetched_at": "2026-12-19T06:26:48Z"
+        "sha256": "4ad40d5e1862b3d4c2afb09cfdcae04c7dd2f53002a84bd14173019387515e23",
+        "fetched_at": "2026-12-31T18:54:10Z"
       },
       "law_data_source": {
         "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20270401_508AC0000000102?response_format=json&law_full_text_format=json",
@@ -128,20 +128,20 @@
           "delegated": false,
           "enforcement_comment": null,
           "outer_limit": null,
-          "status": "CurrentEnforced"
+          "status": "PreviousEnforced"
         }
       ],
       "instrument_form": "in_force_instrument",
       "stage": "in_force",
       "revisions_source": {
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/363AC0000000108",
-        "sha256": "f0102644490b0b3a415b218ebc9b2c7aec6a33905c7837a23b9a0600514f43d4",
-        "fetched_at": "2026-12-19T06:26:56Z"
+        "sha256": "05bde9d9b96b86bbf6d000a34c84da7016029bd7073763794a817c1ddbfe9c0b",
+        "fetched_at": "2026-12-31T18:54:20Z"
       },
       "law_data_source": {
         "url": "https://laws.e-gov.go.jp/api/2/law_data/363AC0000000108_20261218_508AC0000000102?response_format=json&law_full_text_format=json",
-        "sha256": "f76c9a220c65ca2013fe1b6c618d4baa287ad9a0ac8953636a266f74ae53174e",
-        "fetched_at": "2026-12-19T06:26:56Z"
+        "sha256": "5215c6abe5bc88a1d52b7505fc3a52cc664243a6b2878d3f754b7a8dded78b19",
+        "fetched_at": "2026-12-31T18:54:21Z"
       },
       "supplementary_provisions": "附 則（施行期日） 第一条 この法律は、令和九年四月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。一 第三条、第八条及び第四章（第三十六条第九項を除く。）並びに次条並びに附則第四条及び第二十六条の規定公布の日",
       "effective_sentences": [
@@ -969,8 +969,8 @@
       "stage": "promulgated",
       "revisions_source": {
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/425AC0000000027",
-        "sha256": "d40e048f8d2c0b81fbda4402c777c48ef97b1e7ef51a87e1e4f803d0baae0671",
-        "fetched_at": "2026-12-19T06:26:59Z"
+        "sha256": "2a521b0c6dc944692c44f3c2632f9fa3e021f8b24680b19feb1c84145ebaa517",
+        "fetched_at": "2026-12-31T18:54:23Z"
       },
       "law_data_source": {
         "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000027_20270401_508AC0000000102?response_format=json&law_full_text_format=json",
@@ -3331,8 +3331,8 @@
       "stage": "promulgated",
       "revisions_source": {
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/325AC0000000226",
-        "sha256": "6ee916ceb5ec2bb1c1ce4f20ca3e2eaa1185caf52521b761f125c89c2dd1537b",
-        "fetched_at": "2026-12-19T06:27:07Z"
+        "sha256": "49815ce564f027c1368cc01e3588f95053e0f4687c27c46b08e8d9086fb0a0c7",
+        "fetched_at": "2026-12-31T18:54:30Z"
       },
       "text_status": "unavailable",
       "raw_id": "raw-dcbe728846562dde"
@@ -4237,8 +4237,8 @@
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/322AC0000000067",
         "kind": "egov_law",
         "status": "fetched",
-        "fetched_at": "2026-12-19T06:26:48Z",
-        "sha256": "d849675d147d8182b0513340118e26aaabd2d2d6e6b52d4bd8226a3902ee7d05",
+        "fetched_at": "2026-12-31T18:54:10Z",
+        "sha256": "4ad40d5e1862b3d4c2afb09cfdcae04c7dd2f53002a84bd14173019387515e23",
         "error_class": null,
         "attempts": 1,
         "evidence_pack": "raw-2dd388f1cd677908"
@@ -4270,8 +4270,8 @@
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/363AC0000000108",
         "kind": "egov_law",
         "status": "fetched",
-        "fetched_at": "2026-12-19T06:26:56Z",
-        "sha256": "f0102644490b0b3a415b218ebc9b2c7aec6a33905c7837a23b9a0600514f43d4",
+        "fetched_at": "2026-12-31T18:54:20Z",
+        "sha256": "05bde9d9b96b86bbf6d000a34c84da7016029bd7073763794a817c1ddbfe9c0b",
         "error_class": null,
         "attempts": 1,
         "evidence_pack": "raw-2dd388f1cd677908"
@@ -4281,8 +4281,8 @@
         "url": "https://laws.e-gov.go.jp/api/2/law_data/363AC0000000108_20261218_508AC0000000102?response_format=json&law_full_text_format=json",
         "kind": "egov_law",
         "status": "fetched",
-        "fetched_at": "2026-12-19T06:26:56Z",
-        "sha256": "f76c9a220c65ca2013fe1b6c618d4baa287ad9a0ac8953636a266f74ae53174e",
+        "fetched_at": "2026-12-31T18:54:21Z",
+        "sha256": "5215c6abe5bc88a1d52b7505fc3a52cc664243a6b2878d3f754b7a8dded78b19",
         "error_class": null,
         "attempts": 1,
         "evidence_pack": "raw-2dd388f1cd677908"
@@ -4380,8 +4380,8 @@
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/425AC0000000027",
         "kind": "egov_law",
         "status": "fetched",
-        "fetched_at": "2026-12-19T06:26:59Z",
-        "sha256": "d40e048f8d2c0b81fbda4402c777c48ef97b1e7ef51a87e1e4f803d0baae0671",
+        "fetched_at": "2026-12-31T18:54:23Z",
+        "sha256": "2a521b0c6dc944692c44f3c2632f9fa3e021f8b24680b19feb1c84145ebaa517",
         "error_class": null,
         "attempts": 1,
         "evidence_pack": "raw-2dd388f1cd677908"
@@ -4589,8 +4589,8 @@
         "url": "https://laws.e-gov.go.jp/api/2/law_revisions/325AC0000000226",
         "kind": "egov_law",
         "status": "fetched",
-        "fetched_at": "2026-12-19T06:27:07Z",
-        "sha256": "6ee916ceb5ec2bb1c1ce4f20ca3e2eaa1185caf52521b761f125c89c2dd1537b",
+        "fetched_at": "2026-12-31T18:54:30Z",
+        "sha256": "49815ce564f027c1368cc01e3588f95053e0f4687c27c46b08e8d9086fb0a0c7",
         "error_class": null,
         "attempts": 1,
         "evidence_pack": "raw-2dd388f1cd677908"
