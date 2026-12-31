@@ -1,0 +1,133 @@
+{
+  "raw-8122e0593b102ba0": {
+    "kind": "rewrite",
+    "raw_content_hash": "1045d1cfd5b3f3f3c3de94bed28f94bf151d9e2bdb9314e2579f98192e895715",
+    "written_at": "2026-12-31",
+    "sources": [
+      "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html",
+      "https://www.fsa.go.jp/policy/kachoukin/05/2026/7.pdf"
+    ],
+    "provisions": "令和8年度（判）第9号決定要旨1～2頁、金商法159条2項1号、174条の2第1項・第8項、185条の7第1項。",
+    "confidence": "high",
+    "impact_level": "Medium",
+    "impact_reason": "被審人に76万円の納付義務が生じた。証券会社には自己対当と重層発注を組み合わせた注文の監視を検討する材料になる。",
+    "review_note": "決定日と発表日、誘引目的、10取引日の売買と委託の区別、納付額・期限を照合した。発行会社への命令ではない。",
+    "unverified": "なし",
+    "evidence": "official_attachment",
+    "ja": {
+      "summary_ja": "金融庁は2026年12月9日、エコミック株の相場操縦を行った取引者に課徴金76万円の納付を命じ、翌10日に公表した。納付期限は2027年2月10日。売買を誘引する目的で、2024年5月30日から6月12日までの10取引日に、自分の売り注文を自分の買い注文と対当させ、株価を引き上げる買付けや複数の買い注文の重層的な発注を行ったと認定した（金商法159条2項1号）。",
+      "business_impact_ja": "納付義務を負うのは取引者で、発行会社に対する命令ではない。証券会社の売買審査では、一連の注文が活発な取引を装い、相場を動かすおそれがあるかが検討点になる。",
+      "recommended_action_ja": "証券会社の売買審査部門は、次回の監視基準の見直し時に、自己対当、株価を引き上げる買付け、重層発注を注文履歴から時系列で追えるか確認するとよい。これは実務上の提案である。"
+    },
+    "en": {
+      "title_en": "FSA orders trader to pay JPY 760,000 for manipulating Ecomic shares",
+      "summary_en": "On December 9, 2026, Japan’s Financial Services Agency ordered a trader to pay a JPY 760,000 administrative monetary penalty by February 10, 2027. It announced the order on December 10. To induce trading in Ecomic shares, the trader matched sell orders with their own bids, bought at prices that pushed the share price up and layered multiple bids over ten trading days from May 30 to June 12, 2024 (Financial Instruments and Exchange Act, Article 159(2)(i)).",
+      "business_impact_en": "The trader alone owes the penalty. The order does not apply to the issuer. For securities firms, the issue is whether a sequence of orders creates the appearance of active trading and could move the market.",
+      "recommended_action_en": "At the next review of monitoring criteria, surveillance teams could check whether order histories let them reconstruct self-matches, price-raising purchases and layered bids in sequence. This is a suggested control."
+    },
+    "zh": {
+      "title": "日本金融厅责令操纵Ecomic股价的交易者缴纳76万日元课征金",
+      "summary": "日本金融厅于2026年12月9日责令交易者最迟于2027年2月10日缴纳76万日元课征金，并于12月10日公布决定。金融厅认定，在2024年5月30日至6月12日的10个交易日内，该交易者为诱导他人交易Ecomic股票，将卖单与自己的买单撮合成交，买入股票推高股价并分层挂出多笔买单（《金融商品交易法》第159条第2款第1项）。",
+      "business_impact": "缴纳义务仅由该交易者承担，命令不针对发行人。证券公司审查交易时，可关注一系列委托是否造成交易活跃的假象并可能影响股价。",
+      "recommended_action": "建议证券公司的交易监控部门在下次修订监控标准时，核对能否通过委托记录按时间顺序还原自我撮合、推高股价的买入及分层挂单行为。"
+    }
+  },
+  "raw-0d68732eabd8acec": {
+    "kind": "rewrite",
+    "raw_content_hash": "72d39cddf4c907e3d9131653f6dfa695123dbe3a87407b181058f268add300c9",
+    "written_at": "2026-12-31",
+    "sources": [
+      "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html",
+      "https://www.fsa.go.jp/policy/kachoukin/05/2026/9.pdf"
+    ],
+    "provisions": "令和8年度（判）第11号決定要旨1～2頁、金商法166条1項1号・2項1号イ及びタ、175条1項1号、176条2項。",
+    "confidence": "high",
+    "impact_level": "Medium",
+    "impact_reason": "従業員個人に53万円の納付義務が生じた。事業廃止と株式募集を知った後の自社株売却に関する具体的な管理事例である。",
+    "review_note": "職務上の情報取得、売却、公表の順と株数・代金、決定日、公表日、被審人の納付期限を照合した。",
+    "unverified": "なし",
+    "evidence": "official_attachment",
+    "ja": {
+      "summary_ja": "金融庁は2026年12月9日、東邦亜鉛の従業員による内部者取引について、同人に課徴金53万円の納付を命じ、同月10日に公表した。納付期限は2027年2月10日。従業員は2024年10月2日、亜鉛製錬事業の廃止と株式の引受人募集の決定を職務上知り、同年12月18日の公表前の11月27日に、法定の除外事由がないまま自己の計算で自社株1,800株を計144万2,000円で売却した（金商法166条）。",
+      "business_impact_ja": "納付義務は従業員個人が負う。上場会社の自社株売買管理では、事業再編や資金調達の情報に接した従業員による公表前の売却も点検対象になる。",
+      "recommended_action_ja": "法務・コンプライアンス部門は、次に従業員の自社株売却を事前審査する際、案件への関与時期と重要事実の公表状況を突き合わせるとよい。今回の命令で会社に新たな審査期限は設けられていない。"
+    },
+    "en": {
+      "title_en": "FSA orders Toho Zinc employee to pay JPY 530,000 for insider trading",
+      "summary_en": "On December 9, 2026, Japan’s Financial Services Agency ordered a Toho Zinc employee to pay a JPY 530,000 administrative monetary penalty by February 10, 2027. It announced the decision on December 10. On October 2, 2024, the employee learned through work of decisions to discontinue zinc smelting and seek subscribers for shares. With no statutory exception applicable, the employee sold 1,800 shares for JPY 1,442,000 on their own account on November 27, before disclosure on December 18, 2024 (Financial Instruments and Exchange Act, Article 166).",
+      "business_impact_en": "Only the employee owes the penalty. Listed companies have reason to review sales of company shares by employees who learn of restructuring or financing decisions before disclosure.",
+      "recommended_action_en": "At the next preclearance review of an employee sale, legal and compliance staff could compare the employee’s involvement dates with the disclosure status of material facts. The order sets no new review deadline for companies."
+    },
+    "zh": {
+      "title": "日本金融厅责令东邦亚铅员工因内幕交易缴纳53万日元课征金",
+      "summary": "日本金融厅于2026年12月9日责令东邦亚铅一名员工最迟于2027年2月10日缴纳53万日元课征金，并于12月10日公布决定。该员工于2024年10月2日因工作获悉公司决定终止锌冶炼业务并募集股份认购人，在不适用法定例外的情况下，于11月27日为自己卖出公司股票1,800股，合计144.2万日元。上述重大事实于同年12月18日才公布（《金融商品交易法》第166条）。",
+      "business_impact": "缴纳义务仅由该员工个人承担。上市公司可重点检查接触业务重组或融资信息的员工在信息公布前卖出本公司股票的情况。",
+      "recommended_action": "建议法务与合规部门下次事先审查员工出售本公司股票时，将员工参与项目的时间与重大事实的披露情况进行核对。本命令未给公司设定新的审查期限。"
+    }
+  },
+  "raw-0085a6bbfe9494e1": {
+    "kind": "rewrite",
+    "raw_content_hash": "61ada259e7f2bba9ceb40d9da69957b6f5cb5180512f4b1aa2bb2ae525f31775",
+    "written_at": "2026-12-31",
+    "sources": [
+      "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-01.html",
+      "https://www.fsa.go.jp/policy/kachoukin/05/2026/6.pdf"
+    ],
+    "provisions": "令和8年度（判）第8号決定要旨1～2頁、金商法167条1項4号、175条2項2号、176条2項。",
+    "confidence": "high",
+    "impact_level": "Medium",
+    "impact_reason": "被審人に615万円の納付義務が生じた。公開買付案件では契約相手方の自己取引も管理上の論点になる。",
+    "review_note": "事実変更後の決定別紙により、契約名義と決定主体、情報取得時期、最終買付時刻と公表時刻、課徴金額・納付期限を照合した。",
+    "unverified": "なし",
+    "evidence": "official_attachment",
+    "ja": {
+      "summary_ja": "金融庁は2026年12月9日、アイロムグループ株の内部者取引で、助言契約の相手方に課徴金615万円の納付を命じ、翌10日に公表した。納付期限は2027年2月10日。被審人はBlackstone Inc.の連結子会社名義で結ばれた契約の履行に関し、Blackstone Inc.による公開買付けの決定を遅くとも2024年4月17日までに知った。法定の除外事由なく同年5月10日から13日14時37分頃までに自己の計算で6,600株を計1,224万2,800円で買い付けた。公表は13日15時30分頃だった（金商法167条1項4号）。",
+      "business_impact_ja": "納付命令の名宛人は契約相手方個人である。公開買付けの決定を業務で知る外部の助言者も、公表前の対象株の買付けが規制され得る。",
+      "recommended_action_ja": "助言業務を受ける事業者のコンプライアンス部門は、案件情報の共有時に対象銘柄と情報を受けた人を記録し、売買制限を解除する前に公表時刻を確認するとよい。これは管理上の提案である。"
+    },
+    "en": {
+      "title_en": "FSA orders advisory counterparty to pay JPY 6.15 million for insider trading in I’rom Group shares",
+      "summary_en": "On December 9, 2026, Japan’s Financial Services Agency ordered an advisory counterparty to pay a JPY 6.15 million administrative monetary penalty by February 10, 2027. It announced the order on December 10. By April 17, 2024, the individual had learned of Blackstone Inc.’s tender offer decision through work under an agreement in the name of its consolidated subsidiary. With no statutory exception applicable, the individual bought 6,600 I’rom Group shares for JPY 12,242,800 on their own account from May 10 to about 2:37 p.m. on May 13, before disclosure at about 3:30 p.m. that day (Financial Instruments and Exchange Act, Article 167(1)(iv)).",
+      "business_impact_en": "Only the individual counterparty owes the penalty. Restrictions on buying target shares before disclosure can extend to outside advisers who learn of a tender offer decision through their work.",
+      "recommended_action_en": "Advisory firms’ compliance teams could record the target security and recipients when deal information is shared and check the disclosure time before lifting trading restrictions. This is a suggested control."
+    },
+    "zh": {
+      "title": "日本金融厅责令因内幕交易买入I’rom集团股票的顾问合同相对方缴纳615万日元课征金",
+      "summary": "日本金融厅于2026年12月9日责令顾问合同相对方最迟于2027年2月10日缴纳615万日元课征金，并于12月10日公布决定。该人因履行以Blackstone Inc.纳入合并报表的子公司名义签订的合同，最迟于2024年4月17日获悉Blackstone Inc.决定进行公开收购。在不适用法定例外的情况下，该人于同年5月10日至13日14时37分左右为自己买入I’rom集团股票6,600股，合计12,242,800日元。该决定于5月13日15时30分左右才对外公布（《金融商品交易法》第167条第1款第4项）。",
+      "business_impact": "缴纳命令仅针对合同相对方个人。因履行工作职责获悉公开收购决定的外部顾问，在信息公布前买入目标公司股票也可能受到限制。",
+      "recommended_action": "建议顾问机构的合规部门在分享项目信息时记录目标证券和接收人员，并在解除交易限制前核实信息公布时间。"
+    }
+  },
+  "raw-4e8b6c3cd77719bf": {
+    "kind": "impact",
+    "raw_content_hash": "40505791a1f3aa5d71277cc942cbe4a767c080c9d5761447bb9d9f1943931ad9",
+    "written_at": "2026-12-31",
+    "sources": [
+      "https://www.caa.go.jp/notice/entry/048481/",
+      "https://www.caa.go.jp/notice/assets/consumer_transaction_cms203_261223_01.pdf"
+    ],
+    "provisions": "消費者庁公表資料（四国経済産業局発表）PDF2～4頁及び処分の内容。特定商取引法8条1項、8条の2第1項、69条3項。",
+    "confidence": "high",
+    "impact_level": "High",
+    "impact_reason": "天照・マリブは2027年9月22日まで9か月、茜ホームアシストは2028年12月22日まで24か月、訪問販売の勧誘・申込受付・契約締結を停止する命令を受け、主な受注業務が長期間制限される。",
+    "review_note": "2026年12月22日の命令、翌日からの各社別の停止期間と範囲、代表取締役2名への業務禁止命令を確認した。業界一般の停止義務はない。",
+    "unverified": "なし",
+    "evidence": "official_attachment"
+  },
+  "raw-3087ea1a6d66bde6": {
+    "kind": "impact",
+    "raw_content_hash": "8bb062f1a7a2732db7b86df7d29b33e04da60460d4ed231b3c71a43fb59bcfb8",
+    "written_at": "2026-12-31",
+    "sources": [
+      "https://www.caa.go.jp/notice/entry/048541/",
+      "https://www.caa.go.jp/notice/assets/consumer_transaction_cms203_261223_02.pdf"
+    ],
+    "provisions": "消費者庁公表資料PDF1～2頁及び別紙の違反行為。特定商取引法11条、12条、12条の2、12条の6第1項、15条1項、15条の2第1項。",
+    "confidence": "high",
+    "impact_level": "High",
+    "impact_reason": "RAVIPAは2026年12月23日から2027年6月22日まで6か月間、通信販売の広告・申込受付・契約締結を停止する命令を受け、販売経路の中核が制限される。",
+    "review_note": "2026年12月22日付命令について広告の効能表示、継続購入の条件表示、最終確認画面、会社への一部停止と役員2名への業務禁止の区別を照合した。",
+    "unverified": "なし",
+    "evidence": "official_attachment"
+  }
+}
