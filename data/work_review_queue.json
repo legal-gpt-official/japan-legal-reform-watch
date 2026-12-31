@@ -1,9 +1,9 @@
 {
-  "as_of_jst": "2026-12-30",
-  "total": 7299,
+  "as_of_jst": "2026-12-31",
+  "total": 7302,
   "counts": {
-    "pending": 7258,
-    "reviewed": 41
+    "pending": 7254,
+    "reviewed": 48
   },
   "items": [
     {
@@ -22,65 +22,19 @@
       "protected": false
     },
     {
-      "id": "raw-12b87ace6de9e15e",
+      "id": "raw-09b681b55b36f459",
       "priority": 112,
       "flags": [
         "confidence_over_evidence",
-        "ja_stale_open"
+        "zh_cache_mismatch"
       ],
-      "title_ja": "「保険会社向けの総合的な監督指針」の一部改正（案）に対するパブリックコメントの結果等について公表しました。",
-      "source_url": "https://www.fsa.go.jp/news/r8/hoken/20261224/20261224.html",
-      "raw_content_hash": "a8c2d918543be057fe62320c967a4eed0a612c134920328639e576a7007b14d1",
-      "source_type": "regulator_rss",
-      "stage": "Public Comment Results Published",
-      "impact_level": "Medium",
-      "first_seen_at": "2026-12-25",
-      "protected": false
-    },
-    {
-      "id": "raw-1487203f8a19cd86",
-      "priority": 112,
-      "flags": [
-        "confidence_over_evidence",
-        "ja_stale_open"
-      ],
-      "title_ja": "「主要行等向けの総合的な監督指針」等の一部改正（案）に対するパブリックコメントの結果等について公表しました。",
-      "source_url": "https://www.fsa.go.jp/news/r8/sonota/20261106-2/20261106-2.html",
-      "raw_content_hash": "79af411188631963d717da32294f865cf536c25f1e9b4b4cdc86b314c9c9845f",
-      "source_type": "regulator_rss",
-      "stage": "Public Comment Results Published",
-      "impact_level": "Medium",
-      "first_seen_at": "2026-11-07",
-      "protected": false
-    },
-    {
-      "id": "raw-d710df92d57ce856",
-      "priority": 69,
-      "flags": [
-        "confidence_over_evidence"
-      ],
-      "title_ja": "適格機関投資家等特例業務届出者（合同会社メロンアセットアドバイザーズ及び合同会社ライチアセットアドバイザーズ）に対する行政処分について公表しました。",
-      "source_url": "https://www.fsa.go.jp/news/r8/shouken/20261223/20261223.html",
-      "raw_content_hash": "0e228e760cdd81e292e2de40e3f9c96bcbdbbdeb3df9efc242fd3c56c4ba5440",
-      "source_type": "regulator_rss",
-      "stage": "Enforcement Action",
-      "impact_level": "Medium",
-      "first_seen_at": "2026-12-24",
-      "protected": false
-    },
-    {
-      "id": "raw-d9cf547dbee92f41",
-      "priority": 69,
-      "flags": [
-        "confidence_over_evidence"
-      ],
-      "title_ja": "公開買付者との契約締結交渉者従業員による（株）永谷園ホールディングス株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-      "source_url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-03.html",
-      "raw_content_hash": "000c056fffc97647d8a87dcf4fbc44baad8ac97b5198107f1f04f7de116ed452",
-      "source_type": "regulator_rss",
-      "stage": "Enforcement Action",
-      "impact_level": "Medium",
-      "first_seen_at": "2026-12-10",
+      "title_ja": "植物防疫法施行規則の一部を改正する省令案（台湾産マンゴウの生果実及びベトナム産ザーサイン種ポメロの生果実の輸入解禁関係）等についての意見・情報の募集について",
+      "source_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004449&Mode=0",
+      "raw_content_hash": "fb1f70bd48a19346701dc13bbcb4eb01692e79b411d66d765d93423ff79e2638",
+      "source_type": "public_comment_rss",
+      "stage": "Public Comment Closed",
+      "impact_level": "Low",
+      "first_seen_at": "2026-12-01",
       "protected": false
     },
     {
@@ -672,6 +626,45 @@
       "stage": "In Force",
       "impact_level": "Low",
       "first_seen_at": "2026-10-07",
+      "protected": false
+    },
+    {
+      "id": "raw-0ccae233cfaeec65",
+      "priority": 62,
+      "flags": [],
+      "title_ja": "株式会社国際協力銀行の会計に関する命令",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=424M60000040015_20260918_508M60000042006",
+      "raw_content_hash": "4b7629cd739e8be64382037ffee3549f5e4812d88560b70ffb3813a338511345",
+      "source_type": "law_api",
+      "stage": "In Force",
+      "impact_level": "Low",
+      "first_seen_at": "2026-10-07",
+      "protected": false
+    },
+    {
+      "id": "raw-0244fa20e87e1c72",
+      "priority": 62,
+      "flags": [],
+      "title_ja": "重要電子計算機に対する不正な行為による被害の防止に関する法律に基づく特別社会基盤事業者による特定侵害事象等の報告等に関する命令",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=508M60000F5A004_20261001_000000000000000",
+      "raw_content_hash": "45e1b6e8d0dcd2920a276d3aff8b3615e620ae04b3d4d710baf4d4450f9ed18a",
+      "source_type": "law_api",
+      "stage": "In Force",
+      "impact_level": "Low",
+      "first_seen_at": "2026-10-02",
+      "protected": false
+    },
+    {
+      "id": "raw-75757fd128cd4386",
+      "priority": 62,
+      "flags": [],
+      "title_ja": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第二条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める内閣府令の一部を改正する内閣府令",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=508M60000002017_20260914_508M60000002077",
+      "raw_content_hash": "af011e46d9cc4b59992ce41ba771a6427ee1e3a801f7f43c8ebefc1f82233fad",
+      "source_type": "law_api",
+      "stage": "In Force",
+      "impact_level": "Medium",
+      "first_seen_at": "2026-09-30",
       "protected": false
     }
   ]

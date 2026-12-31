@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "notice": "Repository-derived context ONLY, not independently verified. Reopen and read original government/Diet/e-Gov sources, including later results and enforcement instruments. A truncated raw_summary is never evidence that its omitted portion is unimportant.",
+  "queue_id": "instrument:令和八年厚生労働省令第百十三号",
+  "kind": "new",
+  "priority": 5,
+  "first_queued_on": "2026-12-31",
+  "seed_item_id": "raw-0bf746ab5a600747",
+  "related_item_ids": [
+    "raw-0bf746ab5a600747",
+    "raw-eb8925bfca04da0e"
+  ],
+  "record_count": 2,
+  "source_fingerprint": "sha256:ed93796e5585d774e0c2e8d62b894f84",
+  "e_gov_law_api": [
+    "https://laws.e-gov.go.jp/api/2/law_revisions/417M60000100049",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/430M60000100151",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/508M60000100113"
+  ],
+  "records": [
+    {
+      "id": "raw-0bf746ab5a600747",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "国民年金法施行規則等の一部を改正する省令",
+      "published_at": "2026-07-15",
+      "first_seen_at": "2026-10-02",
+      "stage_hint": "In Force",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=417M60000100049_20261001_508M60000100113",
+      "raw_summary": "更新一覧日: 20261001; 対象法令: 特定障害者に対する特別障害給付金の支給に関する法律施行規則; 法令番号: 平成十七年厚生労働省令第四十九号; 改正法令: 国民年金法施行規則等の一部を改正する省令; 改正法令番号: 令和八年厚生労働省令第百十三号; 公布日: 2026-07-15; 施行日: 2026-10-01",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-eb8925bfca04da0e",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "国民年金法施行規則等の一部を改正する省令",
+      "published_at": "2026-07-15",
+      "first_seen_at": "2026-10-02",
+      "stage_hint": "In Force",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=430M60000100151_20261001_508M60000100113",
+      "raw_summary": "更新一覧日: 20261001; 対象法令: 年金生活者支援給付金の支給に関する法律施行規則; 法令番号: 平成三十年厚生労働省令第百五十一号; 改正法令: 国民年金法施行規則等の一部を改正する省令; 改正法令番号: 令和八年厚生労働省令第百十三号; 公布日: 2026-07-15; 施行日: 2026-10-01",
+      "raw_summary_truncated": false
+    }
+  ]
+}
