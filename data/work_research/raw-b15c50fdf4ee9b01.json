@@ -1,0 +1,649 @@
+{
+  "record": {
+    "id": "raw-b15c50fdf4ee9b01",
+    "first_seen_at": "2026-12-31",
+    "source_url": "https://elaws.e-gov.go.jp/document?lawid=325CO0000000245_20261230_508CO0000000251",
+    "title_ja": "地方税法施行令の一部を改正する政令",
+    "stage": "In Force",
+    "published_at": "2026-08-07",
+    "area": "Other",
+    "comment_deadline": "",
+    "relevance_score": 25.0,
+    "raw_content_hash": "fb087cbcbc72a41cbc2684d8fa3b7a6a7f4c8d35980fe46f1e6c8a1147a3547b",
+    "source_type": "law_api",
+    "raw_summary": "更新一覧日: 20261230; 対象法令: 地方税法施行令; 法令番号: 昭和二十五年政令第二百四十五号; 改正法令: 地方税法施行令の一部を改正する政令; 改正法令番号: 令和八年政令第二百五十一号; 公布日: 2026-08-07; 施行日: 2026-12-30",
+    "reason": "awaiting_review"
+  },
+  "law": {
+    "schema_version": 1,
+    "seed_item_id": "raw-b15c50fdf4ee9b01",
+    "queue_id": null,
+    "title_ja": "地方税法施行令の一部を改正する政令",
+    "related_item_ids": [
+      "raw-227a658490ea493f",
+      "raw-2c9b966f5972e5ab",
+      "raw-99655cbdaf11d192",
+      "raw-a921745d8356d94e",
+      "raw-b15c50fdf4ee9b01"
+    ],
+    "source_fingerprint": "sha256:e91df4dfc9535c44ab9b8aecf74ad134",
+    "status": "ready",
+    "instruments": [
+      {
+        "status": "ok",
+        "law_id": "325CO0000000245",
+        "law_title": "地方税法施行令",
+        "law_num": "昭和二十五年政令第二百四十五号",
+        "revision_id": "325CO0000000245_20261230_508CO0000000251",
+        "previous_revision_id": "325CO0000000245_20261211_508CO0000000083",
+        "amendment_law_id": "508CO0000000251",
+        "amendment_law_num": "令和八年政令第二百五十一号",
+        "amendment_law_title": "地方税法施行令の一部を改正する政令",
+        "promulgation_date": "2026-08-07",
+        "effective_stages": [
+          {
+            "revision_id": "325CO0000000245_20261230_508CO0000000251",
+            "effective_date": "2026-12-30",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "325CO0000000245_20260822_508CO0000000251",
+            "effective_date": "2026-08-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "325CO0000000245_20260815_508CO0000000251",
+            "effective_date": "2026-08-15",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/325CO0000000245",
+          "sha256": "4ceb96a941da275e9d03d4d06bcab738c399eefff98d757017e03d71cda8078e",
+          "fetched_at": "2026-12-31T01:52:37Z"
+        },
+        "law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245_20261230_508CO0000000251?response_format=json&law_full_text_format=json",
+          "sha256": "02e592a87dff95e6ef3076a2a2a10db7f76a35f29fd4749e40049094aec16270",
+          "fetched_at": "2026-12-31T01:52:38Z"
+        },
+        "supplementary_provisions": "附 則（施行期日） 第一条 この政令は、日本国の自衛隊とニュージーランド国防軍との間における物品又は役務の相互の提供に関する日本国政府とニュージーランド政府との間の協定の効力発生の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。一 附則第十条の二の二第十三項に三号を加える改正規定（同項第九号に係る部分に限る。）及び次条第二項の規定日本国の自衛隊とフィリピンの軍隊との間における物品又は役務の相互の提供に関する日本国政府とフィリピン共和国政府との間の協定の効力発生の日\n二 附則第十条の二の二第十三項に三号を加える改正規定（同項第十号に係る部分に限る。）及び次条第三項の規定日本国の自衛隊とオランダ王国の軍隊との間における物品又は役務の相互の提供に関する日本国政府とオランダ王国政府との間の協定の効力発生の日\n（経過措置） 第二条 この政令による改正後の地方税法施行令（次項及び第三項において「新令」という。）附則第十条の二の二第十三項（第八号に係る部分に限る。）の規定は、この政令の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。\n２ 新令附則第十条の二の二第十三項（第九号に係る部分に限る。）の規定は、前条第一号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。\n３ 新令附則第十条の二の二第十三項（第十号に係る部分に限る。）の規定は、前条第二号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+        "effective_sentences": [
+          "附 則（施行期日） 第一条 この政令は、日本国の自衛隊とニュージーランド国防軍との間における物品又は役務の相互の提供に関する日本国政府とニュージーランド政府との間の協定の効力発生の日から施行する。",
+          "ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+        ],
+        "transitional_sentences": [
+          "（経過措置） 第二条 この政令による改正後の地方税法施行令（次項及び第三項において「新令」という。）附則第十条の二の二第十三項（第八号に係る部分に限る。）の規定は、この政令の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+          "２ 新令附則第十条の二の二第十三項（第九号に係る部分に限る。）の規定は、前条第一号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+          "３ 新令附則第十条の二の二第十三項（第十号に係る部分に限る。）の規定は、前条第二号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。"
+        ],
+        "previous_law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245_20261211_508CO0000000083?response_format=json&law_full_text_format=json",
+          "sha256": "a5571775c0728c55112806ec112c67523e4549c54981b844ab3ccf138533f4f6",
+          "fetched_at": "2026-12-31T01:52:39Z"
+        },
+        "diff": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "counts": {
+            "added": 0,
+            "changed": 0,
+            "citation_only": 0,
+            "removed": 0
+          }
+        },
+        "text_status": "ok",
+        "delegation_sentences": [],
+        "modality_sentences": [],
+        "raw_id": "raw-227a658490ea493f"
+      },
+      {
+        "status": "ok",
+        "law_id": "325CO0000000245",
+        "law_title": "地方税法施行令",
+        "law_num": "昭和二十五年政令第二百四十五号",
+        "revision_id": "325CO0000000245_20260822_508CO0000000251",
+        "previous_revision_id": "325CO0000000245_20260815_508CO0000000251",
+        "amendment_law_id": "508CO0000000251",
+        "amendment_law_num": "令和八年政令第二百五十一号",
+        "amendment_law_title": "地方税法施行令の一部を改正する政令",
+        "promulgation_date": "2026-08-07",
+        "effective_stages": [
+          {
+            "revision_id": "325CO0000000245_20261230_508CO0000000251",
+            "effective_date": "2026-12-30",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "325CO0000000245_20260822_508CO0000000251",
+            "effective_date": "2026-08-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "325CO0000000245_20260815_508CO0000000251",
+            "effective_date": "2026-08-15",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/325CO0000000245",
+          "sha256": "4ceb96a941da275e9d03d4d06bcab738c399eefff98d757017e03d71cda8078e",
+          "fetched_at": "2026-12-31T01:52:37Z"
+        },
+        "law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245_20260822_508CO0000000251?response_format=json&law_full_text_format=json",
+          "sha256": "ef0ccfe34d04688c01223d6539de2eede65cecb2fbfe8d8bfd7d9a2c3bc99505",
+          "fetched_at": "2026-12-31T01:52:40Z"
+        },
+        "supplementary_provisions": "附 則（施行期日） 第一条 この政令は、日本国の自衛隊とニュージーランド国防軍との間における物品又は役務の相互の提供に関する日本国政府とニュージーランド政府との間の協定の効力発生の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。一 附則第十条の二の二第十三項に三号を加える改正規定（同項第九号に係る部分に限る。）及び次条第二項の規定日本国の自衛隊とフィリピンの軍隊との間における物品又は役務の相互の提供に関する日本国政府とフィリピン共和国政府との間の協定の効力発生の日\n二 附則第十条の二の二第十三項に三号を加える改正規定（同項第十号に係る部分に限る。）及び次条第三項の規定日本国の自衛隊とオランダ王国の軍隊との間における物品又は役務の相互の提供に関する日本国政府とオランダ王国政府との間の協定の効力発生の日\n（経過措置） 第二条 この政令による改正後の地方税法施行令（次項及び第三項において「新令」という。）附則第十条の二の二第十三項（第八号に係る部分に限る。）の規定は、この政令の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。\n２ 新令附則第十条の二の二第十三項（第九号に係る部分に限る。）の規定は、前条第一号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+        "effective_sentences": [
+          "附 則（施行期日） 第一条 この政令は、日本国の自衛隊とニュージーランド国防軍との間における物品又は役務の相互の提供に関する日本国政府とニュージーランド政府との間の協定の効力発生の日から施行する。",
+          "ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+        ],
+        "transitional_sentences": [
+          "（経過措置） 第二条 この政令による改正後の地方税法施行令（次項及び第三項において「新令」という。）附則第十条の二の二第十三項（第八号に係る部分に限る。）の規定は、この政令の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+          "２ 新令附則第十条の二の二第十三項（第九号に係る部分に限る。）の規定は、前条第一号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。"
+        ],
+        "previous_law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245_20260815_508CO0000000251?response_format=json&law_full_text_format=json",
+          "sha256": "4ec1c1d01cbb82316bf8397f8794db601d2a8be403ccf862d9041834d7eea5bd",
+          "fetched_at": "2026-12-31T01:52:41Z"
+        },
+        "diff": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "counts": {
+            "added": 0,
+            "changed": 0,
+            "citation_only": 0,
+            "removed": 0
+          }
+        },
+        "text_status": "ok",
+        "delegation_sentences": [],
+        "modality_sentences": [],
+        "raw_id": "raw-2c9b966f5972e5ab"
+      },
+      {
+        "status": "error",
+        "error": "revision not listed by e-Gov",
+        "law_id": "325CO0000000245",
+        "revision_id": "325CO0000000245_21171231_508CO0000000251",
+        "raw_id": "raw-99655cbdaf11d192"
+      },
+      {
+        "status": "ok",
+        "law_id": "325CO0000000245",
+        "law_title": "地方税法施行令",
+        "law_num": "昭和二十五年政令第二百四十五号",
+        "revision_id": "325CO0000000245_20260815_508CO0000000251",
+        "previous_revision_id": "325CO0000000245_20260625_508CO0000000213",
+        "amendment_law_id": "508CO0000000251",
+        "amendment_law_num": "令和八年政令第二百五十一号",
+        "amendment_law_title": "地方税法施行令の一部を改正する政令",
+        "promulgation_date": "2026-08-07",
+        "effective_stages": [
+          {
+            "revision_id": "325CO0000000245_20261230_508CO0000000251",
+            "effective_date": "2026-12-30",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "325CO0000000245_20260822_508CO0000000251",
+            "effective_date": "2026-08-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "325CO0000000245_20260815_508CO0000000251",
+            "effective_date": "2026-08-15",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/325CO0000000245",
+          "sha256": "4ceb96a941da275e9d03d4d06bcab738c399eefff98d757017e03d71cda8078e",
+          "fetched_at": "2026-12-31T01:52:37Z"
+        },
+        "law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245_20260815_508CO0000000251?response_format=json&law_full_text_format=json",
+          "sha256": "4ec1c1d01cbb82316bf8397f8794db601d2a8be403ccf862d9041834d7eea5bd",
+          "fetched_at": "2026-12-31T01:52:41Z"
+        },
+        "supplementary_provisions": "附 則（施行期日） 第一条 この政令は、日本国の自衛隊とニュージーランド国防軍との間における物品又は役務の相互の提供に関する日本国政府とニュージーランド政府との間の協定の効力発生の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。一 附則第十条の二の二第十三項に三号を加える改正規定（同項第九号に係る部分に限る。）及び次条第二項の規定日本国の自衛隊とフィリピンの軍隊との間における物品又は役務の相互の提供に関する日本国政府とフィリピン共和国政府との間の協定の効力発生の日\n二 附則第十条の二の二第十三項に三号を加える改正規定（同項第十号に係る部分に限る。）及び次条第三項の規定日本国の自衛隊とオランダ王国の軍隊との間における物品又は役務の相互の提供に関する日本国政府とオランダ王国政府との間の協定の効力発生の日\n（経過措置） 第二条 この政令による改正後の地方税法施行令（次項及び第三項において「新令」という。）附則第十条の二の二第十三項（第八号に係る部分に限る。）の規定は、この政令の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+        "effective_sentences": [
+          "附 則（施行期日） 第一条 この政令は、日本国の自衛隊とニュージーランド国防軍との間における物品又は役務の相互の提供に関する日本国政府とニュージーランド政府との間の協定の効力発生の日から施行する。",
+          "ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+        ],
+        "transitional_sentences": [
+          "（経過措置） 第二条 この政令による改正後の地方税法施行令（次項及び第三項において「新令」という。）附則第十条の二の二第十三項（第八号に係る部分に限る。）の規定は、この政令の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。"
+        ],
+        "previous_law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245_20260625_508CO0000000213?response_format=json&law_full_text_format=json",
+          "sha256": "0c52f6acdc804e02cd662ab460892899a4ec0e81b41cf5d955f2cb9517f3a87a",
+          "fetched_at": "2026-12-31T01:52:42Z"
+        },
+        "diff": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "counts": {
+            "added": 0,
+            "changed": 0,
+            "citation_only": 0,
+            "removed": 0
+          }
+        },
+        "text_status": "ok",
+        "delegation_sentences": [],
+        "modality_sentences": [],
+        "raw_id": "raw-a921745d8356d94e"
+      },
+      {
+        "status": "ok",
+        "law_id": "325CO0000000245",
+        "law_title": "地方税法施行令",
+        "law_num": "昭和二十五年政令第二百四十五号",
+        "revision_id": "325CO0000000245_20261230_508CO0000000251",
+        "previous_revision_id": "325CO0000000245_20261211_508CO0000000083",
+        "amendment_law_id": "508CO0000000251",
+        "amendment_law_num": "令和八年政令第二百五十一号",
+        "amendment_law_title": "地方税法施行令の一部を改正する政令",
+        "promulgation_date": "2026-08-07",
+        "effective_stages": [
+          {
+            "revision_id": "325CO0000000245_20261230_508CO0000000251",
+            "effective_date": "2026-12-30",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "325CO0000000245_20260822_508CO0000000251",
+            "effective_date": "2026-08-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "325CO0000000245_20260815_508CO0000000251",
+            "effective_date": "2026-08-15",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/325CO0000000245",
+          "sha256": "4ceb96a941da275e9d03d4d06bcab738c399eefff98d757017e03d71cda8078e",
+          "fetched_at": "2026-12-31T01:52:37Z"
+        },
+        "law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245_20261230_508CO0000000251?response_format=json&law_full_text_format=json",
+          "sha256": "02e592a87dff95e6ef3076a2a2a10db7f76a35f29fd4749e40049094aec16270",
+          "fetched_at": "2026-12-31T01:52:38Z"
+        },
+        "supplementary_provisions": "附 則（施行期日） 第一条 この政令は、日本国の自衛隊とニュージーランド国防軍との間における物品又は役務の相互の提供に関する日本国政府とニュージーランド政府との間の協定の効力発生の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。一 附則第十条の二の二第十三項に三号を加える改正規定（同項第九号に係る部分に限る。）及び次条第二項の規定日本国の自衛隊とフィリピンの軍隊との間における物品又は役務の相互の提供に関する日本国政府とフィリピン共和国政府との間の協定の効力発生の日\n二 附則第十条の二の二第十三項に三号を加える改正規定（同項第十号に係る部分に限る。）及び次条第三項の規定日本国の自衛隊とオランダ王国の軍隊との間における物品又は役務の相互の提供に関する日本国政府とオランダ王国政府との間の協定の効力発生の日\n（経過措置） 第二条 この政令による改正後の地方税法施行令（次項及び第三項において「新令」という。）附則第十条の二の二第十三項（第八号に係る部分に限る。）の規定は、この政令の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。\n２ 新令附則第十条の二の二第十三項（第九号に係る部分に限る。）の規定は、前条第一号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。\n３ 新令附則第十条の二の二第十三項（第十号に係る部分に限る。）の規定は、前条第二号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+        "effective_sentences": [
+          "附 則（施行期日） 第一条 この政令は、日本国の自衛隊とニュージーランド国防軍との間における物品又は役務の相互の提供に関する日本国政府とニュージーランド政府との間の協定の効力発生の日から施行する。",
+          "ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+        ],
+        "transitional_sentences": [
+          "（経過措置） 第二条 この政令による改正後の地方税法施行令（次項及び第三項において「新令」という。）附則第十条の二の二第十三項（第八号に係る部分に限る。）の規定は、この政令の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+          "２ 新令附則第十条の二の二第十三項（第九号に係る部分に限る。）の規定は、前条第一号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+          "３ 新令附則第十条の二の二第十三項（第十号に係る部分に限る。）の規定は、前条第二号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。"
+        ],
+        "previous_law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245_20261211_508CO0000000083?response_format=json&law_full_text_format=json",
+          "sha256": "a5571775c0728c55112806ec112c67523e4549c54981b844ab3ccf138533f4f6",
+          "fetched_at": "2026-12-31T01:52:39Z"
+        },
+        "diff": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "counts": {
+            "added": 0,
+            "changed": 0,
+            "citation_only": 0,
+            "removed": 0
+          }
+        },
+        "text_status": "ok",
+        "delegation_sentences": [],
+        "modality_sentences": [],
+        "raw_id": "raw-b15c50fdf4ee9b01"
+      }
+    ],
+    "drafts": [],
+    "fetch_errors": [],
+    "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+    "facts": {
+      "instrument_form": {
+        "status": "machine_confirmed",
+        "value": "in_force_instrument",
+        "stage": "in_force",
+        "evidence": [
+          "325CO0000000245_20261230_508CO0000000251"
+        ]
+      },
+      "promulgation_date": {
+        "status": "machine_confirmed",
+        "value": "2026-08-07",
+        "evidence": [
+          "325CO0000000245_20261230_508CO0000000251",
+          "325CO0000000245_20260822_508CO0000000251",
+          "325CO0000000245_20260815_508CO0000000251",
+          "325CO0000000245_20261230_508CO0000000251"
+        ]
+      },
+      "effective_date": {
+        "status": "machine_confirmed",
+        "value": [
+          "2026-08-15",
+          "2026-08-22",
+          "2026-12-30"
+        ],
+        "delegated": [],
+        "evidence": [
+          "325CO0000000245_20260815_508CO0000000251",
+          "325CO0000000245_20260822_508CO0000000251",
+          "325CO0000000245_20261230_508CO0000000251"
+        ]
+      },
+      "partial_effective_date": {
+        "status": "machine_confirmed",
+        "value": [
+          "2026-08-15",
+          "2026-08-22",
+          "2026-12-30"
+        ],
+        "note": "several commencement stages"
+      },
+      "amended_provisions": {
+        "status": "machine_confirmed",
+        "value": [],
+        "evidence": [
+          "325CO0000000245_20261230_508CO0000000251",
+          "325CO0000000245_20260822_508CO0000000251",
+          "325CO0000000245_20260815_508CO0000000251",
+          "325CO0000000245_20261230_508CO0000000251"
+        ]
+      },
+      "old_vs_new": {
+        "status": "requires_ai",
+        "note": "diff below is exact; describe its legal effect from the quoted texts"
+      },
+      "transitional_measures": {
+        "status": "requires_ai",
+        "value": [
+          "（経過措置） 第二条 この政令による改正後の地方税法施行令（次項及び第三項において「新令」という。）附則第十条の二の二第十三項（第八号に係る部分に限る。）の規定は、この政令の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+          "２ 新令附則第十条の二の二第十三項（第九号に係る部分に限る。）の規定は、前条第一号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+          "３ 新令附則第十条の二の二第十三項（第十号に係る部分に限る。）の規定は、前条第二号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+          "（経過措置） 第二条 この政令による改正後の地方税法施行令（次項及び第三項において「新令」という。）附則第十条の二の二第十三項（第八号に係る部分に限る。）の規定は、この政令の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+          "２ 新令附則第十条の二の二第十三項（第九号に係る部分に限る。）の規定は、前条第一号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+          "（経過措置） 第二条 この政令による改正後の地方税法施行令（次項及び第三項において「新令」という。）附則第十条の二の二第十三項（第八号に係る部分に限る。）の規定は、この政令の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+          "（経過措置） 第二条 この政令による改正後の地方税法施行令（次項及び第三項において「新令」という。）附則第十条の二の二第十三項（第八号に係る部分に限る。）の規定は、この政令の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+          "２ 新令附則第十条の二の二第十三項（第九号に係る部分に限る。）の規定は、前条第一号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。",
+          "３ 新令附則第十条の二の二第十三項（第十号に係る部分に限る。）の規定は、前条第二号に掲げる規定の施行の日以後の軽油の譲渡に対して課すべき軽油引取税について適用する。"
+        ],
+        "note": "transitional sentences found in the amending instrument's supplementary provisions"
+      },
+      "delegation": {
+        "status": "requires_ai",
+        "value": [],
+        "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+      },
+      "scope": {
+        "status": "requires_ai"
+      },
+      "obligation_type": {
+        "status": "requires_ai",
+        "hints": []
+      },
+      "policy_background": {
+        "status": "requires_ai"
+      },
+      "business_impact": {
+        "status": "requires_ai"
+      }
+    },
+    "case_file_template": {
+      "schema_version": 1,
+      "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+      "kind": "new",
+      "queue_id": null,
+      "seed_item_id": "raw-b15c50fdf4ee9b01",
+      "hold": null,
+      "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/325CO0000000245",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-31T01:52:37Z",
+          "sha256": "4ceb96a941da275e9d03d4d06bcab738c399eefff98d757017e03d71cda8078e",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-b15c50fdf4ee9b01"
+        },
+        {
+          "id": "s2",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245_20261230_508CO0000000251?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-31T01:52:38Z",
+          "sha256": "02e592a87dff95e6ef3076a2a2a10db7f76a35f29fd4749e40049094aec16270",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-b15c50fdf4ee9b01"
+        },
+        {
+          "id": "s3",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245_20261211_508CO0000000083?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-31T01:52:39Z",
+          "sha256": "a5571775c0728c55112806ec112c67523e4549c54981b844ab3ccf138533f4f6",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-b15c50fdf4ee9b01"
+        },
+        {
+          "id": "s4",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245_20260822_508CO0000000251?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-31T01:52:40Z",
+          "sha256": "ef0ccfe34d04688c01223d6539de2eede65cecb2fbfe8d8bfd7d9a2c3bc99505",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-b15c50fdf4ee9b01"
+        },
+        {
+          "id": "s5",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245_20260815_508CO0000000251?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-31T01:52:41Z",
+          "sha256": "4ec1c1d01cbb82316bf8397f8794db601d2a8be403ccf862d9041834d7eea5bd",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-b15c50fdf4ee9b01"
+        },
+        {
+          "id": "s6",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245_20260625_508CO0000000213?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2026-12-31T01:52:42Z",
+          "sha256": "0c52f6acdc804e02cd662ab460892899a4ec0e81b41cf5d955f2cb9517f3a87a",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-b15c50fdf4ee9b01"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f1",
+          "category": "instrument_form",
+          "status": "confirmed",
+          "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-b15c50fdf4ee9b01#instrument_form",
+          "value": "in_force_instrument"
+        },
+        {
+          "id": "f2",
+          "category": "promulgation_date",
+          "status": "confirmed",
+          "statement": "Promulgated 2026-08-07 (e-Gov revision record).",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "evidence_ref": "raw-b15c50fdf4ee9b01#promulgation_date"
+        },
+        {
+          "id": "f3",
+          "category": "effective_date",
+          "status": "confirmed",
+          "statement": "Effective ['2026-08-15', '2026-08-22', '2026-12-30'] (e-Gov revision record).",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "evidence_ref": "raw-b15c50fdf4ee9b01#effective_date"
+        },
+        {
+          "id": "f4",
+          "category": "partial_effective_date",
+          "status": "confirmed",
+          "statement": "Several commencement stages: 2026-08-15, 2026-08-22, 2026-12-30",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-b15c50fdf4ee9b01#partial_effective_date"
+        },
+        {
+          "id": "f5",
+          "category": "amended_provisions",
+          "status": "not_applicable",
+          "statement": "Provisions changed (e-Gov old/new text): ",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6"
+          ],
+          "evidence_ref": "raw-b15c50fdf4ee9b01#amended_provisions"
+        },
+        {
+          "id": "f6",
+          "category": "old_vs_new",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f7",
+          "category": "scope",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f8",
+          "category": "obligation_type",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f9",
+          "category": "transitional_measures",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f10",
+          "category": "delegation",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f11",
+          "category": "policy_background",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f12",
+          "category": "business_impact",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        }
+      ],
+      "unresolved": []
+    }
+  },
+  "attempt": "2026-12-31"
+}
