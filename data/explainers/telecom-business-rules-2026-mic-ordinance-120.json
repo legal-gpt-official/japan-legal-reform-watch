@@ -1,0 +1,308 @@
+{
+ "author": "Muse",
+ "background": {
+  "paragraphs": [
+   "Category 1 basic telecommunications services (the universal-service telephone category under Article 7, item 1 of the Telecommunications Business Act) already covered analogue subscriber telephones, public telephones, optical telephone services and wireless fixed telephones in items 1 to 4 of Article 14 of the Enforcement Regulation. Separately, mobile network operators were already selling fixed-telephone-style services over mobile networks, and the Ministry of Internal Affairs and Communications (MIC) explained that NTT East and NTT West wanted to receive such services wholesale from mobile operators as a substitute as metal fixed lines migrate to optical and mobile-based services. Those mobile-network services were not, however, within the universal-service category, so the statutory universal-service discipline did not attach to them as such.",
+   "MIC Ordinance No. 120 of 2026 closes that gap by adding item 5 to Article 14: a mobile-network fixed telephone. It is a voice transmission service using both Internet Protocol telephone equipment and mobile telephone equipment, where one end of the mobile terminal transmission line is connected to the user's terminal equipment or private telecommunications equipment installed at a specific place. Two further conditions define the category. First, the monthly basic charge, aggregated with any other service contract the user must also take, must not exceed the highest residential basic charge for analogue subscriber telephones for residential services, or the highest business basic charge under Article 14, item 1 (a) for other services; MIC's proposal materials put those ceilings at 2,090 yen and 3,080 yen respectively. Second, the service must include both ordinary voice transmission and emergency calls to the police, coast guard or fire services. The price ceiling is therefore a condition of falling within the category, not a price control on every mobile-network fixed telephone service.",
+   "The design deliberately parallels the earlier wireless fixed telephone model while adapting the technical rules to a mobile network. Registration, equipment, reporting and NTT other-equipment rules were each extended to the new service, but overall call quality is handled through a notified standard the carrier must endeavour to maintain, and the priority-treatment rule is applied only to emergency calls, read across from the disaster-priority-communication rule, rather than importing the whole disaster priority regime. Existing fixed and mobile equipment rules continue to govern their respective network segments, as MIC explained, instead of a wholly new equipment code."
+  ],
+  "source_ids": [
+   "s2",
+   "s5",
+   "s8",
+   "s11",
+   "s13",
+   "s14"
+  ]
+ },
+ "business_impact": {
+  "checklist": [
+   "A carrier offering or planning a mobile-network fixed telephone should test the service against every element of Article 14, item 5, including the aggregated basic charge against the residential or business ceiling and the emergency-call component, before treating it as a Category 1 basic telecommunications service.",
+   "Before starting to use mobile-network fixed telephone equipment, set the overall-quality standard in accordance with the Minister's notice and notify it to the Minister, and notify any change; prepare the Article 27-5, item 8-2 self-confirmation documents, including the explanation of quality standard values and measurement method.",
+   "Build the quarterly reporting cycle for Form 5-3 under Article 2 of the Reporting Regulation, due within 1 month after each quarter, and, where another provider's contract is required, the Article 14-2 report due 30 days before implementation.",
+   "NTT East and NTT West should confirm that any wholesale mobile-network fixed telephone offering follows the Article 2-2 policy conditions, in particular the limits on provision inside optical service areas."
+  ],
+  "paragraphs": [
+   "The directly affected carriers are those providing a service that meets Article 14, item 5, not mobile carriers generally and not business users of telephones. MIC explained that a provider of a qualifying service bears the universal-service duties under the Act, including notification of contract terms (Article 19), the duty to provide (Article 25) and notice and notification on suspension or abolition (Article 26-4). Within the amended Enforcement Regulation, Article 4 treats items 4 and 5 alike for the registration-related categories in Article 10, paragraph 1, item 3 (a) of the Act, including where part of the transmission line equipment is another carrier's or the service is a wholesale telecommunications service.",
+   "Article 14-2 requires a provider of an item 3 to 5 service, where the user must contract for another provider's service to receive it, to report the method and area of provision on Form 12-6 at least 30 days before implementation, and likewise for changes. Article 40-4-2 is different in kind: it empowers the Minister to request emergency-call count data from relevant agencies for each Category 1 eligible carrier and to notify the carrier within 3 months after the fiscal year end; it is not itself a carrier filing duty.",
+   "For equipment, the Business Telecommunications Equipment Regulation now defines mobile-network fixed telephone equipment in Article 3, paragraph 2, item 9 and adds Articles 35-24 to 35-27. Article 35-25 applies the basic-function rule in Article 35-9. Article 35-26 contains the one endeavour obligation: the carrier must set in advance, in accordance with a separate Ministerial notice, a standard for overall call quality at terminal equipment connected to its mobile-network fixed telephone equipment, and endeavour to maintain it; but notifying that standard to the Minister before starting use, and notifying changes, is mandatory. Article 35-27 applies the priority-treatment rule in Article 35-2-5 only to equipment that gives priority to emergency calls, reading references to disaster priority communication as emergency calls.",
+   "Articles 44-2, paragraph 6 and 45-8, paragraph 8 apply Articles 35-9, 35-26 and 35-27 in the chapters for basic-service and Category 1 eligible carrier equipment, while Article 36 and Article 44-2, paragraph 3 expressly carve mobile-network fixed telephone equipment out of the general voice-service equipment section and the disaster-priority application. Separately, Article 27-5, item 8-2 of the Enforcement Regulation specifies the self-confirmation filing documents for this equipment, including an explanation of overall-quality standard values and their measurement method.",
+   "Two further instruments complete the package. The Telecommunications Business Reporting Regulation defines mobile-network fixed telephone in Article 1, paragraph 2, item 4-3 and adds it to the Article 2 table: a carrier providing the service must report contract and related status on new Form 5-3 within 1 month after each quarter, like the wireless fixed telephone report on Form 5-2.",
+   "The NTT Act Enforcement Regulation, Article 2-2, extends the existing wireless fixed telephone exception so that NTT East or NTT West may use another carrier's equipment to provide a mobile-network fixed telephone service where it has a policy meeting the stated requirements: provision basically outside optical service areas, and inside such areas only where the user chooses it after optical telephone service is recommended, where optical provision is markedly uneconomical or technically very difficult, or for emergency provision in a disaster. Definitions, category conditions and forms should not be confused with free-standing duties: the operative obligations are the Act's universal-service duties for qualifying providers, the quality-standard notification, self-confirmation documents, Article 14-2 and quarterly reports, and the NTT policy conditions. No new duty is imposed on telecommunications users or businesses generally."
+  ],
+  "source_ids": [
+   "s2",
+   "s5",
+   "s8",
+   "s11",
+   "s14"
+  ]
+ },
+ "current_stage": "in_force",
+ "dossier_id": "telecom-business-rules-2026-mic-ordinance-120",
+ "history": {
+  "paragraphs": [
+   "MIC published its proposal on 17 June 2026 as rules to make mobile-network fixed telephones a universal service, covering the Article 14 addition, registration categories, self-confirmation documents, equipment quality and emergency-call rules, NTT East and NTT West wholesale provision, and contract-status reporting. Public comment ran from 18 June 2026 to 17 July 2026. The e-Gov public comment record shows 11 submitted opinions and states that the draft was revised, while its remarks explain that the revisions were formal, such as terminology and provision tidying, and did not change the substantive content.",
+   "Ordinance No. 120 of 2026 was promulgated on 22 October 2026, the same day the comment results were published, and Supplementary Article 1 brought it into force on 1 November 2026 in a single commencement stage. The public comment record lists accompanying instruments, MIC Notices No. 386 and No. 387 of 2026 and 2 guidelines, alongside the Ordinance. This dossier covers only Ordinance No. 120 and the 4 regulations it amends; the content of those accompanying notices and guidelines is not described here.",
+   "Supplementary Articles 2 to 4 manage the transition for a service that already existed commercially before it entered the universal-service category. Before 1 November 2026, a person could already file contract terms for a mobile-network fixed telephone under Article 19, paragraph 1 of the Act following new Article 15 (Supplementary Article 2), file self-confirmation results under Article 42, paragraph 3 of the Act following new Article 27-5, item 8-2, and set and notify the Article 35-26 overall-quality standard (Supplementary Article 3). These pre-commencement filings were permitted, not required. By contrast, Supplementary Article 4 is mandatory: a person already providing a qualifying mobile-network fixed telephone at commencement had to submit the Article 7, paragraph 2 and Article 8, paragraph 1 notification forms within 3 months from 1 November 2026."
+  ],
+  "source_ids": [
+   "s1",
+   "s4",
+   "s7",
+   "s10",
+   "s11",
+   "s13",
+   "s14"
+  ]
+ },
+ "instrument_type": "ministerial_ordinance",
+ "instruments": [
+  {
+   "name_en": "MIC Ordinance Partially Amending the Enforcement Regulation of the Telecommunications Business Act, etc.",
+   "name_ja": "電気通信事業法施行規則等の一部を改正する省令",
+   "number": "令和八年総務省令第百二十号"
+  },
+  {
+   "name_en": "Enforcement Regulation of the Telecommunications Business Act (amended: Articles 4, 14, 14-2, 27-5 and 40-4-2)",
+   "name_ja": "電気通信事業法施行規則",
+   "number": "昭和六十年郵政省令第二十五号"
+  },
+  {
+   "name_en": "Regulation on Business Telecommunications Equipment (amended: Articles 3, 35-24 to 35-27, 36, 44-2 and 45-8)",
+   "name_ja": "事業用電気通信設備規則",
+   "number": "昭和六十年郵政省令第三十号"
+  },
+  {
+   "name_en": "Telecommunications Business Reporting Regulation (amended: Articles 1 and 2, Form 5-3)",
+   "name_ja": "電気通信事業報告規則",
+   "number": "昭和六十三年郵政省令第四十六号"
+  },
+  {
+   "name_en": "Enforcement Regulation of the Act on Nippon Telegraph and Telephone Corporation, etc. (amended: Article 2-2)",
+   "name_ja": "日本電信電話株式会社等に関する法律施行規則",
+   "number": "昭和六十年郵政省令第二十三号"
+  }
+ ],
+ "key_dates": [
+  {
+   "date": "2026-06-17",
+   "kind": "other",
+   "label": "MIC publishes its proposal to make mobile-network fixed telephones a universal service",
+   "source_ids": [
+    "s14"
+   ]
+  },
+  {
+   "date": "2026-06-18",
+   "kind": "comment_opened",
+   "label": "Public comment on the draft Ordinance and accompanying instruments opens",
+   "source_ids": [
+    "s13"
+   ]
+  },
+  {
+   "date": "2026-07-17",
+   "kind": "comment_deadline",
+   "label": "Public comment closes; e-Gov records 11 submitted opinions",
+   "source_ids": [
+    "s13"
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "promulgated",
+   "label": "MIC Ordinance No. 120 of 2026 promulgated; comment results published",
+   "source_ids": [
+    "s1",
+    "s4",
+    "s7",
+    "s10",
+    "s13"
+   ]
+  },
+  {
+   "date": "2026-11-01",
+   "kind": "effective",
+   "label": "Ordinance No. 120 of 2026 takes effect in a single commencement stage",
+   "source_ids": [
+    "s2",
+    "s5",
+    "s8",
+    "s11"
+   ]
+  }
+ ],
+ "next_steps": {
+  "confirmed": [
+   {
+    "source_ids": [
+     "s11",
+     "s13"
+    ],
+    "text": "Ordinance No. 120 of 2026 was promulgated on 22 October 2026 and took effect on 1 November 2026, with a single commencement stage."
+   },
+   {
+    "source_ids": [
+     "s11"
+    ],
+    "text": "Supplementary Article 4 required a person already providing a qualifying mobile-network fixed telephone at commencement to submit the Article 7, paragraph 2 and Article 8, paragraph 1 notification forms within 3 months from 1 November 2026."
+   },
+   {
+    "source_ids": [
+     "s5"
+    ],
+    "text": "Quarterly contract-status reporting on Form 5-3 under Article 2 of the Reporting Regulation applies to carriers providing a mobile-network fixed telephone, due within 1 month after each quarter."
+   }
+  ],
+  "expected": [
+   "No further commencement stage for Ordinance No. 120 of 2026 appears in the e-Gov revision records; the overall-quality standard values, NTT wholesale offerings and take-up of the service would be separate MIC and carrier developments to monitor."
+  ],
+  "uncertainties": [
+   "The final overall-quality thresholds in the Ministerial notice referred to in Article 35-26, and the content of accompanying MIC Notices No. 386 and No. 387 of 2026 and the 2 guidelines listed in the public comment record, were not confirmed in the sources read for this dossier.",
+   "Whether any particular existing commercial service satisfies every element of Article 14, item 5, including the aggregated basic-charge ceiling, was not confirmed carrier by carrier."
+  ]
+ },
+ "official_sources": [
+  {
+   "accessed_at": "2026-12-29",
+   "id": "s1",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Revision record for the Regulation on Business Telecommunications Equipment, showing MIC Ordinance No. 120 of 2026",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/360M50001000030"
+  },
+  {
+   "accessed_at": "2026-12-29",
+   "id": "s2",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Regulation on Business Telecommunications Equipment as amended with effect from 1 November 2026 by MIC Ordinance No. 120 of 2026",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/360M50001000030_20261101_508M60000008120?response_format=json&law_full_text_format=json"
+  },
+  {
+   "accessed_at": "2026-12-29",
+   "id": "s3",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Regulation on Business Telecommunications Equipment text before the amendment",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/360M50001000030_20251001_507M60000008054?response_format=json&law_full_text_format=json"
+  },
+  {
+   "accessed_at": "2026-12-29",
+   "id": "s4",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Revision record for the Telecommunications Business Reporting Regulation, showing MIC Ordinance No. 120 of 2026",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/363M50001000046"
+  },
+  {
+   "accessed_at": "2026-12-29",
+   "id": "s5",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Telecommunications Business Reporting Regulation as amended with effect from 1 November 2026, including Form 5-3",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/363M50001000046_20261101_508M60000008120?response_format=json&law_full_text_format=json"
+  },
+  {
+   "accessed_at": "2026-12-29",
+   "id": "s6",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Telecommunications Business Reporting Regulation text before the amendment",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/363M50001000046_20260810_508M60000008107?response_format=json&law_full_text_format=json"
+  },
+  {
+   "accessed_at": "2026-12-29",
+   "id": "s7",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Revision record for the Enforcement Regulation of the NTT Act, showing MIC Ordinance No. 120 of 2026",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/360M50001000023"
+  },
+  {
+   "accessed_at": "2026-12-29",
+   "id": "s8",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Enforcement Regulation of the NTT Act as amended with effect from 1 November 2026, Article 2-2",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/360M50001000023_20261101_508M60000008120?response_format=json&law_full_text_format=json"
+  },
+  {
+   "accessed_at": "2026-12-29",
+   "id": "s9",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Enforcement Regulation of the NTT Act text before the amendment",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/360M50001000023_20260527_508M60000008070?response_format=json&law_full_text_format=json"
+  },
+  {
+   "accessed_at": "2026-12-29",
+   "id": "s10",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Revision record for the Enforcement Regulation of the Telecommunications Business Act, showing MIC Ordinance No. 120 of 2026",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/360M50001000025"
+  },
+  {
+   "accessed_at": "2026-12-29",
+   "id": "s11",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Enforcement Regulation of the Telecommunications Business Act as amended with effect from 1 November 2026, including supplementary provisions",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/360M50001000025_20261101_508M60000008120?response_format=json&law_full_text_format=json"
+  },
+  {
+   "accessed_at": "2026-12-29",
+   "id": "s12",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Enforcement Regulation of the Telecommunications Business Act text before the amendment",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/360M50001000025_20260810_508M60000008107?response_format=json&law_full_text_format=json"
+  },
+  {
+   "accessed_at": "2026-12-29",
+   "id": "s13",
+   "kind": "primary",
+   "publisher": "e-Gov Public Comment (Ministry of Internal Affairs and Communications)",
+   "title": "Results of public comment on the draft Ordinance on making mobile-network fixed telephones a universal service, case 145210727",
+   "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&id=145210727&Mode=1"
+  },
+  {
+   "accessed_at": "2026-12-29",
+   "id": "s14",
+   "kind": "primary",
+   "publisher": "Ministry of Internal Affairs and Communications",
+   "title": "Proposal materials on the draft Ordinance on making mobile-network fixed telephones a universal service (17 June 2026)",
+   "url": "https://www.soumu.go.jp/main_content/001078223.pdf"
+  }
+ ],
+ "quick_take": {
+  "what_changed": "MIC Ordinance No. 120 of 2026, in force 1 November 2026, added qualifying mobile-network fixed telephones to Category 1 basic telecommunications services and extended equipment, reporting and NTT other-equipment rules to them across 4 regulations.",
+  "what_to_do_now": "Providers should test their service against Article 14, item 5, notify the overall-quality standard before using the equipment, prepare self-confirmation documents and quarterly Form 5-3 reporting; existing providers had 3 months from 1 November 2026 for the transitional notifications.",
+  "who_is_affected": "Carriers providing a mobile-network fixed telephone meeting Article 14, item 5, including NTT East and NTT West if they offer it wholesale-based under Article 2-2 of the NTT Act Enforcement Regulation. Mobile carriers and telephone users generally have no new duty."
+ },
+ "related_item_ids": [
+  "raw-3c2ea02bc7c5b1ab",
+  "raw-9212f9a7a1475e35",
+  "raw-a1e0fe9898bb6c25",
+  "raw-d8acab583281c171"
+ ],
+ "review_notes": "Written and self-reviewed 2026-12-29 from the e-Gov evidence pack (revision records and texts before and after for all 4 amended regulations, supplementary provisions Articles 1 to 4) and the e-Gov public comment results page and MIC proposal materials read the same day. Self-review checked scope (only services meeting Article 14, item 5, not mobile carriers generally), the distinction between definitions, category conditions and forms on the one hand and operative obligations on the other, the single endeavour obligation in Article 35-26 against the mandatory quality-standard notification, and the transitional permission to file before 1 November 2026 against the mandatory 3-month notification for existing providers. Accompanying MIC Notices No. 386 and No. 387 of 2026 and 2 guidelines are listed but their content, including final overall-quality thresholds, was not confirmed and is recorded as an uncertainty.",
+ "review_state": "ai_checked",
+ "schema_version": 1,
+ "source_fingerprint": "sha256:83621bf57bdbaa23f42573f9cf0c15b2",
+ "status": "published",
+ "title_en": "Mobile-network fixed telephones become a universal service (MIC Ordinance No. 120 of 2026)",
+ "verified_at": "2026-12-29",
+ "watch_pages": [
+  {
+   "label": "e-Gov Public Comment: mobile-network fixed telephone universal service case 145210727",
+   "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&id=145210727&Mode=1"
+  },
+  {
+   "label": "MIC proposal materials on mobile-network fixed telephone universal service",
+   "url": "https://www.soumu.go.jp/main_content/001078223.pdf"
+  }
+ ]
+}
