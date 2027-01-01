@@ -2091,18 +2091,31 @@
         "duration_s": 121
       },
       "merged_at": "2027-01-01T02:53:03Z",
+      "publish": {
+        "run_id": 53078580860,
+        "completed_at": "2027-01-01T02:57:00Z"
+      },
+      "live": {
+        "run_id": 53078974886,
+        "completed_at": "2027-01-01T02:57:28Z",
+        "version": "bd44fb9ad721b85723ede681510f2e3f3c8f3c1ef814c3990b31e7e3405b549a"
+      },
       "introduced": {
         "pr": 278,
         "drafted_at": "2027-01-01T01:05:02Z",
         "ci_passed_at": "2027-01-01T01:07:05Z",
-        "merged_at": "2027-01-01T02:53:03Z"
+        "merged_at": "2027-01-01T02:53:03Z",
+        "pages_at": "2027-01-01T02:57:00Z",
+        "live_at": "2027-01-01T02:57:28Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2027-01-01T01:05:02Z",
         "CI_PASSED": "2027-01-01T01:07:05Z",
-        "MERGED": "2027-01-01T02:53:03Z"
+        "MERGED": "2027-01-01T02:53:03Z",
+        "PAGES_DEPLOYED": "2027-01-01T02:57:00Z",
+        "LIVE_VERIFIED": "2027-01-01T02:57:28Z"
       },
       "sources": {
         "fetched": 13,
@@ -2117,9 +2130,9 @@
         "Official policy background to the renumbering not in evidence pack."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2027-01-01T02:53:49Z",
-      "run_id": "53078582464"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2027-01-01T04:02:30Z",
+      "run_id": "53085721921"
     },
     "high-pressure-gas-safety-act-amendment-2022-act-74": {
       "dossier_id": "high-pressure-gas-safety-act-amendment-2022-act-74",
@@ -2488,18 +2501,31 @@
         "duration_s": 121
       },
       "merged_at": "2027-01-01T02:53:03Z",
+      "publish": {
+        "run_id": 53078580860,
+        "completed_at": "2027-01-01T02:57:00Z"
+      },
+      "live": {
+        "run_id": 53078974886,
+        "completed_at": "2027-01-01T02:57:28Z",
+        "version": "932e2ae5f13fd1751c615041e15656a02d9546c89f0694cc167823e4c2f7abb8"
+      },
       "introduced": {
         "pr": 278,
         "drafted_at": "2027-01-01T01:05:02Z",
         "ci_passed_at": "2027-01-01T01:07:05Z",
-        "merged_at": "2027-01-01T02:53:03Z"
+        "merged_at": "2027-01-01T02:53:03Z",
+        "pages_at": "2027-01-01T02:57:00Z",
+        "live_at": "2027-01-01T02:57:28Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2027-01-01T01:05:02Z",
         "CI_PASSED": "2027-01-01T01:07:05Z",
-        "MERGED": "2027-01-01T02:53:03Z"
+        "MERGED": "2027-01-01T02:53:03Z",
+        "PAGES_DEPLOYED": "2027-01-01T02:57:00Z",
+        "LIVE_VERIFIED": "2027-01-01T02:57:28Z"
       },
       "sources": {
         "fetched": 3,
@@ -2514,9 +2540,9 @@
         "Mutatis mutandis application of Article 48-3 to entities other than insurance companies not confirmed in sources read."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2027-01-01T02:53:49Z",
-      "run_id": "53078582464"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2027-01-01T04:02:30Z",
+      "run_id": "53085721921"
     },
     "jogmec-2026-october-bill": {
       "dossier_id": "jogmec-2026-october-bill",
@@ -2695,18 +2721,31 @@
         "duration_s": 121
       },
       "merged_at": "2027-01-01T02:53:03Z",
+      "publish": {
+        "run_id": 53078580860,
+        "completed_at": "2027-01-01T02:57:00Z"
+      },
+      "live": {
+        "run_id": 53078974886,
+        "completed_at": "2027-01-01T02:57:28Z",
+        "version": "ea64eb29a2b7cd8803a4f36e2f5e69d5878e34db3db4db8a53cc9c0dfed65261"
+      },
       "introduced": {
         "pr": 278,
         "drafted_at": "2027-01-01T01:05:02Z",
         "ci_passed_at": "2027-01-01T01:07:05Z",
-        "merged_at": "2027-01-01T02:53:03Z"
+        "merged_at": "2027-01-01T02:53:03Z",
+        "pages_at": "2027-01-01T02:57:00Z",
+        "live_at": "2027-01-01T02:57:28Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2027-01-01T01:05:02Z",
         "CI_PASSED": "2027-01-01T01:07:05Z",
-        "MERGED": "2027-01-01T02:53:03Z"
+        "MERGED": "2027-01-01T02:53:03Z",
+        "PAGES_DEPLOYED": "2027-01-01T02:57:00Z",
+        "LIVE_VERIFIED": "2027-01-01T02:57:28Z"
       },
       "sources": {
         "fetched": 3,
@@ -2721,9 +2760,9 @@
         "Official policy reason for deleting the 'mainly' predominance test not confirmed from sources read."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2027-01-01T02:53:49Z",
-      "run_id": "53078582464"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2027-01-01T04:02:30Z",
+      "run_id": "53085721921"
     },
     "lithium-battery-waste-fire-standards-2026": {
       "dossier_id": "lithium-battery-waste-fire-standards-2026",
@@ -3526,18 +3565,31 @@
         "duration_s": 121
       },
       "merged_at": "2027-01-01T02:53:03Z",
+      "publish": {
+        "run_id": 53078580860,
+        "completed_at": "2027-01-01T02:57:00Z"
+      },
+      "live": {
+        "run_id": 53078974886,
+        "completed_at": "2027-01-01T02:57:28Z",
+        "version": "29cf90abe09431c7527b934caa26dd14ddae8f96ae534c9726cda3b3fadfc499"
+      },
       "introduced": {
         "pr": 278,
         "drafted_at": "2027-01-01T01:05:02Z",
         "ci_passed_at": "2027-01-01T01:07:05Z",
-        "merged_at": "2027-01-01T02:53:03Z"
+        "merged_at": "2027-01-01T02:53:03Z",
+        "pages_at": "2027-01-01T02:57:00Z",
+        "live_at": "2027-01-01T02:57:28Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2027-01-01T01:05:02Z",
         "CI_PASSED": "2027-01-01T01:07:05Z",
-        "MERGED": "2027-01-01T02:53:03Z"
+        "MERGED": "2027-01-01T02:53:03Z",
+        "PAGES_DEPLOYED": "2027-01-01T02:57:00Z",
+        "LIVE_VERIFIED": "2027-01-01T02:57:28Z"
       },
       "sources": {
         "fetched": 6,
@@ -3552,9 +3604,9 @@
         "Official policy-background explanation for priority-examination cases not confirmed in sources read."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2027-01-01T02:53:49Z",
-      "run_id": "53078582464"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2027-01-01T04:02:30Z",
+      "run_id": "53085721921"
     },
     "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367": {
       "dossier_id": "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367",
@@ -4945,18 +4997,31 @@
         "duration_s": 121
       },
       "merged_at": "2027-01-01T02:53:03Z",
+      "publish": {
+        "run_id": 53078580860,
+        "completed_at": "2027-01-01T02:57:00Z"
+      },
+      "live": {
+        "run_id": 53078974886,
+        "completed_at": "2027-01-01T02:57:28Z",
+        "version": "f1b3d04db83b35eb0b47cb2f790b4233ee38b5173fc2cfd0acdf9062384a724c"
+      },
       "introduced": {
         "pr": 278,
         "drafted_at": "2027-01-01T01:05:02Z",
         "ci_passed_at": "2027-01-01T01:07:05Z",
-        "merged_at": "2027-01-01T02:53:03Z"
+        "merged_at": "2027-01-01T02:53:03Z",
+        "pages_at": "2027-01-01T02:57:00Z",
+        "live_at": "2027-01-01T02:57:28Z"
       },
-      "stage": "MERGED",
-      "last_success_stage": "MERGED",
+      "stage": "LIVE_VERIFIED",
+      "last_success_stage": "LIVE_VERIFIED",
       "stage_history": {
         "DRAFTED": "2027-01-01T01:05:02Z",
         "CI_PASSED": "2027-01-01T01:07:05Z",
-        "MERGED": "2027-01-01T02:53:03Z"
+        "MERGED": "2027-01-01T02:53:03Z",
+        "PAGES_DEPLOYED": "2027-01-01T02:57:00Z",
+        "LIVE_VERIFIED": "2027-01-01T02:57:28Z"
       },
       "sources": {
         "fetched": 15,
@@ -4974,9 +5039,9 @@
         "Effect, if any, of narrowing Appended Table 1 reference to items 1-3 in Administrative Procedure Act Enforcement Order Art.4(iv) beyond citation alignment unconfirmed."
       ],
       "blockers": [],
-      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
-      "updated_at": "2027-01-01T02:53:49Z",
-      "run_id": "53078582464"
+      "next_action": "Done (LIVE_VERIFIED).",
+      "updated_at": "2027-01-01T04:02:30Z",
+      "run_id": "53085721921"
     },
     "working-tax-social-insurance-relief-2026-bill": {
       "dossier_id": "working-tax-social-insurance-relief-2026-bill",
@@ -5172,8 +5237,8 @@
         "drafted": 5,
         "ci_passed": 5,
         "merged": 5,
-        "pages_deployed": 0,
-        "live_verified": 0
+        "pages_deployed": 5,
+        "live_verified": 5
       },
       "updates_merged": 0
     }
@@ -7276,6 +7341,26 @@
       "source_sha": "4559c5449869ff315398005c34b7327a75365ccc",
       "publish_run_id": "50226702282",
       "pages_run_id": "50226871961"
+    },
+    "53078974886:1": {
+      "dossiers": [
+        "health-insurance-rules-2026-mhlw-ordinance-151",
+        "insurance-business-rules-2026-cabinet-office-ordinance-21",
+        "labour-bank-rules-2026-ordinance-8",
+        "plant-variety-appi-cabinet-order-361-2026",
+        "workers-compensation-related-cabinet-order-376-2026"
+      ],
+      "dossier_versions": {
+        "health-insurance-rules-2026-mhlw-ordinance-151": "bd44fb9ad721b85723ede681510f2e3f3c8f3c1ef814c3990b31e7e3405b549a",
+        "insurance-business-rules-2026-cabinet-office-ordinance-21": "932e2ae5f13fd1751c615041e15656a02d9546c89f0694cc167823e4c2f7abb8",
+        "labour-bank-rules-2026-ordinance-8": "ea64eb29a2b7cd8803a4f36e2f5e69d5878e34db3db4db8a53cc9c0dfed65261",
+        "plant-variety-appi-cabinet-order-361-2026": "29cf90abe09431c7527b934caa26dd14ddae8f96ae534c9726cda3b3fadfc499",
+        "workers-compensation-related-cabinet-order-376-2026": "f1b3d04db83b35eb0b47cb2f790b4233ee38b5173fc2cfd0acdf9062384a724c"
+      },
+      "checked_started_at": "2027-01-01T02:57:21.537448+00:00",
+      "source_sha": "b4c1da40a457e7641a44643128f1ab51e279d1f7",
+      "publish_run_id": "53078580860",
+      "pages_run_id": "53078762368"
     }
   }
 }
