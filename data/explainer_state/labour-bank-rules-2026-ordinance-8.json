@@ -1,0 +1,177 @@
+{
+ "dossier_id": "labour-bank-rules-2026-ordinance-8",
+ "facts": [
+  {
+   "category": "instrument_form",
+   "evidence_ref": "raw-55002373f4d24d8d#instrument_form",
+   "id": "f1",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "statement": "e-Gov records the amendment as partially_in_force (in_force_instrument); still partially in force at 2027-01-01 because the Art.45(3)(xi) stage takes effect 2027-04-01.",
+   "status": "confirmed",
+   "value": "in_force_instrument"
+  },
+  {
+   "category": "promulgation_date",
+   "evidence_ref": "raw-55002373f4d24d8d#promulgation_date",
+   "id": "f2",
+   "source_ids": [
+    "s1"
+   ],
+   "statement": "Promulgated 2026-06-12 (e-Gov revision record).",
+   "status": "confirmed"
+  },
+  {
+   "category": "effective_date",
+   "evidence_ref": "raw-55002373f4d24d8d#effective_date",
+   "id": "f3",
+   "source_ids": [
+    "s1",
+    "s2"
+   ],
+   "statement": "Effective in stages: Order in general 2026-06-15; Art.45(3)(xi) amendment 2027-04-01 (supplementary proviso).",
+   "status": "confirmed"
+  },
+  {
+   "category": "partial_effective_date",
+   "evidence_ref": "raw-55002373f4d24d8d#partial_effective_date",
+   "id": "f4",
+   "source_ids": [
+    "s1"
+   ],
+   "statement": "Several commencement stages: 2026-06-15, 2027-04-01. Supplementary provision: 'この命令は、令和八年六月十五日から施行する。ただし、第四十五条第三項第十一号の改正規定は、令和九年四月一日から施行する。'",
+   "status": "confirmed"
+  },
+  {
+   "category": "amended_provisions",
+   "evidence_ref": "raw-55002373f4d24d8d#amended_provisions",
+   "id": "f5",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "In the e-Gov comparison of the 2026-12-11 version and the 2027-04-01 version, the only changed provision is 第45条, and within it only paragraph 3 item 11; no provisions added or removed. This comparison does not show any 2026-06-15 stage changes.",
+   "status": "confirmed"
+  },
+  {
+   "category": "old_vs_new",
+   "id": "f6",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Old Art.45(3)(xi): 機械類その他の物件を使用させる業務 limited to cases conducted under a contract satisfying all requirements in Act Art.58(2)(xxii) or Art.58-2(1)(xx) AND mainly so conducted under criteria set by the FSA Commissioner and MHLW Minister (金融庁長官及び厚生労働大臣が定める基準により主として当該業務が行われる場合に限る). New from 2027-04-01: same business, excluding cases where it is not conducted under such a qualifying contract (要件を全て満たす契約に基づき当該業務が行われない場合を除く); '主として' and the criteria reference are deleted (diff spans confirm 主として is not retained).",
+   "status": "confirmed"
+  },
+  {
+   "category": "scope",
+   "id": "f7",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Art.45(3) lists businesses prescribed by Cabinet Office/MHLW Order under Act Art.58-3(1)(i)(b) (labour banks) and Art.58-5(2)(ii) (Federation); for labour banks items 19-37, item-38 equivalent businesses and ancillary businesses are excluded, so item 11 is available to subsidiaries of both. Dossier scope is the Art.45(3)(xi) change; 2026-06-15 stage content unconfirmed.",
+   "status": "confirmed"
+  },
+  {
+   "category": "obligation_type",
+   "id": "f8",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "No new duty or filing: the item defines a permitted subsidiary business boundary. Until 2027-03-31 the predominance-and-criteria test applies; from 2027-04-01 cases not conducted under a qualifying contract are excluded. A wholly non-qualifying leasing business is not made an item 11 business on the face of the text; mixed-portfolio treatment unspecified.",
+   "status": "confirmed",
+   "value": [
+    "none"
+   ]
+  },
+  {
+   "category": "transitional_measures",
+   "evidence_ref": "raw-55002373f4d24d8d#transitional_measures",
+   "id": "f9",
+   "source_ids": [
+    "s1"
+   ],
+   "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+   "status": "not_applicable"
+  },
+  {
+   "category": "delegation",
+   "id": "f10",
+   "source_ids": [
+    "s2",
+    "s3"
+   ],
+   "statement": "Art.45(3) implements Act Art.58-3(1)(i)(b) and Art.58-5(2)(ii) (businesses prescribed by Cabinet Office/MHLW Order). The amendment removes item 11's further reference to criteria set by the FSA Commissioner and MHLW Minister; the qualifying-contract requirements themselves remain those in Act Art.58(2)(xxii) / Art.58-2(1)(xx).",
+   "status": "confirmed"
+  },
+  {
+   "category": "policy_background",
+   "id": "f11",
+   "source_ids": [],
+   "statement": "Official policy reason for deleting the predominance test not confirmed from the e-Gov sources read; not inferred in the dossier.",
+   "status": "unconfirmed"
+  },
+  {
+   "category": "business_impact",
+   "id": "f12",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "Impact assessed as removal of the predominance measurement for labour bank/Federation leasing subsidiaries from 2027-04-01, with timing/manual updates as the main compliance point; wholly non-qualifying business remains excluded on the text and mixed portfolios are unspecified.",
+   "status": "inference"
+  }
+ ],
+ "hold": null,
+ "kind": "new",
+ "next_action": "Parent to confirm the 2026-06-15 stage content of Order No. 8 of 2026 from the full amending Order and supplement if needed, sync locale english_file_sha after finalising en.json, validate, and publish via PR; recheck on 2027-04-01 when Art.45(3)(xi) takes effect.",
+ "queue_id": "instrument:令和八年内閣府・厚生労働省令第八号",
+ "schema_version": 1,
+ "seed_item_id": "raw-55002373f4d24d8d",
+ "sources": [
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-55002373f4d24d8d",
+   "fetched_at": "2026-12-25T01:32:19Z",
+   "id": "s1",
+   "kind": "egov_law",
+   "sha256": "da61610963bf3df20b8dc8ed704da06b260781e209e1c26accab94161e54c003",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/357M50002040001"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-55002373f4d24d8d",
+   "fetched_at": "2026-12-25T01:32:20Z",
+   "id": "s2",
+   "kind": "egov_law",
+   "sha256": "b3c6ca1d5e2e1f03df3e3e101a341b265bb82d3e8d5792da7e73d2850c3c942a",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/357M50002040001_20270401_508M60000102008?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-55002373f4d24d8d",
+   "fetched_at": "2026-12-25T01:32:20Z",
+   "id": "s3",
+   "kind": "egov_law",
+   "sha256": "f4f70afe5789143bb61bd9c2c6c4cc080b7f35f755fc7d85782053e5b4c4d437",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/357M50002040001_20261211_508M60000102011?response_format=json&law_full_text_format=json"
+  }
+ ],
+ "unresolved": [
+  "Content of any provisions of Order No. 8 of 2026 that took effect on 2026-06-15: not shown by the evidence pack diff (2026-12-11 baseline vs 2027-04-01 version) and not confirmed; parent to check the full amending Order before treating the dossier as a complete account of the Order.",
+  "Treatment of a mixed portfolio of qualifying and non-qualifying leasing contracts under the new exclusion wording is not specified in the amended text.",
+  "Official policy reason for deleting the 'mainly' predominance test not confirmed from sources read."
+ ]
+}

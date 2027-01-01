@@ -1,0 +1,230 @@
+{
+ "dossier_id": "plant-variety-appi-cabinet-order-361-2026",
+ "facts": [
+  {
+   "category": "instrument_form",
+   "evidence_ref": "raw-4bee291026b246c0#instrument_form",
+   "id": "f1",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+   "status": "confirmed",
+   "value": "in_force_instrument"
+  },
+  {
+   "category": "promulgation_date",
+   "evidence_ref": "raw-4bee291026b246c0#promulgation_date",
+   "id": "f2",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "statement": "Promulgated 2026-11-27 (e-Gov revision record).",
+   "status": "confirmed"
+  },
+  {
+   "category": "effective_date",
+   "evidence_ref": "raw-4bee291026b246c0#effective_date",
+   "id": "f3",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "statement": "Effective 2026-12-01 (e-Gov revision record).",
+   "status": "confirmed"
+  },
+  {
+   "category": "partial_effective_date",
+   "evidence_ref": "raw-4bee291026b246c0#partial_effective_date",
+   "id": "f4",
+   "source_ids": [
+    "s1"
+   ],
+   "statement": "Single commencement stage.",
+   "status": "not_applicable"
+  },
+  {
+   "category": "amended_provisions",
+   "evidence_ref": "raw-4bee291026b246c0#amended_provisions",
+   "id": "f5",
+   "source_ids": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6"
+   ],
+   "statement": "Provisions changed (e-Gov old/new text): 第19条, 第5条, 第6条",
+   "status": "confirmed"
+  },
+  {
+   "category": "old_vs_new",
+   "id": "f6",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s5",
+    "s6"
+   ],
+   "statement": "Plant Variety Enforcement Order: new Art.5 inserted (priority-examination cases under Plant Variety Act Art.15-2: (i) non-applicant using applied-for variety in course of business; (ii) application under Important Varieties Act No.71 of 2026 Art.10(3)); former Art.5 on prefectural affairs renumbered unchanged as Art.6. APPI Enforcement Order Art.19(1)(iii): citations only, Plant Variety Act Art.15-2(1)->15-3(1) and Art.35-3(3)->35-4(3); listed operations unchanged.",
+   "status": "confirmed"
+  },
+  {
+   "category": "scope",
+   "id": "f7",
+   "source_ids": [
+    "s2",
+    "s5",
+    "s6"
+   ],
+   "statement": "Scope: variety-registration applicants/breeders (Art.5 cases); prefectural governors and seed businesses for rice, barley, naked barley, wheat, soybeans (Art.6, unchanged); organisations citing APPI Enforcement Order Art.19 safety-management operations (citation update only).",
+   "status": "confirmed"
+  },
+  {
+   "category": "obligation_type",
+   "id": "f8",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s5",
+    "s6"
+   ],
+   "statement": "Priority examination is discretionary (\"can\" in Art.5 heading): Order defines gateway cases, imposes no applicant duty and confers no entitlement. Art.6 governor reporting duty (para.4) pre-existing and unchanged. APPI Art.19 change imposes no new safety-management duty.",
+   "status": "confirmed",
+   "value": [
+    "obligation",
+    "none"
+   ]
+  },
+  {
+   "category": "transitional_measures",
+   "evidence_ref": "raw-4bee291026b246c0#transitional_measures",
+   "id": "f9",
+   "source_ids": [
+    "s1"
+   ],
+   "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+   "status": "not_applicable"
+  },
+  {
+   "category": "delegation",
+   "id": "f10",
+   "source_ids": [
+    "s2",
+    "s5"
+   ],
+   "statement": "New Art.5 implements Plant Variety Act Art.15-2 delegation (\"cases prescribed by Cabinet Order\"). Art.6(4) leaves reporting manner to MAFF ordinance (pre-existing). APPI Art.19 implements APPI Art.66(2)(iii)-(iv) delegation; only citations updated.",
+   "status": "confirmed"
+  },
+  {
+   "category": "policy_background",
+   "id": "f11",
+   "source_ids": [],
+   "statement": "Policy background for the two priority-examination cases not confirmed in official texts read; second case links to Important Varieties Act No.71 of 2026 Art.10(3), whose content was not in the sources read.",
+   "status": "unconfirmed"
+  },
+  {
+   "category": "business_impact",
+   "id": "f12",
+   "source_ids": [
+    "s2",
+    "s3",
+    "s5",
+    "s6"
+   ],
+   "statement": "Business impact: check Art.5 gateway cases (discretionary, no guaranteed faster registration, no new filing duty); update citations Art.5->Art.6 for prefectural affairs and APPI Art.19 citations to Plant Variety Act Art.15-3(1)/35-4(3); no new personal-information duty.",
+   "status": "confirmed"
+  }
+ ],
+ "hold": null,
+ "kind": "new",
+ "next_action": "Parent to sync locale english_file_sha after finalising en.json, validate, and publish via PR.",
+ "queue_id": "instrument:令和八年政令第三百六十一号",
+ "schema_version": 1,
+ "seed_item_id": "raw-4bee291026b246c0",
+ "sources": [
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-4bee291026b246c0",
+   "fetched_at": "2026-12-16T09:43:30Z",
+   "id": "s1",
+   "kind": "egov_law",
+   "sha256": "efa77c182501735a5dffda167afaf2f18da3b7e0f5d09d9df965800e01a7f40f",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/415CO0000000507"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-4bee291026b246c0",
+   "fetched_at": "2026-12-16T09:43:31Z",
+   "id": "s2",
+   "kind": "egov_law",
+   "sha256": "dc1d3fcd03f49ecfca83786ed5108cd59102256c1b58f2a48c94576340419c5f",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/415CO0000000507_20261201_508CO0000000361?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-4bee291026b246c0",
+   "fetched_at": "2026-12-16T09:43:31Z",
+   "id": "s3",
+   "kind": "egov_law",
+   "sha256": "1f8f44a053bd071e778a47718f771cb166a28b7366fbf1bb053099cb7602cb4a",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/415CO0000000507_20261102_508CO0000000305?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-4bee291026b246c0",
+   "fetched_at": "2026-12-16T09:43:32Z",
+   "id": "s4",
+   "kind": "egov_law",
+   "sha256": "8725a745baa499162fd4dc9cf18d368843c6879bfb26ef11b06f25f7a00923e8",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/410CO0000000368"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-4bee291026b246c0",
+   "fetched_at": "2026-12-16T09:43:32Z",
+   "id": "s5",
+   "kind": "egov_law",
+   "sha256": "bf487b1b32488e635e8c6249f1b34acbaa70a88b86f3cc4f9c36a6514dc1a90c",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/410CO0000000368_20261201_508CO0000000361?response_format=json&law_full_text_format=json"
+  },
+  {
+   "attempts": 1,
+   "error_class": null,
+   "evidence_pack": "raw-4bee291026b246c0",
+   "fetched_at": "2026-12-16T09:43:32Z",
+   "id": "s6",
+   "kind": "egov_law",
+   "sha256": "843afcbfc2fe043e30a94e5aea6552e42b4863a3953ee5b86fb705dbb6f677cc",
+   "status": "fetched",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/410CO0000000368_20220401_503CO0000000247?response_format=json&law_full_text_format=json"
+  }
+ ],
+ "unresolved": [
+  "Procedure for requesting/deciding priority examination and any criteria beyond the two Art.5 cases not confirmed in official texts read.",
+  "Content of Important Varieties Act (Act No.71 of 2026) Art.10(3) defining second priority-examination case not confirmed in sources read.",
+  "Official policy-background explanation for priority-examination cases not confirmed in sources read."
+ ]
+}
