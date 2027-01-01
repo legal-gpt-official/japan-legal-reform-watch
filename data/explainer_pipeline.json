@@ -1908,11 +1908,6 @@
         "raw-de74a2e51b350270"
       ],
       "source_fingerprint": "sha256:79d450cc70e19f4e74cb4bbb12d67718",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:dc230ce48b3d6d1eb03b70264f4a3fa6",
-        "pack": "data/explainer_evidence/raw-12b66ec953087ab4.json"
-      },
       "pr": 278,
       "branch": "explainer/raw-12b66ec953087ab4",
       "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
@@ -2238,11 +2233,6 @@
         "raw-bdb63a2387aca445"
       ],
       "source_fingerprint": "sha256:b1576e513270c1034f61ad8df35e3748",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:cd43d79226892a554dc06d5c4db9918d",
-        "pack": "data/explainer_evidence/raw-bdb63a2387aca445.json"
-      },
       "pr": 278,
       "branch": "explainer/raw-12b66ec953087ab4",
       "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
@@ -2398,11 +2388,6 @@
         "raw-55002373f4d24d8d"
       ],
       "source_fingerprint": "sha256:e640ebfed8b046319245c5ae65cf0015",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:73ef4863f6a8aa341447166297659f35",
-        "pack": "data/explainer_evidence/raw-55002373f4d24d8d.json"
-      },
       "pr": 278,
       "branch": "explainer/raw-12b66ec953087ab4",
       "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
@@ -3162,11 +3147,6 @@
         "raw-bb5f736069d7c17b"
       ],
       "source_fingerprint": "sha256:c2c69edb9325d88ec8a3ba498c92779f",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:165515eb617d02aea5c5bdae26d71759",
-        "pack": "data/explainer_evidence/raw-4bee291026b246c0.json"
-      },
       "pr": 278,
       "branch": "explainer/raw-12b66ec953087ab4",
       "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
@@ -4518,11 +4498,6 @@
         "raw-fe5badba2e199f26"
       ],
       "source_fingerprint": "sha256:99ca32b9d38522dad2d4ef652bfa3f75",
-      "evidence": {
-        "status": "ready",
-        "digest": "sha256:106f680230ec3c892a08a268326da2ef",
-        "pack": "data/explainer_evidence/raw-01529799cc421710.json"
-      },
       "pr": 278,
       "branch": "explainer/raw-12b66ec953087ab4",
       "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
@@ -4822,12 +4797,6 @@
       "instruments": 3,
       "draft_documents": false
     },
-    "raw-01529799cc421710": {
-      "status": "ready",
-      "source_fingerprint": "sha256:99ca32b9d38522dad2d4ef652bfa3f75",
-      "instruments": 5,
-      "draft_documents": false
-    },
     "raw-01e874c0c36e00be": {
       "status": "partial",
       "source_fingerprint": "sha256:3154c5274b76f3d098b6d2367db813c0",
@@ -4838,6 +4807,12 @@
       "status": "ready",
       "source_fingerprint": "sha256:3e5e839e7623b5472ec11b42a4bec983",
       "instruments": 1,
+      "draft_documents": false
+    },
+    "raw-0720d3c34e686876": {
+      "status": "ready",
+      "source_fingerprint": "sha256:7433c413401ed014a5b658af02e55f55",
+      "instruments": 10,
       "draft_documents": false
     },
     "raw-07c96c286b96c9e2": {
@@ -4856,12 +4831,6 @@
       "status": "partial",
       "source_fingerprint": "sha256:0ec50212d9d0cb0d2f2ff365096e5448",
       "instruments": 1,
-      "draft_documents": false
-    },
-    "raw-12b66ec953087ab4": {
-      "status": "ready",
-      "source_fingerprint": "sha256:79d450cc70e19f4e74cb4bbb12d67718",
-      "instruments": 5,
       "draft_documents": false
     },
     "raw-14f2a47ed569b15f": {
@@ -4906,6 +4875,12 @@
       "instruments": 0,
       "draft_documents": false
     },
+    "raw-2dceae87546bc939": {
+      "status": "ready",
+      "source_fingerprint": "sha256:25fb41d1dca6e214415fdda076d775b2",
+      "instruments": 13,
+      "draft_documents": false
+    },
     "raw-2dd388f1cd677908": {
       "status": "partial",
       "source_fingerprint": "sha256:ad6fb56cb389b68a3f3ef274bb9eb47a",
@@ -4936,6 +4911,12 @@
       "instruments": 4,
       "draft_documents": false
     },
+    "raw-3744a1fd8af4a918": {
+      "status": "ready",
+      "source_fingerprint": "sha256:27128c69f274cf6bda9ddab74cb0d115",
+      "instruments": 2,
+      "draft_documents": false
+    },
     "raw-37f8e60f31a1169b": {
       "status": "draft_only",
       "source_fingerprint": "sha256:6dbf1f89df9d21629e6b6d25efc9d7c6",
@@ -4960,12 +4941,6 @@
       "instruments": 0,
       "draft_documents": false
     },
-    "raw-4bee291026b246c0": {
-      "status": "ready",
-      "source_fingerprint": "sha256:c2c69edb9325d88ec8a3ba498c92779f",
-      "instruments": 2,
-      "draft_documents": false
-    },
     "raw-4c520f39fb39e866": {
       "status": "draft_only",
       "source_fingerprint": "sha256:6dcac594489c39b55aa8aa4b424e7637",
@@ -4976,12 +4951,6 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:f7707847d40ee0b8c0c8d7325d6cd87e",
       "instruments": 0,
-      "draft_documents": false
-    },
-    "raw-55002373f4d24d8d": {
-      "status": "ready",
-      "source_fingerprint": "sha256:e640ebfed8b046319245c5ae65cf0015",
-      "instruments": 1,
       "draft_documents": false
     },
     "raw-55db966ad401aa9d": {
@@ -5038,6 +5007,12 @@
       "instruments": 0,
       "draft_documents": false
     },
+    "raw-8223fab00f7a56fc": {
+      "status": "ready",
+      "source_fingerprint": "sha256:e8ccdc3e21b43bcb8d797190c66e1243",
+      "instruments": 1,
+      "draft_documents": false
+    },
     "raw-829e6e5e3e709150": {
       "status": "draft_only",
       "source_fingerprint": "sha256:cebe6091f3536e68fb1d3a18d2d2c5c4",
@@ -5074,6 +5049,12 @@
       "instruments": 0,
       "draft_documents": true
     },
+    "raw-a4fd687b51c483fa": {
+      "status": "ready",
+      "source_fingerprint": "sha256:8128a0bdce076a61189a7150d8ef4161",
+      "instruments": 1,
+      "draft_documents": false
+    },
     "raw-b2af6417a4c9ab61": {
       "status": "draft_only",
       "source_fingerprint": "sha256:9ddb548f1941a9106b3abfaa154f80bb",
@@ -5091,12 +5072,6 @@
       "source_fingerprint": "sha256:f5bc078cb62e525f5b2aabd57edcb146",
       "instruments": 0,
       "draft_documents": true
-    },
-    "raw-bdb63a2387aca445": {
-      "status": "ready",
-      "source_fingerprint": "sha256:b1576e513270c1034f61ad8df35e3748",
-      "instruments": 1,
-      "draft_documents": false
     },
     "raw-bf2a03e94c5f01b1": {
       "status": "draft_only",
