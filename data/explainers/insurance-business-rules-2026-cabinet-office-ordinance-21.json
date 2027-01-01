@@ -1,0 +1,151 @@
+{
+ "author": "Muse",
+ "background": {
+  "paragraphs": [
+   "Article 48-3 of the Ordinance for Enforcement of the Insurance Business Act (Ministry of Finance Ordinance No. 5 of 1996) defines, for Article 97-2, paragraph 2 of the Insurance Business Act, the amount of an insurance company's asset investment in a single person (the same person) that counts toward the statutory single-counterparty limit. Paragraph 1, item 1 totals six categories in sub-items (a) to (f) (イ to ヘ): (a) corporate bonds (excluding short-term corporate bonds) and shares, including equity contributions, issued by that person; (b) loans to, and securities lent to, that person; (c) deposits with that person, excluding current and ordinary deposits; (d) guarantees of that person's debts; (e) assets relating to derivatives transactions with that person, calculated under standards set by the Commissioner of the Financial Services Agency; and (f) investment assets for the business in Article 98, paragraph 1, item 12 of the Act (leasing), limited to amounts booked in the lease investment assets account, including incidental expenses where they are not booked there. Item 2 applies the same sub-items (a) to (f) to assets in a reserve account (積立勘定) where one is established.",
+   "Before this amendment, the sole intra-group carve-out was narrow. Where the same person was a subsidiary of the insurance company in either specified class in sub-item (a)(1) or (2), only the shares (including equity contributions) issued by that subsidiary were excluded from the counted amount. Its corporate bonds still counted, as did loans, lent securities, deposits other than current and ordinary deposits, debt guarantees, derivatives assets and leasing assets vis-à-vis that subsidiary. The specified classes were, and remain: (1) persons listed in Article 106, paragraph 1, items 1 to 2-2 and item 8 of the Act; and (2) insurance holding companies, small-amount short-term insurance holding companies, and companies listed in Article 106, paragraph 1, item 18 (limited to those with an item 8 company as a subsidiary), in each case only where, in every business year, revenue of the company and its subsidiaries of the listed kinds (sub-items (i) to (v)) is at least 90 percent of total revenue of the company and all its subsidiaries. That 90 percent test pre-exists as a condition of class (2); this Ordinance does not introduce or change it.",
+   "Cabinet Office Ordinance No. 21 of 2026, promulgated and effective on 31 March 2026, generalises the carve-out across all six categories. In sub-item (a), the exclusion now covers both corporate bonds and shares issued by a specified subsidiary, not shares alone. New exclusions are added in each of sub-items (b) to (f): loans and lent securities in (b), deposits in (c) (in addition to the existing exclusion of current and ordinary deposits), debt guarantees in (d), derivatives assets in (e), and leasing investment assets in (f) are all excluded where the counterparty is a subsidiary in class (a)(1) or (2). Because item 2 of paragraph 1 totals sub-items (a) to (f) for reserve-account assets, the same exclusions flow through to that calculation. The other pre-existing exclusions are unchanged: short-term corporate bonds in (a); policy loans, call loans and other items specified by the FSA Commissioner, and the cash-collateral portion of lent securities, in (b); and current and ordinary deposits in (c)."
+  ],
+  "source_ids": [
+   "s1",
+   "s2",
+   "s3"
+  ]
+ },
+ "business_impact": {
+  "checklist": [
+   "Insurance companies: confirm which subsidiaries fall in Article 48-3, paragraph 1, item 1(a)(1) (Insurance Business Act Article 106, paragraph 1, items 1 to 2-2 and 8) or (a)(2) (insurance holding companies, small-amount short-term insurance holding companies and Article 106, paragraph 1, item 18 companies meeting the pre-existing 90 percent revenue test in every business year).",
+   "From 31 March 2026, exclude exposures to such a specified subsidiary in all six categories: (a) its corporate bonds and shares, (b) loans and lent securities, (c) deposits, (d) debt guarantees, (e) derivatives assets and (f) leasing investment assets — not shares alone as before.",
+   "Apply the same exclusions in the reserve-account calculation in paragraph 1, item 2, which totals sub-items (a) to (f); keep counting exposures to non-specified subsidiaries and third parties, subject to the unchanged exclusions (short-term corporate bonds; policy loans, call loans and FSA-specified items; cash-collateral portion of lent securities; current and ordinary deposits).",
+   "Do not treat the exclusion as relief from other prudential or reporting requirements, and check current supervisory reporting instructions, whose conformity with this Ordinance was not confirmed in the sources read."
+  ],
+  "paragraphs": [
+   "The direct addressees are insurance companies that must calculate their single-person asset investment amount under Article 97-2, paragraph 2 of the Act using Article 48-3. The amendment does not change the statutory limit itself, the six asset categories, or who counts as a specified subsidiary; it changes what is counted. Exposures to a subsidiary in class (a)(1) or (2) — its corporate bonds as well as its shares, loans to it, securities lent to it, deposits with it (now including deposits other than current and ordinary deposits), guarantees of its debts, derivatives assets vis-à-vis it, and leasing investment assets vis-à-vis it — no longer enter the Article 48-3 total, in either the general-account calculation in item 1 or the reserve-account calculation in item 2. Exposures to any other person, including a subsidiary that does not fall in class (1) or (2), continue to count as before, subject only to the pre-existing exclusions.",
+   "In practice, an insurer with material intra-group funding, guarantee, derivatives or leasing positions toward a specified subsidiary should see its counted single-person amount for that subsidiary fall, potentially to nil for the categories listed, from 31 March 2026. That is an arithmetic consequence of the text, not a statement that such exposures are risk-free or exempt from other prudential, accounting or group-supervision requirements, none of which this Ordinance addresses. Conversely, the amendment gives no relief for exposures to non-specified subsidiaries or to third parties, and it does not alter the 90 percent revenue test that a class (2) holding company must satisfy in every business year, so a group that relied on that test must keep evidencing it; if the test ceases to be met, the subsidiary is outside class (2) and the exclusions are unavailable on that basis.",
+   "Compliance work is therefore a mapping and systems exercise rather than a new filing: identify which subsidiaries fall in class (a)(1) or (2), flag all six exposure categories toward them in the single-counterparty calculation, and confirm that the reserve-account calculation picks up the same exclusions through its cross-reference to sub-items (a) to (f). Because the Ordinance took effect on promulgation with no transitional provision, calculations for periods from 31 March 2026 should already reflect the wider exclusions; whether any supervisory reporting template or FSA guideline was conformed at the same time was not confirmed in the official sources read, and should be checked against current reporting instructions before restating any earlier return."
+  ],
+  "source_ids": [
+   "s1",
+   "s2",
+   "s3"
+  ]
+ },
+ "current_stage": "in_force",
+ "dossier_id": "insurance-business-rules-2026-cabinet-office-ordinance-21",
+ "history": {
+  "paragraphs": [
+   "The official sources read for this dossier are the e-Gov revision record and the texts of Article 48-3 before and after the amendment; they do not include a statement of the policy reasons for widening the exclusion, a public comment record, or supervisory guidance, so no official rationale is attributed here. What the texts themselves show is a structural inconsistency in the prior rule: shares in a specified subsidiary were outside the single-person amount, while economically similar intra-group exposures to the same subsidiary — its bonds, loans to it, deposits with it, guarantees, derivatives and leasing assets — were inside it. As analysis, the amendment removes that asymmetry by treating all six listed categories alike where the counterparty is a specified subsidiary; whether that was the stated purpose of the Financial Services Agency is unconfirmed.",
+   "Cabinet Office Ordinance No. 21 of 2026 was promulgated on 31 March 2026 and, under its supplementary provision, took effect on the day of promulgation. It amends only Article 48-3 of the Ordinance for Enforcement of the Insurance Business Act, and contains no transitional provision. As at 1 January 2027 it is in force, with no further commencement stage in the e-Gov record."
+  ],
+  "source_ids": [
+   "s1",
+   "s2",
+   "s3"
+  ]
+ },
+ "instrument_type": "ministerial_ordinance",
+ "instruments": [
+  {
+   "name_en": "Cabinet Office Ordinance Partially Amending the Ordinance for Enforcement of the Insurance Business Act",
+   "name_ja": "保険業法施行規則の一部を改正する内閣府令",
+   "number": "令和八年内閣府令第二十一号"
+  },
+  {
+   "name_en": "Ordinance for Enforcement of the Insurance Business Act (amended: Article 48-3)",
+   "name_ja": "保険業法施行規則",
+   "number": "平成八年大蔵省令第五号"
+  }
+ ],
+ "key_dates": [
+  {
+   "date": "2026-03-31",
+   "kind": "promulgated",
+   "label": "Cabinet Office Ordinance No. 21 of 2026 promulgated",
+   "source_ids": [
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "date": "2026-03-31",
+   "kind": "effective",
+   "label": "Cabinet Office Ordinance No. 21 of 2026 takes effect on promulgation; Article 48-3 exclusions for specified subsidiaries widened to sub-items (a) to (f)",
+   "source_ids": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "next_steps": {
+  "confirmed": [
+   {
+    "source_ids": [
+     "s1",
+     "s2"
+    ],
+    "text": "Cabinet Office Ordinance No. 21 of 2026 was promulgated and took effect on 31 March 2026, amending only Article 48-3, with no transitional provision; as at 1 January 2027 it is in force."
+   },
+   {
+    "source_ids": [
+     "s2",
+     "s3"
+    ],
+    "text": "The 90 percent revenue test for class (a)(2) holding companies, and the other pre-existing exclusions in sub-items (a) to (c), are unchanged by this Ordinance."
+   }
+  ],
+  "expected": [
+   "No further commencement stage appears in the e-Gov revision record; insurers should already be applying the widened exclusions in Article 48-3 calculations for periods from 31 March 2026."
+  ],
+  "uncertainties": [
+   "The official policy rationale for widening the exclusion beyond shares was not confirmed in the sources read, so none is stated as fact here.",
+   "Whether supervisory reporting templates or FSA guidelines were conformed to the widened exclusions, and how the amendment interacts with any mutatis mutandis application of Article 48-3 to other entities, was not confirmed in the sources read."
+  ]
+ },
+ "official_sources": [
+  {
+   "accessed_at": "2026-12-25",
+   "id": "s1",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Revision record for the Ordinance for Enforcement of the Insurance Business Act, showing Cabinet Office Ordinance No. 21 of 2026 promulgated and effective 31 March 2026",
+   "url": "https://laws.e-gov.go.jp/api/2/law_revisions/408M50000040005"
+  },
+  {
+   "accessed_at": "2026-12-25",
+   "id": "s2",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Ordinance for Enforcement of the Insurance Business Act as amended by Cabinet Office Ordinance No. 21 of 2026 (Article 48-3)",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/408M50000040005_20260331_508M60000002021?response_format=json&law_full_text_format=json"
+  },
+  {
+   "accessed_at": "2026-12-25",
+   "id": "s3",
+   "kind": "primary",
+   "publisher": "e-Gov Laws (Digital Agency)",
+   "title": "Ordinance for Enforcement of the Insurance Business Act before Cabinet Office Ordinance No. 21 of 2026 (Article 48-3)",
+   "url": "https://laws.e-gov.go.jp/api/2/law_data/408M50000040005_20260331_507M60000002071?response_format=json&law_full_text_format=json"
+  }
+ ],
+ "quick_take": {
+  "what_changed": "From 31 March 2026, Article 48-3 excludes exposures to a specified subsidiary in all six categories (a) to (f) — corporate bonds and shares, loans and lent securities, deposits, debt guarantees, derivatives and leasing assets — where previously only its shares were excluded.",
+  "what_to_do_now": "Map subsidiaries against classes (a)(1) and (a)(2) (including the unchanged 90 percent revenue test) and flag all six exposure categories toward them as excluded in both the general and reserve-account calculations.",
+  "who_is_affected": "Insurance companies calculating the single-person asset investment amount under Insurance Business Act Article 97-2, paragraph 2 and Article 48-3, especially those with intra-group exposures to specified subsidiaries."
+ },
+ "related_item_ids": [
+  "raw-bdb63a2387aca445"
+ ],
+ "review_notes": "Written and self-reviewed 2027-01-01 from the e-Gov evidence pack (revision record, Article 48-3 texts before and after, supplementary provision). Every sub-item (a) to (f) checked against the diff spans, including (f) leasing; the 90 percent test and other pre-existing exclusions verified as unchanged. No official policy rationale was in the sources read, so the background analysis is labelled as analysis and the rationale recorded as unconfirmed. Numbers, dates and citations checked across the three languages; ai_checked, not human reviewed.",
+ "review_state": "ai_checked",
+ "schema_version": 1,
+ "source_fingerprint": "sha256:b1576e513270c1034f61ad8df35e3748",
+ "status": "published",
+ "title_en": "Single-counterparty limit: specified-subsidiary exclusion widened to all asset categories (Cabinet Office Ordinance No. 21 of 2026)",
+ "verified_at": "2027-01-01",
+ "watch_pages": [
+  {
+   "label": "e-Gov Laws: Ordinance for Enforcement of the Insurance Business Act",
+   "url": "https://laws.e-gov.go.jp/law/408M50000040005"
+  }
+ ]
+}
