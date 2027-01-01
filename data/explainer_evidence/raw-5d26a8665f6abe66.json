@@ -1,0 +1,457 @@
+{
+  "schema_version": 1,
+  "seed_item_id": "raw-5d26a8665f6abe66",
+  "queue_id": "instrument:令和八年財務省令第六十三号",
+  "title_ja": "大正五年勅令第二百五十六号第六条第一項による証券の納付に関する制限を定める省令及び証券をもつてする歳入納付に関する法律施行細則の一部を改正する省令",
+  "related_item_ids": [
+    "raw-5d26a8665f6abe66",
+    "raw-815971b183211796"
+  ],
+  "source_fingerprint": "sha256:cbf40ed8f34a0e4dcd565ac3c183c31a",
+  "status": "ready",
+  "instruments": [
+    {
+      "status": "ok",
+      "law_id": "205M10000040032",
+      "law_title": "大正五年大蔵省令第三十二号（証券ヲ以テスル歳入納付ニ関スル法律施行細則）",
+      "law_num": "大正五年大蔵省令第三十二号",
+      "revision_id": "205M10000040032_20270331_508M60000040063",
+      "previous_revision_id": "205M10000040032_20210101_502M60000040073",
+      "amendment_law_id": "508M60000040063",
+      "amendment_law_num": "令和八年財務省令第六十三号",
+      "amendment_law_title": "大正五年勅令第二百五十六号第六条第一項による証券の納付に関する制限を定める省令及び証券をもつてする歳入納付に関する法律施行細則の一部を改正する省令",
+      "promulgation_date": "2026-10-01",
+      "effective_stages": [
+        {
+          "revision_id": "205M10000040032_20270331_508M60000040063",
+          "effective_date": "2027-03-31",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "UnEnforced"
+        }
+      ],
+      "instrument_form": "promulgated_instrument",
+      "stage": "promulgated",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/205M10000040032",
+        "sha256": "084ca4250dde4a9ede19819c9a96bee3892b854bd0b2166dd1af1af95d3ab2b7",
+        "fetched_at": "2027-01-01T18:56:28Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/205M10000040032_20270331_508M60000040063?response_format=json&law_full_text_format=json",
+        "sha256": "c69c6fdb7e508dc2800bf7a76abb1f38de844372e38b2507a7a9ba27fdd44ca0",
+        "fetched_at": "2027-01-01T18:56:28Z"
+      },
+      "supplementary_provisions": "附 則この省令は、令和九年三月三十一日から施行する。",
+      "effective_sentences": [
+        "附 則この省令は、令和九年三月三十一日から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/205M10000040032_20210101_502M60000040073?response_format=json&law_full_text_format=json",
+        "sha256": "06575f3cbefd5005b7b02a04599dd9cea68755b33b8cb541b27d4303477ef7f7",
+        "fetched_at": "2027-01-01T18:56:29Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "本則/第3条",
+            "label": "第3条",
+            "old": "第三条 受領シタル証券ハ遅滞ナク其ノ支払人ニ提示シ支払ノ請求ヲ為スヘシ但シ出納官吏又ハ市町村ノ受領シタル証券ニシテ次ノ各号ノ要件ヲ具フルモノハ別紙様式ノ仕訳書ヲ添付シテ之ヲ日本銀行ニ払込又ハ送付スルコトヲ得一 証券ノ支払場所カ日本銀行本店、支店又ハ代理店若ハ歳入代理店（郵便貯金銀行ノ営業所及ビ郵便局ヲ除ク）所在地ニ在ルモノ\n二 日本銀行ニ到達後提示期間ノ満了迄ニ三日以上ノ余裕アルモノ\n出納官吏又ハ市町村支払保証ヲ要セサル旨ノ承認ヲ得タル納人ヨリ支払保証ナキ小切手ヲ受領シタル場合ニ於テ之ヲ日本銀行ニ払込又ハ送付セムトスルトキハ其ノ裏面ニ「無保証承認」ト記載スヘシ",
+            "new": "第三条 受領シタル証券ハ遅滞ナク其ノ支払人ニ提示シ支払ノ請求ヲ為スヘシ但シ出納官吏又ハ市町村ノ受領シタル証券ニシテ次ノ各号ノ要件ヲ具フルモノハ別紙様式ノ仕訳書ヲ添付シテ之ヲ日本銀行ニ払込又ハ送付スルコトヲ得一 証券ノ支払場所ガ払込又ハ送付サルル日本銀行本店、支店又ハ代理店若ハ歳入代理店（郵便貯金銀行ノ営業所及ビ郵便局ヲ除ク）ト同一デアルモノ\n二 日本銀行ニ到達後提示期間ノ満了迄ニ三日以上ノ余裕アルモノ\n出納官吏又ハ市町村支払保証ヲ要セサル旨ノ承認ヲ得タル納人ヨリ支払保証ナキ小切手ヲ受領シタル場合ニ於テ之ヲ日本銀行ニ払込又ハ送付セムトスルトキハ其ノ裏面ニ「無保証承認」ト記載スヘシ",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "replace",
+                "before": "第三条 受領シタル証券ハ遅滞ナク其ノ支払人ニ提示シ支払ノ請求ヲ為スヘシ但シ出納官吏又ハ市町村ノ受領シタル証券ニシテ次ノ各号ノ要件ヲ具フルモノハ別紙様式ノ仕訳書ヲ添付シテ之ヲ日本銀行ニ払込又ハ送付スルコトヲ得一 証券ノ支払場所",
+                "old": "カ",
+                "new": "ガ払込又ハ送付サルル",
+                "after": "日本銀行本店、支店又ハ代理店若ハ歳入代理店（郵便貯金銀行ノ営業所及ビ郵便局ヲ除ク）ト同一デアルモノ\n二 日本銀行ニ到達後提示期間ノ満了迄ニ三日以上ノ余裕アルモノ\n出納官吏又ハ市町村支払保証ヲ要セサル旨ノ承認ヲ得タル納人ヨリ支払保証ナキ小切手",
+                "sentence": "第三条 受領シタル証券ハ遅滞ナク其ノ支払人ニ提示シ支払ノ請求ヲ為スヘシ但シ出納官吏又ハ市町村ノ受領シタル証券ニシテ次ノ各号ノ要件ヲ具フルモノハ別紙様式ノ仕訳書ヲ添付シテ之ヲ日本銀行ニ払込又ハ送付スルコトヲ得一 証券ノ支払場所ガ払込又ハ送付サルル日本銀行本店、支店又ハ代理店若ハ歳入代理店（郵便貯金銀行ノ営業所及ビ郵便局ヲ除ク）ト同一デアルモノ"
+              },
+              {
+                "op": "replace",
+                "before": "シ但シ出納官吏又ハ市町村ノ受領シタル証券ニシテ次ノ各号ノ要件ヲ具フルモノハ別紙様式ノ仕訳書ヲ添付シテ之ヲ日本銀行ニ払込又ハ送付スルコトヲ得一 証券ノ支払場所カ日本銀行本店、支店又ハ代理店若ハ歳入代理店（郵便貯金銀行ノ営業所及ビ郵便局ヲ除ク）",
+                "old": "所在地ニ在",
+                "new": "ト同一デア",
+                "after": "ルモノ\n二 日本銀行ニ到達後提示期間ノ満了迄ニ三日以上ノ余裕アルモノ\n出納官吏又ハ市町村支払保証ヲ要セサル旨ノ承認ヲ得タル納人ヨリ支払保証ナキ小切手ヲ受領シタル場合ニ於テ之ヲ日本銀行ニ払込又ハ送付セムトスルトキハ其ノ裏面ニ「無保証承認」ト記",
+                "sentence": "第三条 受領シタル証券ハ遅滞ナク其ノ支払人ニ提示シ支払ノ請求ヲ為スヘシ但シ出納官吏又ハ市町村ノ受領シタル証券ニシテ次ノ各号ノ要件ヲ具フルモノハ別紙様式ノ仕訳書ヲ添付シテ之ヲ日本銀行ニ払込又ハ送付スルコトヲ得一 証券ノ支払場所ガ払込又ハ送付サルル日本銀行本店、支店又ハ代理店若ハ歳入代理店（郵便貯金銀行ノ営業所及ビ郵便局ヲ除ク）ト同一デアルモノ"
+              }
+            ],
+            "full_length": {
+              "old": 283,
+              "new": 292
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [],
+      "modality_sentences": [],
+      "raw_id": "raw-5d26a8665f6abe66"
+    },
+    {
+      "status": "ok",
+      "law_id": "205M10000040030",
+      "law_title": "大正五年大蔵省令第三十号（歳入納付ニ使用スル証券ニ関スル件ニ依ル証券ノ納付ニ関スル制限ノ件）",
+      "law_num": "大正五年大蔵省令第三十号",
+      "revision_id": "205M10000040030_20270331_508M60000040063",
+      "previous_revision_id": "205M10000040030_20221104_504M60000040051",
+      "amendment_law_id": "508M60000040063",
+      "amendment_law_num": "令和八年財務省令第六十三号",
+      "amendment_law_title": "大正五年勅令第二百五十六号第六条第一項による証券の納付に関する制限を定める省令及び証券をもつてする歳入納付に関する法律施行細則の一部を改正する省令",
+      "promulgation_date": "2026-10-01",
+      "effective_stages": [
+        {
+          "revision_id": "205M10000040030_20270331_508M60000040063",
+          "effective_date": "2027-03-31",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "UnEnforced"
+        }
+      ],
+      "instrument_form": "promulgated_instrument",
+      "stage": "promulgated",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/205M10000040030",
+        "sha256": "86cabc8a983a597e0f28a752dd234c8969c1af6fa1e0e55c5e553025e6c9879f",
+        "fetched_at": "2027-01-01T18:56:29Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/205M10000040030_20270331_508M60000040063?response_format=json&law_full_text_format=json",
+        "sha256": "3e2c76c2df2748f91a0c3bbec915cfa7ef82ed2784242d29dd4d408fe6bcfb0f",
+        "fetched_at": "2027-01-01T18:56:29Z"
+      },
+      "supplementary_provisions": "附 則この省令は、令和九年三月三十一日から施行する。",
+      "effective_sentences": [
+        "附 則この省令は、令和九年三月三十一日から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/205M10000040030_20221104_504M60000040051?response_format=json&law_full_text_format=json",
+        "sha256": "4061fc9b44eefc97e26d421d6b44994d7d2f9da6b0a66653240a51907f96c5c8",
+        "fetched_at": "2027-01-01T18:56:29Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "本則/第1条",
+            "label": "第1条",
+            "old": "第一条 政府若ハ地方公共団体ノ振出シタル小切手又ハ日本銀行の公庫預託金取扱規程（昭和二十五年大蔵省令第三十一号）第一条の二ニ規定スル公庫ノ振出シタル小切手ニシテ同規程第三条ノ適用ヲ受クルモノハ其ノ振出日付ヨリ一年ヲ経過セサルモノニシテ且指図禁止ノ旨ノ記載ナキモノナルコトヲ要ス\n前項ニ規定スル小切手以外ノ小切手ハ手形交換所ニ加入シタル金融機関ニ宛テタルモノニシテソノ提示期間内ニ支払ノタメ提示スルコトヲ得ルモノナルコトヲ要ス",
+            "new": "第一条 政府若ハ地方公共団体ノ振出シタル小切手又ハ日本銀行の公庫預託金取扱規程（昭和二十五年大蔵省令第三十一号）第一条の二ニ規定スル公庫ノ振出シタル小切手ニシテ同規程第三条ノ適用ヲ受クルモノハ其ノ振出日付ヨリ一年ヲ経過セサルモノニシテ且指図禁止ノ旨ノ記載ナキモノナルコトヲ要ス\n前項ニ規定スル小切手以外ノ小切手ハ手形交換所ニ加入シタル金融機関ニ宛テタルモノニシテソノ提示期間内ニ支払ノタメ提示スルコトヲ得ルモノナルコトヲ要ス\n日本銀行本店、支店又ハ代理店若ハ歳入代理店ガ受領スル小切手ハ其ノ支払場所ガ当該小切手ヲ受領スル日本銀行本店、支店又ハ代理店若ハ歳入代理店ト同一デアルコトヲ要ス",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "insert",
+                "before": "ルモノハ其ノ振出日付ヨリ一年ヲ経過セサルモノニシテ且指図禁止ノ旨ノ記載ナキモノナルコトヲ要ス\n前項ニ規定スル小切手以外ノ小切手ハ手形交換所ニ加入シタル金融機関ニ宛テタルモノニシテソノ提示期間内ニ支払ノタメ提示スルコトヲ得ルモノナルコトヲ要ス",
+                "old": "",
+                "new": "\n日本銀行本店、支店又ハ代理店若ハ歳入代理店ガ受領スル小切手ハ其ノ支払場所ガ当該小切手ヲ受領スル日本銀行本店、支店又ハ代理店若ハ歳入代理店ト同一デアルコトヲ要ス",
+                "after": "",
+                "sentence": "前項ニ規定スル小切手以外ノ小切手ハ手形交換所ニ加入シタル金融機関ニ宛テタルモノニシテソノ提示期間内ニ支払ノタメ提示スルコトヲ得ルモノナルコトヲ要ス\n日本銀行本店、支店又ハ代理店若ハ歳入代理店ガ受領スル小切手ハ其ノ支払場所ガ当該小切手ヲ受領スル日本銀行本店、支店又ハ代理店若ハ歳入代理店ト同一デアルコトヲ要ス"
+              }
+            ],
+            "full_length": {
+              "old": 212,
+              "new": 292
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [],
+      "modality_sentences": [],
+      "raw_id": "raw-815971b183211796"
+    }
+  ],
+  "drafts": [],
+  "fetch_errors": [],
+  "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+  "facts": {
+    "instrument_form": {
+      "status": "machine_confirmed",
+      "value": "promulgated_instrument",
+      "stage": "promulgated",
+      "evidence": [
+        "205M10000040032_20270331_508M60000040063"
+      ]
+    },
+    "promulgation_date": {
+      "status": "machine_confirmed",
+      "value": "2026-10-01",
+      "evidence": [
+        "205M10000040032_20270331_508M60000040063",
+        "205M10000040030_20270331_508M60000040063"
+      ]
+    },
+    "effective_date": {
+      "status": "machine_confirmed",
+      "value": "2027-03-31",
+      "delegated": [],
+      "evidence": [
+        "205M10000040030_20270331_508M60000040063",
+        "205M10000040032_20270331_508M60000040063"
+      ]
+    },
+    "partial_effective_date": {
+      "status": "machine_confirmed",
+      "value": null,
+      "note": "single commencement stage"
+    },
+    "amended_provisions": {
+      "status": "machine_confirmed",
+      "value": [
+        "第1条",
+        "第3条"
+      ],
+      "evidence": [
+        "205M10000040032_20270331_508M60000040063",
+        "205M10000040030_20270331_508M60000040063"
+      ]
+    },
+    "old_vs_new": {
+      "status": "requires_ai",
+      "note": "diff below is exact; describe its legal effect from the quoted texts"
+    },
+    "transitional_measures": {
+      "status": "machine_confirmed",
+      "value": [],
+      "note": "the amending instrument's supplementary provisions contain no transitional sentence"
+    },
+    "delegation": {
+      "status": "requires_ai",
+      "value": [],
+      "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+    },
+    "scope": {
+      "status": "requires_ai"
+    },
+    "obligation_type": {
+      "status": "requires_ai",
+      "hints": []
+    },
+    "policy_background": {
+      "status": "requires_ai"
+    },
+    "business_impact": {
+      "status": "requires_ai"
+    }
+  },
+  "case_file_template": {
+    "schema_version": 1,
+    "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+    "kind": "new",
+    "queue_id": "instrument:令和八年財務省令第六十三号",
+    "seed_item_id": "raw-5d26a8665f6abe66",
+    "hold": null,
+    "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+    "sources": [
+      {
+        "id": "s1",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/205M10000040032",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2027-01-01T18:56:28Z",
+        "sha256": "084ca4250dde4a9ede19819c9a96bee3892b854bd0b2166dd1af1af95d3ab2b7",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-5d26a8665f6abe66"
+      },
+      {
+        "id": "s2",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/205M10000040032_20270331_508M60000040063?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2027-01-01T18:56:28Z",
+        "sha256": "c69c6fdb7e508dc2800bf7a76abb1f38de844372e38b2507a7a9ba27fdd44ca0",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-5d26a8665f6abe66"
+      },
+      {
+        "id": "s3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/205M10000040032_20210101_502M60000040073?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2027-01-01T18:56:29Z",
+        "sha256": "06575f3cbefd5005b7b02a04599dd9cea68755b33b8cb541b27d4303477ef7f7",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-5d26a8665f6abe66"
+      },
+      {
+        "id": "s4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/205M10000040030",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2027-01-01T18:56:29Z",
+        "sha256": "86cabc8a983a597e0f28a752dd234c8969c1af6fa1e0e55c5e553025e6c9879f",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-5d26a8665f6abe66"
+      },
+      {
+        "id": "s5",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/205M10000040030_20270331_508M60000040063?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2027-01-01T18:56:29Z",
+        "sha256": "3e2c76c2df2748f91a0c3bbec915cfa7ef82ed2784242d29dd4d408fe6bcfb0f",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-5d26a8665f6abe66"
+      },
+      {
+        "id": "s6",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/205M10000040030_20221104_504M60000040051?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2027-01-01T18:56:29Z",
+        "sha256": "4061fc9b44eefc97e26d421d6b44994d7d2f9da6b0a66653240a51907f96c5c8",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-5d26a8665f6abe66"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "category": "instrument_form",
+        "status": "confirmed",
+        "statement": "e-Gov records the amendment as promulgated (promulgated_instrument) as of the evidence date.",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-5d26a8665f6abe66#instrument_form",
+        "value": "promulgated_instrument"
+      },
+      {
+        "id": "f2",
+        "category": "promulgation_date",
+        "status": "confirmed",
+        "statement": "Promulgated 2026-10-01 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6"
+        ],
+        "evidence_ref": "raw-5d26a8665f6abe66#promulgation_date"
+      },
+      {
+        "id": "f3",
+        "category": "effective_date",
+        "status": "confirmed",
+        "statement": "Effective 2027-03-31 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6"
+        ],
+        "evidence_ref": "raw-5d26a8665f6abe66#effective_date"
+      },
+      {
+        "id": "f4",
+        "category": "partial_effective_date",
+        "status": "not_applicable",
+        "statement": "Single commencement stage.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-5d26a8665f6abe66#partial_effective_date"
+      },
+      {
+        "id": "f5",
+        "category": "amended_provisions",
+        "status": "confirmed",
+        "statement": "Provisions changed (e-Gov old/new text): 第1条, 第3条",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6"
+        ],
+        "evidence_ref": "raw-5d26a8665f6abe66#amended_provisions"
+      },
+      {
+        "id": "f6",
+        "category": "old_vs_new",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f7",
+        "category": "scope",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f8",
+        "category": "obligation_type",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f9",
+        "category": "transitional_measures",
+        "status": "not_applicable",
+        "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-5d26a8665f6abe66#transitional_measures"
+      },
+      {
+        "id": "f10",
+        "category": "delegation",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f11",
+        "category": "policy_background",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f12",
+        "category": "business_impact",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      }
+    ],
+    "unresolved": []
+  }
+}
