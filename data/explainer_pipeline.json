@@ -2051,6 +2051,76 @@
       "updated_at": "2026-12-26T06:49:18Z",
       "run_id": "51911401928"
     },
+    "health-insurance-rules-2026-mhlw-ordinance-151": {
+      "dossier_id": "health-insurance-rules-2026-mhlw-ordinance-151",
+      "kind": "new",
+      "queue_id": "instrument:令和八年厚生労働省令第百五十一号",
+      "seed_item_id": "raw-12b66ec953087ab4",
+      "related_item_ids": [
+        "raw-12b66ec953087ab4",
+        "raw-526278607f8a04cf",
+        "raw-a57d8f28cd7c8f35",
+        "raw-d8e988146a11aa9c",
+        "raw-de74a2e51b350270"
+      ],
+      "source_fingerprint": "sha256:79d450cc70e19f4e74cb4bbb12d67718",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:dc230ce48b3d6d1eb03b70264f4a3fa6",
+        "pack": "data/explainer_evidence/raw-12b66ec953087ab4.json"
+      },
+      "pr": 278,
+      "branch": "explainer/raw-12b66ec953087ab4",
+      "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2027-01-01T01:05:02Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 53066579377,
+        "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2027-01-01T01:07:05Z",
+        "duration_s": 121
+      },
+      "merged_at": "2027-01-01T02:53:03Z",
+      "introduced": {
+        "pr": 278,
+        "drafted_at": "2027-01-01T01:05:02Z",
+        "ci_passed_at": "2027-01-01T01:07:05Z",
+        "merged_at": "2027-01-01T02:53:03Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2027-01-01T01:05:02Z",
+        "CI_PASSED": "2027-01-01T01:07:05Z",
+        "MERGED": "2027-01-01T02:53:03Z"
+      },
+      "sources": {
+        "fetched": 13,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Text of supplementary Article 3 not reproduced in evidence pack; identified only from the single change in the 2026-10-28 e-Gov version (Form 13-2 heading).",
+        "Underlying Cabinet Order amendments renumbering the categories, and any effect on individual eligibility or burden amounts, not in evidence pack.",
+        "Official policy background to the renumbering not in evidence pack."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2027-01-01T02:53:49Z",
+      "run_id": "53078582464"
+    },
     "high-pressure-gas-safety-act-amendment-2022-act-74": {
       "dossier_id": "high-pressure-gas-safety-act-amendment-2022-act-74",
       "kind": "new",
@@ -2382,6 +2452,72 @@
       "updated_at": "2026-12-21T02:40:48Z",
       "run_id": "50715866129"
     },
+    "insurance-business-rules-2026-cabinet-office-ordinance-21": {
+      "dossier_id": "insurance-business-rules-2026-cabinet-office-ordinance-21",
+      "kind": "new",
+      "queue_id": "instrument:令和八年内閣府令第二十一号",
+      "seed_item_id": "raw-bdb63a2387aca445",
+      "related_item_ids": [
+        "raw-bdb63a2387aca445"
+      ],
+      "source_fingerprint": "sha256:b1576e513270c1034f61ad8df35e3748",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:cd43d79226892a554dc06d5c4db9918d",
+        "pack": "data/explainer_evidence/raw-bdb63a2387aca445.json"
+      },
+      "pr": 278,
+      "branch": "explainer/raw-12b66ec953087ab4",
+      "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2027-01-01T01:05:02Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 53066579377,
+        "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2027-01-01T01:07:05Z",
+        "duration_s": 121
+      },
+      "merged_at": "2027-01-01T02:53:03Z",
+      "introduced": {
+        "pr": 278,
+        "drafted_at": "2027-01-01T01:05:02Z",
+        "ci_passed_at": "2027-01-01T01:07:05Z",
+        "merged_at": "2027-01-01T02:53:03Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2027-01-01T01:05:02Z",
+        "CI_PASSED": "2027-01-01T01:07:05Z",
+        "MERGED": "2027-01-01T02:53:03Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Official policy rationale for widening exclusion beyond shares not confirmed in sources read.",
+        "Whether supervisory reporting templates or FSA guidelines were conformed to widened exclusions not confirmed.",
+        "Mutatis mutandis application of Article 48-3 to entities other than insurance companies not confirmed in sources read."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2027-01-01T02:53:49Z",
+      "run_id": "53078582464"
+    },
     "jogmec-2026-october-bill": {
       "dossier_id": "jogmec-2026-october-bill",
       "kind": "update",
@@ -2522,6 +2658,72 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-19T15:59:54Z",
       "run_id": "50508113605"
+    },
+    "labour-bank-rules-2026-ordinance-8": {
+      "dossier_id": "labour-bank-rules-2026-ordinance-8",
+      "kind": "new",
+      "queue_id": "instrument:令和八年内閣府・厚生労働省令第八号",
+      "seed_item_id": "raw-55002373f4d24d8d",
+      "related_item_ids": [
+        "raw-55002373f4d24d8d"
+      ],
+      "source_fingerprint": "sha256:e640ebfed8b046319245c5ae65cf0015",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:73ef4863f6a8aa341447166297659f35",
+        "pack": "data/explainer_evidence/raw-55002373f4d24d8d.json"
+      },
+      "pr": 278,
+      "branch": "explainer/raw-12b66ec953087ab4",
+      "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2027-01-01T01:05:02Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 53066579377,
+        "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2027-01-01T01:07:05Z",
+        "duration_s": 121
+      },
+      "merged_at": "2027-01-01T02:53:03Z",
+      "introduced": {
+        "pr": 278,
+        "drafted_at": "2027-01-01T01:05:02Z",
+        "ci_passed_at": "2027-01-01T01:07:05Z",
+        "merged_at": "2027-01-01T02:53:03Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2027-01-01T01:05:02Z",
+        "CI_PASSED": "2027-01-01T01:07:05Z",
+        "MERGED": "2027-01-01T02:53:03Z"
+      },
+      "sources": {
+        "fetched": 3,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Content of any provisions of Order No. 8 of 2026 that took effect on 2026-06-15: not shown by the evidence pack diff (2026-12-11 baseline vs 2027-04-01 version) and not confirmed; parent to check the full amending Order before treating the dossier as a complete account of the Order.",
+        "Treatment of a mixed portfolio of qualifying and non-qualifying leasing contracts under the new exclusion wording is not specified in the amended text.",
+        "Official policy reason for deleting the 'mainly' predominance test not confirmed from sources read."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2027-01-01T02:53:49Z",
+      "run_id": "53078582464"
     },
     "lithium-battery-waste-fire-standards-2026": {
       "dossier_id": "lithium-battery-waste-fire-standards-2026",
@@ -3286,6 +3488,73 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-23T01:40:00Z",
       "run_id": "51220436769"
+    },
+    "plant-variety-appi-cabinet-order-361-2026": {
+      "dossier_id": "plant-variety-appi-cabinet-order-361-2026",
+      "kind": "new",
+      "queue_id": "instrument:令和八年政令第三百六十一号",
+      "seed_item_id": "raw-4bee291026b246c0",
+      "related_item_ids": [
+        "raw-4bee291026b246c0",
+        "raw-bb5f736069d7c17b"
+      ],
+      "source_fingerprint": "sha256:c2c69edb9325d88ec8a3ba498c92779f",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:165515eb617d02aea5c5bdae26d71759",
+        "pack": "data/explainer_evidence/raw-4bee291026b246c0.json"
+      },
+      "pr": 278,
+      "branch": "explainer/raw-12b66ec953087ab4",
+      "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2027-01-01T01:05:02Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 53066579377,
+        "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2027-01-01T01:07:05Z",
+        "duration_s": 121
+      },
+      "merged_at": "2027-01-01T02:53:03Z",
+      "introduced": {
+        "pr": 278,
+        "drafted_at": "2027-01-01T01:05:02Z",
+        "ci_passed_at": "2027-01-01T01:07:05Z",
+        "merged_at": "2027-01-01T02:53:03Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2027-01-01T01:05:02Z",
+        "CI_PASSED": "2027-01-01T01:07:05Z",
+        "MERGED": "2027-01-01T02:53:03Z"
+      },
+      "sources": {
+        "fetched": 6,
+        "failed": 0,
+        "not_fetched": 0,
+        "failed_by_error": {}
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Procedure for requesting/deciding priority examination and any criteria beyond the two Art.5 cases not confirmed in official texts read.",
+        "Content of Important Varieties Act (Act No.71 of 2026) Art.10(3) defining second priority-examination case not confirmed in sources read.",
+        "Official policy-background explanation for priority-examination cases not confirmed in sources read."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2027-01-01T02:53:49Z",
+      "run_id": "53078582464"
     },
     "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367": {
       "dossier_id": "potassium-hydroxide-anti-dumping-duty-extension-2026-cabinet-order-367",
@@ -4635,6 +4904,80 @@
       "updated_at": "2026-12-19T15:59:54Z",
       "run_id": "50508113605"
     },
+    "workers-compensation-related-cabinet-order-376-2026": {
+      "dossier_id": "workers-compensation-related-cabinet-order-376-2026",
+      "kind": "new",
+      "queue_id": "instrument:令和八年政令第三百七十六号",
+      "seed_item_id": "raw-01529799cc421710",
+      "related_item_ids": [
+        "raw-01529799cc421710",
+        "raw-5b12696ca78ceb6a",
+        "raw-c03ced2e25bca74c",
+        "raw-d08e379da565575b",
+        "raw-d91d3340ab8efade",
+        "raw-fe5badba2e199f26"
+      ],
+      "source_fingerprint": "sha256:99ca32b9d38522dad2d4ef652bfa3f75",
+      "evidence": {
+        "status": "ready",
+        "digest": "sha256:106f680230ec3c892a08a268326da2ef",
+        "pack": "data/explainer_evidence/raw-01529799cc421710.json"
+      },
+      "pr": 278,
+      "branch": "explainer/raw-12b66ec953087ab4",
+      "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
+      "pr_state": "merged",
+      "pr_draft": false,
+      "labels": [
+        "legal-content-verified"
+      ],
+      "pr_created_at": "2027-01-01T01:05:02Z",
+      "automerge_eligible_files": true,
+      "ci": {
+        "failed_runs": 0,
+        "run_id": 53066579377,
+        "head_sha": "7e6d214aad4609c430ecd4fdbf3a1ce4d9802e62",
+        "status": "completed",
+        "conclusion": "success",
+        "tests_ok": true,
+        "failed_steps": [],
+        "completed_at": "2027-01-01T01:07:05Z",
+        "duration_s": 121
+      },
+      "merged_at": "2027-01-01T02:53:03Z",
+      "introduced": {
+        "pr": 278,
+        "drafted_at": "2027-01-01T01:05:02Z",
+        "ci_passed_at": "2027-01-01T01:07:05Z",
+        "merged_at": "2027-01-01T02:53:03Z"
+      },
+      "stage": "MERGED",
+      "last_success_stage": "MERGED",
+      "stage_history": {
+        "DRAFTED": "2027-01-01T01:05:02Z",
+        "CI_PASSED": "2027-01-01T01:07:05Z",
+        "MERGED": "2027-01-01T02:53:03Z"
+      },
+      "sources": {
+        "fetched": 15,
+        "failed": 1,
+        "not_fetched": 0,
+        "failed_by_error": {
+          "blocked_or_waf": 1
+        }
+      },
+      "unconfirmed": [],
+      "unresolved": [
+        "Parent-Act prescription periods/effects of Labour Standards Act Art.115(2), Seamen's Insurance Act Art.142(1) and Workers' Comp Act Art.42(1) provisos not in evidence pack.",
+        "MHLW ordinances specifying individual diseases and Article 38 business details: timing/content unconfirmed.",
+        "Public comment case 495260235 documents blocked (documents_status error:blocked_or_waf); opinions and draft revisions unconfirmed.",
+        "Effect, if any, of narrowing Appended Table 1 reference to items 1-3 in Administrative Procedure Act Enforcement Order Art.4(iv) beyond citation alignment unconfirmed."
+      ],
+      "blockers": [],
+      "next_action": "Publish pending: the pipeline re-dispatches Publish if it has not succeeded within 20 minutes.",
+      "updated_at": "2027-01-01T02:53:49Z",
+      "run_id": "53078582464"
+    },
     "working-tax-social-insurance-relief-2026-bill": {
       "dossier_id": "working-tax-social-insurance-relief-2026-bill",
       "kind": "update",
@@ -4826,9 +5169,9 @@
     },
     "2027-01-01": {
       "new": {
-        "drafted": 0,
-        "ci_passed": 0,
-        "merged": 0,
+        "drafted": 5,
+        "ci_passed": 5,
+        "merged": 5,
         "pages_deployed": 0,
         "live_verified": 0
       },
@@ -6933,92 +7276,6 @@
       "source_sha": "4559c5449869ff315398005c34b7327a75365ccc",
       "publish_run_id": "50226702282",
       "pages_run_id": "50226871961"
-    },
-    "50113114744:1": {
-      "dossiers": [
-        "electricity-business-act-2026-cabinet-order-363",
-        "enkyu-diet-pension-certificate-abolition-2026",
-        "food-consumption-tax-temporary-cut-2026-bill",
-        "fusion-energy-promotion-2026-bill",
-        "industrial-safety-health-sds-notification-2030-amendment",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
-        "plant-variety-priority-examination-cabinet-order-2026"
-      ],
-      "dossier_versions": {
-        "electricity-business-act-2026-cabinet-order-363": "c200e157ac0eac0e825036dc5a831977c0a058dfe7141b164f08d771900b1862",
-        "enkyu-diet-pension-certificate-abolition-2026": "59984eef999c0fceacfb1c3dfbf4358f6d03527333d4a667e9e8a9a630604a91",
-        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
-        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62",
-        "industrial-safety-health-sds-notification-2030-amendment": "78a8b6aa33063e6495bf619498320a057a83da59abc4f1fd5d6151f7f2d6e93a",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026": "d40c44bfc4341fdcd255731e5fe033e6db73f890572337b69ead876177c27658",
-        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2"
-      },
-      "checked_started_at": "2026-12-17T17:23:54.964161+00:00",
-      "source_sha": "39714a89a9b2932662c9df926faa119b125adabc",
-      "publish_run_id": "50112241847",
-      "pages_run_id": "50112625971"
-    },
-    "50112560415:1": {
-      "dossiers": [
-        "electricity-business-act-2026-cabinet-order-363",
-        "enkyu-diet-pension-certificate-abolition-2026",
-        "food-consumption-tax-temporary-cut-2026-bill",
-        "fusion-energy-promotion-2026-bill",
-        "industrial-safety-health-sds-notification-2030-amendment",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
-        "plant-variety-priority-examination-cabinet-order-2026"
-      ],
-      "dossier_versions": {
-        "electricity-business-act-2026-cabinet-order-363": "c200e157ac0eac0e825036dc5a831977c0a058dfe7141b164f08d771900b1862",
-        "enkyu-diet-pension-certificate-abolition-2026": "59984eef999c0fceacfb1c3dfbf4358f6d03527333d4a667e9e8a9a630604a91",
-        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
-        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62",
-        "industrial-safety-health-sds-notification-2030-amendment": "78a8b6aa33063e6495bf619498320a057a83da59abc4f1fd5d6151f7f2d6e93a",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026": "d40c44bfc4341fdcd255731e5fe033e6db73f890572337b69ead876177c27658",
-        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2"
-      },
-      "checked_started_at": "2026-12-17T17:21:14.963970+00:00",
-      "source_sha": "5b7e13e108b037968f7957b1193c86a7543aec12",
-      "publish_run_id": null,
-      "pages_run_id": null
-    },
-    "49947506121:1": {
-      "dossiers": [
-        "electricity-business-act-2026-cabinet-order-363",
-        "enkyu-diet-pension-certificate-abolition-2026",
-        "food-consumption-tax-temporary-cut-2026-bill",
-        "fusion-energy-promotion-2026-bill",
-        "industrial-safety-health-sds-notification-2030-amendment",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
-        "plant-variety-priority-examination-cabinet-order-2026"
-      ],
-      "dossier_versions": {
-        "electricity-business-act-2026-cabinet-order-363": "c200e157ac0eac0e825036dc5a831977c0a058dfe7141b164f08d771900b1862",
-        "enkyu-diet-pension-certificate-abolition-2026": "59984eef999c0fceacfb1c3dfbf4358f6d03527333d4a667e9e8a9a630604a91",
-        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
-        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62",
-        "industrial-safety-health-sds-notification-2030-amendment": "78a8b6aa33063e6495bf619498320a057a83da59abc4f1fd5d6151f7f2d6e93a",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026": "d40c44bfc4341fdcd255731e5fe033e6db73f890572337b69ead876177c27658",
-        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2"
-      },
-      "checked_started_at": "2026-12-17T01:06:18.863683+00:00",
-      "source_sha": "714347c1bd49177ac3c6e1bf9baf57dbf65588a8",
-      "publish_run_id": "49946910433",
-      "pages_run_id": "49947185121"
-    },
-    "49944976317:1": {
-      "dossiers": [
-        "food-consumption-tax-temporary-cut-2026-bill",
-        "fusion-energy-promotion-2026-bill"
-      ],
-      "dossier_versions": {
-        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
-        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62"
-      },
-      "checked_started_at": "2026-12-17T00:49:59.516456+00:00",
-      "source_sha": "8682aaf7b1c09cfac9ecc7cff0e1df25ef0e6241",
-      "publish_run_id": "49944344025",
-      "pages_run_id": "49944662707"
     }
   }
 }
