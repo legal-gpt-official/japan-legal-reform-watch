@@ -282,6 +282,38 @@
       "first_queued_on": "2026-11-17"
     },
     {
+      "queue_id": "explainer:sme-mutual-aid-cash-payment-abolition-2026",
+      "kind": "update",
+      "explainer_id": "sme-mutual-aid-cash-payment-abolition-2026",
+      "explainer_status": "published",
+      "priority": 50,
+      "reasons": [
+        "scheduled_recheck",
+        "stage_overtaken:effective_date_passed"
+      ],
+      "errors": [],
+      "review": {
+        "facts": "ai_checked",
+        "procedure": "ai_checked",
+        "outlook": "ai_checked",
+        "assessment": "ai_checked"
+      },
+      "verified_at": "2026-12-03",
+      "watch_pages": [
+        "https://www.smrj.go.jp/kyosai/announcement/index.html",
+        "https://laws.e-gov.go.jp/law/340M50000400050",
+        "https://laws.e-gov.go.jp/law/353M50000400006",
+        "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=640230000&Mode=0"
+      ],
+      "record_count": 1,
+      "item_ids": [
+        "raw-2f0cae05538055e0"
+      ],
+      "new_related_item_ids": [],
+      "current_fingerprint": "sha256:3a9506bf1365d42c65ac293499a8e246",
+      "first_queued_on": "2026-12-19"
+    },
+    {
       "queue_id": "explainer:cscl-pfas-class1-cabinet-order-171-2026",
       "kind": "update",
       "explainer_id": "cscl-pfas-class1-cabinet-order-171-2026",
@@ -523,6 +555,36 @@
       "newest_record_first_seen": "2026-12-19",
       "suggested_seed_item_id": "raw-01e874c0c36e00be",
       "first_queued_on": "2026-12-19"
+    },
+    {
+      "queue_id": "explainer:small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
+      "kind": "update",
+      "explainer_id": "small-enterprise-mutual-aid-premium-payment-2026-meti-ordinance-81",
+      "explainer_status": "published",
+      "priority": 30,
+      "reasons": [
+        "stage_overtaken:effective_date_passed"
+      ],
+      "errors": [],
+      "review": {
+        "facts": "ai_checked",
+        "procedure": "ai_checked",
+        "outlook": "ai_checked",
+        "assessment": "ai_checked"
+      },
+      "verified_at": "2026-12-23",
+      "watch_pages": [
+        "https://laws.e-gov.go.jp/law/340M50000400050",
+        "https://laws.e-gov.go.jp/law/353M50000400006"
+      ],
+      "record_count": 2,
+      "item_ids": [
+        "raw-ccd7115cf37d212a",
+        "raw-fd52d3dde365de1a"
+      ],
+      "new_related_item_ids": [],
+      "current_fingerprint": "sha256:426c17555b0d769fe15e49768cc6470f",
+      "first_queued_on": "2027-01-01"
     },
     {
       "queue_id": "explainer:agrivoltaic-farmland-permits-2026",
@@ -884,6 +946,65 @@
       "first_queued_on": "2026-11-15"
     },
     {
+      "queue_id": "explainer:industrial-safety-health-sds-notification-2030-amendment",
+      "kind": "update",
+      "explainer_id": "industrial-safety-health-sds-notification-2030-amendment",
+      "explainer_status": "published",
+      "priority": 20,
+      "reasons": [
+        "scheduled_recheck"
+      ],
+      "errors": [],
+      "review": {
+        "facts": "ai_checked",
+        "procedure": "ai_checked",
+        "outlook": "ai_checked",
+        "assessment": "ai_checked"
+      },
+      "verified_at": "2026-12-17",
+      "watch_pages": [
+        "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260154&Mode=0"
+      ],
+      "record_count": 1,
+      "item_ids": [
+        "raw-aff984222acf65c3"
+      ],
+      "new_related_item_ids": [],
+      "current_fingerprint": "sha256:0b09998bd63c4d0c4f8cb88e0a8ea909",
+      "first_queued_on": "2027-01-01"
+    },
+    {
+      "queue_id": "explainer:national-public-servants-mutual-aid-short-time-wage-requirement-2026",
+      "kind": "update",
+      "explainer_id": "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
+      "explainer_status": "published",
+      "priority": 20,
+      "reasons": [
+        "scheduled_recheck"
+      ],
+      "errors": [],
+      "review": {
+        "facts": "ai_checked",
+        "procedure": "ai_checked",
+        "outlook": "ai_checked",
+        "assessment": "ai_checked"
+      },
+      "verified_at": "2026-12-17",
+      "watch_pages": [
+        "https://laws.e-gov.go.jp/law/333CO0000000207",
+        "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000147284_00021.html"
+      ],
+      "record_count": 3,
+      "item_ids": [
+        "raw-2c967ad9dce42ad4",
+        "raw-36006c670f405183",
+        "raw-c57c1263218b1927"
+      ],
+      "new_related_item_ids": [],
+      "current_fingerprint": "sha256:72bdc3f4ee03e06c97942812f3ded93c",
+      "first_queued_on": "2027-01-01"
+    },
+    {
       "queue_id": "explainer:organized-theft-prosecution-2026-bill",
       "kind": "update",
       "explainer_id": "organized-theft-prosecution-2026-bill",
@@ -972,37 +1093,6 @@
       "new_related_item_ids": [],
       "current_fingerprint": "sha256:7c7cfc71eaa8f5a757a06eed3f3e54da",
       "first_queued_on": "2026-11-06"
-    },
-    {
-      "queue_id": "explainer:sme-mutual-aid-cash-payment-abolition-2026",
-      "kind": "update",
-      "explainer_id": "sme-mutual-aid-cash-payment-abolition-2026",
-      "explainer_status": "published",
-      "priority": 20,
-      "reasons": [
-        "scheduled_recheck"
-      ],
-      "errors": [],
-      "review": {
-        "facts": "ai_checked",
-        "procedure": "ai_checked",
-        "outlook": "ai_checked",
-        "assessment": "ai_checked"
-      },
-      "verified_at": "2026-12-03",
-      "watch_pages": [
-        "https://www.smrj.go.jp/kyosai/announcement/index.html",
-        "https://laws.e-gov.go.jp/law/340M50000400050",
-        "https://laws.e-gov.go.jp/law/353M50000400006",
-        "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=640230000&Mode=0"
-      ],
-      "record_count": 1,
-      "item_ids": [
-        "raw-2f0cae05538055e0"
-      ],
-      "new_related_item_ids": [],
-      "current_fingerprint": "sha256:3a9506bf1365d42c65ac293499a8e246",
-      "first_queued_on": "2026-12-19"
     },
     {
       "queue_id": "explainer:telecom-number-identity-verification-2026",

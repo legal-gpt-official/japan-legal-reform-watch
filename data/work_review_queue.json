@@ -1,9 +1,9 @@
 {
-  "as_of_jst": "2026-12-31",
-  "total": 7302,
+  "as_of_jst": "2027-01-01",
+  "total": 7304,
   "counts": {
-    "pending": 7254,
-    "reviewed": 48
+    "pending": 7249,
+    "reviewed": 55
   },
   "items": [
     {
@@ -22,6 +22,38 @@
       "protected": false
     },
     {
+      "id": "raw-6a93e11d326917d1",
+      "priority": 112,
+      "flags": [
+        "confidence_over_evidence",
+        "zh_cache_mismatch"
+      ],
+      "title_ja": "トルクロホスメチルに係る食品健康影響評価に関する審議結果（案）についての意見・情報の募集について",
+      "source_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095260980&Mode=0",
+      "raw_content_hash": "5f18340181231903d930b8a58b907ee1b7152331c414d7269c2de28367fe2d94",
+      "source_type": "public_comment_rss",
+      "stage": "Public Comment Closed",
+      "impact_level": "Medium",
+      "first_seen_at": "2026-12-04",
+      "protected": false
+    },
+    {
+      "id": "raw-a79bf0a9d4ffd56b",
+      "priority": 112,
+      "flags": [
+        "confidence_over_evidence",
+        "zh_cache_mismatch"
+      ],
+      "title_ja": "「船員手帳に関する政令の一部を改正する政令案」に関する意見募集について",
+      "source_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261037&Mode=0",
+      "raw_content_hash": "507acf6cea9728061e1e1f5c2f63db3f9ef091bef616a8d9a10d1b90391e7d54",
+      "source_type": "public_comment_rss",
+      "stage": "Public Comment Closed",
+      "impact_level": "Medium",
+      "first_seen_at": "2026-12-03",
+      "protected": false
+    },
+    {
       "id": "raw-09b681b55b36f459",
       "priority": 112,
       "flags": [
@@ -36,77 +68,6 @@
       "impact_level": "Low",
       "first_seen_at": "2026-12-01",
       "protected": false
-    },
-    {
-      "id": "raw-8122e0593b102ba0",
-      "priority": 69,
-      "flags": [
-        "confidence_over_evidence"
-      ],
-      "title_ja": "（株）エコミック株式に係る相場操縦に対する課徴金納付命令の決定について公表しました。",
-      "source_url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html",
-      "raw_content_hash": "1045d1cfd5b3f3f3c3de94bed28f94bf151d9e2bdb9314e2579f98192e895715",
-      "source_type": "regulator_rss",
-      "stage": "Enforcement Action",
-      "impact_level": "Medium",
-      "first_seen_at": "2026-12-10",
-      "protected": false
-    },
-    {
-      "id": "raw-0d68732eabd8acec",
-      "priority": 69,
-      "flags": [
-        "confidence_over_evidence"
-      ],
-      "title_ja": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
-      "source_url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html",
-      "raw_content_hash": "72d39cddf4c907e3d9131653f6dfa695123dbe3a87407b181058f268add300c9",
-      "source_type": "regulator_rss",
-      "stage": "Enforcement Action",
-      "impact_level": "Medium",
-      "first_seen_at": "2026-12-10",
-      "protected": false
-    },
-    {
-      "id": "raw-0085a6bbfe9494e1",
-      "priority": 69,
-      "flags": [
-        "confidence_over_evidence"
-      ],
-      "title_ja": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-      "source_url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-01.html",
-      "raw_content_hash": "61ada259e7f2bba9ceb40d9da69957b6f5cb5180512f4b1aa2bb2ae525f31775",
-      "source_type": "regulator_rss",
-      "stage": "Enforcement Action",
-      "impact_level": "Medium",
-      "first_seen_at": "2026-12-10",
-      "protected": false
-    },
-    {
-      "id": "raw-4e8b6c3cd77719bf",
-      "priority": 67,
-      "flags": [],
-      "title_ja": "訪問販売業者【 株式会社天照、株式会社茜ホームアシスト及び株式会社マリブ 】に対する行政処分について",
-      "source_url": "https://www.caa.go.jp/notice/entry/048481/",
-      "raw_content_hash": "40505791a1f3aa5d71277cc942cbe4a767c080c9d5761447bb9d9f1943931ad9",
-      "source_type": "agency_rss",
-      "stage": "Enforcement Action",
-      "impact_level": "Medium",
-      "first_seen_at": "2026-12-24",
-      "protected": true
-    },
-    {
-      "id": "raw-3087ea1a6d66bde6",
-      "priority": 67,
-      "flags": [],
-      "title_ja": "通信販売業者【 株式会社RAVIPA 】に対する行政処分について",
-      "source_url": "https://www.caa.go.jp/notice/entry/048541/",
-      "raw_content_hash": "8bb062f1a7a2732db7b86df7d29b33e04da60460d4ed231b3c71a43fb59bcfb8",
-      "source_type": "agency_rss",
-      "stage": "Enforcement Action",
-      "impact_level": "Medium",
-      "first_seen_at": "2026-12-24",
-      "protected": true
     },
     {
       "id": "raw-cef27302bdcf18a3",
@@ -665,6 +626,45 @@
       "stage": "In Force",
       "impact_level": "Medium",
       "first_seen_at": "2026-09-30",
+      "protected": false
+    },
+    {
+      "id": "raw-42c56e23c0fd3829",
+      "priority": 62,
+      "flags": [],
+      "title_ja": "大学設置基準及び大学の設置等の認可の申請及び届出に係る手続等に関する規則の一部を改正する省令",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=418M60000080012_20260904_508M60000080029",
+      "raw_content_hash": "235c78c7dce2ef2d919f302fe7a5b61cea14695f3edbee90a4ffae97d68ab057",
+      "source_type": "law_api",
+      "stage": "In Force",
+      "impact_level": "Medium",
+      "first_seen_at": "2026-09-26",
+      "protected": false
+    },
+    {
+      "id": "raw-177bae26fb69df5e",
+      "priority": 62,
+      "flags": [],
+      "title_ja": "大学設置基準及び大学の設置等の認可の申請及び届出に係る手続等に関する規則の一部を改正する省令",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=331M50000080028_20260904_508M60000080029",
+      "raw_content_hash": "db5e54f226e1c5ce752d360fd43dc1dcb35e873e2e7857ca3f3cbf01f45eb853",
+      "source_type": "law_api",
+      "stage": "In Force",
+      "impact_level": "Medium",
+      "first_seen_at": "2026-09-26",
+      "protected": false
+    },
+    {
+      "id": "raw-f82769a2783be705",
+      "priority": 62,
+      "flags": [],
+      "title_ja": "内閣府・厚生労働省関係経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律に基づく特定社会基盤事業者の指定等に関する命令の一部を改正する命令",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=505M60000102006_20260918_508M60000102012",
+      "raw_content_hash": "4839392b97706ea0b4b79e8bc89753ec3ef1338be154db3c398d00850b4ee557",
+      "source_type": "law_api",
+      "stage": "In Force",
+      "impact_level": "Medium",
+      "first_seen_at": "2026-09-18",
       "protected": false
     }
   ]

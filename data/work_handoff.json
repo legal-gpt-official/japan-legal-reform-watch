@@ -1,6 +1,32 @@
 {
-  "as_of_jst": "2026-12-31",
+  "as_of_jst": "2027-01-01",
   "recent_reviewed": [
+    {
+      "id": "raw-4e8b6c3cd77719bf",
+      "title_ja": "訪問販売業者【 株式会社天照、株式会社茜ホームアシスト及び株式会社マリブ 】に対する行政処分について",
+      "impact_level": "High",
+      "written_at": "2026-12-31",
+      "sources": [
+        "https://www.caa.go.jp/notice/entry/048481/",
+        "https://www.caa.go.jp/notice/assets/consumer_transaction_cms203_261223_01.pdf"
+      ],
+      "provisions": "消費者庁公表資料（四国経済産業局発表）PDF2～4頁及び処分の内容。特定商取引法8条1項、8条の2第1項、69条3項。",
+      "impact_reason": "天照・マリブは2027年9月22日まで9か月、茜ホームアシストは2028年12月22日まで24か月、訪問販売の勧誘・申込受付・契約締結を停止する命令を受け、主な受注業務が長期間制限される。",
+      "raw_content_hash": "40505791a1f3aa5d71277cc942cbe4a767c080c9d5761447bb9d9f1943931ad9"
+    },
+    {
+      "id": "raw-3087ea1a6d66bde6",
+      "title_ja": "通信販売業者【 株式会社RAVIPA 】に対する行政処分について",
+      "impact_level": "High",
+      "written_at": "2026-12-31",
+      "sources": [
+        "https://www.caa.go.jp/notice/entry/048541/",
+        "https://www.caa.go.jp/notice/assets/consumer_transaction_cms203_261223_02.pdf"
+      ],
+      "provisions": "消費者庁公表資料PDF1～2頁及び別紙の違反行為。特定商取引法11条、12条、12条の2、12条の6第1項、15条1項、15条の2第1項。",
+      "impact_reason": "RAVIPAは2026年12月23日から2027年6月22日まで6か月間、通信販売の広告・申込受付・契約締結を停止する命令を受け、販売経路の中核が制限される。",
+      "raw_content_hash": "8bb062f1a7a2732db7b86df7d29b33e04da60460d4ed231b3c71a43fb59bcfb8"
+    },
     {
       "id": "raw-d710df92d57ce856",
       "title_ja": "適格機関投資家等特例業務届出者（合同会社メロンアセットアドバイザーズ及び合同会社ライチアセットアドバイザーズ）に対する行政処分について公表しました。",
@@ -54,6 +80,22 @@
       "raw_content_hash": "783a6e240c14ee241cbeb313c779b0e9aa6a42c111694dd0c195f50682601cc5"
     },
     {
+      "id": "raw-b15c50fdf4ee9b01",
+      "title_ja": "地方税法施行令の一部を改正する政令",
+      "impact_level": "Medium",
+      "written_at": "2027-01-01",
+      "sources": [
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000319325",
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000319326",
+        "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000319327",
+        "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04538.html",
+        "https://www.mofa.go.jp/press/release/pressite_000001_02890.html"
+      ],
+      "provisions": "地方税法附則12条の2の7第6項、地方税法施行令附則10条の2の2第13項10号。総務省の概要1～3、新旧対照条文1頁、令和8年政令第251号本則・附則1条2号、2条3項。外務省の2026年11月30日付発表で日蘭協定の発効日を確認。",
+      "impact_reason": "自衛隊の船舶の使用者による特定の免税軽油の譲渡で、協定、用途及び譲渡日により軽油引取税の扱いが変わる。",
+      "raw_content_hash": "fb087cbcbc72a41cbc2684d8fa3b7a6a7f4c8d35980fe46f1e6c8a1147a3547b"
+    },
+    {
       "id": "raw-d9cf547dbee92f41",
       "title_ja": "公開買付者との契約締結交渉者従業員による（株）永谷園ホールディングス株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
       "impact_level": "Medium",
@@ -65,6 +107,19 @@
       "provisions": "決定要旨主文１、別紙１～３、金融商品取引法第167条第1項第6号・第4号、第175条第2項第2号、第176条第2項",
       "impact_reason": "被審人個人への課徴金納付命令。契約交渉に関わる企業には未公表情報の管理と売買管理を点検する具体的な参考事例となる。",
       "raw_content_hash": "000c056fffc97647d8a87dcf4fbc44baad8ac97b5198107f1f04f7de116ed452"
+    },
+    {
+      "id": "raw-8122e0593b102ba0",
+      "title_ja": "（株）エコミック株式に係る相場操縦に対する課徴金納付命令の決定について公表しました。",
+      "impact_level": "Medium",
+      "written_at": "2026-12-31",
+      "sources": [
+        "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html",
+        "https://www.fsa.go.jp/policy/kachoukin/05/2026/7.pdf"
+      ],
+      "provisions": "令和8年度（判）第9号決定要旨1～2頁、金商法159条2項1号、174条の2第1項・第8項、185条の7第1項。",
+      "impact_reason": "被審人に76万円の納付義務が生じた。証券会社には自己対当と重層発注を組み合わせた注文の監視を検討する材料になる。",
+      "raw_content_hash": "1045d1cfd5b3f3f3c3de94bed28f94bf151d9e2bdb9314e2579f98192e895715"
     },
     {
       "id": "raw-1487203f8a19cd86",
@@ -94,6 +149,32 @@
       "provisions": "公表資料２、別紙２のⅡ－4－2－2(6)②ア・イ及びエの後の注（PDF 8～17頁）、別紙３の注２及び適用スケジュール（PDF 1・3頁）",
       "impact_reason": "損保会社と代理店の特定契約管理に段階的な変更があり、事業年度別の準備が必要となる。",
       "raw_content_hash": "a8c2d918543be057fe62320c967a4eed0a612c134920328639e576a7007b14d1"
+    },
+    {
+      "id": "raw-0d68732eabd8acec",
+      "title_ja": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
+      "impact_level": "Medium",
+      "written_at": "2026-12-31",
+      "sources": [
+        "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html",
+        "https://www.fsa.go.jp/policy/kachoukin/05/2026/9.pdf"
+      ],
+      "provisions": "令和8年度（判）第11号決定要旨1～2頁、金商法166条1項1号・2項1号イ及びタ、175条1項1号、176条2項。",
+      "impact_reason": "従業員個人に53万円の納付義務が生じた。事業廃止と株式募集を知った後の自社株売却に関する具体的な管理事例である。",
+      "raw_content_hash": "72d39cddf4c907e3d9131653f6dfa695123dbe3a87407b181058f268add300c9"
+    },
+    {
+      "id": "raw-0085a6bbfe9494e1",
+      "title_ja": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
+      "impact_level": "Medium",
+      "written_at": "2026-12-31",
+      "sources": [
+        "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-01.html",
+        "https://www.fsa.go.jp/policy/kachoukin/05/2026/6.pdf"
+      ],
+      "provisions": "令和8年度（判）第8号決定要旨1～2頁、金商法167条1項4号、175条2項2号、176条2項。",
+      "impact_reason": "被審人に615万円の納付義務が生じた。公開買付案件では契約相手方の自己取引も管理上の論点になる。",
+      "raw_content_hash": "61ada259e7f2bba9ceb40d9da69957b6f5cb5180512f4b1aa2bb2ae525f31775"
     },
     {
       "id": "raw-fe5badba2e199f26",
@@ -345,6 +426,19 @@
       "provisions": "改正前下請法4条2項3号・7条3項、取適法2条8項・5条2項2号",
       "impact_reason": "特定の事業者への勧告。発注が途絶えた治具等の無償保管が問題となり、同様の委託管理を行う企業に点検の必要性がある。",
       "raw_content_hash": "1eeb3c5747868430e772eeaa950eeef611eed1decec479b5429455371878aeb9"
+    },
+    {
+      "id": "raw-187f8b9b2b9744bf",
+      "title_ja": "外国為替平衡操作の実施状況(令和8年11月27日～令和8年12月28日)",
+      "impact_level": "Low",
+      "written_at": "2027-01-01",
+      "sources": [
+        "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261230.html",
+        "https://www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261230e.html"
+      ],
+      "provisions": "財務省の2026年12月30日付月次公表資料の外国為替平衡操作額と英語版の総額欄。",
+      "impact_reason": "過去の為替介入実績の公表にとどまり、企業の為替取引や報告手続に変更はない。",
+      "raw_content_hash": "b8503b237b67e973f1c976a8b4bbe27827de3320647a9c5ec0af8a2086a43fa6"
     },
     {
       "id": "raw-bb2ff5b93f08f994",
