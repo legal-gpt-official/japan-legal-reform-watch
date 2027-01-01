@@ -1,0 +1,535 @@
+{
+  "schema_version": 1,
+  "seed_item_id": "raw-3744a1fd8af4a918",
+  "queue_id": "instrument:令和八年厚生労働省令第八十七号",
+  "title_ja": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律施行規則及び短時間労働者及び有期雇用労働者の雇用管理の改善等に関する法律施行規則の一部を改正する省令",
+  "related_item_ids": [
+    "raw-3744a1fd8af4a918",
+    "raw-dfdb98625d00820f"
+  ],
+  "source_fingerprint": "sha256:27128c69f274cf6bda9ddab74cb0d115",
+  "status": "ready",
+  "instruments": [
+    {
+      "status": "ok",
+      "law_id": "405M50002000034",
+      "law_title": "短時間労働者及び有期雇用労働者の雇用管理の改善等に関する法律施行規則",
+      "law_num": "平成五年労働省令第三十四号",
+      "revision_id": "405M50002000034_20261001_508M60000100087",
+      "previous_revision_id": "405M50002000034_20261001_508M60000100018",
+      "amendment_law_id": "508M60000100087",
+      "amendment_law_num": "令和八年厚生労働省令第八十七号",
+      "amendment_law_title": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律施行規則及び短時間労働者及び有期雇用労働者の雇用管理の改善等に関する法律施行規則の一部を改正する省令",
+      "promulgation_date": "2026-04-28",
+      "effective_stages": [
+        {
+          "revision_id": "405M50002000034_20261001_508M60000100087",
+          "effective_date": "2026-10-01",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "CurrentEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/405M50002000034",
+        "sha256": "15212175e0a57d88dc682284a507fcfb5d2378da3a4b361fc0d53469c62649d5",
+        "fetched_at": "2027-01-01T08:31:23Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/405M50002000034_20261001_508M60000100087?response_format=json&law_full_text_format=json",
+        "sha256": "cea16e1d3a607b13b5fe95ad038b5a28cdf0c5258fab671048c3b146fb9be5c2",
+        "fetched_at": "2027-01-01T08:31:23Z"
+      },
+      "supplementary_provisions": "附 則この省令は、令和八年十月一日から施行する。",
+      "effective_sentences": [
+        "附 則この省令は、令和八年十月一日から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/405M50002000034_20261001_508M60000100018?response_format=json&law_full_text_format=json",
+        "sha256": "4afc322ab35b7c2c9a96345a1330184e3d5a74527a178847006bf50d5f94314d",
+        "fetched_at": "2027-01-01T08:31:23Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "本則/第2条",
+            "label": "第2条",
+            "old": "（法第六条第一項の明示事項及び明示の方法） 第二条 法第六条第一項の厚生労働省令で定める短時間・有期雇用労働者に対して明示しなければならない労働条件に関する事項は、次に掲げるものとする。一 昇給の有無\n二 退職手当の有無\n三 賞与の有無\n四 短時間・有期雇用労働者の雇用管理の改善等に関する事項に係る相談窓口\n２ 事業主は、法第六条第一項の規定により短時間・有期雇用労働者に対して明示しなければならない労働条件を事実と異なるものとしてはならない。\n３ 法第六条第一項の厚生労働省令で定める方法は、第一項各号に掲げる事項が明らかとなる次のいずれかの方法によることを当該短時間・有期雇用労働者が希望した場合における当該方法とする。一 ファクシミリを利用してする送信の方法\n二 電子メールその他のその受信をする者を特定して情報を伝達するために用いられる電気通信（電気通信事業法（昭和五十九年法律第八十六号）第二条第一号に規定する電気通信をいう。以下この号において「電子メール等」という。）の送信の方法（当該短時間・有期雇用労働者が当該電子メール等の記録を出力することによる書面を作成することができるものに限る。）\n４ 前項第一号の方法により行われた法第六条第一項に規定する特定事項（以下この項において「特定事項」という。）の明示は、当該短時間・有期雇用労働者の使用に係るファクシミリ装置により受信した時に、前項第二号の方法により行われた特定事項の明示は、当該短時間・有期雇用労働者の使用に係る通信端末機器等により受信した時に、それぞれ当該短時間・有期雇用労働者に到達したものとみなす。",
+            "new": "（法第六条第一項の明示事項及び明示の方法） 第二条 法第六条第一項の厚生労働省令で定める短時間・有期雇用労働者に対して明示しなければならない労働条件に関する事項は、次に掲げるものとする。一 昇給の有無\n二 退職手当の有無\n三 賞与の有無\n四 法第十四条第二項の規定による説明を求めることができる旨\n五 短時間・有期雇用労働者の雇用管理の改善等に関する事項に係る相談窓口\n２ 事業主は、法第六条第一項の規定により短時間・有期雇用労働者に対して明示しなければならない労働条件を事実と異なるものとしてはならない。\n３ 法第六条第一項の厚生労働省令で定める方法は、第一項各号に掲げる事項が明らかとなる次のいずれかの方法によることを当該短時間・有期雇用労働者が希望した場合における当該方法とする。一 ファクシミリを利用してする送信の方法\n二 電子メールその他のその受信をする者を特定して情報を伝達するために用いられる電気通信（電気通信事業法（昭和五十九年法律第八十六号）第二条第一号に規定する電気通信をいう。以下この号において「電子メール等」という。）の送信の方法（当該短時間・有期雇用労働者が当該電子メール等の記録を出力することによる書面を作成することができるものに限る。）\n４ 前項第一号の方法により行われた法第六条第一項に規定する特定事項（以下この項において「特定事項」という。）の明示は、当該短時間・有期雇用労働者の使用に係るファクシミリ装置により受信した時に、前項第二号の方法により行われた特定事項の明示は、当該短時間・有期雇用労働者の使用に係る通信端末機器等により受信した時に、それぞれ当該短時間・有期雇用労働者に到達したものとみなす。",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "insert",
+                "before": "（法第六条第一項の明示事項及び明示の方法） 第二条 法第六条第一項の厚生労働省令で定める短時間・有期雇用労働者に対して明示しなければならない労働条件に関する事項は、次に掲げるものとする。一 昇給の有無\n二 退職手当の有無\n三 賞与の有無\n四",
+                "old": "",
+                "new": " 法第十四条第二項の規定による説明を求めることができる旨\n五",
+                "after": " 短時間・有期雇用労働者の雇用管理の改善等に関する事項に係る相談窓口\n２ 事業主は、法第六条第一項の規定により短時間・有期雇用労働者に対して明示しなければならない労働条件を事実と異なるものとしてはならない。\n３ 法第六条第一項の厚生労働省令",
+                "sentence": "四 法第十四条第二項の規定による説明を求めることができる旨\n五 短時間・有期雇用労働者の雇用管理の改善等に関する事項に係る相談窓口"
+              }
+            ],
+            "full_length": {
+              "old": 689,
+              "new": 719
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [
+        {
+          "label": "第2条",
+          "kind": "further",
+          "sentence": "（法第六条第一項の明示事項及び明示の方法） 第二条 法第六条第一項の厚生労働省令で定める短時間・有期雇用労働者に対して明示しなければならない労働条件に関する事項は、次に掲げるものとする。"
+        },
+        {
+          "label": "第2条",
+          "kind": "further",
+          "sentence": "３ 法第六条第一項の厚生労働省令で定める方法は、第一項各号に掲げる事項が明らかとなる次のいずれかの方法によることを当該短時間・有期雇用労働者が希望した場合における当該方法とする。"
+        }
+      ],
+      "modality_sentences": [
+        {
+          "label": "第2条",
+          "kind": "obligation",
+          "sentence": "（法第六条第一項の明示事項及び明示の方法） 第二条 法第六条第一項の厚生労働省令で定める短時間・有期雇用労働者に対して明示しなければならない労働条件に関する事項は、次に掲げるものとする。"
+        },
+        {
+          "label": "第2条",
+          "kind": "permission",
+          "sentence": "四 法第十四条第二項の規定による説明を求めることができる旨"
+        },
+        {
+          "label": "第2条",
+          "kind": "prohibition",
+          "sentence": "２ 事業主は、法第六条第一項の規定により短時間・有期雇用労働者に対して明示しなければならない労働条件を事実と異なるものとしてはならない。"
+        },
+        {
+          "label": "第2条",
+          "kind": "permission",
+          "sentence": "二 電子メールその他のその受信をする者を特定して情報を伝達するために用いられる電気通信（電気通信事業法（昭和五十九年法律第八十六号）第二条第一号に規定する電気通信をいう。以下この号において「電子メール等」という。）の送信の方法（当該短時間・有期雇用労働者が当該電子メール等の記録を出力することによる書面を作成することができるものに限る。）"
+        }
+      ],
+      "raw_id": "raw-3744a1fd8af4a918"
+    },
+    {
+      "status": "ok",
+      "law_id": "361M50002000020",
+      "law_title": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律施行規則",
+      "law_num": "昭和六十一年労働省令第二十号",
+      "revision_id": "361M50002000020_20261001_508M60000100087",
+      "previous_revision_id": "361M50002000020_20261001_508M60000100018",
+      "amendment_law_id": "508M60000100087",
+      "amendment_law_num": "令和八年厚生労働省令第八十七号",
+      "amendment_law_title": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律施行規則及び短時間労働者及び有期雇用労働者の雇用管理の改善等に関する法律施行規則の一部を改正する省令",
+      "promulgation_date": "2026-04-28",
+      "effective_stages": [
+        {
+          "revision_id": "361M50002000020_20261001_508M60000100087",
+          "effective_date": "2026-10-01",
+          "delegated": false,
+          "enforcement_comment": null,
+          "outer_limit": null,
+          "status": "PreviousEnforced"
+        }
+      ],
+      "instrument_form": "in_force_instrument",
+      "stage": "in_force",
+      "revisions_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/361M50002000020",
+        "sha256": "7bf8f676fb83e78a5182ea7beb4c183ba7f802d9454d29981ddcb68fe9fcfb15",
+        "fetched_at": "2027-01-01T08:31:23Z"
+      },
+      "law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/361M50002000020_20261001_508M60000100087?response_format=json&law_full_text_format=json",
+        "sha256": "b02cd8273549f015a646851eee440db166bee89f4bf98f751590748072298212",
+        "fetched_at": "2027-01-01T08:31:23Z"
+      },
+      "supplementary_provisions": "附 則この省令は、令和八年十月一日から施行する。",
+      "effective_sentences": [
+        "附 則この省令は、令和八年十月一日から施行する。"
+      ],
+      "transitional_sentences": [],
+      "previous_law_data_source": {
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/361M50002000020_20261001_508M60000100018?response_format=json&law_full_text_format=json",
+        "sha256": "912432fc856068fa13f522ee190f6b348242d9dd26276a3e4924b1c4dbea3e9e",
+        "fetched_at": "2027-01-01T08:31:24Z"
+      },
+      "diff": {
+        "added": [],
+        "changed": [
+          {
+            "path": "本則/第25_16条",
+            "label": "第25条の16",
+            "old": "第二十五条の十六 法第三十一条の二第二項第一号の厚生労働省令で定める事項は、次のとおりとする。一 昇給の有無\n二 退職手当の有無\n三 賞与の有無\n四 協定対象派遣労働者であるか否か（協定対象派遣労働者である場合には、当該協定の有効期間の終期）\n五 派遣労働者から申出を受けた苦情の処理に関する事項",
+            "new": "第二十五条の十六 法第三十一条の二第二項第一号の厚生労働省令で定める事項は、次のとおりとする。一 昇給の有無\n二 退職手当の有無\n三 賞与の有無\n四 協定対象派遣労働者であるか否か（協定対象派遣労働者である場合には、当該協定の有効期間の終期）\n五 法第三十一条の二第四項の規定による説明を求めることができる旨\n六 派遣労働者から申出を受けた苦情の処理に関する事項",
+            "citation_only": false,
+            "spans": [
+              {
+                "op": "insert",
+                "before": "条の十六 法第三十一条の二第二項第一号の厚生労働省令で定める事項は、次のとおりとする。一 昇給の有無\n二 退職手当の有無\n三 賞与の有無\n四 協定対象派遣労働者であるか否か（協定対象派遣労働者である場合には、当該協定の有効期間の終期）\n五 ",
+                "old": "",
+                "new": "法第三十一条の二第四項の規定による説明を求めることができる旨\n六 ",
+                "after": "派遣労働者から申出を受けた苦情の処理に関する事項",
+                "sentence": "五 法第三十一条の二第四項の規定による説明を求めることができる旨\n六 派遣労働者から申出を受けた苦情の処理に関する事項"
+              }
+            ],
+            "full_length": {
+              "old": 148,
+              "new": 181
+            }
+          }
+        ],
+        "removed": [],
+        "counts": {
+          "added": 0,
+          "changed": 1,
+          "citation_only": 0,
+          "removed": 0
+        }
+      },
+      "text_status": "ok",
+      "delegation_sentences": [
+        {
+          "label": "第25条の16",
+          "kind": "further",
+          "sentence": "第二十五条の十六 法第三十一条の二第二項第一号の厚生労働省令で定める事項は、次のとおりとする。"
+        }
+      ],
+      "modality_sentences": [
+        {
+          "label": "第25条の16",
+          "kind": "permission",
+          "sentence": "五 法第三十一条の二第四項の規定による説明を求めることができる旨"
+        }
+      ],
+      "raw_id": "raw-dfdb98625d00820f"
+    }
+  ],
+  "drafts": [],
+  "fetch_errors": [],
+  "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+  "facts": {
+    "instrument_form": {
+      "status": "machine_confirmed",
+      "value": "in_force_instrument",
+      "stage": "in_force",
+      "evidence": [
+        "405M50002000034_20261001_508M60000100087"
+      ]
+    },
+    "promulgation_date": {
+      "status": "machine_confirmed",
+      "value": "2026-04-28",
+      "evidence": [
+        "405M50002000034_20261001_508M60000100087",
+        "361M50002000020_20261001_508M60000100087"
+      ]
+    },
+    "effective_date": {
+      "status": "machine_confirmed",
+      "value": "2026-10-01",
+      "delegated": [],
+      "evidence": [
+        "361M50002000020_20261001_508M60000100087",
+        "405M50002000034_20261001_508M60000100087"
+      ]
+    },
+    "partial_effective_date": {
+      "status": "machine_confirmed",
+      "value": null,
+      "note": "single commencement stage"
+    },
+    "amended_provisions": {
+      "status": "machine_confirmed",
+      "value": [
+        "第25条の16",
+        "第2条"
+      ],
+      "evidence": [
+        "405M50002000034_20261001_508M60000100087",
+        "361M50002000020_20261001_508M60000100087"
+      ]
+    },
+    "old_vs_new": {
+      "status": "requires_ai",
+      "note": "diff below is exact; describe its legal effect from the quoted texts"
+    },
+    "transitional_measures": {
+      "status": "machine_confirmed",
+      "value": [],
+      "note": "the amending instrument's supplementary provisions contain no transitional sentence"
+    },
+    "delegation": {
+      "status": "requires_ai",
+      "value": [
+        {
+          "label": "第2条",
+          "kind": "further",
+          "sentence": "（法第六条第一項の明示事項及び明示の方法） 第二条 法第六条第一項の厚生労働省令で定める短時間・有期雇用労働者に対して明示しなければならない労働条件に関する事項は、次に掲げるものとする。"
+        },
+        {
+          "label": "第2条",
+          "kind": "further",
+          "sentence": "３ 法第六条第一項の厚生労働省令で定める方法は、第一項各号に掲げる事項が明らかとなる次のいずれかの方法によることを当該短時間・有期雇用労働者が希望した場合における当該方法とする。"
+        },
+        {
+          "label": "第25条の16",
+          "kind": "further",
+          "sentence": "第二十五条の十六 法第三十一条の二第二項第一号の厚生労働省令で定める事項は、次のとおりとする。"
+        }
+      ],
+      "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+    },
+    "scope": {
+      "status": "requires_ai"
+    },
+    "obligation_type": {
+      "status": "requires_ai",
+      "hints": [
+        {
+          "label": "第2条",
+          "kind": "obligation",
+          "sentence": "（法第六条第一項の明示事項及び明示の方法） 第二条 法第六条第一項の厚生労働省令で定める短時間・有期雇用労働者に対して明示しなければならない労働条件に関する事項は、次に掲げるものとする。"
+        },
+        {
+          "label": "第2条",
+          "kind": "permission",
+          "sentence": "四 法第十四条第二項の規定による説明を求めることができる旨"
+        },
+        {
+          "label": "第2条",
+          "kind": "prohibition",
+          "sentence": "２ 事業主は、法第六条第一項の規定により短時間・有期雇用労働者に対して明示しなければならない労働条件を事実と異なるものとしてはならない。"
+        },
+        {
+          "label": "第2条",
+          "kind": "permission",
+          "sentence": "二 電子メールその他のその受信をする者を特定して情報を伝達するために用いられる電気通信（電気通信事業法（昭和五十九年法律第八十六号）第二条第一号に規定する電気通信をいう。以下この号において「電子メール等」という。）の送信の方法（当該短時間・有期雇用労働者が当該電子メール等の記録を出力することによる書面を作成することができるものに限る。）"
+        },
+        {
+          "label": "第25条の16",
+          "kind": "permission",
+          "sentence": "五 法第三十一条の二第四項の規定による説明を求めることができる旨"
+        }
+      ]
+    },
+    "policy_background": {
+      "status": "requires_ai"
+    },
+    "business_impact": {
+      "status": "requires_ai"
+    }
+  },
+  "case_file_template": {
+    "schema_version": 1,
+    "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+    "kind": "new",
+    "queue_id": "instrument:令和八年厚生労働省令第八十七号",
+    "seed_item_id": "raw-3744a1fd8af4a918",
+    "hold": null,
+    "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+    "sources": [
+      {
+        "id": "s1",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/405M50002000034",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2027-01-01T08:31:23Z",
+        "sha256": "15212175e0a57d88dc682284a507fcfb5d2378da3a4b361fc0d53469c62649d5",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-3744a1fd8af4a918"
+      },
+      {
+        "id": "s2",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/405M50002000034_20261001_508M60000100087?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2027-01-01T08:31:23Z",
+        "sha256": "cea16e1d3a607b13b5fe95ad038b5a28cdf0c5258fab671048c3b146fb9be5c2",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-3744a1fd8af4a918"
+      },
+      {
+        "id": "s3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/405M50002000034_20261001_508M60000100018?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2027-01-01T08:31:23Z",
+        "sha256": "4afc322ab35b7c2c9a96345a1330184e3d5a74527a178847006bf50d5f94314d",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-3744a1fd8af4a918"
+      },
+      {
+        "id": "s4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/361M50002000020",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2027-01-01T08:31:23Z",
+        "sha256": "7bf8f676fb83e78a5182ea7beb4c183ba7f802d9454d29981ddcb68fe9fcfb15",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-3744a1fd8af4a918"
+      },
+      {
+        "id": "s5",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/361M50002000020_20261001_508M60000100087?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2027-01-01T08:31:23Z",
+        "sha256": "b02cd8273549f015a646851eee440db166bee89f4bf98f751590748072298212",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-3744a1fd8af4a918"
+      },
+      {
+        "id": "s6",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/361M50002000020_20261001_508M60000100018?response_format=json&law_full_text_format=json",
+        "kind": "egov_law",
+        "status": "fetched",
+        "fetched_at": "2027-01-01T08:31:24Z",
+        "sha256": "912432fc856068fa13f522ee190f6b348242d9dd26276a3e4924b1c4dbea3e9e",
+        "error_class": null,
+        "attempts": 1,
+        "evidence_pack": "raw-3744a1fd8af4a918"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f1",
+        "category": "instrument_form",
+        "status": "confirmed",
+        "statement": "e-Gov records the amendment as in_force (in_force_instrument) as of the evidence date.",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "evidence_ref": "raw-3744a1fd8af4a918#instrument_form",
+        "value": "in_force_instrument"
+      },
+      {
+        "id": "f2",
+        "category": "promulgation_date",
+        "status": "confirmed",
+        "statement": "Promulgated 2026-04-28 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6"
+        ],
+        "evidence_ref": "raw-3744a1fd8af4a918#promulgation_date"
+      },
+      {
+        "id": "f3",
+        "category": "effective_date",
+        "status": "confirmed",
+        "statement": "Effective 2026-10-01 (e-Gov revision record).",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6"
+        ],
+        "evidence_ref": "raw-3744a1fd8af4a918#effective_date"
+      },
+      {
+        "id": "f4",
+        "category": "partial_effective_date",
+        "status": "not_applicable",
+        "statement": "Single commencement stage.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-3744a1fd8af4a918#partial_effective_date"
+      },
+      {
+        "id": "f5",
+        "category": "amended_provisions",
+        "status": "confirmed",
+        "statement": "Provisions changed (e-Gov old/new text): 第25条の16, 第2条",
+        "source_ids": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6"
+        ],
+        "evidence_ref": "raw-3744a1fd8af4a918#amended_provisions"
+      },
+      {
+        "id": "f6",
+        "category": "old_vs_new",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f7",
+        "category": "scope",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f8",
+        "category": "obligation_type",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f9",
+        "category": "transitional_measures",
+        "status": "not_applicable",
+        "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+        "source_ids": [
+          "s1"
+        ],
+        "evidence_ref": "raw-3744a1fd8af4a918#transitional_measures"
+      },
+      {
+        "id": "f10",
+        "category": "delegation",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f11",
+        "category": "policy_background",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      },
+      {
+        "id": "f12",
+        "category": "business_impact",
+        "status": "unconfirmed",
+        "statement": "To be confirmed by the writer from the quoted official text.",
+        "source_ids": []
+      }
+    ],
+    "unresolved": []
+  }
+}
