@@ -152,83 +152,6 @@
       "updated_at": "2026-12-22T02:55:11Z",
       "run_id": "50958250898"
     },
-    "antarctic-environmental-protection-rules-2026-ordinance-24": {
-      "dossier_id": "antarctic-environmental-protection-rules-2026-ordinance-24",
-      "kind": "new",
-      "queue_id": "draft:raw-18386593053a458a",
-      "seed_item_id": "raw-18386593053a458a",
-      "related_item_ids": [
-        "raw-18386593053a458a"
-      ],
-      "source_fingerprint": "sha256:751721bb15fbc6d648b00dd063c899f9",
-      "pr": 224,
-      "branch": "explainer/raw-ef8e373fd6a24953",
-      "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-18T00:33:07Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 50226750401,
-        "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-18T04:45:01Z",
-        "duration_s": 111
-      },
-      "merged_at": "2026-12-18T04:45:14Z",
-      "publish": {
-        "run_id": 50227009406,
-        "completed_at": "2026-12-18T04:49:18Z"
-      },
-      "live": {
-        "run_id": 50227499479,
-        "completed_at": "2026-12-18T04:49:38Z",
-        "version": "0a913d5a95790d79c7703bed8e509a75bc99f7cc0f44b99051cfdc63a0517e26"
-      },
-      "introduced": {
-        "pr": 224,
-        "drafted_at": "2026-12-18T00:33:07Z",
-        "ci_passed_at": "2026-12-18T04:45:01Z",
-        "merged_at": "2026-12-18T04:45:14Z",
-        "pages_at": "2026-12-18T04:49:18Z",
-        "live_at": "2026-12-18T04:49:38Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-18T00:33:07Z",
-        "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
-        "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
-        "CI_PASSED": "2026-12-18T04:45:01Z",
-        "MERGED": "2026-12-18T04:45:14Z",
-        "PAGES_DEPLOYED": "2026-12-18T04:49:18Z",
-        "LIVE_VERIFIED": "2026-12-18T04:49:38Z"
-      },
-      "sources": {
-        "fetched": 4,
-        "failed": 0,
-        "not_fetched": 7,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "Annex VI entry into force for Japan and commencement date of Ordinance Article 2 provisions undetermined as of 2026-12-18; current approval count among other relevant parties not confirmed in sources read.",
-        "MOE guideline/manual content and detailed Form 1-3 fields beyond prescribed status not confirmed from texts read.",
-        "Practical scope of narrowed Art.21-2 radioactive cross-reference not confirmed; article states text change only. Annex VI cost-ceiling amount not in Ordinance and not stated.",
-        "Public-comment result PDF read via evidence-pack excerpt for valid count and Art.8-2 amendment; full annex not read, so other comment responses are stated only within excerpt scope."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-18T05:18:23Z",
-      "run_id": "50231092468"
-    },
     "antarctic-environmental-protection-rules-2026-ordinance-30": {
       "dossier_id": "antarctic-environmental-protection-rules-2026-ordinance-30",
       "kind": "new",
@@ -1260,85 +1183,6 @@
       "updated_at": "2026-12-25T17:53:04Z",
       "run_id": "51824863817"
     },
-    "energy-measures-special-account-rules-2026-ordinance-3": {
-      "dossier_id": "energy-measures-special-account-rules-2026-ordinance-3",
-      "kind": "new",
-      "queue_id": "instrument:令和八年内閣府・財務省・文部科学省・経済産業省・環境省令第三号",
-      "seed_item_id": "raw-e7cd070dee08db69",
-      "related_item_ids": [
-        "raw-e7cd070dee08db69"
-      ],
-      "source_fingerprint": "sha256:a3064e0155b5e1f15b8248c51108384e",
-      "pr": 224,
-      "branch": "explainer/raw-ef8e373fd6a24953",
-      "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-18T00:33:07Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 50226750401,
-        "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-18T04:45:01Z",
-        "duration_s": 111
-      },
-      "merged_at": "2026-12-18T04:45:14Z",
-      "publish": {
-        "run_id": 50227009406,
-        "completed_at": "2026-12-18T04:49:18Z"
-      },
-      "live": {
-        "run_id": 50227499479,
-        "completed_at": "2026-12-18T04:49:38Z",
-        "version": "e38d40765404321ddc042129a3157c96c4df1b4891ef8a16655171c168c23582"
-      },
-      "introduced": {
-        "pr": 224,
-        "drafted_at": "2026-12-18T00:33:07Z",
-        "ci_passed_at": "2026-12-18T04:45:01Z",
-        "merged_at": "2026-12-18T04:45:14Z",
-        "pages_at": "2026-12-18T04:49:18Z",
-        "live_at": "2026-12-18T04:49:38Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-18T00:33:07Z",
-        "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
-        "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
-        "EN_READY": "2026-12-18T04:03:40Z",
-        "JA_ZH_READY": "2026-12-18T04:03:40Z",
-        "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z",
-        "CI_PASSED": "2026-12-18T04:45:01Z",
-        "MERGED": "2026-12-18T04:45:14Z",
-        "PAGES_DEPLOYED": "2026-12-18T04:49:18Z",
-        "LIVE_VERIFIED": "2026-12-18T04:49:38Z"
-      },
-      "sources": {
-        "fetched": 3,
-        "failed": 0,
-        "not_fetched": 2,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "Commencement date for parent Act later-stage provisions (within one year of 2026-07-24, incl. renaming to short-term wholesale power exchange) not fixed in sources read 2026-12-18; account name still uses current name.",
-        "Whether public comment was held for this ordinance not confirmed in sources read; article makes no statement.",
-        "Actual Article 99-8 payment amounts not confirmed and not stated; not determined by this ordinance."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-18T05:18:23Z",
-      "run_id": "50231092468"
-    },
     "environmental-impact-assessment-act-2025-act-73": {
       "dossier_id": "environmental-impact-assessment-act-2025-act-73",
       "kind": "new",
@@ -2214,86 +2058,6 @@
       "updated_at": "2026-12-23T01:40:00Z",
       "run_id": "51220436769"
     },
-    "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365": {
-      "dossier_id": "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365",
-      "kind": "new",
-      "queue_id": "instrument:令和八年政令第三百六十五号",
-      "seed_item_id": "raw-6d3eceb009ec556f",
-      "related_item_ids": [
-        "raw-6d3eceb009ec556f",
-        "raw-cb4b46cdc57865cd"
-      ],
-      "source_fingerprint": "sha256:63e3d9c81c24b6666f106ad2aa2ad2c0",
-      "pr": 224,
-      "branch": "explainer/raw-ef8e373fd6a24953",
-      "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-18T00:33:07Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 50226750401,
-        "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-18T04:45:01Z",
-        "duration_s": 111
-      },
-      "merged_at": "2026-12-18T04:45:14Z",
-      "publish": {
-        "run_id": 50227009406,
-        "completed_at": "2026-12-18T04:49:18Z"
-      },
-      "live": {
-        "run_id": 50227499479,
-        "completed_at": "2026-12-18T04:49:38Z",
-        "version": "02777fa4ec079e1e2d800c32f694b50ea49df08a8a771abc26d9a59a15c834f1"
-      },
-      "introduced": {
-        "pr": 224,
-        "drafted_at": "2026-12-18T00:33:07Z",
-        "ci_passed_at": "2026-12-18T04:45:01Z",
-        "merged_at": "2026-12-18T04:45:14Z",
-        "pages_at": "2026-12-18T04:49:18Z",
-        "live_at": "2026-12-18T04:49:38Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-18T00:33:07Z",
-        "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
-        "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
-        "EN_READY": "2026-12-18T04:03:40Z",
-        "JA_ZH_READY": "2026-12-18T04:03:40Z",
-        "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z",
-        "CI_PASSED": "2026-12-18T04:45:01Z",
-        "MERGED": "2026-12-18T04:45:14Z",
-        "PAGES_DEPLOYED": "2026-12-18T04:49:18Z",
-        "LIVE_VERIFIED": "2026-12-18T04:49:38Z"
-      },
-      "sources": {
-        "fetched": 6,
-        "failed": 0,
-        "not_fetched": 4,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "Dumping margins, import volumes and injury indicators not stated in sources read 2026-12-18; not stated in article.",
-        "Whether measure is reviewed/extended/expires at 2031-12-02 not determined in sources read.",
-        "Appendix producer lists verified via council consultation document (s9, not_fetched) against Art.2 structure; full appendix text not in evidence diff (unchanged from provisional order)."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-18T05:18:23Z",
-      "run_id": "50231092468"
-    },
     "industrial-competitiveness-2026-amendment": {
       "dossier_id": "industrial-competitiveness-2026-amendment",
       "kind": "update",
@@ -2543,66 +2307,6 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2027-01-01T04:02:30Z",
       "run_id": "53085721921"
-    },
-    "jogmec-2026-october-bill": {
-      "dossier_id": "jogmec-2026-october-bill",
-      "kind": "update",
-      "queue_id": null,
-      "seed_item_id": "raw-5a08ed933c98e331",
-      "related_item_ids": [
-        "raw-00a62af5711649e2",
-        "raw-0ee39e447fef87db",
-        "raw-391dc71cf8e48b1e",
-        "raw-54db7fa101b1b820",
-        "raw-5a08ed933c98e331",
-        "raw-d3ccd54b53c6b9d3",
-        "raw-efbfeef8ebd5abc2"
-      ],
-      "source_fingerprint": "sha256:75e0ec15b065597c20737911e8859167",
-      "pr": 224,
-      "branch": "explainer/raw-ef8e373fd6a24953",
-      "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-18T00:33:07Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 50226750401,
-        "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-18T04:45:01Z",
-        "duration_s": 111
-      },
-      "merged_at": "2026-12-18T04:45:14Z",
-      "publish": {
-        "run_id": 50227009406,
-        "completed_at": "2026-12-18T04:49:18Z"
-      },
-      "live": {
-        "run_id": 50227499479,
-        "completed_at": "2026-12-18T04:49:38Z",
-        "version": "96f71078de7ae1cbd440388c782f2f1dd5f46ebab22dc62e42e69bae20bb8020"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-18T00:33:07Z",
-        "CI_PASSED": "2026-12-18T04:45:01Z",
-        "MERGED": "2026-12-18T04:45:14Z",
-        "PAGES_DEPLOYED": "2026-12-18T04:49:18Z",
-        "LIVE_VERIFIED": "2026-12-18T04:49:38Z"
-      },
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-25T07:47:47Z",
-      "run_id": "51749963754"
     },
     "labour-bank-early-business-regeneration-subsidiary-2026-ordinance-11": {
       "dossier_id": "labour-bank-early-business-regeneration-subsidiary-2026-ordinance-11",
@@ -3365,86 +3069,6 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-25T17:53:04Z",
       "run_id": "51824863817"
-    },
-    "pension-reform-2026-mhlw-ordinance-138": {
-      "dossier_id": "pension-reform-2026-mhlw-ordinance-138",
-      "kind": "new",
-      "queue_id": "instrument:令和八年厚生労働省令第百三十八号",
-      "seed_item_id": "raw-153640afff5486aa",
-      "related_item_ids": [
-        "raw-153640afff5486aa",
-        "raw-68b4a3ccfd7ecd64"
-      ],
-      "source_fingerprint": "sha256:ec14af5c4bda584f6021eb71da8e1cfa",
-      "pr": 224,
-      "branch": "explainer/raw-ef8e373fd6a24953",
-      "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-18T00:33:07Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 50226750401,
-        "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-18T04:45:01Z",
-        "duration_s": 111
-      },
-      "merged_at": "2026-12-18T04:45:14Z",
-      "publish": {
-        "run_id": 50227009406,
-        "completed_at": "2026-12-18T04:49:18Z"
-      },
-      "live": {
-        "run_id": 50227499479,
-        "completed_at": "2026-12-18T04:49:38Z",
-        "version": "bab76aa8e2a730ff89cfced10af68b6b2eabce4e3c26b21b50f9fa1b3a0a30da"
-      },
-      "introduced": {
-        "pr": 224,
-        "drafted_at": "2026-12-18T00:33:07Z",
-        "ci_passed_at": "2026-12-18T04:45:01Z",
-        "merged_at": "2026-12-18T04:45:14Z",
-        "pages_at": "2026-12-18T04:49:18Z",
-        "live_at": "2026-12-18T04:49:38Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-18T00:33:07Z",
-        "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
-        "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
-        "EN_READY": "2026-12-18T04:03:40Z",
-        "JA_ZH_READY": "2026-12-18T04:03:40Z",
-        "STAMPED_AND_SYNCED": "2026-12-18T04:03:40Z",
-        "CI_PASSED": "2026-12-18T04:45:01Z",
-        "MERGED": "2026-12-18T04:45:14Z",
-        "PAGES_DEPLOYED": "2026-12-18T04:49:18Z",
-        "LIVE_VERIFIED": "2026-12-18T04:49:38Z"
-      },
-      "sources": {
-        "fetched": 6,
-        "failed": 0,
-        "not_fetched": 3,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "End date of the 'for the time being' specified minimum-wage-reduction worker exception not confirmed in sources read 2026-12-18.",
-        "Number of specified workers opting in and individual premium/benefit amounts not confirmed; not stated in article.",
-        "Public-comment history of this Ordinance not confirmed; article makes no claim about it."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-18T05:18:23Z",
-      "run_id": "50231092468"
     },
     "pension-system-strengthening-2026-mhlw-ordinance-111": {
       "dossier_id": "pension-system-strengthening-2026-mhlw-ordinance-111",
@@ -4594,82 +4218,6 @@
       "updated_at": "2026-12-25T17:53:04Z",
       "run_id": "51824863817"
     },
-    "waste-management-act-2026-ministerial-ordinance-25": {
-      "dossier_id": "waste-management-act-2026-ministerial-ordinance-25",
-      "kind": "new",
-      "queue_id": "draft:raw-ef8e373fd6a24953",
-      "seed_item_id": "raw-ef8e373fd6a24953",
-      "related_item_ids": [
-        "raw-ef8e373fd6a24953"
-      ],
-      "source_fingerprint": "sha256:cb48923c41316aebed84982cb7796930",
-      "pr": 224,
-      "branch": "explainer/raw-ef8e373fd6a24953",
-      "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-18T00:33:07Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 50226750401,
-        "head_sha": "684b33b0543323375e8a347af6d72c681c3a1d73",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-18T04:45:01Z",
-        "duration_s": 111
-      },
-      "merged_at": "2026-12-18T04:45:14Z",
-      "publish": {
-        "run_id": 50227009406,
-        "completed_at": "2026-12-18T04:49:18Z"
-      },
-      "live": {
-        "run_id": 50227499479,
-        "completed_at": "2026-12-18T04:49:38Z",
-        "version": "ac19f88b26431c96e761bec1337db37e5ff3cd140026172ccd29b64b12c1ed96"
-      },
-      "introduced": {
-        "pr": 224,
-        "drafted_at": "2026-12-18T00:33:07Z",
-        "ci_passed_at": "2026-12-18T04:45:01Z",
-        "merged_at": "2026-12-18T04:45:14Z",
-        "pages_at": "2026-12-18T04:49:18Z",
-        "live_at": "2026-12-18T04:49:38Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-18T00:33:07Z",
-        "RESEARCH_REQUIRED": "2026-12-18T00:33:07Z",
-        "SOURCES_VERIFIED": "2026-12-18T04:03:40Z",
-        "CI_PASSED": "2026-12-18T04:45:01Z",
-        "MERGED": "2026-12-18T04:45:14Z",
-        "PAGES_DEPLOYED": "2026-12-18T04:49:18Z",
-        "LIVE_VERIFIED": "2026-12-18T04:49:38Z"
-      },
-      "sources": {
-        "fetched": 3,
-        "failed": 0,
-        "not_fetched": 3,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "Counts of concluded disaster-support agreements and granted final-disposal-site designations since 2026-09-16 not confirmed in sources read 2026-12-18.",
-        "Whether model agreement/application forms were published in an enforcement notice not confirmed; public-comment responses indicated they were envisaged.",
-        "EN official_sources s1-s4 numbering differs from state sources s1-s6 (state s1-s3 evidence pack, s4 public comment, s5 ministry release, s6 ministry outline)."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-18T05:18:23Z",
-      "run_id": "50231092468"
-    },
     "waste-management-rules-2026-moe-ordinance-10": {
       "dossier_id": "waste-management-rules-2026-moe-ordinance-10",
       "kind": "new",
@@ -5636,6 +5184,26 @@
     }
   },
   "live_report_index": {
+    "53078974886:1": {
+      "dossiers": [
+        "health-insurance-rules-2026-mhlw-ordinance-151",
+        "insurance-business-rules-2026-cabinet-office-ordinance-21",
+        "labour-bank-rules-2026-ordinance-8",
+        "plant-variety-appi-cabinet-order-361-2026",
+        "workers-compensation-related-cabinet-order-376-2026"
+      ],
+      "dossier_versions": {
+        "health-insurance-rules-2026-mhlw-ordinance-151": "bd44fb9ad721b85723ede681510f2e3f3c8f3c1ef814c3990b31e7e3405b549a",
+        "insurance-business-rules-2026-cabinet-office-ordinance-21": "932e2ae5f13fd1751c615041e15656a02d9546c89f0694cc167823e4c2f7abb8",
+        "labour-bank-rules-2026-ordinance-8": "ea64eb29a2b7cd8803a4f36e2f5e69d5878e34db3db4db8a53cc9c0dfed65261",
+        "plant-variety-appi-cabinet-order-361-2026": "29cf90abe09431c7527b934caa26dd14ddae8f96ae534c9726cda3b3fadfc499",
+        "workers-compensation-related-cabinet-order-376-2026": "f1b3d04db83b35eb0b47cb2f790b4233ee38b5173fc2cfd0acdf9062384a724c"
+      },
+      "checked_started_at": "2027-01-01T02:57:21.537448+00:00",
+      "source_sha": "b4c1da40a457e7641a44643128f1ab51e279d1f7",
+      "publish_run_id": "53078580860",
+      "pages_run_id": "53078762368"
+    },
     "53022381061:1": {
       "dossiers": [],
       "dossier_versions": {},
@@ -7341,26 +6909,6 @@
       "source_sha": "4559c5449869ff315398005c34b7327a75365ccc",
       "publish_run_id": "50226702282",
       "pages_run_id": "50226871961"
-    },
-    "53078974886:1": {
-      "dossiers": [
-        "health-insurance-rules-2026-mhlw-ordinance-151",
-        "insurance-business-rules-2026-cabinet-office-ordinance-21",
-        "labour-bank-rules-2026-ordinance-8",
-        "plant-variety-appi-cabinet-order-361-2026",
-        "workers-compensation-related-cabinet-order-376-2026"
-      ],
-      "dossier_versions": {
-        "health-insurance-rules-2026-mhlw-ordinance-151": "bd44fb9ad721b85723ede681510f2e3f3c8f3c1ef814c3990b31e7e3405b549a",
-        "insurance-business-rules-2026-cabinet-office-ordinance-21": "932e2ae5f13fd1751c615041e15656a02d9546c89f0694cc167823e4c2f7abb8",
-        "labour-bank-rules-2026-ordinance-8": "ea64eb29a2b7cd8803a4f36e2f5e69d5878e34db3db4db8a53cc9c0dfed65261",
-        "plant-variety-appi-cabinet-order-361-2026": "29cf90abe09431c7527b934caa26dd14ddae8f96ae534c9726cda3b3fadfc499",
-        "workers-compensation-related-cabinet-order-376-2026": "f1b3d04db83b35eb0b47cb2f790b4233ee38b5173fc2cfd0acdf9062384a724c"
-      },
-      "checked_started_at": "2027-01-01T02:57:21.537448+00:00",
-      "source_sha": "b4c1da40a457e7641a44643128f1ab51e279d1f7",
-      "publish_run_id": "53078580860",
-      "pages_run_id": "53078762368"
     }
   }
 }
