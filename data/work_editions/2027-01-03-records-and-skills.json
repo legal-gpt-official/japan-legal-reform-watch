@@ -1,0 +1,292 @@
+{
+  "raw-3c9bddbb1abe752d": {
+    "raw_content_hash": "319349e5bcfd4eb7fffb33559712d4318c099e042b2bc45484e64f41ee86dfcb",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/410M50000040043_20250401_507M60000040028?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/410M50000040043_20270101_507M60000040028?response_format=json&law_full_text_format=json",
+      "https://www.nta.go.jp/law/joho-zeikaishaku/sonota/jirei/r0807denshi/03.htm"
+    ],
+    "evidence": "old_new",
+    "provisions": "電子計算機を使用して作成する国税関係帳簿書類の保存方法等の特例に関する法律施行規則（平成十年大蔵省令第四十三号）5条5・6項、附則1項、国税庁電子取引一問一答69～72・79・80。改正法令は令和七年財務省令第二十八号（2025-03-31公布）。",
+    "unverified": "なし",
+    "review_note": "新設のシステム要件とあらかじめの届出の取扱い、法人単位の提出を確認した。新旧版 410M50000040043_20250401_507M60000040028 → 410M50000040043_20270101_507M60000040028",
+    "impact_level": "Medium",
+    "impact_reason": "経理とシステム部門の連携及び選択適用のための届出が必要となる。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "財務省は2027年1月1日、一定の電子取引データについて重加算税の加重措置から除外するための保存要件と届出を新設した。国税庁長官の基準に適合するシステムでの授受・保存や帳簿との相互関連性が必要となる。（平成十年大蔵省令第四十三号を改正する令和七年財務省令第二十八号、2025年3月31日公布）",
+      "business_impact_ja": "対象は加重分であり、重加算税自体が免除される制度ではない。法人税では事業所ごとに保存していても届出主体は法人となる。",
+      "recommended_action_ja": "適用を希望する法人は経理・IT部門で訂正削除の管理と帳簿連携を点検し、対象国税の法定申告期限までに納税地の所轄税務署長へ届け出る。"
+    },
+    "en": {
+      "title_en": "Japan’s electronic record rules (Finance Ministry Ordinance No. 43 of 1998) add penalty relief conditions",
+      "summary_en": "On January 1, 2027, Japan’s finance ministry added recordkeeping and notice conditions for excluding qualifying electronic transactions from the uplift on the heavy additional tax. They include exchange and retention through a qualifying system meeting National Tax Agency standards and traceability to the books. The amendment was promulgated on March 31, 2025 (Ministry of Finance Ordinance No. 28 of 2025).",
+      "business_impact_en": "Only the uplift is at issue. The underlying penalty remains possible. For corporation tax, the company files even where branches keep separate records.",
+      "recommended_action_en": "Companies seeking relief should check change controls and ledger links with finance and IT. They must notify the competent tax office by the statutory filing deadline for the relevant national tax."
+    },
+    "zh": {
+      "title": "日本电子账簿保存法施行规则（1998年大藏省令第43号）新增减免加重部分的条件",
+      "summary": "2027年1月1日，日本财务省新增电子交易数据免于重加算税额外加重部分的保存及申报条件，包括使用符合国税厅长官标准的系统收发、保存数据并可与账簿相互核对。修订依据为2025年3月31日公布的财务省令第28号。",
+      "business_impact": "仅涉及加重部分，重加算税本身仍可能适用。就法人税而言，即使分支机构分别保存，也由法人申报。",
+      "recommended_action": "拟适用的法人宜由财务和信息部门检查更改删除控制及账簿关联，并须在相应国税法定申报期限前或当日向纳税地主管税务署长提交申报书。"
+    }
+  },
+  "raw-e8bd785a8bee2900": {
+    "raw_content_hash": "a2be6f0fc9a2dadca796b408c12ffc20b592dfcf272411b03c2740625b1a2212",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/326M50000800071_20250708_507M60000800082?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/326M50000800071_20270101_504M60000800046?response_format=json&law_full_text_format=json",
+      "https://www.mlit.go.jp/report/press/jidosha09_hh_000281.html"
+    ],
+    "evidence": "old_new",
+    "provisions": "自動車整備士技能検定規則（昭和二十六年運輸省令第七十一号）2条・6条、改正省令附則1条・5～7条、国交省改正概要。改正法令は令和四年国土交通省令第四十六号（2022-05-25公布）。",
+    "unverified": "なし",
+    "review_note": "新検定と旧検定の経過期間、全部免除者の別扱いを確認した。新旧版 326M50000800071_20250708_507M60000800082 → 326M50000800071_20270101_504M60000800046",
+    "impact_level": "Medium",
+    "impact_reason": "受験資格により試験方式と移行期限の管理が変わる。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "国土交通省は2027年1月1日、一～三級を総合と二輪に再編し、新検定の一級学科試験を筆記と口述から筆記のみに変更した。実技試験は別に残る。（昭和二十六年運輸省令第七十一号を改正する令和四年国土交通省令第四十六号、2022年5月25日公布）",
+      "business_impact_ja": "附則5条1項の旧受験資格者は2028年3月31日まで、一級は2029年3月31日まで旧方式での実施が可能。旧規則の全部免除者は同条2項で別扱いとなる。",
+      "recommended_action_ja": "整備事業者の研修担当は申込前に各人の受験資格と実施機関の試験区分を確認し、研修計画を調整するとよい。"
+    },
+    "en": {
+      "title_en": "Japan revises auto mechanic tests under Transport Ministry Ordinance No. 71 of 1951",
+      "summary_en": "On January 1, 2027, Japan’s transport ministry reorganised grades 1 to 3 into general and motorcycle tracks. The new grade 1 theory test is written only, replacing the written and oral format. A separate practical test remains. The amendment was promulgated on May 25, 2022 (MLIT Ordinance No. 46 of 2022).",
+      "business_impact_en": "For candidates under supplementary Article 5(1), old tests may continue through March 31, 2028, or March 31, 2029 for grade 1. Paragraph 2 treats fully exempt candidates separately.",
+      "recommended_action_en": "Before registration, training managers should check each candidate’s eligibility and the organiser’s available tests and adjust training plans."
+    },
+    "zh": {
+      "title": "日本汽车维修技师技能考试规则（1951年运输省令第71号）调整考试类别",
+      "summary": "2027年1月1日，日本国土交通省将一至三级重组为综合和摩托车两类。新制一级理论考试由笔试加口试改为只考笔试，实操考试仍单独保留。修订依据为2022年5月25日公布的国土交通省令第46号。",
+      "business_impact": "附则第5条第1款所列旧制报考资格人员可按旧制考试至2028年3月31日，一级至2029年3月31日。旧制全免人员另按第2款处理。",
+      "recommended_action": "建议维修企业培训负责人在报名前核实个人资格和主办方考试类别，调整培训计划。"
+    }
+  },
+  "raw-1c0c0de74a2315f0": {
+    "raw_content_hash": "a4817fab36fe7154ccc41771793fa1ce98f965f1f1d442a6ceb24182f59f1605",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/337M50000800049_20250708_507M60000800082?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/337M50000800049_20270101_504M60000800046?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "指定自動車整備事業規則（昭和三十七年運輸省令第四十九号）4条1号イ・ロ、改正省令附則1・9条。改正法令は令和四年国土交通省令第四十六号（2022-05-25公布）。",
+    "unverified": "なし",
+    "review_note": "整備主任者経験によるルートと旧検定合格者がいる事業場の読替表を照合した。新旧版 337M50000800049_20250708_507M60000800082 → 337M50000800049_20270101_504M60000800046",
+    "impact_level": "Medium",
+    "impact_reason": "指定整備工場で自動車検査員の候補者の資格判定が変わる。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "国土交通省は2027年1月1日、指定整備事業の自動車検査員について、整備主任者の経験による資格要件を事業場別に分けた。4条1号イでは経験1年以上を原則とし、従来の一級に代わり一級自動車整備士（総合）の合格者に6か月以上の基準を設けた。（昭和三十七年運輸省令第四十九号を改正する令和四年国土交通省令第四十六号、2022年5月25日公布）",
+      "business_impact_ja": "旧検定合格者が1人以上いる事業場では附則9条の読替えがある。新資格の名称だけで旧一級合格者を除外すると誤判定になり得る。",
+      "recommended_action_ja": "選任担当は任命前に事業場区分、合格証、経験期間とその他の要件を4条及び附則9条の表で確認する。"
+    },
+    "en": {
+      "title_en": "Vehicle inspector qualifications under Japan’s Transport Ministry Ordinance No. 49 of 1962",
+      "summary_en": "From January 1, 2027, Japan’s transport ministry splits the maintenance supervisor route to vehicle inspector status by workshop type. Under Article 4(i)(a), the usual minimum is one year. The six-month route now specifies grade 1 general mechanics in place of the old grade 1 category. The amendment was promulgated on May 25, 2022 (MLIT Ordinance No. 46 of 2022).",
+      "business_impact_en": "Workshops with at least one person who passed an old test use the substitutions in supplementary Article 9. Screening by new titles alone could exclude eligible former grade 1 mechanics.",
+      "recommended_action_en": "Before appointment, check workshop category, certificates, experience and remaining criteria against Article 4 and the supplementary Article 9 table."
+    },
+    "zh": {
+      "title": "日本指定汽车维修业务规则（1962年运输省令第49号）调整汽车检验员资格",
+      "summary": "自2027年1月1日起，日本国土交通省按车间类别划分通过维修主管经验取得汽车检验员资格的条件。第4条第1项甲类原则上要求至少一年，六个月的标准由旧一级改为一级综合类合格者适用。修订依据为2022年5月25日公布的国土交通省令第46号。",
+      "business_impact": "有至少一名旧制合格者的车间适用附则第9条替换规定。只看新资格名称可能误排旧一级合格者。",
+      "recommended_action": "任命前宜按第4条和附则第9条表格核对车间类别、合格证、经验年限及其他条件。"
+    }
+  },
+  "raw-4fc84bd77d77c7aa": {
+    "raw_content_hash": "5dc91c6b2ac3939eb70910b066892125c2b318b65ea4bd8f5b1ae141b431f3ec",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/426M60000800013_20241001_503M60000800066?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/426M60000800013_20270101_504M60000800046?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "総合特別区域法に基づく道路運送車両法の特例に関する省令（平成二十六年国土交通省令第十三号）14条1号イ・ロ、改正省令附則1・10条。改正法令は令和四年国土交通省令第四十六号（2022-05-25公布）。",
+    "unverified": "なし",
+    "review_note": "特区の自動車点検員の選任と通常の自動車検査員を区別して経過表を照合した。新旧版 426M60000800013_20241001_503M60000800066 → 426M60000800013_20270101_504M60000800046",
+    "impact_level": "Medium",
+    "impact_reason": "特区の指定点検整備事業者に限った選任審査の変更。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "国土交通省は2027年1月1日、総合特区の自動車点検員の整備主任者経験による選任要件を事業場別に再編した。14条1号イでは旧二級シャシだけの合格者に代わり、新しい車体・電子制御装置整備士だけの合格者を対象から除く。（平成二十六年国土交通省令第十三号を改正する令和四年国土交通省令第四十六号、2022年5月25日公布）",
+      "business_impact_ja": "指定点検整備事業者は事業場ごとに判定する。旧検定合格者が1人以上いる場合は附則10条により旧二級シャシだけの合格者の除外も残る。",
+      "recommended_action_ja": "特区の選任担当は選任前に資格の組合せ、経験、教習歴を確認し、該当する事業場では附則10条の読替表を使う。"
+    },
+    "en": {
+      "title_en": "Special zone vehicle check personnel under Japan’s MLIT Ordinance No. 13 of 2014",
+      "summary_en": "On January 1, 2027, Japan’s transport ministry split the supervisor experience route for vehicle check personnel in comprehensive special zones by site type. Article 14(i)(a) now excludes holders of only the new body and electronic control qualification in place of the old chassis-only exclusion. The amendment was promulgated on May 25, 2022 (MLIT Ordinance No. 46 of 2022).",
+      "business_impact_en": "Designated operators assess each site separately. At sites with at least one old test holder, supplementary Article 10 retains the exclusion for those with only the old grade 2 chassis test.",
+      "recommended_action_en": "Before selecting personnel, check qualifications, experience and training and use the supplementary Article 10 table where applicable."
+    },
+    "zh": {
+      "title": "日本综合特区车辆特例省令（2014年国土交通省令第13号）调整汽车点检员条件",
+      "summary": "2027年1月1日，日本国土交通省按场所类别重组综合特区汽车点检员的维修主管经验条件。第14条第1项甲类将仅通过旧二级底盘考试的排除项改为仅通过新车身及电子控制装置考试者。修订依据为2022年5月25日公布的国土交通省令第46号。",
+      "business_impact": "指定点检维修企业应逐场所判断。有至少一名旧制合格者的场所依附则第10条仍排除仅通过旧二级底盘考试者。",
+      "recommended_action": "建议特区企业选任前核对资格组合、经验和培训记录，适用时使用附则第10条替换表。"
+    }
+  },
+  "raw-23e6c6965fcd39f9": {
+    "raw_content_hash": "509934963a73a199b621f9a239ca104e901c66284153101afaff6f7705be5c0a",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/340M50000040011_20270101_507M60000040018?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/340M50000040011_20270101_508M60000040017?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "所得税法施行規則（昭和四十年大蔵省令第十一号）47条の2第14項1号イ、改正省令附則1条2号・4条。改正法令は令和八年財務省令第十七号（2026-03-31公布）。",
+    "unverified": "なし",
+    "review_note": "旧イの小規模企業共済等掛金控除の前に追加された社会保険料の範囲を確認した。新旧版 340M50000040011_20270101_507M60000040018 → 340M50000040011_20270101_508M60000040017",
+    "impact_level": "Medium",
+    "impact_reason": "申告ソフトで控除区分別の金額の対応を改める必要がある。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "財務省は2027年1月1日、所得税法120条6項に係る申告事項に、同法74条2項5号の社会保険料控除を記載する場合の対象保険料額を追加した。小規模企業共済等掛金の額はイからロへ移った。（昭和四十年大蔵省令第十一号を改正する令和八年財務省令第十七号、2026年3月31日公布）",
+      "business_impact_ja": "申告支援担当が旧項番で転記すると二種類の金額を取り違え得る。全ての社会保険料について新しい控除を創設したものではない。",
+      "recommended_action_ja": "申告担当は次回の申告書作成前に、保険料区分と施行令262条1項2・3号に対応する金額を別々に確認する。"
+    },
+    "en": {
+      "title_en": "Japan updates return data for insurance deductions (Finance Ministry Ordinance No. 11 of 1965)",
+      "summary_en": "On January 1, 2027, Japan’s finance ministry added the premium amount for claims under Income Tax Act Article 74(2)(v) to the particulars under Article 120(6). Small enterprise mutual aid contributions moved from subitem (a) to (b). The amendment was promulgated on March 31, 2026 (Ministry of Finance Ordinance No. 17 of 2026).",
+      "business_impact_en": "Return preparers using old field codes could mix up the amounts. The change does not create a new deduction for all social insurance premiums.",
+      "recommended_action_en": "Before preparing the next return, verify the premium category and separately check amounts under Enforcement Order Article 262(1)(ii) and (iii)."
+    },
+    "zh": {
+      "title": "日本所得税法施行规则（1965年大藏省令第11号）调整社保费扣除申报项目",
+      "summary": "2027年1月1日，日本财务省在所得税法第120条第6款的申报事项中增加了申报第74条第2款第5项社保费扣除时的相应保费金额。小企业共济等缴费额由甲项移至乙项。修订依据为2026年3月31日公布的财务省令第17号。",
+      "business_impact": "申报人员沿用旧项目编号可能混淆两类金额。此次并未为所有社保费新设扣除。",
+      "recommended_action": "建议下次填报前核对保费类别，分别确认施行令第262条第1款第2、3项对应的金额。"
+    }
+  },
+  "raw-88f7865079274910": {
+    "raw_content_hash": "2c4d849cc91dfc84a3f141be87a76f339689feb6fa5b65e927783f4de8c922cb",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/341M50000040055_20260601_508M60000040016?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/341M50000040055_20270101_507M60000040064?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "関税法施行規則（昭和四十一年大蔵省令第五十五号）1条の10第1項、改正省令附則1項。改正法令は令和七年財務省令第六十四号（2025-10-01公布）。",
+    "unverified": "なし",
+    "review_note": "申出書の括弧書きと新ただし書を比較し、法人番号がない場合の扱いを確認した。新旧版 341M50000040055_20260601_508M60000040016 → 341M50000040055_20270101_507M60000040064",
+    "impact_level": "Low",
+    "impact_reason": "納付受託者の指定申出における既存の扱いの明文化に限った影響。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "財務省は2027年1月1日、関税の納付受託者の指定申出書について、法人番号のない者の記載事項を括弧書きで示す方式から、番号の記載を不要と明記するただし書に変更した。（昭和四十一年大蔵省令第五十五号を改正する令和七年財務省令第六十四号、2025年10月1日公布）",
+      "business_impact_ja": "番号がない申出者も名称と住所又は事務所所在地を示す必要がある。指定申出自体は省略できない。",
+      "recommended_action_ja": "指定申出の担当者は提出前に番号の有無と添付書類を点検する。この文言整理だけで再申出は不要。"
+    },
+    "en": {
+      "title_en": "Customs payment agent applications under Japan’s Finance Ministry Ordinance No. 55 of 1966",
+      "summary_en": "From January 1, 2027, Japan’s finance ministry replaced a parenthetical list of particulars for customs payment agent applicants without a corporate number with an express exception allowing them to omit that number. The amendment was promulgated on October 1, 2025 (Ministry of Finance Ordinance No. 64 of 2025).",
+      "business_impact_en": "Applicants without a number still need to supply their name and address or office location and apply for designation.",
+      "recommended_action_en": "Check number status and supporting documents before submission. The clarification alone calls for no repeat application."
+    },
+    "zh": {
+      "title": "日本关税法施行规则（1966年大藏省令第55号）明确代缴受托人申请填表方式",
+      "summary": "2027年1月1日，日本财务省将关税代缴受托人指定申请中针对无法人编号者的括号列举改为明确规定无编号者无需填写该编号。修订依据为2025年10月1日公布的财务省令第64号。",
+      "business_impact": "无编号者仍需填写名称及地址或办公地点，并办理指定申请。",
+      "recommended_action": "建议提交前核对编号情况和附件。无需仅因此次措辞变更重新申请。"
+    }
+  },
+  "raw-f387787a789075d0": {
+    "raw_content_hash": "90f8bc60025341b23353534214d917bf3093e57422d4610317fac1dc230d8de4",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/424M60000040006_20260901_506M60000040028?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/424M60000040006_20270101_508M60000040025?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "復興特別所得税に関する省令（平成二十四年財務省令第六号）2条・4条1～3項、改正省令附則。改正法令は令和八年財務省令第二十五号（2026-03-31公布）。",
+    "unverified": "なし",
+    "review_note": "予定納税の準用条項削除と、申告納付関係の読替えを区別した。新旧版 424M60000040006_20260901_506M60000040028 → 424M60000040006_20270101_508M60000040025",
+    "impact_level": "Medium",
+    "impact_reason": "納付延期等の手続で参照条文と記載額を選び直す必要がある。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "財務省は2027年1月1日、復興特別所得税省令の予定納税に関する旧2条を削除した。4条は従来の包括的な準用を改め、納付の延期には所得税法施行規則50条、法18条6項の場合には同規則51・52条の読替えを定めた。（平成二十四年財務省令第六号を改正する令和八年財務省令第二十五号、2026年3月31日公布）",
+      "business_impact_ja": "法18条6項に該当する手続では所得税と対応する復興特別所得税の合計額が基準になる。旧2条の削除だけで納税が不要になるわけではない。",
+      "recommended_action_ja": "税務担当は延期等の申請前に手続区分と記載額を確認し、旧条文を使った申請資料を更新する。"
+    },
+    "en": {
+      "title_en": "Reconstruction income tax payment rules change under Japan’s Finance Ministry Ordinance No. 6 of 2012",
+      "summary_en": "On January 1, 2027, Japan’s finance ministry deleted former Article 2 on estimated payments. Article 4 now replaces a general reference with Rule 50 for postponed payment and specific adaptations of Income Tax Rules 51 and 52 for cases under Article 18(6) of the reconstruction law. The amendment was promulgated on March 31, 2026 (Ministry of Finance Ordinance No. 25 of 2026).",
+      "business_impact_en": "The Article 18(6) procedure uses the combined income tax and related reconstruction tax amount. Deleting Article 2 alone does not cancel payment obligations.",
+      "recommended_action_en": "Before applying for payment relief, tax staff should verify the procedure and amounts and update forms based on former provisions."
+    },
+    "zh": {
+      "title": "日本复兴特别所得税省令（2012年财务省令第6号）调整延期缴税规定",
+      "summary": "2027年1月1日，日本财务省删除了有关预缴的原第2条。第4条将概括准用改为延期缴纳适用所得税法施行规则第50条，复兴财源法第18条第6款情形按替换后的规则第51、52条处理。修订依据为2026年3月31日公布的财务省令第25号。",
+      "business_impact": "第18条第6款手续采用所得税和相应复兴特别所得税合计额。删除第2条本身并不免除缴税义务。",
+      "recommended_action": "税务人员宜在申请延期等手续前核对程序类别和金额，更新引用旧条款的资料。"
+    }
+  },
+  "raw-656ed81fdfc9d8dd": {
+    "raw_content_hash": "f92b08da2415e6a2589e5a041488f9b7a429fe3ce2361c509b2b31057f4f1aa3",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/424CO0000000016_20260525_507CO0000000244?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/424CO0000000016_20270101_508CO0000000103?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "復興特別所得税に関する政令（平成二十四年政令第十六号）3条2・4項、改正令附則1・2項。改正法令は令和八年政令第百三号（2026-03-31公布）。",
+    "unverified": "なし",
+    "review_note": "旧3条の居住者・非居住者の区分と特定居住者等の新計算を比較し、13条の経過措置と区別した。新旧版 424CO0000000016_20260525_507CO0000000244 → 424CO0000000016_20270101_508CO0000000103",
+    "impact_level": "Medium",
+    "impact_reason": "特定居住者等の外国税額控除計算に個別の読替えが入る。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "日本政府は2027年1月1日、復興特別所得税の外国税額控除について、居住者・非居住者の一般計算に加え、特定居住者に所得税法施行令258条5項1号関係を読み替えて準用し、特定非居住者もこれに準じて計算する規定を設けた。（平成二十四年政令第十六号を改正する令和八年政令第百三号、2026年3月31日公布）",
+      "business_impact_ja": "国際税務担当が海外所得の有無だけで一般式を使うと、特定区分に係る控除額がずれる可能性がある。",
+      "recommended_action_ja": "申告前に本人の法定区分を確認し、該当者は3条2項又は4項の計算を適用する。"
+    },
+    "en": {
+      "title_en": "Japan adjusts foreign tax credit rules for reconstruction tax (Cabinet Order No. 16 of 2012)",
+      "summary_en": "On January 1, 2027, Japan added special foreign tax credit calculations for reconstruction income tax alongside the ordinary resident and nonresident rules. Specified residents use an adapted version of Income Tax Order Article 258(5)(i). Specified nonresidents follow a corresponding calculation. The amendment was promulgated on March 31, 2026 (Cabinet Order No. 103 of 2026).",
+      "business_impact_en": "Using the ordinary formula based only on the presence of foreign income can misstate credits for the specified categories.",
+      "recommended_action_en": "Before filing, check statutory status and use Article 3(2) or (4) where applicable."
+    },
+    "zh": {
+      "title": "日本复兴特别所得税政令（2012年第16号政令）调整外国税额抵免计算",
+      "summary": "2027年1月1日，日本在居民和非居民一般规则之外，为复兴特别所得税的外国税额抵免增设特别计算规定。特定居民准用经替换的所得税法施行令第258条第5款第1项，特定非居民参照计算。修订依据为2026年3月31日公布的政令第103号。",
+      "business_impact": "跨境税务人员若仅因存在境外所得就使用普通公式，可能算错特定类别的抵免额。",
+      "recommended_action": "申报前宜核实法定身份，符合条件者按第3条第2款或第4款计算。"
+    }
+  },
+  "raw-1b39282785bd20fb": {
+    "raw_content_hash": "65c20a36cd828c38f15438ea96f65bf9e69b80dfac21bc10cf8607abc610db1a",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/357M50000002006_20260101_507M60000008105?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/357M50000002006_20270101_507M60000008105?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "小売物価統計調査規則（昭和五十七年総理府令第六号）別表の一の項、改正省令附則ただし書（第二表）。改正法令は令和七年総務省令第百五号（2025-11-28公布）。",
+    "unverified": "なし",
+    "review_note": "品目列の旧版と新版で煮干し、ネクタイ等の削除を照合した。新旧版 357M50000002006_20260101_507M60000008105 → 357M50000002006_20270101_507M60000008105",
+    "impact_level": "Low",
+    "impact_reason": "小売物価統計調査の品目調整に限られ販売自体には影響しない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "総務省は2027年1月1日、小売物価統計調査規則の別表の品目欄を改め、従来列挙していた煮干しやネクタイなどを削除した。2026年1月に先行施行した部分とは施行日が異なる。（昭和五十七年総理府令第六号を改正する令和七年総務省令第百五号、2025年11月28日公布）",
+      "business_impact_ja": "調査への協力店舗は旧一覧と新しい調査票の差に注意が必要。商品の販売や価格設定を制限する改正ではない。",
+      "recommended_action_ja": "店舗の調査担当は次回回答前に受領した調査票と品目を照合する。対象外の店舗に新たな届出はない。"
+    },
+    "en": {
+      "title_en": "Retail price survey list changes under Japan’s Prime Minister’s Office Ordinance No. 6 of 1982",
+      "summary_en": "On January 1, 2027, Japan’s internal affairs ministry removed items including dried small fish and neckties from the retail price survey list. This stage follows separate changes effective in January 2026. The amendment was promulgated on November 28, 2025 (MIC Ordinance No. 105 of 2025).",
+      "business_impact_en": "Participating stores may see differences between old lists and new questionnaires. The revision imposes no restrictions on sales or pricing.",
+      "recommended_action_en": "Survey contacts should check items against the current questionnaire before responding. Stores outside the survey have no new filing."
+    },
+    "zh": {
+      "title": "日本零售物价统计调查规则（1982年总理府令第6号）调整调查品目",
+      "summary": "2027年1月1日，日本总务省从零售物价统计调查附表中删去小鱼干、领带等品目。该部分与2026年1月先行实施的部分施行日期不同。修订依据为2025年11月28日公布的总务省令第105号。",
+      "business_impact": "配合调查的门店需留意旧清单与新调查表的差异。本次修订不限制销售或定价。",
+      "recommended_action": "建议门店调查联系人下次答复前核对收到的调查表和品目。调查范围外的门店无需新增申报。"
+    }
+  }
+}
