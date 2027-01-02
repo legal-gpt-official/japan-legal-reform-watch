@@ -2155,10 +2155,12 @@
         "raw-20e21c1aa899517e",
         "raw-27619bfbb11cf45c",
         "raw-59bd7131e3d93b8d",
+        "raw-60c7145f3fa1bce8",
+        "raw-60f00727959f466d",
         "raw-6848feac09ad1220",
         "raw-7fd72449a95096dd"
       ],
-      "source_fingerprint": "sha256:6e0cebe48ee83a480167a0a0bdd5635b",
+      "source_fingerprint": "sha256:279129b377b05b33c68eab2ca040a12f",
       "pr": 235,
       "branch": "explainer/raw-20e21c1aa899517e",
       "head_sha": "bd31f85e2cb2506d6e14d946e400d6dd65adf030",
@@ -3427,10 +3429,12 @@
       "queue_id": "instrument:令和八年経済産業省令第八十一号",
       "seed_item_id": "raw-ccd7115cf37d212a",
       "related_item_ids": [
+        "raw-35e5c769ab80ae0c",
+        "raw-b28d8bec9d9da7b6",
         "raw-ccd7115cf37d212a",
         "raw-fd52d3dde365de1a"
       ],
-      "source_fingerprint": "sha256:426c17555b0d769fe15e49768cc6470f",
+      "source_fingerprint": "sha256:2624e92725d27997bdaec58b8d38b7b9",
       "pr": 243,
       "branch": "explainer/raw-0e515967ae2d69ca",
       "head_sha": "8e459baf5bd0a8acaa3537f423ac9300e188958c",
@@ -6798,138 +6802,6 @@
       "source_sha": "b9e8543cb75e15dc7cb8027147200d5ced8fecc8",
       "publish_run_id": "50431542518",
       "pages_run_id": "50420897608"
-    },
-    "50343924874:1": {
-      "dossiers": [
-        "antarctic-environmental-protection-rules-2026-ordinance-24",
-        "electricity-business-act-2026-cabinet-order-363",
-        "energy-measures-special-account-rules-2026-ordinance-3",
-        "enkyu-diet-pension-certificate-abolition-2026",
-        "food-consumption-tax-temporary-cut-2026-bill",
-        "fusion-energy-promotion-2026-bill",
-        "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365",
-        "industrial-safety-health-sds-notification-2030-amendment",
-        "jogmec-2026-october-bill",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
-        "pension-reform-2026-mhlw-ordinance-138",
-        "plant-variety-priority-examination-cabinet-order-2026",
-        "waste-management-act-2026-ministerial-ordinance-25"
-      ],
-      "dossier_versions": {
-        "antarctic-environmental-protection-rules-2026-ordinance-24": "0a913d5a95790d79c7703bed8e509a75bc99f7cc0f44b99051cfdc63a0517e26",
-        "electricity-business-act-2026-cabinet-order-363": "c200e157ac0eac0e825036dc5a831977c0a058dfe7141b164f08d771900b1862",
-        "energy-measures-special-account-rules-2026-ordinance-3": "e38d40765404321ddc042129a3157c96c4df1b4891ef8a16655171c168c23582",
-        "enkyu-diet-pension-certificate-abolition-2026": "59984eef999c0fceacfb1c3dfbf4358f6d03527333d4a667e9e8a9a630604a91",
-        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
-        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62",
-        "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365": "02777fa4ec079e1e2d800c32f694b50ea49df08a8a771abc26d9a59a15c834f1",
-        "industrial-safety-health-sds-notification-2030-amendment": "78a8b6aa33063e6495bf619498320a057a83da59abc4f1fd5d6151f7f2d6e93a",
-        "jogmec-2026-october-bill": "96f71078de7ae1cbd440388c782f2f1dd5f46ebab22dc62e42e69bae20bb8020",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026": "d40c44bfc4341fdcd255731e5fe033e6db73f890572337b69ead876177c27658",
-        "pension-reform-2026-mhlw-ordinance-138": "bab76aa8e2a730ff89cfced10af68b6b2eabce4e3c26b21b50f9fa1b3a0a30da",
-        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2",
-        "waste-management-act-2026-ministerial-ordinance-25": "ac19f88b26431c96e761bec1337db37e5ff3cd140026172ccd29b64b12c1ed96"
-      },
-      "checked_started_at": "2026-12-18T16:58:18.143107+00:00",
-      "source_sha": "a8d7e5403b4d46eea828ca4ade1ff11ebd410d4e",
-      "publish_run_id": "50343268641",
-      "pages_run_id": "50343614231"
-    },
-    "50343722040:1": {
-      "dossiers": [
-        "antarctic-environmental-protection-rules-2026-ordinance-24",
-        "electricity-business-act-2026-cabinet-order-363",
-        "energy-measures-special-account-rules-2026-ordinance-3",
-        "enkyu-diet-pension-certificate-abolition-2026",
-        "food-consumption-tax-temporary-cut-2026-bill",
-        "fusion-energy-promotion-2026-bill",
-        "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365",
-        "industrial-safety-health-sds-notification-2030-amendment",
-        "jogmec-2026-october-bill",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
-        "pension-reform-2026-mhlw-ordinance-138",
-        "plant-variety-priority-examination-cabinet-order-2026",
-        "waste-management-act-2026-ministerial-ordinance-25"
-      ],
-      "dossier_versions": {
-        "antarctic-environmental-protection-rules-2026-ordinance-24": "0a913d5a95790d79c7703bed8e509a75bc99f7cc0f44b99051cfdc63a0517e26",
-        "electricity-business-act-2026-cabinet-order-363": "c200e157ac0eac0e825036dc5a831977c0a058dfe7141b164f08d771900b1862",
-        "energy-measures-special-account-rules-2026-ordinance-3": "e38d40765404321ddc042129a3157c96c4df1b4891ef8a16655171c168c23582",
-        "enkyu-diet-pension-certificate-abolition-2026": "59984eef999c0fceacfb1c3dfbf4358f6d03527333d4a667e9e8a9a630604a91",
-        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
-        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62",
-        "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365": "02777fa4ec079e1e2d800c32f694b50ea49df08a8a771abc26d9a59a15c834f1",
-        "industrial-safety-health-sds-notification-2030-amendment": "78a8b6aa33063e6495bf619498320a057a83da59abc4f1fd5d6151f7f2d6e93a",
-        "jogmec-2026-october-bill": "96f71078de7ae1cbd440388c782f2f1dd5f46ebab22dc62e42e69bae20bb8020",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026": "d40c44bfc4341fdcd255731e5fe033e6db73f890572337b69ead876177c27658",
-        "pension-reform-2026-mhlw-ordinance-138": "bab76aa8e2a730ff89cfced10af68b6b2eabce4e3c26b21b50f9fa1b3a0a30da",
-        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2",
-        "waste-management-act-2026-ministerial-ordinance-25": "ac19f88b26431c96e761bec1337db37e5ff3cd140026172ccd29b64b12c1ed96"
-      },
-      "checked_started_at": "2026-12-18T16:57:07.146505+00:00",
-      "source_sha": "a8d7e5403b4d46eea828ca4ade1ff11ebd410d4e",
-      "publish_run_id": null,
-      "pages_run_id": null
-    },
-    "50227499479:1": {
-      "dossiers": [
-        "antarctic-environmental-protection-rules-2026-ordinance-24",
-        "electricity-business-act-2026-cabinet-order-363",
-        "energy-measures-special-account-rules-2026-ordinance-3",
-        "enkyu-diet-pension-certificate-abolition-2026",
-        "food-consumption-tax-temporary-cut-2026-bill",
-        "fusion-energy-promotion-2026-bill",
-        "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365",
-        "industrial-safety-health-sds-notification-2030-amendment",
-        "jogmec-2026-october-bill",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
-        "pension-reform-2026-mhlw-ordinance-138",
-        "plant-variety-priority-examination-cabinet-order-2026",
-        "waste-management-act-2026-ministerial-ordinance-25"
-      ],
-      "dossier_versions": {
-        "antarctic-environmental-protection-rules-2026-ordinance-24": "0a913d5a95790d79c7703bed8e509a75bc99f7cc0f44b99051cfdc63a0517e26",
-        "electricity-business-act-2026-cabinet-order-363": "c200e157ac0eac0e825036dc5a831977c0a058dfe7141b164f08d771900b1862",
-        "energy-measures-special-account-rules-2026-ordinance-3": "e38d40765404321ddc042129a3157c96c4df1b4891ef8a16655171c168c23582",
-        "enkyu-diet-pension-certificate-abolition-2026": "59984eef999c0fceacfb1c3dfbf4358f6d03527333d4a667e9e8a9a630604a91",
-        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
-        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62",
-        "hot-dip-galvanized-steel-anti-dumping-duty-2026-cabinet-order-365": "02777fa4ec079e1e2d800c32f694b50ea49df08a8a771abc26d9a59a15c834f1",
-        "industrial-safety-health-sds-notification-2030-amendment": "78a8b6aa33063e6495bf619498320a057a83da59abc4f1fd5d6151f7f2d6e93a",
-        "jogmec-2026-october-bill": "96f71078de7ae1cbd440388c782f2f1dd5f46ebab22dc62e42e69bae20bb8020",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026": "d40c44bfc4341fdcd255731e5fe033e6db73f890572337b69ead876177c27658",
-        "pension-reform-2026-mhlw-ordinance-138": "bab76aa8e2a730ff89cfced10af68b6b2eabce4e3c26b21b50f9fa1b3a0a30da",
-        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2",
-        "waste-management-act-2026-ministerial-ordinance-25": "ac19f88b26431c96e761bec1337db37e5ff3cd140026172ccd29b64b12c1ed96"
-      },
-      "checked_started_at": "2026-12-18T04:49:33.350180+00:00",
-      "source_sha": "f1fa0e98ee8ae8263055755a8f2529f86e9e2131",
-      "publish_run_id": "50227009406",
-      "pages_run_id": "50227275603"
-    },
-    "50227101051:1": {
-      "dossiers": [
-        "electricity-business-act-2026-cabinet-order-363",
-        "enkyu-diet-pension-certificate-abolition-2026",
-        "food-consumption-tax-temporary-cut-2026-bill",
-        "fusion-energy-promotion-2026-bill",
-        "industrial-safety-health-sds-notification-2030-amendment",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026",
-        "plant-variety-priority-examination-cabinet-order-2026"
-      ],
-      "dossier_versions": {
-        "electricity-business-act-2026-cabinet-order-363": "c200e157ac0eac0e825036dc5a831977c0a058dfe7141b164f08d771900b1862",
-        "enkyu-diet-pension-certificate-abolition-2026": "59984eef999c0fceacfb1c3dfbf4358f6d03527333d4a667e9e8a9a630604a91",
-        "food-consumption-tax-temporary-cut-2026-bill": "3d3d64a85dfc4d87d15f8e12e26e3103b237e50030fe45d3cf662461390326ae",
-        "fusion-energy-promotion-2026-bill": "25082451862a3dfb2db143754b25d45bd83694e5d0783ece254af93e8ad9aa62",
-        "industrial-safety-health-sds-notification-2030-amendment": "78a8b6aa33063e6495bf619498320a057a83da59abc4f1fd5d6151f7f2d6e93a",
-        "national-public-servants-mutual-aid-short-time-wage-requirement-2026": "d40c44bfc4341fdcd255731e5fe033e6db73f890572337b69ead876177c27658",
-        "plant-variety-priority-examination-cabinet-order-2026": "7e4b7eb598cee6208bd1bd88d0a7d5baf543c15ce49bbc43fe10354b2e0ca7b2"
-      },
-      "checked_started_at": "2026-12-18T04:46:25.113538+00:00",
-      "source_sha": "4559c5449869ff315398005c34b7327a75365ccc",
-      "publish_run_id": "50226702282",
-      "pages_run_id": "50226871961"
     }
   }
 }
