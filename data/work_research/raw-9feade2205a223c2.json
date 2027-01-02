@@ -1,0 +1,771 @@
+{
+  "record": {
+    "id": "raw-9feade2205a223c2",
+    "first_seen_at": "2027-01-02",
+    "source_url": "https://elaws.e-gov.go.jp/document?lawid=340M50000040012_20270101_508M60000040039",
+    "title_ja": "法人税法施行規則の一部を改正する省令",
+    "stage": "In Force",
+    "published_at": "2026-04-14",
+    "area": "Tax / Stamp Duty",
+    "comment_deadline": "",
+    "relevance_score": 30.0,
+    "raw_content_hash": "3edbc8b008c9ae731e066ea53ce43d6af74537190c2c5419432a2514c3f0bcc0",
+    "source_type": "law_api",
+    "raw_summary": "更新一覧日: 20270101; 対象法令: 法人税法施行規則; 法令番号: 昭和四十年大蔵省令第十二号; 改正法令: 法人税法施行規則の一部を改正する省令; 改正法令番号: 令和八年財務省令第三十九号; 公布日: 2026-04-14; 施行日: 2027-01-01",
+    "reason": "awaiting_review"
+  },
+  "law": {
+    "schema_version": 1,
+    "seed_item_id": "raw-9feade2205a223c2",
+    "queue_id": null,
+    "title_ja": "法人税法施行規則の一部を改正する省令",
+    "related_item_ids": [
+      "raw-4b49761182965674",
+      "raw-9feade2205a223c2",
+      "raw-b90668b819d55251",
+      "raw-c7dd8423cb4cbb6d"
+    ],
+    "source_fingerprint": "sha256:1a2f4dd041f77f1f430b25d1f16fb976",
+    "status": "ready",
+    "instruments": [
+      {
+        "status": "ok",
+        "law_id": "340M50000040012",
+        "law_title": "法人税法施行規則",
+        "law_num": "昭和四十年大蔵省令第十二号",
+        "revision_id": "340M50000040012_20270101_508M60000040039",
+        "previous_revision_id": "340M50000040012_20261211_508M60000040018",
+        "amendment_law_id": "508M60000040039",
+        "amendment_law_num": "令和八年財務省令第三十九号",
+        "amendment_law_title": "法人税法施行規則の一部を改正する省令",
+        "promulgation_date": "2026-04-14",
+        "effective_stages": [
+          {
+            "revision_id": "340M50000040012_20280101_508M60000040039",
+            "effective_date": "2028-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20270101_508M60000040039",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20260731_508M60000040039",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20260522_508M60000040039",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20260414_508M60000040039",
+            "effective_date": "2026-04-14",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/340M50000040012",
+          "sha256": "b1f5150c04c9269963ae43e3a2b8b6b0895502987dd41b38e7a3c5d37209710f",
+          "fetched_at": "2027-01-02T02:09:48Z"
+        },
+        "law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040012_20270101_508M60000040039?response_format=json&law_full_text_format=json",
+          "sha256": "c026c33df34e17bfaea6ceda186a5b4a1a3db8a5af346f4ddee7179abc690f3a",
+          "fetched_at": "2027-01-02T02:09:48Z"
+        },
+        "supplementary_provisions": "附 則１ この省令は、公布の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。一 別表六（一）の記載要領の改正規定、別表六（五の二）の記載要領の改正規定及び別表十七（三の六）の記載要領の改正規定令和九年一月一日\n二 別表三（二の二）の記載要領の改正規定（「同条第９項」を「同条第１０項」に改める部分に限る。）令和十年一月一日\n三 別表六（六）の記載要領第一号（１）の改正規定（「）又は」を「）、」に、「）の」を「）又は第４２条の１２の７第２項若しくは第３項（特定生産性向上設備等を取得した場合の法人税額の特別控除）の」に改める部分に限る。）、別表六（六）付表の記載要領第一号（１）の改正規定（「）又は」を「）、」に、「）の」を「）又は第４２条の１２の７第３項（特定生産性向上設備等を取得した場合の法人税額の特別控除）の」に改める部分に限る。）、別表六（七）の記載要領第一号に次のように加える改正規定、同第三号の改正規定（「）又は」を「）、第２７条の１２の７第６項第１号（特定生産性向上設備等を取得した場合の特別償却又は法人税額の特別控除）又は」に改める部分に限る。）、同第二号の改正規定及び別表六（二十七）を別表六（二十六）とし、同表の次に一表を加える改正規定（別表六（二十七）を別表六（二十六）とする部分を除く。）並びに附則第五項の規定経済社会情勢の変化を踏まえた企業の事業活動の持続的な発展を図るための産業競争力強化法等の一部を改正する法律（令和八年法律第号）の施行の日\n四 別表十六（三）の表の改正規定、同表の記載要領第四号の改正規定、同第六号の改正規定及び同第十二号（２）の改正規定並びに附則第六項の規定二酸化炭素の貯留事業に関する法律（令和六年法律第三十八号）の施行の日\n２ 改正後の法人税法施行規則（以下「新規則」という。）第三十八条の五十一第二項及び第六十一条の九第二項の規定は、法人（人格のない社団等を含む。以下同じ。）の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。\n３ 新規則第三十八条の六十八第二項及び第六十一条の十一第二項の規定は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。\n４ 別段の定めがあるものを除き、新規則別表の書式は、法人の令和八年四月一日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。\n５ 新規則別表六（二十七）の書式は、法人の附則第一項第三号に定める日以後に終了する事業年度の所得に対する法人税について適用する。\n６ 新規則別表十六（三）の書式は、法人の附則第一項第四号に定める日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。\n７ 新規則別表二十一及び別表二十一付表の書式は、法人の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。\n８ 新規則別表二十二から別表二十二付表二までの書式は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。\n９ この省令の施行の日から附則第一項第四号に定める日の前日までの間における新規則別表十六（三）の書式の適用については、同表の記載要領第一号中「若しくは生産高等比例法（同項第５号ロに規定する生産高等比例法をいう。）により」とあるのは、「により」とする。",
+        "effective_sentences": [
+          "附 則１ この省令は、公布の日から施行する。",
+          "ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+        ],
+        "transitional_sentences": [
+          "２ 改正後の法人税法施行規則（以下「新規則」という。）第三十八条の五十一第二項及び第六十一条の九第二項の規定は、法人（人格のない社団等を含む。以下同じ。）の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "３ 新規則第三十八条の六十八第二項及び第六十一条の十一第二項の規定は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。",
+          "４ 別段の定めがあるものを除き、新規則別表の書式は、法人の令和八年四月一日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "５ 新規則別表六（二十七）の書式は、法人の附則第一項第三号に定める日以後に終了する事業年度の所得に対する法人税について適用する。",
+          "６ 新規則別表十六（三）の書式は、法人の附則第一項第四号に定める日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "７ 新規則別表二十一及び別表二十一付表の書式は、法人の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "８ 新規則別表二十二から別表二十二付表二までの書式は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。"
+        ],
+        "previous_law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040012_20261211_508M60000040018?response_format=json&law_full_text_format=json",
+          "sha256": "5c64ec5926f3c2c90b2b27adc0de8989e3d9bc4d10bd1f17d6a51778a143a654",
+          "fetched_at": "2027-01-02T02:09:49Z"
+        },
+        "diff": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "counts": {
+            "added": 0,
+            "changed": 0,
+            "citation_only": 0,
+            "removed": 0
+          }
+        },
+        "text_status": "ok",
+        "delegation_sentences": [],
+        "modality_sentences": [],
+        "raw_id": "raw-4b49761182965674"
+      },
+      {
+        "status": "ok",
+        "law_id": "340M50000040012",
+        "law_title": "法人税法施行規則",
+        "law_num": "昭和四十年大蔵省令第十二号",
+        "revision_id": "340M50000040012_20270101_508M60000040039",
+        "previous_revision_id": "340M50000040012_20261211_508M60000040018",
+        "amendment_law_id": "508M60000040039",
+        "amendment_law_num": "令和八年財務省令第三十九号",
+        "amendment_law_title": "法人税法施行規則の一部を改正する省令",
+        "promulgation_date": "2026-04-14",
+        "effective_stages": [
+          {
+            "revision_id": "340M50000040012_20280101_508M60000040039",
+            "effective_date": "2028-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20270101_508M60000040039",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20260731_508M60000040039",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20260522_508M60000040039",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20260414_508M60000040039",
+            "effective_date": "2026-04-14",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/340M50000040012",
+          "sha256": "b1f5150c04c9269963ae43e3a2b8b6b0895502987dd41b38e7a3c5d37209710f",
+          "fetched_at": "2027-01-02T02:09:48Z"
+        },
+        "law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040012_20270101_508M60000040039?response_format=json&law_full_text_format=json",
+          "sha256": "c026c33df34e17bfaea6ceda186a5b4a1a3db8a5af346f4ddee7179abc690f3a",
+          "fetched_at": "2027-01-02T02:09:48Z"
+        },
+        "supplementary_provisions": "附 則１ この省令は、公布の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。一 別表六（一）の記載要領の改正規定、別表六（五の二）の記載要領の改正規定及び別表十七（三の六）の記載要領の改正規定令和九年一月一日\n二 別表三（二の二）の記載要領の改正規定（「同条第９項」を「同条第１０項」に改める部分に限る。）令和十年一月一日\n三 別表六（六）の記載要領第一号（１）の改正規定（「）又は」を「）、」に、「）の」を「）又は第４２条の１２の７第２項若しくは第３項（特定生産性向上設備等を取得した場合の法人税額の特別控除）の」に改める部分に限る。）、別表六（六）付表の記載要領第一号（１）の改正規定（「）又は」を「）、」に、「）の」を「）又は第４２条の１２の７第３項（特定生産性向上設備等を取得した場合の法人税額の特別控除）の」に改める部分に限る。）、別表六（七）の記載要領第一号に次のように加える改正規定、同第三号の改正規定（「）又は」を「）、第２７条の１２の７第６項第１号（特定生産性向上設備等を取得した場合の特別償却又は法人税額の特別控除）又は」に改める部分に限る。）、同第二号の改正規定及び別表六（二十七）を別表六（二十六）とし、同表の次に一表を加える改正規定（別表六（二十七）を別表六（二十六）とする部分を除く。）並びに附則第五項の規定経済社会情勢の変化を踏まえた企業の事業活動の持続的な発展を図るための産業競争力強化法等の一部を改正する法律（令和八年法律第号）の施行の日\n四 別表十六（三）の表の改正規定、同表の記載要領第四号の改正規定、同第六号の改正規定及び同第十二号（２）の改正規定並びに附則第六項の規定二酸化炭素の貯留事業に関する法律（令和六年法律第三十八号）の施行の日\n２ 改正後の法人税法施行規則（以下「新規則」という。）第三十八条の五十一第二項及び第六十一条の九第二項の規定は、法人（人格のない社団等を含む。以下同じ。）の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。\n３ 新規則第三十八条の六十八第二項及び第六十一条の十一第二項の規定は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。\n４ 別段の定めがあるものを除き、新規則別表の書式は、法人の令和八年四月一日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。\n５ 新規則別表六（二十七）の書式は、法人の附則第一項第三号に定める日以後に終了する事業年度の所得に対する法人税について適用する。\n６ 新規則別表十六（三）の書式は、法人の附則第一項第四号に定める日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。\n７ 新規則別表二十一及び別表二十一付表の書式は、法人の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。\n８ 新規則別表二十二から別表二十二付表二までの書式は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。\n９ この省令の施行の日から附則第一項第四号に定める日の前日までの間における新規則別表十六（三）の書式の適用については、同表の記載要領第一号中「若しくは生産高等比例法（同項第５号ロに規定する生産高等比例法をいう。）により」とあるのは、「により」とする。",
+        "effective_sentences": [
+          "附 則１ この省令は、公布の日から施行する。",
+          "ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+        ],
+        "transitional_sentences": [
+          "２ 改正後の法人税法施行規則（以下「新規則」という。）第三十八条の五十一第二項及び第六十一条の九第二項の規定は、法人（人格のない社団等を含む。以下同じ。）の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "３ 新規則第三十八条の六十八第二項及び第六十一条の十一第二項の規定は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。",
+          "４ 別段の定めがあるものを除き、新規則別表の書式は、法人の令和八年四月一日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "５ 新規則別表六（二十七）の書式は、法人の附則第一項第三号に定める日以後に終了する事業年度の所得に対する法人税について適用する。",
+          "６ 新規則別表十六（三）の書式は、法人の附則第一項第四号に定める日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "７ 新規則別表二十一及び別表二十一付表の書式は、法人の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "８ 新規則別表二十二から別表二十二付表二までの書式は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。"
+        ],
+        "previous_law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040012_20261211_508M60000040018?response_format=json&law_full_text_format=json",
+          "sha256": "5c64ec5926f3c2c90b2b27adc0de8989e3d9bc4d10bd1f17d6a51778a143a654",
+          "fetched_at": "2027-01-02T02:09:49Z"
+        },
+        "diff": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "counts": {
+            "added": 0,
+            "changed": 0,
+            "citation_only": 0,
+            "removed": 0
+          }
+        },
+        "text_status": "ok",
+        "delegation_sentences": [],
+        "modality_sentences": [],
+        "raw_id": "raw-9feade2205a223c2"
+      },
+      {
+        "status": "ok",
+        "law_id": "340M50000040012",
+        "law_title": "法人税法施行規則",
+        "law_num": "昭和四十年大蔵省令第十二号",
+        "revision_id": "340M50000040012_20260731_508M60000040039",
+        "previous_revision_id": "340M50000040012_20260522_508M60000040039",
+        "amendment_law_id": "508M60000040039",
+        "amendment_law_num": "令和八年財務省令第三十九号",
+        "amendment_law_title": "法人税法施行規則の一部を改正する省令",
+        "promulgation_date": "2026-04-14",
+        "effective_stages": [
+          {
+            "revision_id": "340M50000040012_20280101_508M60000040039",
+            "effective_date": "2028-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20270101_508M60000040039",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20260731_508M60000040039",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20260522_508M60000040039",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20260414_508M60000040039",
+            "effective_date": "2026-04-14",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/340M50000040012",
+          "sha256": "b1f5150c04c9269963ae43e3a2b8b6b0895502987dd41b38e7a3c5d37209710f",
+          "fetched_at": "2027-01-02T02:09:48Z"
+        },
+        "law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040012_20260731_508M60000040039?response_format=json&law_full_text_format=json",
+          "sha256": "c3290fa9972461f4e684b0b050301f5ca0c5436f4dac96d709a4f677b8c0d2db",
+          "fetched_at": "2027-01-02T02:09:50Z"
+        },
+        "supplementary_provisions": "附 則１ この省令は、公布の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。一 別表六（一）の記載要領の改正規定、別表六（五の二）の記載要領の改正規定及び別表十七（三の六）の記載要領の改正規定令和九年一月一日\n二 別表三（二の二）の記載要領の改正規定（「同条第９項」を「同条第１０項」に改める部分に限る。）令和十年一月一日\n三 別表六（六）の記載要領第一号（１）の改正規定（「）又は」を「）、」に、「）の」を「）又は第４２条の１２の７第２項若しくは第３項（特定生産性向上設備等を取得した場合の法人税額の特別控除）の」に改める部分に限る。）、別表六（六）付表の記載要領第一号（１）の改正規定（「）又は」を「）、」に、「）の」を「）又は第４２条の１２の７第３項（特定生産性向上設備等を取得した場合の法人税額の特別控除）の」に改める部分に限る。）、別表六（七）の記載要領第一号に次のように加える改正規定、同第三号の改正規定（「）又は」を「）、第２７条の１２の７第６項第１号（特定生産性向上設備等を取得した場合の特別償却又は法人税額の特別控除）又は」に改める部分に限る。）、同第二号の改正規定及び別表六（二十七）を別表六（二十六）とし、同表の次に一表を加える改正規定（別表六（二十七）を別表六（二十六）とする部分を除く。）並びに附則第五項の規定経済社会情勢の変化を踏まえた企業の事業活動の持続的な発展を図るための産業競争力強化法等の一部を改正する法律（令和八年法律第号）の施行の日\n四 別表十六（三）の表の改正規定、同表の記載要領第四号の改正規定、同第六号の改正規定及び同第十二号（２）の改正規定並びに附則第六項の規定二酸化炭素の貯留事業に関する法律（令和六年法律第三十八号）の施行の日\n２ 改正後の法人税法施行規則（以下「新規則」という。）第三十八条の五十一第二項及び第六十一条の九第二項の規定は、法人（人格のない社団等を含む。以下同じ。）の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。\n３ 新規則第三十八条の六十八第二項及び第六十一条の十一第二項の規定は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。\n４ 別段の定めがあるものを除き、新規則別表の書式は、法人の令和八年四月一日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。\n５ 新規則別表六（二十七）の書式は、法人の附則第一項第三号に定める日以後に終了する事業年度の所得に対する法人税について適用する。\n６ 新規則別表十六（三）の書式は、法人の附則第一項第四号に定める日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。\n７ 新規則別表二十一及び別表二十一付表の書式は、法人の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。\n８ 新規則別表二十二から別表二十二付表二までの書式は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。\n９ この省令の施行の日から附則第一項第四号に定める日の前日までの間における新規則別表十六（三）の書式の適用については、同表の記載要領第一号中「若しくは生産高等比例法（同項第５号ロに規定する生産高等比例法をいう。）により」とあるのは、「により」とする。",
+        "effective_sentences": [
+          "附 則１ この省令は、公布の日から施行する。",
+          "ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+        ],
+        "transitional_sentences": [
+          "２ 改正後の法人税法施行規則（以下「新規則」という。）第三十八条の五十一第二項及び第六十一条の九第二項の規定は、法人（人格のない社団等を含む。以下同じ。）の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "３ 新規則第三十八条の六十八第二項及び第六十一条の十一第二項の規定は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。",
+          "４ 別段の定めがあるものを除き、新規則別表の書式は、法人の令和八年四月一日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "５ 新規則別表六（二十七）の書式は、法人の附則第一項第三号に定める日以後に終了する事業年度の所得に対する法人税について適用する。",
+          "６ 新規則別表十六（三）の書式は、法人の附則第一項第四号に定める日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "７ 新規則別表二十一及び別表二十一付表の書式は、法人の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "８ 新規則別表二十二から別表二十二付表二までの書式は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。"
+        ],
+        "previous_law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040012_20260522_508M60000040039?response_format=json&law_full_text_format=json",
+          "sha256": "9202be008ec1c1225567f4eaf4ef905dc0804e4e8d02e1f31b86fbb5051275a5",
+          "fetched_at": "2027-01-02T02:09:50Z"
+        },
+        "diff": {
+          "added": [
+            {
+              "path": "別表等[別表六（二十七）]",
+              "label": "別表等[別表六（二十七）]",
+              "new": "別表六（二十七） 特定生産性向上設備等を取得した場合の法人税額の特別控除に関する明細書"
+            }
+          ],
+          "changed": [],
+          "removed": [],
+          "counts": {
+            "added": 1,
+            "changed": 0,
+            "citation_only": 0,
+            "removed": 0
+          }
+        },
+        "text_status": "ok",
+        "delegation_sentences": [],
+        "modality_sentences": [],
+        "raw_id": "raw-b90668b819d55251"
+      },
+      {
+        "status": "ok",
+        "law_id": "340M50000040012",
+        "law_title": "法人税法施行規則",
+        "law_num": "昭和四十年大蔵省令第十二号",
+        "revision_id": "340M50000040012_20280101_508M60000040039",
+        "previous_revision_id": "340M50000040012_20270901_508M60000040030",
+        "amendment_law_id": "508M60000040039",
+        "amendment_law_num": "令和八年財務省令第三十九号",
+        "amendment_law_title": "法人税法施行規則の一部を改正する省令",
+        "promulgation_date": "2026-04-14",
+        "effective_stages": [
+          {
+            "revision_id": "340M50000040012_20280101_508M60000040039",
+            "effective_date": "2028-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20270101_508M60000040039",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20260731_508M60000040039",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20260522_508M60000040039",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "340M50000040012_20260414_508M60000040039",
+            "effective_date": "2026-04-14",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/340M50000040012",
+          "sha256": "b1f5150c04c9269963ae43e3a2b8b6b0895502987dd41b38e7a3c5d37209710f",
+          "fetched_at": "2027-01-02T02:09:48Z"
+        },
+        "law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040012_20280101_508M60000040039?response_format=json&law_full_text_format=json",
+          "sha256": "fb72d60353823bfa3a0e33b7e5db77262dbacafc24b892b1e9e7f39d63a6e924",
+          "fetched_at": "2027-01-02T02:09:51Z"
+        },
+        "supplementary_provisions": "附 則１ この省令は、公布の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。一 別表六（一）の記載要領の改正規定、別表六（五の二）の記載要領の改正規定及び別表十七（三の六）の記載要領の改正規定令和九年一月一日\n二 別表三（二の二）の記載要領の改正規定（「同条第９項」を「同条第１０項」に改める部分に限る。）令和十年一月一日\n三 別表六（六）の記載要領第一号（１）の改正規定（「）又は」を「）、」に、「）の」を「）又は第４２条の１２の７第２項若しくは第３項（特定生産性向上設備等を取得した場合の法人税額の特別控除）の」に改める部分に限る。）、別表六（六）付表の記載要領第一号（１）の改正規定（「）又は」を「）、」に、「）の」を「）又は第４２条の１２の７第３項（特定生産性向上設備等を取得した場合の法人税額の特別控除）の」に改める部分に限る。）、別表六（七）の記載要領第一号に次のように加える改正規定、同第三号の改正規定（「）又は」を「）、第２７条の１２の７第６項第１号（特定生産性向上設備等を取得した場合の特別償却又は法人税額の特別控除）又は」に改める部分に限る。）、同第二号の改正規定及び別表六（二十七）を別表六（二十六）とし、同表の次に一表を加える改正規定（別表六（二十七）を別表六（二十六）とする部分を除く。）並びに附則第五項の規定経済社会情勢の変化を踏まえた企業の事業活動の持続的な発展を図るための産業競争力強化法等の一部を改正する法律（令和八年法律第号）の施行の日\n四 別表十六（三）の表の改正規定、同表の記載要領第四号の改正規定、同第六号の改正規定及び同第十二号（２）の改正規定並びに附則第六項の規定二酸化炭素の貯留事業に関する法律（令和六年法律第三十八号）の施行の日\n２ 改正後の法人税法施行規則（以下「新規則」という。）第三十八条の五十一第二項及び第六十一条の九第二項の規定は、法人（人格のない社団等を含む。以下同じ。）の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。\n３ 新規則第三十八条の六十八第二項及び第六十一条の十一第二項の規定は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。\n４ 別段の定めがあるものを除き、新規則別表の書式は、法人の令和八年四月一日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。\n５ 新規則別表六（二十七）の書式は、法人の附則第一項第三号に定める日以後に終了する事業年度の所得に対する法人税について適用する。\n６ 新規則別表十六（三）の書式は、法人の附則第一項第四号に定める日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。\n７ 新規則別表二十一及び別表二十一付表の書式は、法人の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。\n８ 新規則別表二十二から別表二十二付表二までの書式は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。\n９ この省令の施行の日から附則第一項第四号に定める日の前日までの間における新規則別表十六（三）の書式の適用については、同表の記載要領第一号中「若しくは生産高等比例法（同項第５号ロに規定する生産高等比例法をいう。）により」とあるのは、「により」とする。",
+        "effective_sentences": [
+          "附 則１ この省令は、公布の日から施行する。",
+          "ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+        ],
+        "transitional_sentences": [
+          "２ 改正後の法人税法施行規則（以下「新規則」という。）第三十八条の五十一第二項及び第六十一条の九第二項の規定は、法人（人格のない社団等を含む。以下同じ。）の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "３ 新規則第三十八条の六十八第二項及び第六十一条の十一第二項の規定は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。",
+          "４ 別段の定めがあるものを除き、新規則別表の書式は、法人の令和八年四月一日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "５ 新規則別表六（二十七）の書式は、法人の附則第一項第三号に定める日以後に終了する事業年度の所得に対する法人税について適用する。",
+          "６ 新規則別表十六（三）の書式は、法人の附則第一項第四号に定める日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "７ 新規則別表二十一及び別表二十一付表の書式は、法人の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "８ 新規則別表二十二から別表二十二付表二までの書式は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。"
+        ],
+        "previous_law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040012_20270901_508M60000040030?response_format=json&law_full_text_format=json",
+          "sha256": "3851284842e54a66af775aa089c2a6b91414f4f8658bc5ccf524c83a0b80030e",
+          "fetched_at": "2027-01-02T02:09:51Z"
+        },
+        "diff": {
+          "added": [],
+          "changed": [],
+          "removed": [],
+          "counts": {
+            "added": 0,
+            "changed": 0,
+            "citation_only": 0,
+            "removed": 0
+          }
+        },
+        "text_status": "ok",
+        "delegation_sentences": [],
+        "modality_sentences": [],
+        "raw_id": "raw-c7dd8423cb4cbb6d"
+      }
+    ],
+    "drafts": [],
+    "fetch_errors": [],
+    "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+    "facts": {
+      "instrument_form": {
+        "status": "machine_confirmed",
+        "value": "in_force_instrument",
+        "stage": "partially_in_force",
+        "evidence": [
+          "340M50000040012_20270101_508M60000040039"
+        ]
+      },
+      "promulgation_date": {
+        "status": "machine_confirmed",
+        "value": "2026-04-14",
+        "evidence": [
+          "340M50000040012_20270101_508M60000040039",
+          "340M50000040012_20270101_508M60000040039",
+          "340M50000040012_20260731_508M60000040039",
+          "340M50000040012_20280101_508M60000040039"
+        ]
+      },
+      "effective_date": {
+        "status": "machine_confirmed",
+        "value": [
+          "2026-04-14",
+          "2026-05-22",
+          "2026-07-31",
+          "2027-01-01",
+          "2028-01-01"
+        ],
+        "delegated": [],
+        "evidence": [
+          "340M50000040012_20260414_508M60000040039",
+          "340M50000040012_20260522_508M60000040039",
+          "340M50000040012_20260731_508M60000040039",
+          "340M50000040012_20270101_508M60000040039",
+          "340M50000040012_20280101_508M60000040039"
+        ]
+      },
+      "partial_effective_date": {
+        "status": "machine_confirmed",
+        "value": [
+          "2026-04-14",
+          "2026-05-22",
+          "2026-07-31",
+          "2027-01-01",
+          "2028-01-01"
+        ],
+        "note": "several commencement stages"
+      },
+      "amended_provisions": {
+        "status": "machine_confirmed",
+        "value": [
+          "別表等[別表六（二十七）]"
+        ],
+        "evidence": [
+          "340M50000040012_20270101_508M60000040039",
+          "340M50000040012_20270101_508M60000040039",
+          "340M50000040012_20260731_508M60000040039",
+          "340M50000040012_20280101_508M60000040039"
+        ]
+      },
+      "old_vs_new": {
+        "status": "requires_ai",
+        "note": "diff below is exact; describe its legal effect from the quoted texts"
+      },
+      "transitional_measures": {
+        "status": "requires_ai",
+        "value": [
+          "２ 改正後の法人税法施行規則（以下「新規則」という。）第三十八条の五十一第二項及び第六十一条の九第二項の規定は、法人（人格のない社団等を含む。以下同じ。）の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "３ 新規則第三十八条の六十八第二項及び第六十一条の十一第二項の規定は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。",
+          "４ 別段の定めがあるものを除き、新規則別表の書式は、法人の令和八年四月一日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "５ 新規則別表六（二十七）の書式は、法人の附則第一項第三号に定める日以後に終了する事業年度の所得に対する法人税について適用する。",
+          "６ 新規則別表十六（三）の書式は、法人の附則第一項第四号に定める日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "７ 新規則別表二十一及び別表二十一付表の書式は、法人の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "８ 新規則別表二十二から別表二十二付表二までの書式は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。",
+          "２ 改正後の法人税法施行規則（以下「新規則」という。）第三十八条の五十一第二項及び第六十一条の九第二項の規定は、法人（人格のない社団等を含む。以下同じ。）の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "３ 新規則第三十八条の六十八第二項及び第六十一条の十一第二項の規定は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。",
+          "４ 別段の定めがあるものを除き、新規則別表の書式は、法人の令和八年四月一日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "５ 新規則別表六（二十七）の書式は、法人の附則第一項第三号に定める日以後に終了する事業年度の所得に対する法人税について適用する。",
+          "６ 新規則別表十六（三）の書式は、法人の附則第一項第四号に定める日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "７ 新規則別表二十一及び別表二十一付表の書式は、法人の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "８ 新規則別表二十二から別表二十二付表二までの書式は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。",
+          "２ 改正後の法人税法施行規則（以下「新規則」という。）第三十八条の五十一第二項及び第六十一条の九第二項の規定は、法人（人格のない社団等を含む。以下同じ。）の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "３ 新規則第三十八条の六十八第二項及び第六十一条の十一第二項の規定は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。",
+          "４ 別段の定めがあるものを除き、新規則別表の書式は、法人の令和八年四月一日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "５ 新規則別表六（二十七）の書式は、法人の附則第一項第三号に定める日以後に終了する事業年度の所得に対する法人税について適用する。",
+          "６ 新規則別表十六（三）の書式は、法人の附則第一項第四号に定める日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "７ 新規則別表二十一及び別表二十一付表の書式は、法人の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "８ 新規則別表二十二から別表二十二付表二までの書式は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。",
+          "２ 改正後の法人税法施行規則（以下「新規則」という。）第三十八条の五十一第二項及び第六十一条の九第二項の規定は、法人（人格のない社団等を含む。以下同じ。）の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "３ 新規則第三十八条の六十八第二項及び第六十一条の十一第二項の規定は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。",
+          "４ 別段の定めがあるものを除き、新規則別表の書式は、法人の令和八年四月一日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "５ 新規則別表六（二十七）の書式は、法人の附則第一項第三号に定める日以後に終了する事業年度の所得に対する法人税について適用する。",
+          "６ 新規則別表十六（三）の書式は、法人の附則第一項第四号に定める日以後に終了する事業年度の所得に対する法人税について適用し、法人の同日前に終了した事業年度の所得に対する法人税については、なお従前の例による。",
+          "７ 新規則別表二十一及び別表二十一付表の書式は、法人の令和八年四月一日以後に開始する対象会計年度の国際最低課税残余額に対する法人税について適用する。",
+          "８ 新規則別表二十二から別表二十二付表二までの書式は、法人の令和八年四月一日以後に開始する対象会計年度の国内最低課税額に対する法人税について適用する。"
+        ],
+        "note": "transitional sentences found in the amending instrument's supplementary provisions"
+      },
+      "delegation": {
+        "status": "requires_ai",
+        "value": [],
+        "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+      },
+      "scope": {
+        "status": "requires_ai"
+      },
+      "obligation_type": {
+        "status": "requires_ai",
+        "hints": []
+      },
+      "policy_background": {
+        "status": "requires_ai"
+      },
+      "business_impact": {
+        "status": "requires_ai"
+      }
+    },
+    "case_file_template": {
+      "schema_version": 1,
+      "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+      "kind": "new",
+      "queue_id": null,
+      "seed_item_id": "raw-9feade2205a223c2",
+      "hold": null,
+      "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/340M50000040012",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2027-01-02T02:09:48Z",
+          "sha256": "b1f5150c04c9269963ae43e3a2b8b6b0895502987dd41b38e7a3c5d37209710f",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-9feade2205a223c2"
+        },
+        {
+          "id": "s2",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040012_20270101_508M60000040039?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2027-01-02T02:09:48Z",
+          "sha256": "c026c33df34e17bfaea6ceda186a5b4a1a3db8a5af346f4ddee7179abc690f3a",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-9feade2205a223c2"
+        },
+        {
+          "id": "s3",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040012_20261211_508M60000040018?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2027-01-02T02:09:49Z",
+          "sha256": "5c64ec5926f3c2c90b2b27adc0de8989e3d9bc4d10bd1f17d6a51778a143a654",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-9feade2205a223c2"
+        },
+        {
+          "id": "s4",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040012_20260731_508M60000040039?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2027-01-02T02:09:50Z",
+          "sha256": "c3290fa9972461f4e684b0b050301f5ca0c5436f4dac96d709a4f677b8c0d2db",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-9feade2205a223c2"
+        },
+        {
+          "id": "s5",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040012_20260522_508M60000040039?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2027-01-02T02:09:50Z",
+          "sha256": "9202be008ec1c1225567f4eaf4ef905dc0804e4e8d02e1f31b86fbb5051275a5",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-9feade2205a223c2"
+        },
+        {
+          "id": "s6",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040012_20280101_508M60000040039?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2027-01-02T02:09:51Z",
+          "sha256": "fb72d60353823bfa3a0e33b7e5db77262dbacafc24b892b1e9e7f39d63a6e924",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-9feade2205a223c2"
+        },
+        {
+          "id": "s7",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040012_20270901_508M60000040030?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2027-01-02T02:09:51Z",
+          "sha256": "3851284842e54a66af775aa089c2a6b91414f4f8658bc5ccf524c83a0b80030e",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-9feade2205a223c2"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f1",
+          "category": "instrument_form",
+          "status": "confirmed",
+          "statement": "e-Gov records the amendment as partially_in_force (in_force_instrument) as of the evidence date.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-9feade2205a223c2#instrument_form",
+          "value": "in_force_instrument"
+        },
+        {
+          "id": "f2",
+          "category": "promulgation_date",
+          "status": "confirmed",
+          "statement": "Promulgated 2026-04-14 (e-Gov revision record).",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "evidence_ref": "raw-9feade2205a223c2#promulgation_date"
+        },
+        {
+          "id": "f3",
+          "category": "effective_date",
+          "status": "confirmed",
+          "statement": "Effective ['2026-04-14', '2026-05-22', '2026-07-31', '2027-01-01', '2028-01-01'] (e-Gov revision record).",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "evidence_ref": "raw-9feade2205a223c2#effective_date"
+        },
+        {
+          "id": "f4",
+          "category": "partial_effective_date",
+          "status": "confirmed",
+          "statement": "Several commencement stages: 2026-04-14, 2026-05-22, 2026-07-31, 2027-01-01, 2028-01-01",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-9feade2205a223c2#partial_effective_date"
+        },
+        {
+          "id": "f5",
+          "category": "amended_provisions",
+          "status": "confirmed",
+          "statement": "Provisions changed (e-Gov old/new text): 別表等[別表六（二十七）]",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "evidence_ref": "raw-9feade2205a223c2#amended_provisions"
+        },
+        {
+          "id": "f6",
+          "category": "old_vs_new",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f7",
+          "category": "scope",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f8",
+          "category": "obligation_type",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f9",
+          "category": "transitional_measures",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f10",
+          "category": "delegation",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f11",
+          "category": "policy_background",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f12",
+          "category": "business_impact",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        }
+      ],
+      "unresolved": []
+    }
+  },
+  "attempt": "2027-01-02"
+}
