@@ -1,0 +1,72 @@
+{
+  "raw-9c3ec4e0bf350df9": {
+    "raw_content_hash": "3656a6f3311a9146f202872bbb3b65cb5842d6cb4685c1bf629b012d3803864f",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260731076.htm",
+      "https://www.mhlw.go.jp/content/001709113.pdf",
+      "https://www.mhlw.go.jp/hourei/doc/hourei/H261126H0010.pdf",
+      "https://www.mhlw.go.jp/content/10900000/001786772.pdf",
+      "https://www.mhlw.go.jp/web/t_doc?dataId=79015000&dataType=0&pageNo=1"
+    ],
+    "evidence": "old_new",
+    "provisions": "予防接種法2条1項、13条4項。令和八年法律第七十六号本則・附則1項、政令第357号、厚労省新旧対照条文1・2頁、感発1228第1号第1・5。",
+    "unverified": "なし",
+    "review_note": "旧法のワクチン限定と新法の特定医薬品の定義、調査協力を求め得る相手方の変更を照合。製剤の要件と個別の定期接種指定を区別した。　対象版 323AC0000000068_20270101_508AC0000000076",
+    "impact_level": "Medium",
+    "impact_reason": "該当する抗体製剤の製造販売業者にも、厚生労働大臣から調査協力を求められる可能性が生じる。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年7月31日公布の令和八年法律第七十六号により、予防接種法（昭和二十三年法律第六十八号）2条1項の定義が2027年1月1日に変わった。予防接種に使う医薬品をワクチンから特定医薬品に広げた。疾病の予防に有効と確認され、単クローン抗体を有効成分とし、効果がワクチンと同程度に長く続く医薬品も含む。",
+      "business_impact_ja": "厚生労働大臣は定期の予防接種等の適正な実施に必要と認めるとき、13条4項に基づき対象の抗体製剤の製造販売業者にも調査への協力を求められる。全ての抗体製剤が定期接種の対象になるわけではない。",
+      "recommended_action_ja": "製造販売業者の薬事担当は、協力要請を受けた際に対象製剤と調査事項を確認する。今回の改正で一律の定期報告期限が設けられたわけではない。"
+    },
+    "en": {
+      "title_en": "Japan expands the definition of immunization under the Immunization Act (Act No. 68 of 1948)",
+      "summary_en": "Act No. 76 of 2026, promulgated July 31, 2026, amended Article 2(1) effective January 1, 2027. The definition now covers specified medicines beyond vaccines. It includes products confirmed to prevent disease that contain a monoclonal antibody as an active ingredient and have an effect lasting about as long as that of a vaccine.",
+      "business_impact_en": "Under Article 13(4), the health minister may also ask marketing authorization holders for qualifying antibody products to assist with an investigation when necessary for proper implementation of routine immunizations and related programs. Not all antibody products qualify for routine use.",
+      "recommended_action_en": "Regulatory affairs teams should check the product and scope of the investigation when a request arrives. The amendment sets no uniform periodic reporting deadline."
+    },
+    "zh": {
+      "title": "日本《预防接种法》（1948年法律第68号）扩大预防接种的定义范围",
+      "summary": "2026年7月31日公布的第76号法律对第2条第1款的修订于2027年1月1日施行。预防接种所用药品由疫苗扩展至特定药品，也包括以单克隆抗体为活性成分、经确认能有效预防疾病且效果持续时间与疫苗相当的药品。",
+      "business_impact": "厚生劳动大臣认为有必要确保定期预防接种等妥善实施时，可依据第13条第4款要求相关抗体制剂的上市许可持有人协助调查。并非所有抗体制剂都纳入定期接种范围。",
+      "recommended_action": "企业药事部门宜在收到协助请求时核对涉及的制剂和调查事项。此次修订未统一设定定期报告期限。"
+    }
+  },
+  "raw-c466488ceb7d4b52": {
+    "raw_content_hash": "2f8596bb89547ee464221671c6fba8b5931224a2abd6a3c632b793c3323c02a4",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/22120260731076.htm",
+      "https://www.mhlw.go.jp/content/001709113.pdf",
+      "https://www.mhlw.go.jp/hourei/doc/hourei/H261126H0010.pdf",
+      "https://www.mhlw.go.jp/content/10900000/001786772.pdf",
+      "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21020221209096.htm"
+    ],
+    "evidence": "old_new",
+    "provisions": "新型インフルエンザ等対策特別措置法31条の2第1・2項。令和八年法律第七十六号附則1・2項、政令第357号、厚労省新旧対照条文5頁、感発1228第1号第1・5。",
+    "unverified": "なし",
+    "review_note": "旧規定と改正附則の置換を対照。歯科医師への要請の対象と、要請に応じた場合の場所・期間の限定を区別した。　対象版 424AC0000000031_20270101_508AC0000000076",
+    "impact_level": "Medium",
+    "impact_reason": "要請を行う行政機関と協力する歯科医師は、注射できる製剤と要請の具体的な範囲を照合する必要がある。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2026年7月31日公布の令和八年法律第七十六号附則2項が新型インフルエンザ等対策特別措置法（平成二十四年法律第三十一号）31条の2第1項を改正した。2027年1月1日から歯科医師に注射を要請できる対象が、ワクチンから一定の抗体製剤も含む予防接種法上の特定医薬品に広がった。",
+      "business_impact_ja": "厚生労働大臣と都道府県知事は、31条2・3項の要請又は同条4項の指示をしてもなお医療関係者の確保が困難で、人員確保が特に必要な場合に要請できる。歯科医師に一般的な注射権限を与える改正ではない。",
+      "recommended_action_ja": "行政の担当者は要請時に場所・期間など必要事項を示す。応じる歯科医師は実施前に対象製剤を確認し、指定された場所と期間内に診療の補助として行う。"
+    },
+    "en": {
+      "title_en": "Japan expands requests to dentists under the Pandemic Influenza Special Measures Act (Act No. 31 of 2012)",
+      "summary_en": "Supplementary paragraph 2 of Act No. 76 of 2026, promulgated July 31, 2026, amended Article 31-2(1). From January 1, 2027, requests to dentists to give injections can cover specified medicines under the Immunization Act, including certain antibody products as well as vaccines.",
+      "business_impact_en": "The health minister and prefectural governors may make a request when securing medical personnel remains difficult despite requests under Article 31(2) or (3) or directions under Article 31(4), and staffing is particularly necessary. Dentists gain no general authority to give injections.",
+      "recommended_action_en": "Officials must specify the location, period and other necessary details when making the request. Dentists who agree should check the product beforehand and give injections only as clinical assistance at the specified location during that period."
+    },
+    "zh": {
+      "title": "日本《新型流感等对策特别措施法》（2012年法律第31号）扩大可请求牙医注射的药品范围",
+      "summary": "2026年7月31日公布的第76号法律附则第2款修订了第31条之2第1款。自2027年1月1日起，可请求牙医注射的药品由疫苗扩大至《预防接种法》规定的特定药品，包括符合条件的抗体制剂。",
+      "business_impact": "依据第31条第2款或第3款提出请求或依据第4款作出指示后，仍难以落实医务人员且特别需要确保人手时，厚生劳动大臣和都道府县知事可提出请求。此次修订未授予牙医普遍实施注射的权限。",
+      "recommended_action": "行政人员提出请求时须明确地点、期间等必要事项。接受请求的牙医宜事先核对制剂，仅在指定地点和期间内作为辅助诊疗行为实施注射。"
+    }
+  }
+}
