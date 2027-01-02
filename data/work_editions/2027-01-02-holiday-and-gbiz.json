@@ -1,0 +1,65 @@
+{
+  "raw-480760631f824243": {
+    "raw_content_hash": "090c557a5064ac9b12b957b60fc03cace62c136d38bb18df098d63d005f39ed7",
+    "written_at": "2027-01-02",
+    "sources": [
+      "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html",
+      "https://www.cyber.go.jp/pdf/press/261217_nenmatsunenshi.pdf"
+    ],
+    "evidence": "official_attachment",
+    "confidence": "high",
+    "unverified": "なし",
+    "provisions": "金融庁の注意喚起本文第1～3段落、国家サイバー統括室・IPAの2026年12月17日付別添第2.3節及び第3.1節（委託先、代替担当者、緊急対応の承認者）。",
+    "review_note": "金融庁本文の日付は12月28日。一覧の12月29日と区別し、当局への速やかな報告の要請と別添の実務上の準備事項を照合した。",
+    "impact_level": "Medium",
+    "impact_reason": "金融機関等には休暇中も事故対応と当局報告を遅らせないための具体的な体制点検が求められる。新たな法定期限の設定はない。",
+    "ja": {
+      "summary_ja": "金融庁は2026年12月28日、金融機関等に対し、経営陣の主導で年末年始のサイバーセキュリティ対策を点検し、不備を是正するよう要請した。サイバーセキュリティ事案の発生を認識した場合などには、金融庁・財務局に速やかに報告するよう改めて求めた。",
+      "business_impact_ja": "休暇中にシステム管理者が不在だと、委託先への連絡や緊急対応の承認が遅れ、業務継続に支障が出るおそれがある。今回の注意喚起は新たな法定報告期限を設けていない。",
+      "recommended_action_ja": "金融機関等のシステム管理・リスク管理部門は、年末年始の当番と代替担当者、委託先の対応可能時間、緊急の更新や停止の承認者を直ちに確認し、事案を認識したら速やかに当局へ報告できるようにする。"
+    },
+    "en": {
+      "title_en": "Japan’s FSA urges financial institutions to check holiday cyber incident response arrangements",
+      "summary_en": "On December 28, 2026, Japan’s Financial Services Agency asked financial institutions and other firms it supervises to review year-end and New Year cybersecurity measures under senior management’s direction and correct gaps. It reiterated its request for prompt reports to the FSA and local finance bureaus when firms become aware of a cyber incident.",
+      "business_impact_en": "Absent system administrators can delay calls to vendors and approval of emergency measures, putting service continuity at risk. The alert sets no new statutory reporting deadline.",
+      "recommended_action_en": "IT and risk teams should check holiday duty rosters, backup contacts, vendor availability and who can approve emergency patches or shutdowns now. Make sure staff can report incidents promptly to the authorities upon detection."
+    },
+    "zh": {
+      "title": "日本金融厅提醒金融机构检查年末年初网络安全应急安排",
+      "summary": "日本金融厅于2026年12月28日要求金融机构等在管理层牵头下检查年末年初的网络安全措施，发现不足及时整改。金融厅再次提醒，获悉发生网络安全事件等情况时，应尽快向金融厅及财务局报告。",
+      "business_impact": "假期内系统管理员缺岗可能导致联系外包商和审批应急措施出现延误，影响业务连续性。本次提醒未增设法定报告期限。",
+      "recommended_action": "金融机构等的信息技术和风险管理部门宜立即核对假期值班人员、替补人员、外包商可提供服务的时段以及有权批准紧急安装补丁或停机的人员，确保获悉事件后能尽快向监管部门报告。"
+    }
+  },
+  "raw-14f560e32a5966f3": {
+    "raw_content_hash": "1ec7c1f847d4b0930858c7f8981f51aaae2753b714fe78a648f3e102cc721ac2",
+    "written_at": "2027-01-02",
+    "sources": [
+      "https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1"
+    ],
+    "evidence": "official_text",
+    "confidence": "high",
+    "unverified": "なし",
+    "provisions": "デジタル庁「古川デジタル大臣 令和9年 年頭所感」中のGビズIDの法人取得率及び行政手続の認証基盤に関する段落。",
+    "review_note": "2027年1月1日付全文で2026年11月時点の約36％、80％目標の2030年度から2028年度への前倒しを照合。認証基盤の一本化は将来構想で、今回の発表による一律の取得義務はない。",
+    "impact_level": "Low",
+    "impact_reason": "政府の普及目標の前倒しであり、個別の法人に取得期限や申請方法の変更を課す発表ではない。",
+    "ja": {
+      "summary_ja": "古川デジタル大臣は2027年1月1日の年頭所感で、GビズIDの法人取得率を80％にする目標時期を2030年度から2028年度に前倒しすると表明した。2026年11月時点の取得率は約36％。原則全ての行政手続での採用に向け、関係省庁と連携する方針を示した。",
+      "business_impact_ja": "2028年度は政府の普及目標であり、個々の法人の取得期限ではない。この表明だけで、企業が利用する行政手続のログイン方法が一斉に変わることはない。",
+      "recommended_action_ja": "この表明に伴う一律の申請作業は不要。行政手続の担当者は、次回の電子申請前に利用先の案内で必要な認証方法と社内の利用権限を確認するとよい。"
+    },
+    "en": {
+      "title_en": "Japan brings forward its 80% corporate G Biz ID adoption target to fiscal 2028",
+      "summary_en": "In his January 1, 2027 New Year message, Japan’s digital minister moved the target for 80% of corporations to obtain a G Biz ID from fiscal 2030 to fiscal 2028. About 36% had one in November 2026. The minister plans to work with other ministries to make G Biz ID the default across government procedures.",
+      "business_impact_en": "Fiscal 2028 is a government adoption target, not a registration deadline for individual corporations. The announcement does not switch all government services to a single login method.",
+      "recommended_action_en": "The announcement requires no blanket registration. Before the next online filing, staff should check the relevant agency’s login requirements and confirm who has access within the company."
+    },
+    "zh": {
+      "title": "日本将法人取得G Biz ID的比例达到80%的目标提前至2028财年",
+      "summary": "日本数字大臣在2027年1月1日的新年致辞中宣布，将法人取得G Biz ID的比例达到80%的目标从2030财年提前至2028财年。截至2026年11月，该比例约为36%。数字大臣表示将与相关部门合作，推动原则上所有行政手续采用该认证方式。",
+      "business_impact": "2028财年是政府的推广目标，并非各法人取得账号的截止期限。此次表态不会使各项行政手续的登录方式同时改变。",
+      "recommended_action": "企业无需因此统一申请账号。建议经办人员在下次在线申报前查阅主管部门的指引，核实所需的认证方式和企业内部使用权限。"
+    }
+  }
+}
