@@ -51,12 +51,12 @@
         "revisions_source": {
           "url": "https://laws.e-gov.go.jp/api/2/law_revisions/508M60000040027",
           "sha256": "3019bc1a5da9fddcbb5dfd745284e7adf16e018e1637d00734ce30dd434f4a77",
-          "fetched_at": "2027-01-02T07:52:52Z"
+          "fetched_at": "2027-01-02T17:29:53Z"
         },
         "law_data_source": {
           "url": "https://laws.e-gov.go.jp/api/2/law_data/508M60000040027_20270101_000000000000000?response_format=json&law_full_text_format=json",
           "sha256": "92554816950911d7a87820afd896639072dc9e9b0da5ee1faa52c255ef5aa334",
-          "fetched_at": "2027-01-02T07:52:52Z"
+          "fetched_at": "2027-01-02T17:29:53Z"
         },
         "supplementary_provisions": null,
         "text_status": "new_law_or_previous_unavailable",
@@ -306,7 +306,7 @@
           "url": "https://laws.e-gov.go.jp/api/2/law_revisions/508M60000040027",
           "kind": "egov_law",
           "status": "fetched",
-          "fetched_at": "2027-01-02T07:52:52Z",
+          "fetched_at": "2027-01-02T17:29:53Z",
           "sha256": "3019bc1a5da9fddcbb5dfd745284e7adf16e018e1637d00734ce30dd434f4a77",
           "error_class": null,
           "attempts": 1,
@@ -317,7 +317,7 @@
           "url": "https://laws.e-gov.go.jp/api/2/law_data/508M60000040027_20270101_000000000000000?response_format=json&law_full_text_format=json",
           "kind": "egov_law",
           "status": "fetched",
-          "fetched_at": "2027-01-02T07:52:52Z",
+          "fetched_at": "2027-01-02T17:29:53Z",
           "sha256": "92554816950911d7a87820afd896639072dc9e9b0da5ee1faa52c255ef5aa334",
           "error_class": null,
           "attempts": 1,
@@ -429,5 +429,5 @@
       "unresolved": []
     }
   },
-  "attempt": "2027-01-02"
+  "attempt": "2027-01-03"
 }
