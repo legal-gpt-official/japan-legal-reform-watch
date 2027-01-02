@@ -231,170 +231,6 @@
       "updated_at": "2026-12-26T06:49:18Z",
       "run_id": "51911401928"
     },
-    "bank-insurance-subsidiary-leasing-2026-ordinance-55": {
-      "dossier_id": "bank-insurance-subsidiary-leasing-2026-ordinance-55",
-      "kind": "new",
-      "queue_id": "instrument:令和八年内閣府令第五十五号",
-      "seed_item_id": "raw-26c22564e9530751",
-      "related_item_ids": [
-        "raw-26c22564e9530751",
-        "raw-3392f53a17234486",
-        "raw-3d57bbdd6843ac19",
-        "raw-a0b8f1c9b732cbd5",
-        "raw-af90570761c21f05",
-        "raw-b3256cf0a594e8a4"
-      ],
-      "source_fingerprint": "sha256:5c7d6a65cd3210d5c40f6c2918dacc44",
-      "pr": 232,
-      "branch": "explainer/raw-0224df2e21f98918",
-      "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-19T01:03:50Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 50422597552,
-        "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-19T01:05:32Z",
-        "duration_s": 99
-      },
-      "merged_at": "2026-12-19T14:04:36Z",
-      "publish": {
-        "run_id": 50496580935,
-        "completed_at": "2026-12-19T14:08:02Z"
-      },
-      "live": {
-        "run_id": 50496923098,
-        "completed_at": "2026-12-19T14:08:23Z",
-        "version": "02eb088a4b3730b8456cbd310c6caae29b7486c88fe4550143bc0004f9b592b8"
-      },
-      "introduced": {
-        "pr": 232,
-        "drafted_at": "2026-12-19T01:03:50Z",
-        "ci_passed_at": "2026-12-19T01:05:32Z",
-        "merged_at": "2026-12-19T14:04:36Z",
-        "pages_at": "2026-12-19T14:08:02Z",
-        "live_at": "2026-12-19T14:08:23Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-19T01:03:50Z",
-        "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
-        "SOURCES_VERIFIED": "2026-12-19T02:39:46Z",
-        "EN_READY": "2026-12-19T02:39:46Z",
-        "JA_ZH_READY": "2026-12-19T02:39:46Z",
-        "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
-        "CI_PASSED": "2026-12-19T01:05:32Z",
-        "MERGED": "2026-12-19T14:04:36Z",
-        "PAGES_DEPLOYED": "2026-12-19T14:08:02Z",
-        "LIVE_VERIFIED": "2026-12-19T14:08:23Z"
-      },
-      "sources": {
-        "fetched": 16,
-        "failed": 0,
-        "not_fetched": 2,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "M&A intermediation / regional-revitalisation companion notices and guidelines: outside Ordinance No.55, provision detail not verified.",
-        "Former FSA income-dependence ratio: not stated in sources read; no percentage given.",
-        "Actual take-up of wider investment perimeter: not confirmed."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-19T15:59:54Z",
-      "run_id": "50508113605"
-    },
-    "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101": {
-      "dossier_id": "bank-rules-carbon-credit-terminology-2025-cabinet-office-ordinance-101",
-      "kind": "new",
-      "queue_id": "instrument:令和七年内閣府令第百一号",
-      "seed_item_id": "raw-440ca9fb86c3fae9",
-      "related_item_ids": [
-        "raw-440ca9fb86c3fae9",
-        "raw-45062c0c174816f3"
-      ],
-      "source_fingerprint": "sha256:24d1164a9262b8f1c2308cc24963aee8",
-      "pr": 232,
-      "branch": "explainer/raw-0224df2e21f98918",
-      "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-19T01:03:50Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 50422597552,
-        "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-19T01:05:32Z",
-        "duration_s": 99
-      },
-      "merged_at": "2026-12-19T14:04:36Z",
-      "publish": {
-        "run_id": 50496580935,
-        "completed_at": "2026-12-19T14:08:02Z"
-      },
-      "live": {
-        "run_id": 50496923098,
-        "completed_at": "2026-12-19T14:08:23Z",
-        "version": "fd921471815ac3a8e6e72c67cf2eaed9852e3abd547cdbbf20b5bd0cff8ed8d7"
-      },
-      "introduced": {
-        "pr": 232,
-        "drafted_at": "2026-12-19T01:03:50Z",
-        "ci_passed_at": "2026-12-19T01:05:32Z",
-        "merged_at": "2026-12-19T14:04:36Z",
-        "pages_at": "2026-12-19T14:08:02Z",
-        "live_at": "2026-12-19T14:08:23Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-19T01:03:50Z",
-        "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
-        "SOURCES_VERIFIED": "2026-12-19T02:39:46Z",
-        "EN_READY": "2026-12-19T02:39:46Z",
-        "JA_ZH_READY": "2026-12-19T02:39:46Z",
-        "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
-        "CI_PASSED": "2026-12-19T01:05:32Z",
-        "MERGED": "2026-12-19T14:04:36Z",
-        "PAGES_DEPLOYED": "2026-12-19T14:08:02Z",
-        "LIVE_VERIFIED": "2026-12-19T14:08:23Z"
-      },
-      "sources": {
-        "fetched": 6,
-        "failed": 0,
-        "not_fetched": 5,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "Legacy Kyoto assigned-amount holdings under parent Act transitional preservation and supervisory treatment: not confirmed in sources read 2026-12-19; ordinance has no transitional rule.",
-        "Companion orders of 2025-12-15 (labour banks, agricultural cooperatives, Shoko Chukin Bank) are separate instruments outside this dossier; provision-level detail not verified.",
-        "Financial Service Intermediaries Ordinance amended article number not legibly confirmed from FSA PDF text extraction; article describes it functionally (derivatives definition in deposit-mediation rules) without an article number."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-19T15:59:54Z",
-      "run_id": "50508113605"
-    },
     "book-entry-securities-digitalisation-act-2023-act-80": {
       "dossier_id": "book-entry-securities-digitalisation-act-2023-act-80",
       "kind": "new",
@@ -970,89 +806,6 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2026-12-25T17:53:04Z",
       "run_id": "51824863817"
-    },
-    "electricity-business-act-2026-ministerial-ordinance-86": {
-      "dossier_id": "electricity-business-act-2026-ministerial-ordinance-86",
-      "kind": "new",
-      "queue_id": "instrument:令和八年経済産業省令第八十六号",
-      "seed_item_id": "raw-0224df2e21f98918",
-      "related_item_ids": [
-        "raw-0224df2e21f98918",
-        "raw-09536ae9dd6fe922",
-        "raw-1846a3b0f0f1ffbd",
-        "raw-e85d98d0fa5ee54e"
-      ],
-      "source_fingerprint": "sha256:bd83b828738507ece81c4edd85993d77",
-      "pr": 232,
-      "branch": "explainer/raw-0224df2e21f98918",
-      "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-19T01:03:50Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 50422597552,
-        "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-19T01:05:32Z",
-        "duration_s": 99
-      },
-      "merged_at": "2026-12-19T14:04:36Z",
-      "publish": {
-        "run_id": 50496580935,
-        "completed_at": "2026-12-19T14:08:02Z"
-      },
-      "live": {
-        "run_id": 50496923098,
-        "completed_at": "2026-12-19T14:08:23Z",
-        "version": "e0a6e35135948e509e59d6f5b1b19cdfcdb6a1dd2800c2a658ec4871d9234591"
-      },
-      "introduced": {
-        "pr": 232,
-        "drafted_at": "2026-12-19T01:03:50Z",
-        "ci_passed_at": "2026-12-19T01:05:32Z",
-        "merged_at": "2026-12-19T14:04:36Z",
-        "pages_at": "2026-12-19T14:08:02Z",
-        "live_at": "2026-12-19T14:08:23Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-19T01:03:50Z",
-        "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
-        "SOURCES_VERIFIED": "2026-12-19T02:39:46Z",
-        "EN_READY": "2026-12-19T02:39:46Z",
-        "JA_ZH_READY": "2026-12-19T02:39:46Z",
-        "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
-        "CI_PASSED": "2026-12-19T01:05:32Z",
-        "MERGED": "2026-12-19T14:04:36Z",
-        "PAGES_DEPLOYED": "2026-12-19T14:08:02Z",
-        "LIVE_VERIFIED": "2026-12-19T14:08:23Z"
-      },
-      "sources": {
-        "fetched": 12,
-        "failed": 0,
-        "not_fetched": 4,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "Counts of plan certifications, advance consultations and OCCTO loans since 2026-12-02 not confirmed in sources read 2026-12-19.",
-        "Detailed OCCTO loan terms under the separate ministerial criteria (Act Art.28-50-2) not read in full; interest/repayment conditions not stated.",
-        "Commencement/implementation of parent Act provisions outside this ordinance (retail, exchange designation, PV safety) not covered here.",
-        "EN official_sources ids s2/s5/s8/s11/s13-s16 are aligned with state source ids; state s1-s12 are evidence-pack template, s13-s16 read via browser 2026-12-19 but recorded not_fetched with no sha256 (no fabricated hash). Locale english_file_sha is placeholder zeros to be finalized by parent from actual EN git blob SHA."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-19T15:59:54Z",
-      "run_id": "50508113605"
     },
     "employment-insurance-rules-2026-mhlw-ordinance-147": {
       "dossier_id": "employment-insurance-rules-2026-mhlw-ordinance-147",
@@ -2299,87 +2052,6 @@
       "next_action": "Done (LIVE_VERIFIED).",
       "updated_at": "2027-01-01T04:02:30Z",
       "run_id": "53085721921"
-    },
-    "labour-bank-early-business-regeneration-subsidiary-2026-ordinance-11": {
-      "dossier_id": "labour-bank-early-business-regeneration-subsidiary-2026-ordinance-11",
-      "kind": "new",
-      "queue_id": "instrument:令和八年内閣府・厚生労働省令第十一号",
-      "seed_item_id": "raw-32c2b5c35c14c47c",
-      "related_item_ids": [
-        "raw-32c2b5c35c14c47c",
-        "raw-aa8d1361418e92f7"
-      ],
-      "source_fingerprint": "sha256:3075a7ecc7444c16d718539914f470cb",
-      "pr": 232,
-      "branch": "explainer/raw-0224df2e21f98918",
-      "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-19T01:03:50Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 50422597552,
-        "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-19T01:05:32Z",
-        "duration_s": 99
-      },
-      "merged_at": "2026-12-19T14:04:36Z",
-      "publish": {
-        "run_id": 50496580935,
-        "completed_at": "2026-12-19T14:08:02Z"
-      },
-      "live": {
-        "run_id": 50496923098,
-        "completed_at": "2026-12-19T14:08:23Z",
-        "version": "7c882b4bf2778710158606a0ef9ad30ef26a6349346c8c9714e4fc83b9255e9d"
-      },
-      "introduced": {
-        "pr": 232,
-        "drafted_at": "2026-12-19T01:03:50Z",
-        "ci_passed_at": "2026-12-19T01:05:32Z",
-        "merged_at": "2026-12-19T14:04:36Z",
-        "pages_at": "2026-12-19T14:08:02Z",
-        "live_at": "2026-12-19T14:08:23Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-19T01:03:50Z",
-        "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
-        "SOURCES_VERIFIED": "2026-12-19T02:39:46Z",
-        "EN_READY": "2026-12-19T02:39:46Z",
-        "JA_ZH_READY": "2026-12-19T02:39:46Z",
-        "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
-        "CI_PASSED": "2026-12-19T01:05:32Z",
-        "MERGED": "2026-12-19T14:04:36Z",
-        "PAGES_DEPLOYED": "2026-12-19T14:08:02Z",
-        "LIVE_VERIFIED": "2026-12-19T14:08:23Z"
-      },
-      "sources": {
-        "fetched": 3,
-        "failed": 0,
-        "not_fetched": 2,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "Content of the two public comments and whether the draft was changed in response: not confirmed from FSA release text read.",
-        "Completed early-regeneration cases and any labour-bank acquisition under new Art.45(5)(viii): unconfirmed as of 2026-12-19.",
-        "FSA supervisory-guideline amendment text effective 2026-12-11: not read.",
-        "Related item raw-aa8d1361418e92f7 in evidence pack: nature not examined in this dossier."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-19T15:59:54Z",
-      "run_id": "50508113605"
     },
     "labour-bank-rules-2026-ordinance-8": {
       "dossier_id": "labour-bank-rules-2026-ordinance-8",
@@ -4407,87 +4079,6 @@
       "updated_at": "2026-12-25T17:53:04Z",
       "run_id": "51824863817"
     },
-    "workers-compensation-latent-disease-2026-mhlw-ordinance-160": {
-      "dossier_id": "workers-compensation-latent-disease-2026-mhlw-ordinance-160",
-      "kind": "new",
-      "queue_id": "instrument:令和八年厚生労働省令第百六十号",
-      "seed_item_id": "raw-8b1cf1f24dcb14dc",
-      "related_item_ids": [
-        "raw-8b1cf1f24dcb14dc",
-        "raw-e05d268b237b5df1"
-      ],
-      "source_fingerprint": "sha256:3a0cdf5e6d439f96d6caff0981b921ec",
-      "pr": 232,
-      "branch": "explainer/raw-0224df2e21f98918",
-      "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-      "pr_state": "merged",
-      "pr_draft": false,
-      "labels": [
-        "legal-content-verified"
-      ],
-      "pr_created_at": "2026-12-19T01:03:50Z",
-      "automerge_eligible_files": true,
-      "ci": {
-        "failed_runs": 0,
-        "run_id": 50422597552,
-        "head_sha": "020f1604c9cfb1b785b689762acefb3e944efe1c",
-        "status": "completed",
-        "conclusion": "success",
-        "tests_ok": true,
-        "failed_steps": [],
-        "completed_at": "2026-12-19T01:05:32Z",
-        "duration_s": 99
-      },
-      "merged_at": "2026-12-19T14:04:36Z",
-      "publish": {
-        "run_id": 50496580935,
-        "completed_at": "2026-12-19T14:08:02Z"
-      },
-      "live": {
-        "run_id": 50496923098,
-        "completed_at": "2026-12-19T14:08:23Z",
-        "version": "c259ffe8afba637840583cfe2210a8629404017d0ec8c456c8f25f21ed99924f"
-      },
-      "introduced": {
-        "pr": 232,
-        "drafted_at": "2026-12-19T01:03:50Z",
-        "ci_passed_at": "2026-12-19T01:05:32Z",
-        "merged_at": "2026-12-19T14:04:36Z",
-        "pages_at": "2026-12-19T14:08:02Z",
-        "live_at": "2026-12-19T14:08:23Z"
-      },
-      "stage": "LIVE_VERIFIED",
-      "last_success_stage": "LIVE_VERIFIED",
-      "stage_history": {
-        "DRAFTED": "2026-12-19T01:03:50Z",
-        "RESEARCH_REQUIRED": "2026-12-19T01:03:50Z",
-        "SOURCES_VERIFIED": "2026-12-19T02:39:46Z",
-        "EN_READY": "2026-12-19T02:39:46Z",
-        "JA_ZH_READY": "2026-12-19T02:39:46Z",
-        "STAMPED_AND_SYNCED": "2026-12-19T02:39:46Z",
-        "CI_PASSED": "2026-12-19T01:05:32Z",
-        "MERGED": "2026-12-19T14:04:36Z",
-        "PAGES_DEPLOYED": "2026-12-19T14:08:02Z",
-        "LIVE_VERIFIED": "2026-12-19T14:08:23Z"
-      },
-      "sources": {
-        "fetched": 6,
-        "failed": 0,
-        "not_fetched": 1,
-        "failed_by_error": {}
-      },
-      "unconfirmed": [],
-      "unresolved": [
-        "Content of Director-General standards for wage-level adjustment / unknown-wages fallback beyond consultation examples (1975/1976 notices) not confirmed 2026-12-19.",
-        "Number of claimants in scope and individual increase amounts not confirmed; not stated in article.",
-        "Public-comment history of this Ordinance not confirmed; article makes no claim about it.",
-        "Premium Rules Art.18(3) categories beyond absence compensation/disability pension/disability lump sum were truncated in evidence diff; article limits claim to categories read."
-      ],
-      "blockers": [],
-      "next_action": "Done (LIVE_VERIFIED).",
-      "updated_at": "2026-12-19T15:59:54Z",
-      "run_id": "50508113605"
-    },
     "workers-compensation-related-cabinet-order-376-2026": {
       "dossier_id": "workers-compensation-related-cabinet-order-376-2026",
       "kind": "new",
@@ -4629,16 +4220,6 @@
     }
   },
   "daily": {
-    "2026-12-20": {
-      "new": {
-        "drafted": 0,
-        "ci_passed": 0,
-        "merged": 0,
-        "pages_deployed": 0,
-        "live_verified": 0
-      },
-      "updates_merged": 0
-    },
     "2026-12-21": {
       "new": {
         "drafted": 5,
@@ -4760,6 +4341,16 @@
       "updates_merged": 0
     },
     "2027-01-02": {
+      "new": {
+        "drafted": 0,
+        "ci_passed": 0,
+        "merged": 0,
+        "pages_deployed": 0,
+        "live_verified": 0
+      },
+      "updates_merged": 0
+    },
+    "2027-01-03": {
       "new": {
         "drafted": 0,
         "ci_passed": 0,
@@ -5159,7 +4750,7 @@
       "status": "draft_only",
       "source_fingerprint": "sha256:d2905998396264aaffcc379e79644fe4",
       "instruments": 0,
-      "draft_documents": true
+      "draft_documents": false
     },
     "raw-ff15fcfddb634b01": {
       "status": "draft_only",
