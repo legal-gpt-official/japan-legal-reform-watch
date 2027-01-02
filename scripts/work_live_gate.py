@@ -1,12 +1,31 @@
 """Read-only check of the actual deployed dashboard before enabling delivery."""
+import argparse
 import hashlib
+import json
 import time
 from pathlib import Path
 
 import requests
 
+from build_public_archives import PREVIEW_NAME, build_archive_payload, load_items
+
 BASE = "https://updates.legal-gpt.com/"
-FILES = ("data/legal_updates_manifest.json", "data/archive/preview.json", "data/legal_updates.json")
+MANIFEST = "data/legal_updates_manifest.json"
+CANONICAL = "data/legal_updates.json"
+
+
+def release_files(root=Path("docs")):
+    """Check the dashboard's first load against the canonical release offline."""
+    expected, shards = build_archive_payload(load_items(root / CANONICAL))
+    if not expected["latest_period"] or json.loads((root / MANIFEST).read_text(encoding="utf-8")) != expected:
+        raise ValueError("Empty or inconsistent archive manifest")
+
+    # Small latest periods are served in full, without a preview.
+    name = PREVIEW_NAME if "preview" in expected else expected["latest_period"]
+    archive = f"data/archive/{name}.json"
+    if load_items(root / archive) != shards[name]:
+        raise ValueError(f"Archive mismatch: {archive}")
+    return MANIFEST, archive, CANONICAL
 
 
 def matches(path, get=requests.get):
@@ -21,11 +40,19 @@ def matches(path, get=requests.get):
         return actual.hexdigest() == expected
 
 
-def main():
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--local-only", action="store_true", help="Validate build output offline")
+    args = parser.parse_args(argv)
+    files = release_files()
+    if args.local_only:
+        print("Verified local release:", *files)
+        return
+
     for attempt in range(25):
         try:
-            if all(matches(f) for f in FILES):
-                print("Live manifest, preview and canonical public data match this release")
+            if all(matches(f) for f in files):
+                print("Live data match this release:", *files)
                 return
         except requests.RequestException as exc:
             print("Live data unavailable:", type(exc).__name__)
