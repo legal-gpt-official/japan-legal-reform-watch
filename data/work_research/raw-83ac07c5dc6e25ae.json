@@ -13,5 +13,376 @@
     "source_type": "law_api",
     "raw_summary": "更新一覧日: 20270101; 対象法令: 国税質問検査章規則; 法令番号: 昭和四十年大蔵省令第四十九号; 改正法令: 国税質問検査章規則の一部を改正する省令; 改正法令番号: 令和八年財務省令第二十八号; 公布日: 2026-03-31; 施行日: 2027-01-01",
     "reason": "awaiting_review"
-  }
+  },
+  "law": {
+    "schema_version": 1,
+    "seed_item_id": "raw-83ac07c5dc6e25ae",
+    "queue_id": null,
+    "title_ja": "国税質問検査章規則の一部を改正する省令",
+    "related_item_ids": [
+      "raw-83ac07c5dc6e25ae"
+    ],
+    "source_fingerprint": "sha256:300282f9ce3bb3f6b0c832f29b36b7d2",
+    "status": "ready",
+    "instruments": [
+      {
+        "status": "ok",
+        "law_id": "340M50000040049",
+        "law_title": "国税質問検査章規則",
+        "law_num": "昭和四十年大蔵省令第四十九号",
+        "revision_id": "340M50000040049_20270101_508M60000040028",
+        "previous_revision_id": "340M50000040049_20260101_506M60000040048",
+        "amendment_law_id": "508M60000040028",
+        "amendment_law_num": "令和八年財務省令第二十八号",
+        "amendment_law_title": "国税質問検査章規則の一部を改正する省令",
+        "promulgation_date": "2026-03-31",
+        "effective_stages": [
+          {
+            "revision_id": "340M50000040049_20280101_508M60000040028",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "340M50000040049_20270101_508M60000040028",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/340M50000040049",
+          "sha256": "30285f13fb4e80bc42a76c8574d6e699b223f051d7e23eb6a347bfdb74b2ed85",
+          "fetched_at": "2027-01-02T07:52:42Z"
+        },
+        "law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040049_20270101_508M60000040028?response_format=json&law_full_text_format=json",
+          "sha256": "7f85c46ca2d6e8e94a71a2debf1e5e83d85f538e31766b75300c2c395dd5523e",
+          "fetched_at": "2027-01-02T07:52:42Z"
+        },
+        "supplementary_provisions": "附 則この省令は、令和九年一月一日から施行する。ただし、第二条第三項の改正規定（「又は第三十七条の十四の二第三十四項」を「、第三十七条の十四の二第三十四項又は第三十八条の二第七項」に改める部分に限る。）は、金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第 号）の施行の日の属する年の翌年の一月一日から施行する。",
+        "effective_sentences": [
+          "附 則この省令は、令和九年一月一日から施行する。",
+          "ただし、第二条第三項の改正規定（「又は第三十七条の十四の二第三十四項」を「、第三十七条の十四の二第三十四項又は第三十八条の二第七項」に改める部分に限る。）は、金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第 号）の施行の日の属する年の翌年の一月一日から施行する。"
+        ],
+        "transitional_sentences": [],
+        "previous_law_data_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040049_20260101_506M60000040048?response_format=json&law_full_text_format=json",
+          "sha256": "2c82e705cdda2cf2ea7dabf6f7bc1fc9a4f3fff9d5ad51e1fac9bf8b4aba9ffb",
+          "fetched_at": "2027-01-02T07:52:43Z"
+        },
+        "diff": {
+          "added": [],
+          "changed": [
+            {
+              "path": "本則/第2条",
+              "label": "第2条",
+              "old": "（質問検査章の書式） 第二条 国税通則法（昭和三十七年法律第六十六号）第七十四条の十三（租税特別措置法（昭和三十二年法律第二十六号）第八十七条の六第十二項、第八十七条の八第四項、第八十八条の七第九項、第八十九条の二第十項、第八十九条の三第四項、第八十九条の四第二項、第九十条第四項、第九十条の二第二項、第九十条の三の三第二項、第九十条の三の四第三項、第九十条の四第二項及び第四項、第九十条の四の二第二項、第九十条の四の三第二項、第九十条の五第五項、第九十条の六第二項及び第四項、第九十条の六の二第五項並びに第九十条の六の三第四項において準用する場合を含む。）並びに租税特別措置法第四十条の三の三第十七項、第四十一条の十九の五第九項、第五十九条の三第十三項、第六十六条の四第二十一項、第六十六条の四の三第十項及び第六十七条の十八第九項の身分を示す証明書（税関職員の身分を示す証票等の書式に関する省令（昭和二十九年大蔵省令第六十四号）に規定する証明書を除く。）の書式は、別表第一による。\n２ 内国税の適正な課税の確保を図るための国外送金等に係る調書の提出等に関する法律（平成九年法律第百十号）第七条第四項又は租税特別措置法第九条の四の二第五項、第二十九条の二第十一項、第四十一条の二の三第五項、第七十条の二の二第二十五項若しくは第七十条の二の三第二十二項の身分を示す証明書の書式は、別表第二による。\n３ 租税特別措置法第八条の四第十二項、第三十七条の十一の三第十四項、第三十七条の十四第三十九項又は第三十七条の十四の二第三十四項の身分を示す証明書の書式は、別表第三による。\n４ 租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律（昭和四十四年法律第四十六号）第十条の身分を示す証明書の書式は、別表第四による。\n５ 国税通則法第三十四条の六第四項の身分を示す証明書（税関職員の身分を示す証票等の書式に関する省令に規定する証明書を除く。）の書式は、別表第五による。\n６ 租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律第十条の十四並びに外国居住者等の所得に対する相互主義による所得税等の非課税等に関する法律（昭和三十七年法律第百四十四号）第四十一条の二第十項及び第四十一条の三第十項の身分を示す証明書の書式は、別表第六による。",
+              "new": "（質問検査章の書式） 第二条 国税通則法（昭和三十七年法律第六十六号）第七十四条の十三（租税特別措置法（昭和三十二年法律第二十六号）第八十七条の六第十二項、第八十七条の八第四項、第八十八条の七第九項、第八十九条の二第十項、第八十九条の三第四項、第八十九条の四第二項、第九十条第四項、第九十条の二第二項、第九十条の三の三第二項、第九十条の三の四第三項、第九十条の四第二項及び第四項、第九十条の四の二第二項、第九十条の四の三第二項、第九十条の五第五項、第九十条の六第二項及び第四項、第九十条の六の二第五項並びに第九十条の六の三第四項において準用する場合を含む。）並びに租税特別措置法第四十条の三の三第十七項、第四十一条の十九の五第九項、第五十九条の三第十三項、第六十六条の四第二十一項、第六十六条の四の三第十項及び第六十七条の十八第九項の身分を示す証明書（税関職員の身分を示す証票等の書式に関する省令（昭和二十九年大蔵省令第六十四号）に規定する証明書を除く。）の書式は、別表第一による。\n２ 内国税の適正な課税の確保を図るための国外送金等に係る調書の提出等に関する法律（平成九年法律第百十号）第七条第四項又は租税特別措置法第九条の四の二第五項、第二十九条の二第十一項、第四十一条の二の三第五項、第七十条の二の二第二十五項若しくは第七十条の二の三第二十二項の身分を示す証明書の書式は、別表第二による。\n３ 租税特別措置法第八条の四第十二項、第三十七条の十一の三第十四項、第三十七条の十四第四十八項又は第三十七条の十四の二第三十四項の身分を示す証明書の書式は、別表第三による。\n４ 租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律（昭和四十四年法律第四十六号）第十条の身分を示す証明書の書式は、別表第四による。\n５ 国税通則法第三十四条の六第四項の身分を示す証明書（税関職員の身分を示す証票等の書式に関する省令に規定する証明書を除く。）の書式は、別表第五による。\n６ 租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律第十条の十四並びに外国居住者等の所得に対する相互主義による所得税等の非課税等に関する法律（昭和三十七年法律第百四十四号）第四十一条の二第十項及び第四十一条の三第十項の身分を示す証明書の書式は、別表第六による。",
+              "citation_only": false,
+              "spans": [
+                {
+                  "op": "replace",
+                  "before": "二十九条の二第十一項、第四十一条の二の三第五項、第七十条の二の二第二十五項若しくは第七十条の二の三第二十二項の身分を示す証明書の書式は、別表第二による。\n３ 租税特別措置法第八条の四第十二項、第三十七条の十一の三第十四項、第三十七条の十四第",
+                  "old": "三",
+                  "new": "四",
+                  "after": "十八項又は第三十七条の十四の二第三十四項の身分を示す証明書の書式は、別表第三による。\n４ 租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律（昭和四十四年法律第四十六号）第十条の身分を示す証明書の書式は、別表第四による",
+                  "sentence": "３ 租税特別措置法第八条の四第十二項、第三十七条の十一の三第十四項、第三十七条の十四第四十八項又は第三十七条の十四の二第三十四項の身分を示す証明書の書式は、別表第三による。"
+                },
+                {
+                  "op": "replace",
+                  "before": "九条の二第十一項、第四十一条の二の三第五項、第七十条の二の二第二十五項若しくは第七十条の二の三第二十二項の身分を示す証明書の書式は、別表第二による。\n３ 租税特別措置法第八条の四第十二項、第三十七条の十一の三第十四項、第三十七条の十四第三十",
+                  "old": "九",
+                  "new": "八",
+                  "after": "項又は第三十七条の十四の二第三十四項の身分を示す証明書の書式は、別表第三による。\n４ 租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律（昭和四十四年法律第四十六号）第十条の身分を示す証明書の書式は、別表第四による。\n",
+                  "sentence": "３ 租税特別措置法第八条の四第十二項、第三十七条の十一の三第十四項、第三十七条の十四第四十八項又は第三十七条の十四の二第三十四項の身分を示す証明書の書式は、別表第三による。"
+                }
+              ],
+              "full_length": {
+                "old": 982,
+                "new": 982
+              }
+            }
+          ],
+          "removed": [],
+          "counts": {
+            "added": 0,
+            "changed": 1,
+            "citation_only": 0,
+            "removed": 0
+          }
+        },
+        "text_status": "ok",
+        "delegation_sentences": [],
+        "modality_sentences": [
+          {
+            "label": "第2条",
+            "kind": "exception",
+            "sentence": "（質問検査章の書式） 第二条 国税通則法（昭和三十七年法律第六十六号）第七十四条の十三（租税特別措置法（昭和三十二年法律第二十六号）第八十七条の六第十二項、第八十七条の八第四項、第八十八条の七第九項、第八十九条の二第十項、第八十九条の三第四項、第八十九条の四第二項、第九十条第四項、第九十条の二第二項、第九十条の三の三第二項、第九十条の三の四第三項、第九十条の四第二項及び第四項、第九十条の四の二第二項、第九十条の四の三第二項、第九十条の五第五項、第九十条の六第二項及び第四項、第九十条の六の二第五項並びに第九十条の六の三第四項において準用する場合を含む。）並びに租税特別措置法第四十条の三の三第十七項、第四十一条の十九の五第九項、第五十九条の三第十三項、第六十六条の四第二十一項、第六十六条の四の三第十項及び第六十七条の十八第九項の身分を示す証明書（税関職員の身分を示す証票等の書式に関する省令（昭"
+          },
+          {
+            "label": "第2条",
+            "kind": "exception",
+            "sentence": "５ 国税通則法第三十四条の六第四項の身分を示す証明書（税関職員の身分を示す証票等の書式に関する省令に規定する証明書を除く。）の書式は、別表第五による。"
+          }
+        ],
+        "raw_id": "raw-83ac07c5dc6e25ae"
+      }
+    ],
+    "drafts": [],
+    "fetch_errors": [],
+    "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+    "facts": {
+      "instrument_form": {
+        "status": "machine_confirmed",
+        "value": "in_force_instrument",
+        "stage": "partially_in_force",
+        "evidence": [
+          "340M50000040049_20270101_508M60000040028"
+        ]
+      },
+      "promulgation_date": {
+        "status": "machine_confirmed",
+        "value": "2026-03-31",
+        "evidence": [
+          "340M50000040049_20270101_508M60000040028"
+        ]
+      },
+      "effective_date": {
+        "status": "machine_confirmed",
+        "value": [
+          "2027-01-01"
+        ],
+        "delegated": [
+          {
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01"
+          }
+        ],
+        "evidence": [
+          "340M50000040049_20270101_508M60000040028",
+          "340M50000040049_20280101_508M60000040028"
+        ]
+      },
+      "partial_effective_date": {
+        "status": "machine_confirmed",
+        "value": [
+          "2027-01-01"
+        ],
+        "note": "several commencement stages"
+      },
+      "amended_provisions": {
+        "status": "machine_confirmed",
+        "value": [
+          "第2条"
+        ],
+        "evidence": [
+          "340M50000040049_20270101_508M60000040028"
+        ]
+      },
+      "old_vs_new": {
+        "status": "requires_ai",
+        "note": "diff below is exact; describe its legal effect from the quoted texts"
+      },
+      "transitional_measures": {
+        "status": "machine_confirmed",
+        "value": [],
+        "note": "the amending instrument's supplementary provisions contain no transitional sentence"
+      },
+      "delegation": {
+        "status": "requires_ai",
+        "value": [],
+        "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+      },
+      "scope": {
+        "status": "requires_ai"
+      },
+      "obligation_type": {
+        "status": "requires_ai",
+        "hints": [
+          {
+            "label": "第2条",
+            "kind": "exception",
+            "sentence": "（質問検査章の書式） 第二条 国税通則法（昭和三十七年法律第六十六号）第七十四条の十三（租税特別措置法（昭和三十二年法律第二十六号）第八十七条の六第十二項、第八十七条の八第四項、第八十八条の七第九項、第八十九条の二第十項、第八十九条の三第四項、第八十九条の四第二項、第九十条第四項、第九十条の二第二項、第九十条の三の三第二項、第九十条の三の四第三項、第九十条の四第二項及び第四項、第九十条の四の二第二項、第九十条の四の三第二項、第九十条の五第五項、第九十条の六第二項及び第四項、第九十条の六の二第五項並びに第九十条の六の三第四項において準用する場合を含む。）並びに租税特別措置法第四十条の三の三第十七項、第四十一条の十九の五第九項、第五十九条の三第十三項、第六十六条の四第二十一項、第六十六条の四の三第十項及び第六十七条の十八第九項の身分を示す証明書（税関職員の身分を示す証票等の書式に関する省令（昭"
+          },
+          {
+            "label": "第2条",
+            "kind": "exception",
+            "sentence": "５ 国税通則法第三十四条の六第四項の身分を示す証明書（税関職員の身分を示す証票等の書式に関する省令に規定する証明書を除く。）の書式は、別表第五による。"
+          }
+        ]
+      },
+      "policy_background": {
+        "status": "requires_ai"
+      },
+      "business_impact": {
+        "status": "requires_ai"
+      }
+    },
+    "case_file_template": {
+      "schema_version": 1,
+      "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+      "kind": "new",
+      "queue_id": null,
+      "seed_item_id": "raw-83ac07c5dc6e25ae",
+      "hold": null,
+      "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/340M50000040049",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2027-01-02T07:52:42Z",
+          "sha256": "30285f13fb4e80bc42a76c8574d6e699b223f051d7e23eb6a347bfdb74b2ed85",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-83ac07c5dc6e25ae"
+        },
+        {
+          "id": "s2",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040049_20270101_508M60000040028?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2027-01-02T07:52:42Z",
+          "sha256": "7f85c46ca2d6e8e94a71a2debf1e5e83d85f538e31766b75300c2c395dd5523e",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-83ac07c5dc6e25ae"
+        },
+        {
+          "id": "s3",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000040049_20260101_506M60000040048?response_format=json&law_full_text_format=json",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2027-01-02T07:52:43Z",
+          "sha256": "2c82e705cdda2cf2ea7dabf6f7bc1fc9a4f3fff9d5ad51e1fac9bf8b4aba9ffb",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-83ac07c5dc6e25ae"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f1",
+          "category": "instrument_form",
+          "status": "confirmed",
+          "statement": "e-Gov records the amendment as partially_in_force (in_force_instrument) as of the evidence date.",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-83ac07c5dc6e25ae#instrument_form",
+          "value": "in_force_instrument"
+        },
+        {
+          "id": "f2",
+          "category": "promulgation_date",
+          "status": "confirmed",
+          "statement": "Promulgated 2026-03-31 (e-Gov revision record).",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-83ac07c5dc6e25ae#promulgation_date"
+        },
+        {
+          "id": "f3",
+          "category": "effective_date",
+          "status": "confirmed",
+          "statement": "Effective ['2027-01-01']; a stage is left to a Cabinet Order (outer limit 2028-01-01, not a fixed date) (e-Gov revision record).",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-83ac07c5dc6e25ae#effective_date"
+        },
+        {
+          "id": "f4",
+          "category": "partial_effective_date",
+          "status": "confirmed",
+          "statement": "Several commencement stages: 2027-01-01",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-83ac07c5dc6e25ae#partial_effective_date"
+        },
+        {
+          "id": "f5",
+          "category": "amended_provisions",
+          "status": "confirmed",
+          "statement": "Provisions changed (e-Gov old/new text): 第2条",
+          "source_ids": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "evidence_ref": "raw-83ac07c5dc6e25ae#amended_provisions"
+        },
+        {
+          "id": "f6",
+          "category": "old_vs_new",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f7",
+          "category": "scope",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f8",
+          "category": "obligation_type",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f9",
+          "category": "transitional_measures",
+          "status": "not_applicable",
+          "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-83ac07c5dc6e25ae#transitional_measures"
+        },
+        {
+          "id": "f10",
+          "category": "delegation",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f11",
+          "category": "policy_background",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f12",
+          "category": "business_impact",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        }
+      ],
+      "unresolved": []
+    }
+  },
+  "attempt": "2027-01-02"
 }

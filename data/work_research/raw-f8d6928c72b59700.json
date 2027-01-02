@@ -13,5 +13,1609 @@
     "source_type": "law_api",
     "raw_summary": "更新一覧日: 20270101; 対象法令: 租税特別措置法施行令; 法令番号: 昭和三十二年政令第四十三号; 改正法令: 租税特別措置法施行令の一部を改正する政令; 改正法令番号: 令和八年政令第九十八号; 公布日: 2026-03-31; 施行日: 2027-01-01",
     "reason": "awaiting_review"
-  }
+  },
+  "law": {
+    "schema_version": 1,
+    "seed_item_id": "raw-f8d6928c72b59700",
+    "queue_id": null,
+    "title_ja": "租税特別措置法施行令の一部を改正する政令",
+    "related_item_ids": [
+      "raw-07c0c882b8de0c14",
+      "raw-0b3757c529d647e7",
+      "raw-4785b9287cd60b68",
+      "raw-5987af59745d7446",
+      "raw-64ba41368aa903cb",
+      "raw-75fbb29dfd8a43af",
+      "raw-81613122654c9642",
+      "raw-91663186b908f3d4",
+      "raw-b5bb683c0f16b9ec",
+      "raw-b764edd89668b285",
+      "raw-cd188f3b57044676",
+      "raw-e4c6a133d43057d1",
+      "raw-f8d6928c72b59700",
+      "raw-ff812f3b6c325c17"
+    ],
+    "source_fingerprint": "sha256:d280842c70d585536fa5f947c6788cf2",
+    "status": "partial",
+    "instruments": [
+      {
+        "status": "ok",
+        "law_id": "332CO0000000043",
+        "law_title": "租税特別措置法施行令",
+        "law_num": "昭和三十二年政令第四十三号",
+        "revision_id": "332CO0000000043_20270101_508CO0000000098",
+        "previous_revision_id": "332CO0000000043_20270101_507CO0000000127",
+        "amendment_law_id": "508CO0000000098",
+        "amendment_law_num": "令和八年政令第九十八号",
+        "amendment_law_title": "租税特別措置法施行令の一部を改正する政令",
+        "promulgation_date": "2026-03-31",
+        "effective_stages": [
+          {
+            "revision_id": "332CO0000000043_20280401_508CO0000000098",
+            "effective_date": "2028-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20280101_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270526_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270101_508CO0000000098",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261201_508CO0000000098",
+            "effective_date": "2026-12-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261124_508CO0000000098",
+            "effective_date": "2026-11-24",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260731_508CO0000000098",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260522_508CO0000000098",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260501_508CO0000000098",
+            "effective_date": "2026-05-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260401_508CO0000000098",
+            "effective_date": "2026-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332CO0000000043",
+          "sha256": "2bb366209499a09a5aebdf45ace20bb2396d232bc3b9781e2d6450350e990c95",
+          "fetched_at": "2027-01-02T07:52:19Z"
+        },
+        "text_status": "unavailable",
+        "raw_id": "raw-07c0c882b8de0c14"
+      },
+      {
+        "status": "ok",
+        "law_id": "332CO0000000043",
+        "law_title": "租税特別措置法施行令",
+        "law_num": "昭和三十二年政令第四十三号",
+        "revision_id": "332CO0000000043_20260731_508CO0000000098",
+        "previous_revision_id": "332CO0000000043_20260522_508CO0000000098",
+        "amendment_law_id": "508CO0000000098",
+        "amendment_law_num": "令和八年政令第九十八号",
+        "amendment_law_title": "租税特別措置法施行令の一部を改正する政令",
+        "promulgation_date": "2026-03-31",
+        "effective_stages": [
+          {
+            "revision_id": "332CO0000000043_20280401_508CO0000000098",
+            "effective_date": "2028-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20280101_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270526_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270101_508CO0000000098",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261201_508CO0000000098",
+            "effective_date": "2026-12-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261124_508CO0000000098",
+            "effective_date": "2026-11-24",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260731_508CO0000000098",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260522_508CO0000000098",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260501_508CO0000000098",
+            "effective_date": "2026-05-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260401_508CO0000000098",
+            "effective_date": "2026-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332CO0000000043",
+          "sha256": "2bb366209499a09a5aebdf45ace20bb2396d232bc3b9781e2d6450350e990c95",
+          "fetched_at": "2027-01-02T07:52:19Z"
+        },
+        "text_status": "unavailable",
+        "raw_id": "raw-0b3757c529d647e7"
+      },
+      {
+        "status": "ok",
+        "law_id": "332CO0000000043",
+        "law_title": "租税特別措置法施行令",
+        "law_num": "昭和三十二年政令第四十三号",
+        "revision_id": "332CO0000000043_20260501_508CO0000000098",
+        "previous_revision_id": "332CO0000000043_20260401_508CO0000000098",
+        "amendment_law_id": "508CO0000000098",
+        "amendment_law_num": "令和八年政令第九十八号",
+        "amendment_law_title": "租税特別措置法施行令の一部を改正する政令",
+        "promulgation_date": "2026-03-31",
+        "effective_stages": [
+          {
+            "revision_id": "332CO0000000043_20280401_508CO0000000098",
+            "effective_date": "2028-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20280101_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270526_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270101_508CO0000000098",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261201_508CO0000000098",
+            "effective_date": "2026-12-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261124_508CO0000000098",
+            "effective_date": "2026-11-24",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260731_508CO0000000098",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260522_508CO0000000098",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260501_508CO0000000098",
+            "effective_date": "2026-05-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260401_508CO0000000098",
+            "effective_date": "2026-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332CO0000000043",
+          "sha256": "2bb366209499a09a5aebdf45ace20bb2396d232bc3b9781e2d6450350e990c95",
+          "fetched_at": "2027-01-02T07:52:19Z"
+        },
+        "text_status": "unavailable",
+        "raw_id": "raw-4785b9287cd60b68"
+      },
+      {
+        "status": "error",
+        "error": "revision not listed by e-Gov",
+        "law_id": "332CO0000000043",
+        "revision_id": "332CO0000000043_21171231_508CO0000000098",
+        "raw_id": "raw-5987af59745d7446"
+      },
+      {
+        "status": "ok",
+        "law_id": "332CO0000000043",
+        "law_title": "租税特別措置法施行令",
+        "law_num": "昭和三十二年政令第四十三号",
+        "revision_id": "332CO0000000043_20270526_508CO0000000098",
+        "previous_revision_id": "332CO0000000043_20270101_508CO0000000098",
+        "amendment_law_id": "508CO0000000098",
+        "amendment_law_num": "令和八年政令第九十八号",
+        "amendment_law_title": "租税特別措置法施行令の一部を改正する政令",
+        "promulgation_date": "2026-03-31",
+        "effective_stages": [
+          {
+            "revision_id": "332CO0000000043_20280401_508CO0000000098",
+            "effective_date": "2028-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20280101_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270526_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270101_508CO0000000098",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261201_508CO0000000098",
+            "effective_date": "2026-12-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261124_508CO0000000098",
+            "effective_date": "2026-11-24",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260731_508CO0000000098",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260522_508CO0000000098",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260501_508CO0000000098",
+            "effective_date": "2026-05-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260401_508CO0000000098",
+            "effective_date": "2026-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332CO0000000043",
+          "sha256": "2bb366209499a09a5aebdf45ace20bb2396d232bc3b9781e2d6450350e990c95",
+          "fetched_at": "2027-01-02T07:52:19Z"
+        },
+        "text_status": "unavailable",
+        "raw_id": "raw-64ba41368aa903cb"
+      },
+      {
+        "status": "ok",
+        "law_id": "332CO0000000043",
+        "law_title": "租税特別措置法施行令",
+        "law_num": "昭和三十二年政令第四十三号",
+        "revision_id": "332CO0000000043_20261201_508CO0000000098",
+        "previous_revision_id": "332CO0000000043_20261124_508CO0000000098",
+        "amendment_law_id": "508CO0000000098",
+        "amendment_law_num": "令和八年政令第九十八号",
+        "amendment_law_title": "租税特別措置法施行令の一部を改正する政令",
+        "promulgation_date": "2026-03-31",
+        "effective_stages": [
+          {
+            "revision_id": "332CO0000000043_20280401_508CO0000000098",
+            "effective_date": "2028-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20280101_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270526_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270101_508CO0000000098",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261201_508CO0000000098",
+            "effective_date": "2026-12-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261124_508CO0000000098",
+            "effective_date": "2026-11-24",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260731_508CO0000000098",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260522_508CO0000000098",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260501_508CO0000000098",
+            "effective_date": "2026-05-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260401_508CO0000000098",
+            "effective_date": "2026-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332CO0000000043",
+          "sha256": "2bb366209499a09a5aebdf45ace20bb2396d232bc3b9781e2d6450350e990c95",
+          "fetched_at": "2027-01-02T07:52:19Z"
+        },
+        "text_status": "unavailable",
+        "raw_id": "raw-75fbb29dfd8a43af"
+      },
+      {
+        "status": "ok",
+        "law_id": "332CO0000000043",
+        "law_title": "租税特別措置法施行令",
+        "law_num": "昭和三十二年政令第四十三号",
+        "revision_id": "332CO0000000043_20261124_508CO0000000098",
+        "previous_revision_id": "332CO0000000043_20261101_507CO0000000127",
+        "amendment_law_id": "508CO0000000098",
+        "amendment_law_num": "令和八年政令第九十八号",
+        "amendment_law_title": "租税特別措置法施行令の一部を改正する政令",
+        "promulgation_date": "2026-03-31",
+        "effective_stages": [
+          {
+            "revision_id": "332CO0000000043_20280401_508CO0000000098",
+            "effective_date": "2028-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20280101_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270526_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270101_508CO0000000098",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261201_508CO0000000098",
+            "effective_date": "2026-12-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261124_508CO0000000098",
+            "effective_date": "2026-11-24",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260731_508CO0000000098",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260522_508CO0000000098",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260501_508CO0000000098",
+            "effective_date": "2026-05-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260401_508CO0000000098",
+            "effective_date": "2026-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332CO0000000043",
+          "sha256": "2bb366209499a09a5aebdf45ace20bb2396d232bc3b9781e2d6450350e990c95",
+          "fetched_at": "2027-01-02T07:52:19Z"
+        },
+        "text_status": "unavailable",
+        "raw_id": "raw-81613122654c9642"
+      },
+      {
+        "status": "ok",
+        "law_id": "332CO0000000043",
+        "law_title": "租税特別措置法施行令",
+        "law_num": "昭和三十二年政令第四十三号",
+        "revision_id": "332CO0000000043_20280101_508CO0000000098",
+        "previous_revision_id": "332CO0000000043_20270526_508CO0000000098",
+        "amendment_law_id": "508CO0000000098",
+        "amendment_law_num": "令和八年政令第九十八号",
+        "amendment_law_title": "租税特別措置法施行令の一部を改正する政令",
+        "promulgation_date": "2026-03-31",
+        "effective_stages": [
+          {
+            "revision_id": "332CO0000000043_20280401_508CO0000000098",
+            "effective_date": "2028-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20280101_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270526_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270101_508CO0000000098",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261201_508CO0000000098",
+            "effective_date": "2026-12-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261124_508CO0000000098",
+            "effective_date": "2026-11-24",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260731_508CO0000000098",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260522_508CO0000000098",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260501_508CO0000000098",
+            "effective_date": "2026-05-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260401_508CO0000000098",
+            "effective_date": "2026-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332CO0000000043",
+          "sha256": "2bb366209499a09a5aebdf45ace20bb2396d232bc3b9781e2d6450350e990c95",
+          "fetched_at": "2027-01-02T07:52:19Z"
+        },
+        "text_status": "unavailable",
+        "raw_id": "raw-91663186b908f3d4"
+      },
+      {
+        "status": "ok",
+        "law_id": "332CO0000000043",
+        "law_title": "租税特別措置法施行令",
+        "law_num": "昭和三十二年政令第四十三号",
+        "revision_id": "332CO0000000043_20261201_508CO0000000098",
+        "previous_revision_id": "332CO0000000043_20261124_508CO0000000098",
+        "amendment_law_id": "508CO0000000098",
+        "amendment_law_num": "令和八年政令第九十八号",
+        "amendment_law_title": "租税特別措置法施行令の一部を改正する政令",
+        "promulgation_date": "2026-03-31",
+        "effective_stages": [
+          {
+            "revision_id": "332CO0000000043_20280401_508CO0000000098",
+            "effective_date": "2028-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20280101_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270526_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270101_508CO0000000098",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261201_508CO0000000098",
+            "effective_date": "2026-12-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261124_508CO0000000098",
+            "effective_date": "2026-11-24",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260731_508CO0000000098",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260522_508CO0000000098",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260501_508CO0000000098",
+            "effective_date": "2026-05-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260401_508CO0000000098",
+            "effective_date": "2026-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332CO0000000043",
+          "sha256": "2bb366209499a09a5aebdf45ace20bb2396d232bc3b9781e2d6450350e990c95",
+          "fetched_at": "2027-01-02T07:52:19Z"
+        },
+        "text_status": "unavailable",
+        "raw_id": "raw-b5bb683c0f16b9ec"
+      },
+      {
+        "status": "ok",
+        "law_id": "332CO0000000043",
+        "law_title": "租税特別措置法施行令",
+        "law_num": "昭和三十二年政令第四十三号",
+        "revision_id": "332CO0000000043_20260522_508CO0000000098",
+        "previous_revision_id": "332CO0000000043_20260501_508CO0000000098",
+        "amendment_law_id": "508CO0000000098",
+        "amendment_law_num": "令和八年政令第九十八号",
+        "amendment_law_title": "租税特別措置法施行令の一部を改正する政令",
+        "promulgation_date": "2026-03-31",
+        "effective_stages": [
+          {
+            "revision_id": "332CO0000000043_20280401_508CO0000000098",
+            "effective_date": "2028-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20280101_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270526_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270101_508CO0000000098",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261201_508CO0000000098",
+            "effective_date": "2026-12-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261124_508CO0000000098",
+            "effective_date": "2026-11-24",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260731_508CO0000000098",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260522_508CO0000000098",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260501_508CO0000000098",
+            "effective_date": "2026-05-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260401_508CO0000000098",
+            "effective_date": "2026-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332CO0000000043",
+          "sha256": "2bb366209499a09a5aebdf45ace20bb2396d232bc3b9781e2d6450350e990c95",
+          "fetched_at": "2027-01-02T07:52:19Z"
+        },
+        "text_status": "unavailable",
+        "raw_id": "raw-b764edd89668b285"
+      },
+      {
+        "status": "error",
+        "error": "revision not listed by e-Gov",
+        "law_id": "332CO0000000043",
+        "revision_id": "332CO0000000043_20261126_508CO0000000098",
+        "raw_id": "raw-cd188f3b57044676"
+      },
+      {
+        "status": "ok",
+        "law_id": "332CO0000000043",
+        "law_title": "租税特別措置法施行令",
+        "law_num": "昭和三十二年政令第四十三号",
+        "revision_id": "332CO0000000043_20260401_508CO0000000098",
+        "previous_revision_id": "332CO0000000043_20260401_508CO0000000085",
+        "amendment_law_id": "508CO0000000098",
+        "amendment_law_num": "令和八年政令第九十八号",
+        "amendment_law_title": "租税特別措置法施行令の一部を改正する政令",
+        "promulgation_date": "2026-03-31",
+        "effective_stages": [
+          {
+            "revision_id": "332CO0000000043_20280401_508CO0000000098",
+            "effective_date": "2028-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20280101_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270526_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270101_508CO0000000098",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261201_508CO0000000098",
+            "effective_date": "2026-12-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261124_508CO0000000098",
+            "effective_date": "2026-11-24",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260731_508CO0000000098",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260522_508CO0000000098",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260501_508CO0000000098",
+            "effective_date": "2026-05-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260401_508CO0000000098",
+            "effective_date": "2026-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332CO0000000043",
+          "sha256": "2bb366209499a09a5aebdf45ace20bb2396d232bc3b9781e2d6450350e990c95",
+          "fetched_at": "2027-01-02T07:52:19Z"
+        },
+        "text_status": "unavailable",
+        "raw_id": "raw-e4c6a133d43057d1"
+      },
+      {
+        "status": "ok",
+        "law_id": "332CO0000000043",
+        "law_title": "租税特別措置法施行令",
+        "law_num": "昭和三十二年政令第四十三号",
+        "revision_id": "332CO0000000043_20270101_508CO0000000098",
+        "previous_revision_id": "332CO0000000043_20270101_507CO0000000127",
+        "amendment_law_id": "508CO0000000098",
+        "amendment_law_num": "令和八年政令第九十八号",
+        "amendment_law_title": "租税特別措置法施行令の一部を改正する政令",
+        "promulgation_date": "2026-03-31",
+        "effective_stages": [
+          {
+            "revision_id": "332CO0000000043_20280401_508CO0000000098",
+            "effective_date": "2028-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20280101_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270526_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270101_508CO0000000098",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261201_508CO0000000098",
+            "effective_date": "2026-12-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261124_508CO0000000098",
+            "effective_date": "2026-11-24",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260731_508CO0000000098",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260522_508CO0000000098",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260501_508CO0000000098",
+            "effective_date": "2026-05-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260401_508CO0000000098",
+            "effective_date": "2026-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332CO0000000043",
+          "sha256": "2bb366209499a09a5aebdf45ace20bb2396d232bc3b9781e2d6450350e990c95",
+          "fetched_at": "2027-01-02T07:52:19Z"
+        },
+        "text_status": "unavailable",
+        "raw_id": "raw-f8d6928c72b59700"
+      },
+      {
+        "status": "ok",
+        "law_id": "332CO0000000043",
+        "law_title": "租税特別措置法施行令",
+        "law_num": "昭和三十二年政令第四十三号",
+        "revision_id": "332CO0000000043_20280401_508CO0000000098",
+        "previous_revision_id": "332CO0000000043_20280101_508CO0000000098",
+        "amendment_law_id": "508CO0000000098",
+        "amendment_law_num": "令和八年政令第九十八号",
+        "amendment_law_title": "租税特別措置法施行令の一部を改正する政令",
+        "promulgation_date": "2026-03-31",
+        "effective_stages": [
+          {
+            "revision_id": "332CO0000000043_20280401_508CO0000000098",
+            "effective_date": "2028-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20280101_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270526_508CO0000000098",
+            "effective_date": null,
+            "delegated": true,
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26",
+            "status": "UnEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20270101_508CO0000000098",
+            "effective_date": "2027-01-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "CurrentEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261201_508CO0000000098",
+            "effective_date": "2026-12-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20261124_508CO0000000098",
+            "effective_date": "2026-11-24",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260731_508CO0000000098",
+            "effective_date": "2026-07-31",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260522_508CO0000000098",
+            "effective_date": "2026-05-22",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260501_508CO0000000098",
+            "effective_date": "2026-05-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          },
+          {
+            "revision_id": "332CO0000000043_20260401_508CO0000000098",
+            "effective_date": "2026-04-01",
+            "delegated": false,
+            "enforcement_comment": null,
+            "outer_limit": null,
+            "status": "PreviousEnforced"
+          }
+        ],
+        "instrument_form": "in_force_instrument",
+        "stage": "partially_in_force",
+        "revisions_source": {
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332CO0000000043",
+          "sha256": "2bb366209499a09a5aebdf45ace20bb2396d232bc3b9781e2d6450350e990c95",
+          "fetched_at": "2027-01-02T07:52:19Z"
+        },
+        "text_status": "unavailable",
+        "raw_id": "raw-ff812f3b6c325c17"
+      }
+    ],
+    "drafts": [],
+    "fetch_errors": [
+      "too_large https://laws.e-gov.go.jp/api/2/law_data/332CO0000000043_20260401_508CO0000000085?response_format=json&law_full_text_format=json",
+      "too_large https://laws.e-gov.go.jp/api/2/law_data/332CO0000000043_20260401_508CO0000000098?response_format=json&law_full_text_format=json",
+      "too_large https://laws.e-gov.go.jp/api/2/law_data/332CO0000000043_20260501_508CO0000000098?response_format=json&law_full_text_format=json",
+      "too_large https://laws.e-gov.go.jp/api/2/law_data/332CO0000000043_20260522_508CO0000000098?response_format=json&law_full_text_format=json",
+      "too_large https://laws.e-gov.go.jp/api/2/law_data/332CO0000000043_20260731_508CO0000000098?response_format=json&law_full_text_format=json",
+      "too_large https://laws.e-gov.go.jp/api/2/law_data/332CO0000000043_20261101_507CO0000000127?response_format=json&law_full_text_format=json",
+      "too_large https://laws.e-gov.go.jp/api/2/law_data/332CO0000000043_20261124_508CO0000000098?response_format=json&law_full_text_format=json",
+      "too_large https://laws.e-gov.go.jp/api/2/law_data/332CO0000000043_20261201_508CO0000000098?response_format=json&law_full_text_format=json",
+      "too_large https://laws.e-gov.go.jp/api/2/law_data/332CO0000000043_20270101_507CO0000000127?response_format=json&law_full_text_format=json",
+      "too_large https://laws.e-gov.go.jp/api/2/law_data/332CO0000000043_20270101_508CO0000000098?response_format=json&law_full_text_format=json",
+      "too_large https://laws.e-gov.go.jp/api/2/law_data/332CO0000000043_20270526_508CO0000000098?response_format=json&law_full_text_format=json",
+      "too_large https://laws.e-gov.go.jp/api/2/law_data/332CO0000000043_20280101_508CO0000000098?response_format=json&law_full_text_format=json",
+      "too_large https://laws.e-gov.go.jp/api/2/law_data/332CO0000000043_20280401_508CO0000000098?response_format=json&law_full_text_format=json"
+    ],
+    "notice": "Machine-extracted from official e-Gov data. Dates, numbers and the list of changed provisions are record data; what a provision means for any party is NOT interpreted here. Absence from e-Gov is not evidence that a step did not happen.",
+    "facts": {
+      "instrument_form": {
+        "status": "machine_confirmed",
+        "value": "in_force_instrument",
+        "stage": "partially_in_force",
+        "evidence": [
+          "332CO0000000043_20270101_508CO0000000098"
+        ]
+      },
+      "promulgation_date": {
+        "status": "machine_confirmed",
+        "value": "2026-03-31",
+        "evidence": [
+          "332CO0000000043_20270101_508CO0000000098",
+          "332CO0000000043_20260731_508CO0000000098",
+          "332CO0000000043_20260501_508CO0000000098",
+          "332CO0000000043_20270526_508CO0000000098",
+          "332CO0000000043_20261201_508CO0000000098",
+          "332CO0000000043_20261124_508CO0000000098",
+          "332CO0000000043_20280101_508CO0000000098",
+          "332CO0000000043_20261201_508CO0000000098",
+          "332CO0000000043_20260522_508CO0000000098",
+          "332CO0000000043_20260401_508CO0000000098",
+          "332CO0000000043_20270101_508CO0000000098",
+          "332CO0000000043_20280401_508CO0000000098"
+        ]
+      },
+      "effective_date": {
+        "status": "machine_confirmed",
+        "value": [
+          "2026-04-01",
+          "2026-05-01",
+          "2026-05-22",
+          "2026-07-31",
+          "2026-11-24",
+          "2026-12-01",
+          "2027-01-01",
+          "2028-04-01"
+        ],
+        "delegated": [
+          {
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01"
+          },
+          {
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26"
+          },
+          {
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01"
+          },
+          {
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26"
+          },
+          {
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01"
+          },
+          {
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26"
+          },
+          {
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01"
+          },
+          {
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26"
+          },
+          {
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01"
+          },
+          {
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26"
+          },
+          {
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01"
+          },
+          {
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26"
+          },
+          {
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01"
+          },
+          {
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26"
+          },
+          {
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01"
+          },
+          {
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26"
+          },
+          {
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01"
+          },
+          {
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26"
+          },
+          {
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01"
+          },
+          {
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26"
+          },
+          {
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01"
+          },
+          {
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26"
+          },
+          {
+            "enforcement_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
+            "outer_limit": "2028-01-01"
+          },
+          {
+            "enforcement_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+            "outer_limit": "2027-05-26"
+          }
+        ],
+        "evidence": [
+          "332CO0000000043_20260401_508CO0000000098",
+          "332CO0000000043_20260501_508CO0000000098",
+          "332CO0000000043_20260522_508CO0000000098",
+          "332CO0000000043_20260731_508CO0000000098",
+          "332CO0000000043_20261124_508CO0000000098",
+          "332CO0000000043_20261201_508CO0000000098",
+          "332CO0000000043_20270101_508CO0000000098",
+          "332CO0000000043_20270526_508CO0000000098",
+          "332CO0000000043_20280101_508CO0000000098",
+          "332CO0000000043_20280401_508CO0000000098"
+        ]
+      },
+      "partial_effective_date": {
+        "status": "machine_confirmed",
+        "value": [
+          "2026-04-01",
+          "2026-05-01",
+          "2026-05-22",
+          "2026-07-31",
+          "2026-11-24",
+          "2026-12-01",
+          "2027-01-01",
+          "2028-04-01"
+        ],
+        "note": "several commencement stages"
+      },
+      "transitional_measures": {
+        "status": "requires_ai",
+        "value": null,
+        "note": "supplementary provisions not located"
+      },
+      "delegation": {
+        "status": "requires_ai",
+        "value": [],
+        "note": "'implements' = the changed provision is itself the rule a higher instrument delegated; 'further' = it leaves a matter to yet another instrument"
+      },
+      "scope": {
+        "status": "requires_ai"
+      },
+      "obligation_type": {
+        "status": "requires_ai",
+        "hints": []
+      },
+      "policy_background": {
+        "status": "requires_ai"
+      },
+      "business_impact": {
+        "status": "requires_ai"
+      }
+    },
+    "case_file_template": {
+      "schema_version": 1,
+      "dossier_id": "REPLACE-WITH-DOSSIER-ID",
+      "kind": "new",
+      "queue_id": null,
+      "seed_item_id": "raw-f8d6928c72b59700",
+      "hold": null,
+      "next_action": "Interpret scope, obligation type, old vs new and delegation from the evidence pack quotes; then write the English explainer.",
+      "sources": [
+        {
+          "id": "s1",
+          "url": "https://laws.e-gov.go.jp/api/2/law_revisions/332CO0000000043",
+          "kind": "egov_law",
+          "status": "fetched",
+          "fetched_at": "2027-01-02T07:52:19Z",
+          "sha256": "2bb366209499a09a5aebdf45ace20bb2396d232bc3b9781e2d6450350e990c95",
+          "error_class": null,
+          "attempts": 1,
+          "evidence_pack": "raw-f8d6928c72b59700"
+        }
+      ],
+      "facts": [
+        {
+          "id": "f1",
+          "category": "instrument_form",
+          "status": "confirmed",
+          "statement": "e-Gov records the amendment as partially_in_force (in_force_instrument) as of the evidence date.",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-f8d6928c72b59700#instrument_form",
+          "value": "in_force_instrument"
+        },
+        {
+          "id": "f2",
+          "category": "promulgation_date",
+          "status": "confirmed",
+          "statement": "Promulgated 2026-03-31 (e-Gov revision record).",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-f8d6928c72b59700#promulgation_date"
+        },
+        {
+          "id": "f3",
+          "category": "effective_date",
+          "status": "confirmed",
+          "statement": "Effective ['2026-04-01', '2026-05-01', '2026-05-22', '2026-07-31', '2026-11-24', '2026-12-01', '2027-01-01', '2028-04-01']; a stage is left to a Cabinet Order (outer limit 2028-01-01, 2027-05-26, 2028-01-01, 2027-05-26, 2028-01-01, 2027-05-26, 2028-01-01, 2027-05-26, 2028-01-01, 2027-05-26, 2028-01-01, 2027-05-26, 2028-01-01, 2027-05-26, 2028-01-01, 2027-05-26, 2028-01-01, 2027-05-26, 2028-01-01, 2027-05-26, 2028-01-01, 2027-05-26, 2028-01-01, 2027-05-26, not a fixed date) (e-Gov revision record).",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-f8d6928c72b59700#effective_date"
+        },
+        {
+          "id": "f4",
+          "category": "partial_effective_date",
+          "status": "confirmed",
+          "statement": "Several commencement stages: 2026-04-01, 2026-05-01, 2026-05-22, 2026-07-31, 2026-11-24, 2026-12-01, 2027-01-01, 2028-04-01",
+          "source_ids": [
+            "s1"
+          ],
+          "evidence_ref": "raw-f8d6928c72b59700#partial_effective_date"
+        },
+        {
+          "id": "f5",
+          "category": "amended_provisions",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f6",
+          "category": "old_vs_new",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f7",
+          "category": "scope",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f8",
+          "category": "obligation_type",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f9",
+          "category": "transitional_measures",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f10",
+          "category": "delegation",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f11",
+          "category": "policy_background",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        },
+        {
+          "id": "f12",
+          "category": "business_impact",
+          "status": "unconfirmed",
+          "statement": "To be confirmed by the writer from the quoted official text.",
+          "source_ids": []
+        }
+      ],
+      "unresolved": []
+    }
+  },
+  "attempt": "2027-01-02"
 }
