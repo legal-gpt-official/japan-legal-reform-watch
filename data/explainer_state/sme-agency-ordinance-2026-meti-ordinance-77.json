@@ -1,0 +1,194 @@
+{
+  "dossier_id": "sme-agency-ordinance-2026-meti-ordinance-77",
+  "facts": [
+    {
+      "category": "instrument_form",
+      "evidence_ref": "raw-3271db4589e00248#instrument_form",
+      "id": "f1",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument); both stages (2026-10-29 and 2026-11-01) had passed by 2027-01-02, so current_stage is in_force, not partially_in_force.",
+      "status": "confirmed",
+      "value": "in_force_instrument"
+    },
+    {
+      "category": "promulgation_date",
+      "evidence_ref": "raw-3271db4589e00248#promulgation_date",
+      "id": "f2",
+      "source_ids": [
+        "s1"
+      ],
+      "statement": "Promulgated 2026-10-29 (e-Gov revision record).",
+      "status": "confirmed"
+    },
+    {
+      "category": "effective_date",
+      "evidence_ref": "raw-3271db4589e00248#effective_date",
+      "id": "f3",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "statement": "Effective in stages: Ordinance in general on promulgation 2026-10-29; Art.27-2 amendment 2026-11-01.",
+      "status": "confirmed"
+    },
+    {
+      "category": "partial_effective_date",
+      "evidence_ref": "raw-3271db4589e00248#partial_effective_date",
+      "id": "f4",
+      "source_ids": [
+        "s1"
+      ],
+      "statement": "Several commencement stages: 2026-10-29, 2026-11-01. Supplementary provision: 'この省令は、公布の日から施行する。ただし、第二十七条の二の改正規定は、物資の流通の効率化に関する法律の一部を改正する法律の施行の日（令和八年十一月一日）から施行する。'",
+      "status": "confirmed"
+    },
+    {
+      "category": "amended_provisions",
+      "evidence_ref": "raw-3271db4589e00248#amended_provisions",
+      "id": "f5",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "statement": "Only 第1条の2 and 第27条 change at the 2026-10-29 stage and only 第27条の2 at the 2026-11-01 stage; no provisions added or removed.",
+      "status": "confirmed"
+    },
+    {
+      "category": "old_vs_new",
+      "id": "f6",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "statement": "Art.1-2 item 19: 受託中小企業振興法 Arts.22 and 25 -> Arts.22 and 26. Art.27: 下請中小企業振興法/下請事業者等 -> 受託中小企業振興法/中小受託事業者等, criteria unchanged (4+ joint operators under approved plan, 2/3+ group members where a group, needed facilities, appropriate location). Art.27-2 item 2: 物流効率化法 Art.4 item 17 -> item 5 for SME definition, criteria unchanged (4+, 2/3+ certified SME operators, facilities, location).",
+      "status": "confirmed"
+    },
+    {
+      "category": "scope",
+      "id": "f7",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "statement": "Amended Ordinance governs SMRJ operation/finance/accounting/personnel excluding industrial infrastructure business. Art.1-2 lists business methods document matters; Arts.27 and 27-2 set METI-Ordinance criteria under Enforcement Order Art.3(1)(i)(ro) and (ha) for joint facility projects.",
+      "status": "confirmed"
+    },
+    {
+      "category": "obligation_type",
+      "id": "f8",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "statement": "No new obligation, filing or eligibility condition: consequential alignment of names and citations only; substantive joint-facility criteria unchanged.",
+      "status": "confirmed",
+      "value": [
+        "none"
+      ]
+    },
+    {
+      "category": "transitional_measures",
+      "evidence_ref": "raw-3271db4589e00248#transitional_measures",
+      "id": "f9",
+      "source_ids": [
+        "s1"
+      ],
+      "statement": "The amending instrument's supplementary provisions contain no transitional provision.",
+      "status": "not_applicable"
+    },
+    {
+      "category": "delegation",
+      "id": "f10",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "statement": "Art.1-2 implements the competent-minister ordinance delegation for business methods document matters under the general rules Act Art.28(2) as cited in the text; Arts.27 and 27-2 are the METI-Ordinance criteria delegated by Enforcement Order Art.3(1)(i)(ro) and (ha). No further delegation is created by this amendment.",
+      "status": "confirmed"
+    },
+    {
+      "category": "policy_background",
+      "id": "f11",
+      "source_ids": [],
+      "statement": "Official policy reason and legislative history for renaming subcontracting promotion legislation to entrusted SME promotion legislation not confirmed from the e-Gov sources read; dossier marks the terminology-shift reading as analysis only.",
+      "status": "unconfirmed"
+    },
+    {
+      "category": "business_impact",
+      "id": "f12",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "statement": "Impact assessed as documentary only: update citations/forms using old subcontracting names or article numbers; no re-assessment of joint-facility eligibility solely due to this Ordinance.",
+      "status": "inference"
+    }
+  ],
+  "hold": null,
+  "kind": "new",
+  "next_action": "Parent to validate and publish via PR; no further commencement stage pending. Optionally confirm SMRJ form/guidance updates and Art.25/26 equivalence if a fuller account is wanted.",
+  "queue_id": "instrument:令和八年経済産業省令第七十七号",
+  "schema_version": 1,
+  "seed_item_id": "raw-3271db4589e00248",
+  "sources": [
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-3271db4589e00248",
+      "fetched_at": "2026-12-24T01:46:41Z",
+      "id": "s1",
+      "kind": "egov_law",
+      "sha256": "682b398822d9d725b73fbb24ca325f702585bd68b7315e5806d50e978115be60",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/416M60000400074"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-3271db4589e00248",
+      "fetched_at": "2026-12-24T01:46:42Z",
+      "id": "s2",
+      "kind": "egov_law",
+      "sha256": "70a4ad67ba0c7791102e98d9b11b8647b91a82a305611857b898253a6e0e9db5",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/416M60000400074_20261101_508M60000400077?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-3271db4589e00248",
+      "fetched_at": "2026-12-24T01:46:42Z",
+      "id": "s3",
+      "kind": "egov_law",
+      "sha256": "c3ddaef184a4b51660a5dd156910570b5da758f969e6563c057774aca5a22e44",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/416M60000400074_20261029_508M60000400077?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-3271db4589e00248",
+      "fetched_at": "2026-12-24T01:46:42Z",
+      "id": "s4",
+      "kind": "egov_law",
+      "sha256": "2820e014c70a9a469a571660c94c09ecbd41f7dfaf9db53ae6c8aa13546efa51",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/416M60000400074_20260807_508M60000400068?response_format=json&law_full_text_format=json"
+    }
+  ],
+  "unresolved": [
+    "Legislative history and official policy reason for renaming the subcontracting promotion legislation to entrusted SME promotion legislation: not confirmed from sources read; terminology-shift reading in the dossier is marked as analysis.",
+    "Whether the business under Article 26 of the Entrusted SME Promotion Act is substantively identical to that formerly under Article 25: not confirmed; only the Article 1-2, item 19 citation change is described.",
+    "Whether SMRJ has updated its published forms and guidance to the new names and citations: not confirmed from sources read."
+  ]
+}

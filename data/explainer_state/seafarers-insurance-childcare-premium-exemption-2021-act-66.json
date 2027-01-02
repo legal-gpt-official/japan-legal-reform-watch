@@ -1,0 +1,180 @@
+{
+  "dossier_id": "seafarers-insurance-childcare-premium-exemption-2021-act-66",
+  "facts": [
+    {
+      "category": "instrument_form",
+      "evidence_ref": "raw-790b72c22426999c#instrument_form",
+      "id": "f1",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument); the Article 118 slice took effect 2022-10-01 and is in force at 2027-01-02.",
+      "status": "confirmed",
+      "value": "in_force_instrument"
+    },
+    {
+      "category": "promulgation_date",
+      "evidence_ref": "raw-790b72c22426999c#promulgation_date",
+      "id": "f2",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Promulgated 2021-06-11 (e-Gov revision record).",
+      "status": "confirmed"
+    },
+    {
+      "category": "effective_date",
+      "evidence_ref": "raw-790b72c22426999c#effective_date",
+      "id": "f3",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Commencement stages under Act No. 66 of 2021 for the Seafarers' Insurance Act: 2021-06-11, 2022-01-01 (general), 2022-10-01 (Article 118 slice), 2024-03-01 (other provisions).",
+      "status": "confirmed"
+    },
+    {
+      "category": "partial_effective_date",
+      "evidence_ref": "raw-790b72c22426999c#partial_effective_date",
+      "id": "f4",
+      "source_ids": [
+        "s1"
+      ],
+      "statement": "Several commencement stages: 2021-06-11, 2022-01-01, 2022-10-01, 2024-03-01. Supplementary Article 1, item 3 brings Article 118 and Article 153(1)(vii) into force 2022-10-01: '第二条中船員保険法第百十八条及び第百五十三条第一項第七号の改正規定…令和四年十月一日'.",
+      "status": "confirmed"
+    },
+    {
+      "category": "amended_provisions",
+      "evidence_ref": "raw-790b72c22426999c#amended_provisions",
+      "id": "f5",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "In the e-Gov comparison for the 2022-10-01 version, changed provisions are 第118条 and 第153条 only; no provisions added or removed. Dossier scope is only this Seafarers' Insurance Act slice of Act No. 66 of 2021.",
+      "status": "confirmed"
+    },
+    {
+      "category": "old_vs_new",
+      "id": "f6",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "statement": "Old Article 118: on shipowner application, premiums not collected from start month to month before month containing day after leave end. New Article 118(1): (a) different months - same span; (b) same month and counted leave days >=14 - that month; leave <=1 month limited to standard-monthly-remuneration premiums. New paragraph 2: 2+ consecutive childcare leaves treated as 1. Article 153(1)(vii): '第百十八条' -> '第百十八条第一項'.",
+      "status": "confirmed"
+    },
+    {
+      "category": "scope",
+      "id": "f7",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "statement": "Scope: shipowners employing insured persons on childcare leave, etc. under the Seafarers' Insurance Act, excluding insured persons to whom Article 118-2 applies (same exclusion in paragraph 2). Other parts of Act No. 66 of 2021 are outside this dossier.",
+      "status": "confirmed"
+    },
+    {
+      "category": "obligation_type",
+      "id": "f8",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "statement": "No direct new obligation: exemption operates only on shipowner application to the MHLW Minister as prescribed by ordinance; receipt delegated to Japan Pension Service by Article 153(1)(vii). No duty to take/grant leave is created by Article 118.",
+      "status": "confirmed",
+      "value": [
+        "none"
+      ]
+    },
+    {
+      "category": "transitional_measures",
+      "id": "f9",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "statement": "Supplementary Article 4(2): new Article 118 applies to childcare leave, etc. (Article 19(1)) starting on/after the item 3 commencement date 2022-10-01; earlier-started leave under former rules. Supplementary Article 4(1) sickness-allowance transitional (3 years from payment start, Article 69(5)) is separate and only noted to avoid confusion.",
+      "status": "confirmed"
+    },
+    {
+      "category": "delegation",
+      "id": "f10",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "Article 118 delegates to MHLW ordinance: application procedure, calculation of the 14 days in the same-month case, and cases equivalent to consecutive leave under paragraph 2. Ordinance content not confirmed from sources read.",
+      "status": "confirmed"
+    },
+    {
+      "category": "policy_background",
+      "id": "f11",
+      "source_ids": [],
+      "statement": "Omnibus all-generations social security reform Act (title and supplementary Article 2 review clauses in pack); official policy explanation and take-up statistics for seafarers' short childcare leave not confirmed from sources read and not inferred. Childcare-leave premium exemption alignment is presented as analysis of the text.",
+      "status": "unconfirmed"
+    },
+    {
+      "category": "business_impact",
+      "id": "f12",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "statement": "Impact assessed as extension of exemption to same-month leave of 14+ counted days, limited for leave <=1 month to standard-monthly-remuneration premiums, with application, consecutive-leave aggregation and leave-start transitional checks for shipowners' payroll/social insurance administration.",
+      "status": "inference"
+    }
+  ],
+  "hold": null,
+  "kind": "new",
+  "next_action": "Parent to validate and publish via PR; confirm the MHLW ordinance 14-day calculation method if supplementing, and do not treat this dossier as covering other parts of Act No. 66 of 2021.",
+  "queue_id": "instrument:令和三年法律第六十六号",
+  "schema_version": 1,
+  "seed_item_id": "raw-790b72c22426999c",
+  "sources": [
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-790b72c22426999c",
+      "fetched_at": "2026-12-24T01:48:20Z",
+      "id": "s1",
+      "kind": "egov_law",
+      "sha256": "f90a6bf213c6c6b2f925a3fe3a4af51b91aa3131d5a25094b4ca33e2ec1f7077",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/314AC0000000073"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-790b72c22426999c",
+      "fetched_at": "2026-12-24T01:48:21Z",
+      "id": "s2",
+      "kind": "egov_law",
+      "sha256": "2e98436fe0ad5d70fdf50d0479bec7750238ee8d26532fc0d09a62bbb03b7035",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073_20221001_503AC0000000066?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-790b72c22426999c",
+      "fetched_at": "2026-12-24T01:48:21Z",
+      "id": "s3",
+      "kind": "egov_law",
+      "sha256": "0131c30eb13f11aa49955b0dc02ac637d2d303f28db3a1aeb00cb4ecbf999344",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073_20220617_504AC0000000068?response_format=json&law_full_text_format=json"
+    }
+  ],
+  "unresolved": [
+    "MHLW ordinance method for calculating the 14 days in the same-month case, and ordinance cases equivalent to consecutive leave under Article 118(2): not confirmed from sources read.",
+    "Content of other parts of Act No. 66 of 2021 outside the Seafarers' Insurance Act Article 118 / Article 153(1)(vii) slice: not described in this dossier.",
+    "Official policy explanation and statistics on seafarers' short childcare-leave take-up: not confirmed from sources read."
+  ]
+}

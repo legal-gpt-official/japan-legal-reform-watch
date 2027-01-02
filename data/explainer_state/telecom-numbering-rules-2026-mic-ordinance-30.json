@@ -1,0 +1,194 @@
+{
+  "dossier_id": "telecom-numbering-rules-2026-mic-ordinance-30",
+  "facts": [
+    {
+      "category": "instrument_form",
+      "evidence_ref": "raw-972590644c56ca31#instrument_form",
+      "id": "f1",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "statement": "e-Gov records the amendment as in_force (in_force_instrument); in force at 2027-01-02.",
+      "status": "confirmed",
+      "value": "in_force_instrument"
+    },
+    {
+      "category": "promulgation_date",
+      "evidence_ref": "raw-972590644c56ca31#promulgation_date",
+      "id": "f2",
+      "source_ids": [
+        "s1"
+      ],
+      "statement": "MIC Ordinance No. 30 of 2026 (令和八年総務省令第三十号) promulgated 2026-03-25 (e-Gov revision record).",
+      "status": "confirmed"
+    },
+    {
+      "category": "effective_date",
+      "evidence_ref": "raw-972590644c56ca31#effective_date",
+      "id": "f3",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "statement": "Effective 2026-05-27, the commencement date of the 2025 amendment Act No. 46 (supplementary provision:施行 from that Act's commencement).",
+      "status": "confirmed"
+    },
+    {
+      "category": "partial_effective_date",
+      "evidence_ref": "raw-972590644c56ca31#partial_effective_date",
+      "id": "f4",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "statement": "Single commencement stage for the Ordinance; the amended Reporting Rules apply only to reports with a deadline on or after 2026-07-01 (transitional provision), which is an application rule, not a separate commencement stage.",
+      "status": "confirmed"
+    },
+    {
+      "category": "amended_provisions",
+      "id": "f5",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "Numbering Rules Articles 5(3), 6(2)-(3), 11 item 3, 16, 17 and 18 and related forms (numbering plan, equipment location), and Reporting Rules Form 28-4, as verified from the MIC council material; the evidence pack captured only the Reporting Rules and its text diff was empty.",
+      "status": "confirmed"
+    },
+    {
+      "category": "old_vs_new",
+      "id": "f6",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "New screening for fixed, voice mobile and specific IP numbers: officer list + resident record with registered domicile (or equivalent) + business plan (start date, track record, related companies, officer careers, funding, 5-year income/expenditure outlook) under Art.5(3); change certification needs officer/resident docs only if changed and no business plan. Art.6(3) high fraud-risk persons (specified theft Penal Code Art.235 and habitual theft, 2 years after sentence completed; former officers of a corporation whose certification was cancelled, 2 years; corporations with such officers). Wholesale continuity 6 months (Art.16(1)) with Art.16(2) alternatives (direct certification after 2025 Act commencement excl. deemed; domestic related company 6+ months; own foreign licence 6+ months; foreign parent same; officer with 3+ years equipment design/construction/maintenance/operation or supervision at a certified operator). Art.17 confirmation methods plus paras 3-4 (telecom-business use, contact arrangements). Art.18 threshold 50 numbers per type. Art.11 item 3: adding/removing wholesale provider names is a minor change with ex post notification; numbering plan lists all wholesale providers; Form 28-4 deemed operators report wholesale provider name/corporate number. Equipment location form: location and installation manner, municipality not mandatory.",
+      "status": "confirmed"
+    },
+    {
+      "category": "scope",
+      "id": "f7",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "Number types subject to the new screening are fixed telephone, voice mobile and specific IP telephone numbers (Art.6(2)). Addressees: certification applicants/operators for those types, wholesale suppliers/recipients, and deemed certified operators for Form 28-4 reporting.",
+      "status": "confirmed"
+    },
+    {
+      "category": "obligation_type",
+      "id": "f8",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "Certification criteria added by the 2025 Act (service continuity expected; service not highly likely used for fraud etc.) are operationalised by documentary screening, exclusion of Art.6(3) high fraud-risk persons, wholesale confirmation duties (Arts.16-18), minor-change ex post notification (Art.11 item 3) and Form 28-4 reporting. No endeavour-only duty is described; these are certification/confirmation/reporting requirements.",
+      "status": "confirmed",
+      "value": [
+        "obligation",
+        "prohibition"
+      ]
+    },
+    {
+      "category": "transitional_measures",
+      "evidence_ref": "raw-972590644c56ca31#transitional_measures",
+      "id": "f9",
+      "source_ids": [
+        "s2"
+      ],
+      "statement": "Supplementary provision para 2: the amended Reporting Rules apply from reports whose deadline is on or after 2026-07-01 (報告期限が令和八年七月一日以降である報告から適用).",
+      "status": "confirmed"
+    },
+    {
+      "category": "delegation",
+      "id": "f10",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "statement": "The Ordinance implements the 2025 amendment Act No. 46 certification criteria and wholesale confirmation duties in the Numbering Rules and Reporting Rules; commencement is tied to that Act's commencement (2026-05-27).",
+      "status": "confirmed"
+    },
+    {
+      "category": "policy_background",
+      "id": "f11",
+      "source_ids": [
+        "s4",
+        "s2"
+      ],
+      "statement": "MIC council material: certified operators arrested/prosecuted/aiding special fraud increasing; 2025 Act added certification criteria and wholesale confirmation duties in response.",
+      "status": "inference"
+    },
+    {
+      "category": "business_impact",
+      "id": "f12",
+      "source_ids": [
+        "s4",
+        "s2"
+      ],
+      "statement": "Impact assessed as officer screening (continuing, since officer changes affect Art.6(3) status), business-plan preparation, documented wholesale confirmation and Form 28-4 reporting for the three number types.",
+      "status": "inference"
+    }
+  ],
+  "hold": null,
+  "kind": "new",
+  "next_action": "Publish with the 2027-01-02 batch; recheck MIC guidance and any later amendment to the numbering rules on scheduled review.",
+  "queue_id": "instrument:令和八年総務省令第三十号",
+  "schema_version": 1,
+  "seed_item_id": "raw-972590644c56ca31",
+  "sources": [
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-972590644c56ca31",
+      "fetched_at": "2026-12-22T02:52:39Z",
+      "id": "s1",
+      "kind": "egov_law",
+      "sha256": "76b0ae2fd93530ea9cc96262952098103eb26cad798d8d7ab394880f0d07a82b",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/363M50001000046"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-972590644c56ca31",
+      "fetched_at": "2026-12-22T02:52:40Z",
+      "id": "s2",
+      "kind": "egov_law",
+      "sha256": "4336c77434c054719e3b305c13113135fcdb5b53d81182e8ae538813595004b4",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/363M50001000046_20260527_508M60000008030?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 1,
+      "error_class": null,
+      "evidence_pack": "raw-972590644c56ca31",
+      "fetched_at": "2026-12-22T02:52:40Z",
+      "id": "s3",
+      "kind": "egov_law",
+      "sha256": "78ba62e4771869bf93060dcf6979ef613e43ec3050cfc3a0d0b66fbd887bf1da",
+      "status": "fetched",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/363M50001000046_20260428_508M60000008067?response_format=json&law_full_text_format=json"
+    },
+    {
+      "attempts": 0,
+      "error_class": null,
+      "id": "s4",
+      "kind": "ministry",
+      "note": "MIC council material (overview and draft text, 2026-02-20) verified by the parent on 2027-01-02; not fetched through the official source-fetch tool in this staging run, so no content hash is recorded.",
+      "status": "not_fetched",
+      "url": "https://www.soumu.go.jp/main_content/001056846.pdf"
+    },
+    {
+      "attempts": 0,
+      "error_class": null,
+      "id": "s5",
+      "kind": "egov_public_comment",
+      "note": "e-Gov public comment results page for case 145210614 verified by the parent on 2027-01-02; not fetched through the official source-fetch tool in this staging run, so no content hash is recorded.",
+      "status": "not_fetched",
+      "url": "https://public-comment.e-gov.go.jp/pcm/1040?CLASSNAME=PCM1040&id=145210614&Mode=1"
+    }
+  ],
+  "unresolved": [
+    "The evidence pack captured only the Telecommunications Business Reporting Rules and its old/new text diff was empty (form-level change); the Numbering Rules text and article-level detail were verified via the MIC council material of 2026-02-20 (s4), and the reporting change is described at form level (Form 28-4 wholesale provider name/corporate number) only.",
+    "Public comment submission count omitted: e-Gov results page and the MIC council annex differ (9 vs 8), so no count is stated in the dossier.",
+    "The MIC council PDF (s4) and the e-Gov public comment results (s5) were read via the browser on 2027-01-02, but the source-fetch tool could not record a content hash for them (parse_error), so they remain recorded as not_fetched. Case-file citations for confirmed facts therefore use the fetched e-Gov pack sources (s1-s3), while the MIC council PDF remains listed in the English dossier's official_sources.",
+    "How MIC assesses service-continuity expectation and high likelihood of fraud use in individual certification cases was not confirmed from the sources read."
+  ]
+}
