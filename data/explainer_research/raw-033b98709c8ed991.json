@@ -11,6 +11,7 @@
     "raw-089158bbd3890087",
     "raw-08db2824125e3248",
     "raw-0c8e5ad97103d9a1",
+    "raw-11ad25baa144d5a1",
     "raw-1504cca087ac57f6",
     "raw-191bb96e80d3be31",
     "raw-1af36eabac6b71b1",
@@ -70,8 +71,8 @@
     "raw-f1b52c097f2c1465",
     "raw-fe12000f0e87fc84"
   ],
-  "record_count": 62,
-  "source_fingerprint": "sha256:6d216cdb24b3a27468418da2ca825c92",
+  "record_count": 63,
+  "source_fingerprint": "sha256:39393781e341f6f9e2d50462583fac77",
   "e_gov_law_api": [
     "https://laws.e-gov.go.jp/api/2/law_revisions/211AC0000000070",
     "https://laws.e-gov.go.jp/api/2/law_revisions/314AC0000000073",
@@ -90,6 +91,7 @@
     "https://laws.e-gov.go.jp/api/2/law_revisions/340AC0000000141",
     "https://laws.e-gov.go.jp/api/2/law_revisions/342AC0000000081",
     "https://laws.e-gov.go.jp/api/2/law_revisions/357AC0000000080",
+    "https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000064",
     "https://laws.e-gov.go.jp/api/2/law_revisions/409AC0000000123",
     "https://laws.e-gov.go.jp/api/2/law_revisions/410AC0000000114",
     "https://laws.e-gov.go.jp/api/2/law_revisions/414AC0000000192",
@@ -145,6 +147,17 @@
       "stage_hint": "Scheduled to Take Effect",
       "source_url": "https://elaws.e-gov.go.jp/document?lawid=337AC0000000152_20270401_508AC0000000031",
       "raw_summary": "更新一覧日: 20260911; 対象法令: 地方公務員等共済組合法; 法令番号: 昭和三十七年法律第百五十二号; 改正法令: 健康保険法等の一部を改正する法律; 改正法令番号: 令和八年法律第三十一号; 公布日: 2026-06-05; 施行日: 2027-04-01",
+      "raw_summary_truncated": false
+    },
+    {
+      "id": "raw-11ad25baa144d5a1",
+      "source_name": "e-Gov Law Search (法令更新一覧)",
+      "title_ja": "健康保険法等の一部を改正する法律",
+      "published_at": "2026-06-05",
+      "first_seen_at": "2027-01-02",
+      "stage_hint": "In Force",
+      "source_url": "https://elaws.e-gov.go.jp/document?lawid=401AC0000000064_20270101_508AC0000000031",
+      "raw_summary": "更新一覧日: 20270101; 対象法令: 地域における医療及び介護の総合的な確保の促進に関する法律; 法令番号: 平成元年法律第六十四号; 改正法令: 健康保険法等の一部を改正する法律; 改正法令番号: 令和八年法律第三十一号; 公布日: 2026-06-05; 施行日: 2027-01-01",
       "raw_summary_truncated": false
     },
     {
