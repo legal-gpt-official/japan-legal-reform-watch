@@ -1,0 +1,359 @@
+{
+  "raw-60c7145f3fa1bce8": {
+    "raw_content_hash": "c3af5f3ab08d790d284dd16578a876526ddf1f8b6ce909df5b01cd904c1f03aa",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/347AC0000000057_20261001_507AC0000000033?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/347AC0000000057_20270101_507AC0000000033?response_format=json&law_full_text_format=json",
+      "https://www.mhlw.go.jp/content/11300000/001713372.pdf"
+    ],
+    "evidence": "old_new",
+    "provisions": "労働安全衛生法（昭和四十七年法律第五十七号）100条の2、改正法附則1条4号、基発0624第5号第1。改正法令は令和七年法律第三十三号（2025-05-14公布）。",
+    "unverified": "なし",
+    "review_note": "第10章の新設条文と省令による具体化を区別した。新旧版 347AC0000000057_20261001_507AC0000000033 → 347AC0000000057_20270101_507AC0000000033",
+    "impact_level": "Medium",
+    "impact_reason": "事業者と作業従事者に対する調査・報告制度の対象確認が必要になる。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "2027年1月1日施行の改正労働安全衛生法100条の2は、厚生労働大臣が作業従事者の業務上の負傷、疾病、死亡の発生状況を調査し、必要な場合に省令に従い事業を行う者や作業従事者に報告させる権限を新設した。（昭和四十七年法律第五十七号を改正する令和七年法律第三十三号、2025年5月14日公布）",
+      "business_impact_ja": "個人事業者も働く現場では、雇用関係だけで報告主体を決められない。省令所定の事故では個別の照会を待たず報告が必要になる。",
+      "recommended_action_ja": "安全担当は作業開始前に契約関係と現場管理者を整理し、事故を把握した時点で安衛則98条の2以下の要件を確認する。"
+    },
+    "en": {
+      "title_en": "Work accident inquiries under Japan’s Industrial Safety and Health Act (Act No. 57 of 1972)",
+      "summary_en": "From January 1, 2027, new Article 100-2 empowers Japan’s labour minister to investigate work-related injuries, illness and deaths among people performing work and, where necessary, require reports from business operators and those performing work under ministerial rules. The amendment was promulgated on May 14, 2025 (Act No. 33 of 2025).",
+      "business_impact_en": "At sites using independent contractors, employment status alone does not determine who reports. Cases specified in the rules can require reporting without a prior inquiry.",
+      "recommended_action_en": "Safety teams should map contracts and site control before work begins and check the reporting rules starting at Article 98-2 of the safety ordinance upon learning of an incident."
+    },
+    "zh": {
+      "title": "日本《劳动安全卫生法》（1972年第57号法律）新增作业事故调查条款",
+      "summary": "自2027年1月1日起，新增第100条之2授权日本厚生劳动大臣调查作业人员因工作受伤、患病或死亡的情况，必要时可依省令要求经营者和作业人员报告。修订依据为2025年5月14日公布的法律第33号。",
+      "business_impact": "在有个体经营者作业的现场，不能仅按雇佣关系确定报告人。省令规定的事故可能无需等待询问就须报告。",
+      "recommended_action": "建议安全部门在开工前梳理合同关系和现场管理人，获悉事故时核对安全卫生规则第98条之2及后续条款。"
+    }
+  },
+  "raw-d2d9eeee4be89acb": {
+    "raw_content_hash": "863414f36c72e075d0bb6f15bcd4365e8a54ac010432e74e1d1f054152aae4fb",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/361M50002000020_20261001_508M60000100087?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/361M50002000020_20270101_507M60000100120?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/347M50002000032_20261001_508M60000100116?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/347M50002000032_20270101_507M60000100120?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "労働者派遣事業の適正な運営の確保及び派遣労働者の保護等に関する法律施行規則（昭和六十一年労働省令第二十号）41条の読替表、安衛則旧98条の2・新98条の7各2項3号、改正省令附則1条。改正法令は令和七年厚生労働省令第百二十号（2025-12-09公布）。",
+    "unverified": "なし",
+    "review_note": "派遣中の労働者を含む文言は維持され、参照先が移動したことを照合した。新旧版 361M50002000020_20261001_508M60000100087 → 361M50002000020_20270101_507M60000100120",
+    "impact_level": "Low",
+    "impact_reason": "産業医の情報取扱いの周知に係る条番号整理で対象拡大はない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "厚生労働省は2027年1月1日、労働者派遣法施行規則41条の読替表で、産業医による心身の状態に関する情報の取扱方法の周知に係る引用を安衛則98条の2第2項3号から98条の7第2項3号へ移した。（昭和六十一年労働省令第二十号を改正する令和七年厚生労働省令第百二十号、2025年12月9日公布）",
+      "business_impact_ja": "派遣先のこの周知項目には引き続き派遣中の労働者を含む。今回の読替表の変更だけで追加の届出は生じない。",
+      "recommended_action_ja": "派遣先の労務担当は次回の周知資料改訂時に引用条番号を更新し、派遣労働者が対象から漏れていないか確認するとよい。"
+    },
+    "en": {
+      "title_en": "Worker dispatch rules (Labour Ministry Ordinance No. 20 of 1986) update a health notice reference",
+      "summary_en": "On January 1, 2027, Japan’s labour ministry updated the table in Article 41 of the worker dispatch rules. Notices on how occupational physicians handle physical and mental health data now refer to safety ordinance Article 98-7(2)(iii), formerly 98-2(2)(iii). The amendment was promulgated on December 9, 2025 (MHLW Ordinance No. 120 of 2025).",
+      "business_impact_en": "Host businesses still include dispatched workers in this notice. The reference change alone creates no additional filing.",
+      "recommended_action_en": "When next revising notices, host HR teams should update the citation and check that dispatched workers remain covered."
+    },
+    "zh": {
+      "title": "日本《劳动者派遣法施行规则》（1986年劳动省令第20号）调整健康信息告知条款的引用",
+      "summary": "自2027年1月1日起，日本厚生劳动省将派遣规则第41条替换表中有关告知产业医如何处理身心健康信息的引文从安全卫生规则第98条之2第2款第3项改为第98条之7第2款第3项。修订依据为2025年12月9日公布的厚生劳动省令第120号。",
+      "business_impact": "用工单位的该项告知仍涵盖派遣劳动者。仅此次引文变更不新增申报手续。",
+      "recommended_action": "建议用工单位人事部门下次修订告知资料时更新条号，核实未遗漏派遣劳动者。"
+    }
+  },
+  "raw-b2c7120979555a63": {
+    "raw_content_hash": "d1a5cf0aeb7c0374d75e51a5badd649a89f6d6f51c05ba7409444413b9410e5f",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/427CO0000000378_20260701_506CO0000000402?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/427CO0000000378_20270101_506CO0000000402?response_format=json&law_full_text_format=json",
+      "https://www.meti.go.jp/policy/chemical_management/mercury/lampkisei.pdf",
+      "https://www.meti.go.jp/policy/chemical_management/mercury/FLpaseout.pdf"
+    ],
+    "evidence": "old_new",
+    "provisions": "水銀による環境の汚染の防止に関する法律施行令（平成二十七年政令第三百七十八号）1条3～5号、改正令附則1条3号・4条・5条1項、経産省のランプ規制開始日表。改正法令は令和六年政令第四百二号（2024-12-27公布）。",
+    "unverified": "なし",
+    "review_note": "旧3号の水銀量・電力条件の削除、蛍光体の別、部品使用の経過措置と既設品の区別を確認した。新旧版 427CO0000000378_20260701_506CO0000000402 → 427CO0000000378_20270101_506CO0000000402",
+    "impact_level": "High",
+    "impact_reason": "新たな対象ランプを製造する事業者は原則禁止に直面する。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "日本政府は2027年1月1日、一般照明用コンパクト形・電球形蛍光ランプに関する従来の水銀量や消費電力による限定を撤廃し、ハロりん酸塩系の直管形なども特定水銀使用製品の対象に追加した。（平成二十七年政令第三百七十八号を改正する令和六年政令第四百二号、2024年12月27日公布）",
+      "business_impact_ja": "新たな対象品の製造は原則禁止。既設品の継続使用や規制前に製造された在庫の売買まで禁止されるわけではない。",
+      "recommended_action_ja": "製造管理者は生産前に型式と蛍光体を確認する。施行前に製造・輸入した新規対象品を部品に使う際は、附則5条の特例に必要な用途と大臣承認を確認する。"
+    },
+    "en": {
+      "title_en": "Mercury rules (Cabinet Order No. 378 of 2015) extend fluorescent lamp controls in Japan",
+      "summary_en": "On January 1, 2027, Japan removed the previous mercury or wattage limits defining coverage for compact and bulb-shaped general lighting fluorescent lamps. It also expanded coverage of halophosphate lamps, including linear tubes. The amendment was promulgated on December 27, 2024 (Cabinet Order No. 402 of 2024).",
+      "business_impact_en": "Manufacture of newly covered lamps is generally prohibited. Continued use of installed lamps and trade in stock made before the cutoff remain possible.",
+      "recommended_action_en": "Before production, check lamp type and phosphor. Before relying on the transitional component exemption for newly covered lamps made or imported before January 1, verify the permitted use and ministerial approval under supplementary Article 5."
+    },
+    "zh": {
+      "title": "日本防汞污染施行令（2015年第378号政令）扩大荧光灯管制范围",
+      "summary": "2027年1月1日，日本取消了以汞含量或功率限定一般照明用紧凑型及灯泡型荧光灯管制范围的条件，并扩大对直管型等卤磷酸盐荧光灯的管制。修订依据为2024年12月27日公布的政令第402号。",
+      "business_impact": "原则上禁止制造新纳入的产品。已安装的灯仍可继续使用，管制前制造的库存仍可买卖。",
+      "recommended_action": "生产负责人应在生产前核对灯型和荧光粉。对1月1日前制造或进口的新纳管产品，作为零件使用并援引附则第5条特例前，须核实用途及主管大臣批准情况。"
+    }
+  },
+  "raw-e09c355971653e95": {
+    "raw_content_hash": "cc419db3298d027899b38896384dae9803b370cb352eab117b1d1eeee1622631",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/427M60000100137_20160101_000000000000000?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/427M60000100137_20270101_508M60000100015?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "がん登録等の推進に関する法律施行規則（平成二十七年厚生労働省令第百三十七号）9条7・8号、13条5号、改正省令附則1・2項。改正法令は令和八年厚生労働省令第十五号（2026-02-19公布）。",
+    "unverified": "なし",
+    "review_note": "確認できる番号に限る条件と、届出日とは異なる経過措置の基準日を照合した。新旧版 427M60000100137_20160101_000000000000000 → 427M60000100137_20270101_508M60000100015",
+    "impact_level": "Medium",
+    "impact_reason": "がん届出を担う医療機関で番号の確認と対象時期の切分けが必要。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "厚生労働省は2027年1月1日、がんの届出事項に病院等で確認できる医療保険被保険者番号等を追加した。規則9条7・8号の追加登録事項は13条5号の届出があった場合に限られる。（平成二十七年厚生労働省令第百三十七号を改正する令和八年厚生労働省令第十五号、2026年2月19日公布）",
+      "business_impact_ja": "がん登録推進法6条1項3号の省令所定日が2026年12月31日以前の情報には旧13条が適用される。提出日だけでは様式を判断できない。",
+      "recommended_action_ja": "病院の登録担当は次回提出前に対象日を照合し、新規則の対象について番号を確認できる場合に記載する。"
+    },
+    "en": {
+      "title_en": "Japan’s cancer registry rules (Health Ministry Ordinance No. 137 of 2015) add insurance identifiers",
+      "summary_en": "From January 1, 2027, Japan’s health ministry added health insurance identifiers to cancer notifications where the reporting institution can verify them. The new registry entries under Article 9(vii) and (viii) apply only if the Article 13(v) data were reported. The amendment was promulgated on February 19, 2026 (MHLW Ordinance No. 15 of 2026).",
+      "business_impact_en": "Old Article 13 still governs records whose prescribed date under Act Article 6(1)(iii) falls on or before December 31, 2026. Submission date alone cannot determine the required fields.",
+      "recommended_action_en": "Before the next submission, registry staff should check the governing date and include verifiable identifiers for cases under the new rule."
+    },
+    "zh": {
+      "title": "日本癌症登记施行规则（2015年厚生劳动省令第137号）增加医保编号",
+      "summary": "自2027年1月1日起，日本厚生劳动省将医院等能够确认的医保参保人编号等列入癌症申报事项。仅在收到第13条第5项信息时才适用第9条第7、8项新增登记事项。修订依据为2026年2月19日公布的厚生劳动省令第15号。",
+      "business_impact": "法律第6条第1款第3项规定的省令所定日期在2026年12月31日或之前的信息仍适用旧第13条，不能只按提交日判断申报字段。",
+      "recommended_action": "医院登记人员应在下次提交前核对适用日期，对适用新规则且编号可确认的病例填报编号。"
+    }
+  },
+  "raw-688d36d98e726f9a": {
+    "raw_content_hash": "d4f174b3f9a79c92d99ccd1207f0cdb441850010509654280b47dcbffedda8e7",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/426M6000000A005_20260626_508M60004008019?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/426M6000000A005_20270101_508M60004008019?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "行政手続における特定の個人を識別するための番号の利用等に関する法律別表の主務省令で定める事務を定める命令（平成二十六年内閣府・総務省令第五号）30条39号、改正命令附則ただし書。改正法令は令和八年デジタル庁・総務省令第十九号（2026-06-26公布）。",
+    "unverified": "なし",
+    "review_note": "防衛特別法人税に所得税を追加した箇所と適用時点を確認した。新旧版 426M6000000A005_20260626_508M60004008019 → 426M6000000A005_20270101_508M60004008019",
+    "impact_level": "Low",
+    "impact_reason": "行政機関の番号利用事務の整備で、企業独自の収集権限は生じない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "デジタル庁・総務省は2027年1月1日、番号法別表57の項に係る事務を定める命令30条39号に、従来の防衛特別法人税に加え防衛特別所得税の申告、還付、賦課・徴収事務を明記した。（平成二十六年内閣府・総務省令第五号を改正する令和八年デジタル庁・総務省令第十九号、2026年6月26日公布）",
+      "business_impact_ja": "税務行政の対象事務が広がる。この列挙だけで民間事業者が個人番号を取得できる目的は増えない。",
+      "recommended_action_ja": "税務システム管理者は次回処理前に税目対応表を確認する。企業による番号の再収集はこの変更だけでは不要。"
+    },
+    "en": {
+      "title_en": "My Number administrative tasks (Joint Order No. 5 of 2014) now cover the special defense income tax",
+      "summary_en": "On January 1, 2027, Japan’s Digital Agency and internal affairs ministry added special defense income tax returns, refunds, assessment and collection alongside the corporate levy in Article 30(xxxix) of the My Number tasks order. The amendment was promulgated on June 26, 2026 (Digital Agency and MIC Joint Order No. 19 of 2026).",
+      "business_impact_en": "The list of tax administration tasks expands. This listing alone gives private employers no additional grounds to collect personal numbers.",
+      "recommended_action_en": "Tax system administrators should check tax codes before processing returns. Employers need not collect numbers again solely because of this change."
+    },
+    "zh": {
+      "title": "日本个人编号事务命令（2014年第5号联合命令）增加防卫特别所得税事项",
+      "summary": "2027年1月1日，日本数字厅和总务省在个人编号事务命令第30条第39项原有防卫特别法人税之外，增加防卫特别所得税申报、退税及征管事务。修订依据为2026年6月26日公布的数字厅和总务省联合命令第19号。",
+      "business_impact": "税务机关的事务范围扩大。仅凭该列举，企业不能增加收集个人编号的用途。",
+      "recommended_action": "建议税务系统管理人员在下次处理前核对税目表。企业无需仅因此重新收集编号。"
+    }
+  },
+  "raw-aee349d1cc9e44f0": {
+    "raw_content_hash": "536a8fa2bb23ddd8a59a37464226e9b40094a408fc18024f5c7a801bdad8b0e7",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/506M60004008009_20260626_508M60004008019?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/506M60004008009_20270101_508M60004008019?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "行政手続における特定の個人を識別するための番号の利用等に関する法律第十九条第八号に基づく利用特定個人情報の提供に関する命令（令和六年デジタル庁・総務省令第九号）84条1・7・10号、改正命令附則ただし書。改正法令は令和八年デジタル庁・総務省令第十九号（2026-06-26公布）。",
+    "unverified": "なし",
+    "review_note": "災害被害者の還付と予納税額の還付に係る新旧の税目を確認した。新旧版 506M60004008009_20260626_508M60004008019 → 506M60004008009_20270101_508M60004008019",
+    "impact_level": "Low",
+    "impact_reason": "特定の還付事務で扱う情報の整理で、一般企業の追加申告は定めない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "デジタル庁・総務省は2027年1月1日、特定個人情報の提供に関する命令84条を改正した。災害被害者の源泉所得税や予納税額の還付等について、所得税・復興特別所得税に加え防衛特別所得税を対象に含めた。（令和六年デジタル庁・総務省令第九号を改正する令和八年デジタル庁・総務省令第十九号、2026年6月26日公布）",
+      "business_impact_ja": "還付を扱う機関では個別の事務と提供可能な情報の対応が重要になる。企業に一律の追加申告を求める変更ではない。",
+      "recommended_action_ja": "還付事務担当は照会前に84条の該当号と対象税目を照合する。企業はこの改正だけを理由に申告し直す必要はない。"
+    },
+    "en": {
+      "title_en": "My Number data sharing (Joint Order No. 9 of 2024) adds defense tax to refund procedures",
+      "summary_en": "On January 1, 2027, Japan’s Digital Agency and internal affairs ministry amended Article 84 on sharing specific personal information. Covered refunds, including withholding refunds for disaster victims and prepaid tax refunds, now include special defense income tax alongside income and reconstruction taxes. The amendment was promulgated on June 26, 2026 (Digital Agency and MIC Joint Order No. 19 of 2026).",
+      "business_impact_en": "Refund offices must distinguish which data correspond to each procedure. The amendment creates no general additional filing for companies.",
+      "recommended_action_en": "Before a data request, refund staff should match the tax to the relevant item of Article 84. Companies need not refile solely because of this amendment."
+    },
+    "zh": {
+      "title": "日本个人编号信息提供命令（2024年第9号联合命令）调整退税信息范围",
+      "summary": "2027年1月1日，日本数字厅和总务省修订特定个人信息提供命令第84条。受灾者预扣税退税及预缴税款退税等事项在所得税和复兴特别所得税之外纳入防卫特别所得税。修订依据为2026年6月26日公布的数字厅和总务省联合命令第19号。",
+      "business_impact": "办理退税的机构需区分各项事务对应的信息范围。该修订未要求企业统一追加申报。",
+      "recommended_action": "建议退税经办人员查询前核对第84条相应项目及税种。企业无需仅因此重新申报。"
+    }
+  },
+  "raw-81715775935d1475": {
+    "raw_content_hash": "1f9abc6b66292656ebf66e65354aa27a1c12d48d1c944bbb03a6697e1447abf8",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/507CO0000000134_20261211_508CO0000000105?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/507CO0000000134_20270101_508CO0000000105?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "防衛特別法人税に関する政令（令和七年政令第百三十四号）4条1・2項、改正令附則1号。改正法令は令和八年政令第百五号（2026-03-31公布）。",
+    "unverified": "なし",
+    "review_note": "分配時調整外国税相当額の参照政令を比較し、19条の別施行事項を区別した。新旧版 507CO0000000134_20261211_508CO0000000105 → 507CO0000000134_20270101_508CO0000000105",
+    "impact_level": "Medium",
+    "impact_reason": "対象分配を受ける法人で控除額の根拠となる計算参照先が変わる。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "日本政府は2027年1月1日、防衛特別法人税から控除する分配時調整外国税相当額の計算で、法人税法施行令の読替えの根拠を復興特別所得税政令13条1項から防衛特別所得税政令15条1項に変更した。（令和七年政令第百三十四号を改正する令和八年政令第百五号、2026年3月31日公布）",
+      "business_impact_ja": "対象分配を受ける法人では旧計算表の参照先が変わる。控除額は法17条所定の合計額を超える部分であり、分配額全体ではない。",
+      "recommended_action_ja": "税務担当は次回の控除計算前に分配明細と法17条の区分を照合し、計算表の引用先を更新するとよい。"
+    },
+    "en": {
+      "title_en": "Japan updates distribution tax credit rules for the defense levy (Cabinet Order No. 134 of 2025)",
+      "summary_en": "On January 1, 2027, Japan changed how the corporate tax order is read for the foreign tax adjustment on distributions credited against special defense corporation tax. Article 15(1) of the defense income tax order replaces Article 13(1) of the reconstruction income tax order. The amendment was promulgated on March 31, 2026 (Cabinet Order No. 105 of 2026).",
+      "business_impact_en": "Companies receiving covered distributions need to check legacy worksheets. The credit covers only the excess of the relevant adjusted foreign tax over the statutory total under Article 17.",
+      "recommended_action_en": "Before the next credit calculation, tax teams should match distribution statements to the Article 17 categories and update worksheet references."
+    },
+    "zh": {
+      "title": "日本防卫特别法人税政令（2025年第134号政令）调整分配时外国税抵扣依据",
+      "summary": "2027年1月1日，日本调整防卫特别法人税中分配时调整外国税相当额的抵扣计算，将法人税法施行令的替换适用依据从复兴特别所得税政令第13条第1款改为防卫特别所得税政令第15条第1款。修订依据为2026年3月31日公布的政令第105号。",
+      "business_impact": "收到相关分配的法人需核对旧计算表。抵扣限于相关调整外国税相当额超过法律第17条规定合计额的部分，并非全部分配额。",
+      "recommended_action": "建议税务人员在下次计算抵扣前核对分配明细和第17条的分类，更新计算表引用。"
+    }
+  },
+  "raw-86d6da938b52bc95": {
+    "raw_content_hash": "a288b2332d4c9133cebd5d7521cc4fc14aad0a660ccb9ac891c52fb3c9b1690a",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/329CO0000000051_20260401_508CO0000000085?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/329CO0000000051_20270101_508CO0000000109?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "国税収納金整理資金に関する法律施行令（昭和二十九年政令第五十一号）4条の2第1項3号、4条の4、改正令附則1・2項。改正法令は令和八年政令第百九号（2026-03-31公布）。",
+    "unverified": "なし",
+    "review_note": "受払整理の単位と旧年分・施行前徴収分に対する経過規定を確認した。新旧版 329CO0000000051_20260401_508CO0000000085 → 329CO0000000051_20270101_508CO0000000109",
+    "impact_level": "Low",
+    "impact_reason": "国の資金整理の変更で納税者の別納付は生じない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "日本政府は2027年1月1日、国税収納金整理資金の受払整理で、所得税と復興特別所得税に防衛特別所得税を加えた。3税を併せて納付・徴収・還付する場合に一税目とみなして整理する。（昭和二十九年政令第五十一号を改正する令和八年政令第百九号、2026年3月31日公布）",
+      "business_impact_ja": "附則所定の2026年分以前や2027年1月1日前に徴収すべき税の受払いには旧方式が残る。企業に別払いを命じる規定ではない。",
+      "recommended_action_ja": "資金経理担当は仕訳前に年分と徴収時点を確認する。企業はこの整理規定だけを理由に納付を分割する必要はない。"
+    },
+    "en": {
+      "title_en": "National tax fund accounting (Cabinet Order No. 51 of 1954) adds special defense income tax",
+      "summary_en": "From January 1, 2027, Japan added special defense income tax to the national tax fund rule for income and reconstruction taxes. When paid, collected or refunded together, the three taxes are recorded as one tax item for fund accounting. The amendment was promulgated on March 31, 2026 (Cabinet Order No. 109 of 2026).",
+      "business_impact_en": "The prior treatment continues for specified receipts and payments for tax years through 2026 or tax due for collection before January 1, 2027. This provision creates no separate corporate payment.",
+      "recommended_action_en": "Fund accountants should check the tax year and collection date before posting. Companies need not split payments solely under this rule."
+    },
+    "zh": {
+      "title": "日本国税收纳款整理资金施行令（1954年第51号政令）调整税款核算",
+      "summary": "自2027年1月1日起，日本在国税收支整理中将防卫特别所得税加入所得税和复兴特别所得税的核算范围。三税一并缴纳、征收或退还时按一个税目整理。修订依据为2026年3月31日公布的政令第109号。",
+      "business_impact": "附则规定的2026年及以前年度或2027年1月1日前应征收的税款收支仍按旧制处理。该条未要求企业另行缴款。",
+      "recommended_action": "资金会计人员宜在记账前核对纳税年度和应征收时间。企业无需仅因本规定拆分缴款。"
+    }
+  },
+  "raw-94755d6274c05385": {
+    "raw_content_hash": "14945ccf66594d4151624ad6f0bdb0cddb9f7b86e04d922ff48137ebcabefd18",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/357M50000040030_20250501_507M60000040050?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/357M50000040030_20270101_508M60000040047?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "国債の発行等に関する省令（昭和五十七年大蔵省令第三十号）5条3項1・2号、8項6号、改正省令附則。改正法令は令和八年財務省令第四十七号（2026-06-29公布）。",
+    "unverified": "なし",
+    "review_note": "6号の全入札が特別参加者区分だった旧規定と流動性供給入札に限る新規定を確認した。新旧版 357M50000040030_20250501_507M60000040050 → 357M50000040030_20270101_508M60000040047",
+    "impact_level": "Medium",
+    "impact_reason": "入札の種類で参加資格の判定が変わる。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "財務省は2027年1月1日、国債発行省令5条8項6号の入札のうち国債市場特別参加者に限るものを、従来の同号全体から流動性供給入札に絞った。その他の同号入札には3項1号の区分を適用する。（昭和五十七年大蔵省令第三十号を改正する令和八年財務省令第四十七号、2026年6月29日公布）",
+      "business_impact_ja": "銀行等は入札種別により参加余地が広がるが、電子処理要件や財務大臣による参加者の指定は残る。",
+      "recommended_action_ja": "国債取引担当は応札前に日銀経由の通知で入札方式、参加資格と申込締切を確認する。"
+    },
+    "en": {
+      "title_en": "Japan revises JGB auction eligibility under Finance Ministry Ordinance No. 30 of 1982",
+      "summary_en": "From January 1, 2027, Japan’s finance ministry limits the primary dealer restriction within Article 5(8)(vi) to liquidity enhancement auctions. Previously it covered all auctions under that item. Other auctions in the item now fall under Article 5(3)(i). The amendment was promulgated on June 29, 2026 (Ministry of Finance Ordinance No. 47 of 2026).",
+      "business_impact_en": "Banks and other listed institutions may qualify for more auctions. Electronic processing requirements and prior designation by the finance minister still apply.",
+      "recommended_action_en": "Before bidding, JGB desks should check auction type, eligibility and closing time in the notice transmitted through the Bank of Japan."
+    },
+    "zh": {
+      "title": "日本国债发行省令（1982年大藏省令第30号）调整投标资格",
+      "summary": "自2027年1月1日起，日本财务省将第5条第8款第6项中仅限国债市场特别参与者投标的范围从该项全部拍卖缩小至流动性供给拍卖。该项其他拍卖适用第3款第1项。修订依据为2026年6月29日公布的财务省令第47号。",
+      "business_impact": "银行等列明机构可参与的拍卖范围可能扩大，仍须符合电子处理条件并由财务大臣事先指定。",
+      "recommended_action": "建议国债交易部门在投标前核对日本银行转发通知中的拍卖方式、资格及截止时间。"
+    }
+  },
+  "raw-83ac07c5dc6e25ae": {
+    "raw_content_hash": "d01681d91638846b9fd407768932ad6eb425b8fec03ce65044aaee1581453966",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/340M50000040049_20260101_506M60000040048?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/340M50000040049_20270101_508M60000040028?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "国税質問検査章規則（昭和四十年大蔵省令第四十九号）2条3項、改正省令附則本文・ただし書。改正法令は令和八年財務省令第二十八号（2026-03-31公布）。",
+    "unverified": "なし",
+    "review_note": "39項から48項への移動を別施行の38条の2関係から区別した。新旧版 340M50000040049_20260101_506M60000040048 → 340M50000040049_20270101_508M60000040028",
+    "impact_level": "Low",
+    "impact_reason": "検査時の証明書に関する参照整理で、事業者の書類提出は増えない。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "財務省は2027年1月1日、国税質問検査章規則2条3項が引用する租税特別措置法37条の14の項番号を39項から48項に変更した。証明書の書式は引き続き別表第三による。（昭和四十年大蔵省令第四十九号を改正する令和八年財務省令第二十八号、2026年3月31日公布）",
+      "business_impact_ja": "証明書の根拠条項を確認する金融機関では旧番号が残る可能性がある。今回の引用変更による追加提出物はない。",
+      "recommended_action_ja": "検査対応担当は次回の手順書更新時に参照番号を確認する。この改正による届出は不要。"
+    },
+    "en": {
+      "title_en": "Japan updates tax inspection credential references in Finance Ministry Ordinance No. 49 of 1965",
+      "summary_en": "On January 1, 2027, Japan’s finance ministry changed the reference in Article 2(3) of the tax inspection credential rules from paragraph 39 to 48 of Article 37-14 of the special tax measures law. Schedule 3 still specifies the certificate format. The amendment was promulgated on March 31, 2026 (Ministry of Finance Ordinance No. 28 of 2026).",
+      "business_impact_en": "Financial institutions checking credentials may encounter obsolete citations. The cross-reference change requires no extra submissions.",
+      "recommended_action_en": "Compliance staff should check the citation when next revising inspection procedures. No filing is needed for this change."
+    },
+    "zh": {
+      "title": "日本国税检查证件规则（1965年大藏省令第49号）更新引用条款",
+      "summary": "2027年1月1日，日本财务省将国税检查证件规则第2条第3款引用的租税特别措施法第37条之14第39款改为第48款，证件格式仍按附表三。修订依据为2026年3月31日公布的财务省令第28号。",
+      "business_impact": "金融机构核验证件时可能遇到旧条号。此次引文调整未增加提交材料。",
+      "recommended_action": "建议合规人员下次修订检查应对手册时核对条号。本次变更无需申报。"
+    }
+  },
+  "raw-863cfabdc76f6c81": {
+    "raw_content_hash": "76034e5df62eb18bbb593b76e83f7a0fcd56d8139194eb6a03cc892a6419b0a0",
+    "written_at": "2027-01-03",
+    "sources": [
+      "https://laws.e-gov.go.jp/api/2/law_data/412M50000400411_20260521_508M60000400043?response_format=json&law_full_text_format=json",
+      "https://laws.e-gov.go.jp/api/2/law_data/412M50000400411_20270101_507M60000400075?response_format=json&law_full_text_format=json"
+    ],
+    "evidence": "old_new",
+    "provisions": "弁理士法施行規則（平成十二年通商産業省令第四百十一号）3条選択問題表、改正省令附則。改正法令は令和七年経済産業省令第七十五号（2025-11-25公布）。",
+    "unverified": "なし",
+    "review_note": "理工Ⅰ・Ⅱの削除科目とⅢ・Ⅴの新しい出題区分を照合した。新旧版 412M50000400411_20260521_508M60000400043 → 412M50000400411_20270101_507M60000400075",
+    "impact_level": "Medium",
+    "impact_reason": "旧区分で準備した受験者は選択問題の変更に対応する必要がある。",
+    "confidence": "high",
+    "ja": {
+      "summary_ja": "経済産業省は2027年1月1日、弁理士試験の選択問題表を改めた。理工Ⅰから流体力学と土質工学、Ⅱから回路理論を削除。Ⅲは一般化学にまとめ、Ⅴは通信工学を含む情報基礎とした。（平成十二年通商産業省令第四百十一号を改正する令和七年経済産業省令第七十五号、2025年11月25日公布）",
+      "business_impact_ja": "旧選択問題を前提にした受験計画や社内研修では、単独で選べない分野や学習範囲の変更が生じる。",
+      "recommended_action_ja": "受験者と研修担当は次回出願前に3条の表と試験案内で選択問題を確認し、教材を更新するとよい。"
+    },
+    "en": {
+      "title_en": "Patent attorney exam choices change under METI amendment to Ordinance No. 411 of 2000",
+      "summary_en": "On January 1, 2027, Japan’s industry ministry removed fluid and soil mechanics from exam group I and circuit theory from group II. Group III combines topics as general chemistry and group V now covers information fundamentals including communications engineering. The amendment was promulgated on November 25, 2025 (METI Ordinance No. 75 of 2025).",
+      "business_impact_en": "Candidates and training providers can no longer rely on the former standalone options when planning study topics.",
+      "recommended_action_en": "Candidates and trainers should check Article 3 and the exam guide before the next application and update study materials."
+    },
+    "zh": {
+      "title": "日本《专利代理师法施行规则》（2000年通商产业省令第411号）调整选考题目",
+      "summary": "2027年1月1日，日本经济产业省从专利代理师考试理工Ⅰ中删除流体力学和土力学，从Ⅱ中删除电路理论。Ⅲ合并为普通化学，Ⅴ改为包含通信工程的信息基础。修订依据为2025年11月25日公布的经济产业省令第75号。",
+      "business_impact": "考生和培训部门不能再按旧的独立选项安排复习范围。",
+      "recommended_action": "建议考生和培训人员在下次报名前核对第3条表格和考试指南，更新教材。"
+    }
+  }
+}
