@@ -5,6 +5,24 @@ from datetime import date
 
 # Keyed to the original article revision. Retire with its next substantive review.
 CORRECTIONS = {
+    ("dc-pension-digital-procedures-2026", "2026-11-01"): {
+        "date": "2026-12-28",
+        "source": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260238",
+        "deadline_override": ("raw-0f915389da50170d", "2026-11-25T23:59:00+09:00"),
+        "title": "確定拠出年金の電子手続｜改正省令公布と募集期限の訂正",
+        "ja": "意見募集の正しい締切は2026年11月25日23時59分（日本時間）です。厚生労働省令第165号は同年12月18日に公布されました。以下の案段階の説明や旧期限と異なる場合は、この訂正を優先してください。施行日は公布日と区別し、附則をご確認ください。",
+        "en": "Comments closed at 23:59 JST on 25 November 2026. Ministry of Health, Labour and Welfare Ordinance No. 165 was promulgated on 18 December 2026. This supersedes the earlier deadline and proposal status below. Check the supplementary provisions for commencement.",
+        "zh-Hans": "意见征集于2026年11月25日23时59分（日本时间）截止。厚生劳动省令第165号于同年12月18日公布。 下文所列旧截止时间及草案状态以本更正为准。施行日期请另查附则。"
+    },
+    ("national-health-insurance-child-levy-2026-draft", "2026-11-02"): {
+        "date": "2026-12-28",
+        "source": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&Mode=1&id=495260237",
+        "deadline_override": ("raw-0a26803b7f7d2536", "2026-11-26T00:00:00+09:00"),
+        "title": "子どもの国保均等割軽減等｜整備省令公布と募集期限の訂正",
+        "ja": "意見募集の正しい締切は2026年11月26日午前0時（日本時間）です。厚生労働省令第161号は同年12月9日に公布されました。以下の案段階の説明や旧期限と異なる場合は、この訂正を優先してください。施行日は公布日と区別し、附則をご確認ください。",
+        "en": "Comments closed at 00:00 JST on 26 November 2026. Ministry of Health, Labour and Welfare Ordinance No. 161 was promulgated on 9 December 2026. This supersedes the earlier deadline and proposal status below. Check the supplementary provisions for commencement.",
+        "zh-Hans": "意见征集于2026年11月26日零时（日本时间）截止。厚生劳动省令第161号于同年12月9日公布。 下文所列旧截止时间及草案状态以本更正为准。施行日期请另查附则。"
+    },
     ("working-tax-social-insurance-relief-2026-bill", "2026-11-30"): {
         "source": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE377A.htm",
         "related": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE342E.htm",
